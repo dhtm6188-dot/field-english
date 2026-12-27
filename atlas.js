@@ -77,6 +77,12 @@ function gallery(){
     <p class="muted">${ui('点图听发音，再试试看图选词、听词找图或听句找图。','Tap a picture to hear a word. Then match pictures with words or spoken sentences.')}</p></div>
     <details class="coverage"><summary>${ui('已收录','Illustrated')} <b>${objectKeys.size.toLocaleString('en-US')}</b> / 3,000 ${ui('种物品','objects')}</summary>
       <p>${english?`You’ve practiced ${attempted} objects. The count includes ingredients and parts, combines common aliases and excludes actions.`:`你已练过 ${attempted} 种。收录数合并相同物品和常见别名，含食材与部件，动作另算。`} <a href="https://dhtm6188-dot.github.io/field-english/pictures.html">${ui("查看待补清单，参与配图","Help illustrate the next objects")}</a></p></details></section>
+    <div class="line space"><h2>${ui('运动、露营与消费','Sports, dining and shopping')}</h2></div>
+    <div class="errandScenes">${cards(weekendIds.map(id=>byId[id]))}</div>
+    ${collectionRow(sportCovers,ui('健身与户外','Fitness and outdoors'),'activeSets dailySets freshSets')}
+    ${collectionRow(diningCovers,ui('点菜与购物','Dining and shopping'),'activeSets dailySets freshSets')}
+    ${collectionRow(repairCovers,ui('工具与家居维修','Tools and repairs'),'activeSets freshSets')}
+    ${collectionRow(schoolCovers,ui('校园与社团','Campus and clubs'),'activeSets freshSets')}
     <div class="line space"><h2>${ui('出门办事','Everyday errands')}</h2></div>
     <div class="errandScenes">${cards(fieldTripIds.map(id=>byId[id]))}</div>
     ${collectionRow(transitCovers,ui('交通出行与汽车','Travel and vehicles'),'weekSets freshSets')}
@@ -100,6 +106,10 @@ function collectionRow(covers,title,extra=''){
   return `<div class="line space"><h2>${title}<small>${total} ${ui('张','cards')}</small></h2></div>
     <div class="foodSets ${extra}">${sets.map(({sheet,slot,count})=>`<a href="#deck/${sheet}">${tileImage({sheet,slot})}<div><b>${deckTitles[sheet]}</b><small>${count} ${ui('张图卡','cards')}</small></div></a>`).join('')}</div>`;
 }
+const sportCovers={courts:15,training:3,winterplay:4,backcountry:2,waterside:1,yardgear:8};
+const diningCovers={atdiner:14,mains:4,dimsum:0,dessertcase:13,storefront:0,paydesk:3};
+const repairCovers={toolbench:0,renovate:7,fastenfix:2,housefix:11};
+const schoolCovers={schoolday:4,scienceclass:0,studioarts:3,craftroom:13};
 const transitCovers={streetcars:3,workfleet:1,autocare:6,tripgear:2,railair:2,waterways:0,roadsigns:3,bikefix:10};
 const familyCovers={examroom:1,recovery:22,nursery:14,familykit:11,petgoods:6,parkday:2};
 const officeCovers={computerkit:0,avstudio:0,desktools:2,workdevices:10};

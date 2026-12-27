@@ -9,10 +9,11 @@
   if(!res.ok)throw Error(res.status);
   const rows=picturePlan(await res.text(),objectKeys,objectKey);
   // Prefer the numbered tile when the same object is also a hotspot in a scene.
-  const lookup=new Map();
+  const lookup=new Map(), byTerm=new Map();
   for(const w of illustratedWords){
     const key=objectKey(w);
     if(key && (w.tile || !lookup.has(key)))lookup.set(key,w);
+    if(key && w.tile)byTerm.set(norm(w.en),w);
   }
   const total=objectKeys.size,open=rows.filter(o=>!o.done).length;
   get('meter').textContent=`已配图 ${format(total)} / 3,000 illustrated · ${(total/30).toFixed(1)}%　待补 ${format(open)} remaining`;
@@ -49,7 +50,7 @@
       info.append(meta,title);
       actions.className='actions';
       if(o.done){
-        const w=lookup.get(o.key);
+        const w=byTerm.get(norm(o.en))||lookup.get(o.key);
         const dest=w.tile?'deck/'+w.tile.sheet:'lesson/'+w.lesson+'/picture';
         link(actions,'已收录 · Study'+(w.tile?' #'+(w.tile.slot+1):'')+' →','index.html#'+dest);
       }else{

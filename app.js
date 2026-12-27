@@ -98,9 +98,10 @@ function topNav(active){
 }
 function art(l,map=false){
   const number=map?(artForPicture[l.id]??l.art):l.art;
-  if(fieldTripIds.includes(l.id)){
-    const cell=fieldTripIds.indexOf(l.id);
-    return `<div class="photo" aria-hidden="true"><div class="art fieldtrips" style="--x:${cell%2*100}%;--y:${Math.floor(cell/2)*100}%"></div></div>`;
+  if(extraArtIds.includes(l.id)){
+    const sheet=weekendIds.includes(l.id)?'weekend':'fieldtrips';
+    const cell=extraArtIds.indexOf(l.id)%4;
+    return `<div class="photo" aria-hidden="true"><div class="art ${sheet}" style="--x:${cell%2*100}%;--y:${Math.floor(cell/2)*100}%"></div></div>`;
   }
   if(l.room){
     const n=number-64;

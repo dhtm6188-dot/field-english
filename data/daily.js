@@ -1508,6 +1508,526 @@ onboarding|battery charger|电池充电器|Can I borrow your battery charger ove
 onboarding|alligator clip|鳄鱼夹|I need a pair of small alligator clips.|我需要一对小鳄鱼夹。
 onboarding|LED|发光二极管|The green LED is blinking.|绿色指示灯在闪。|LED 在电子设备里指发光二极管，按字母逐个读。
 onboarding|battery holder|电池座|One of the springs in the battery holder is loose.|电池座里有根弹簧松了。
+#courts
+gymvisit|basketball hoop|篮球筐|Can you lower the basketball hoop for the kids?|能把篮球筐调低点，方便孩子们投篮吗？
+gymvisit|backboard|篮板|The ball bounced off the backboard.|球撞到篮板弹了回来。
+gymvisit|scoreboard|计分牌|What's the score? I can't see the scoreboard.|比分多少了？我看不见计分牌。
+gymvisit|whistle|哨子|I didn't hear the referee's whistle.|我没听见裁判的哨声。
+gymvisit|soccer goal|足球门|Let's meet behind the soccer goal.|咱们在足球门后面碰头吧。
+gymvisit|shin guards|护胫板|Do you sell shin guards in kids' sizes?|你们有儿童尺码的护胫板吗？
+gymvisit|goalkeeper gloves|守门员手套|Can I try on these goalkeeper gloves?|我能试戴这副守门员手套吗？
+gymvisit|cleats|钉鞋|Are these cleats for grass or turf?|这双钉鞋适合天然草地还是人造草地？|美式英语里足球钉鞋常叫 soccer cleats，英国常说 football boots。
+gymvisit|baseball|棒球|Can you toss me that baseball?|能把那个棒球扔给我吗？
+gymvisit|batting helmet|击球头盔|This batting helmet is a little loose.|这顶击球头盔有点松。
+gymvisit|home plate|本垒板|Our seats are right behind home plate.|我们的座位就在本垒板后面。
+gymvisit|softball|垒球|Is that a baseball or a softball?|那是棒球还是垒球？
+gymvisit|football helmet|橄榄球头盔|Where can I pick up my football helmet?|我在哪儿领美式橄榄球头盔？
+gymvisit|shoulder pads|护肩|Can you help me adjust my shoulder pads?|能帮我调一下护肩吗？
+gymvisit|rugby ball|英式橄榄球|Who brought the rugby ball?|谁带了英式橄榄球？
+gymvisit|tennis racket|网球拍|Can I rent a tennis racket here?|这里能租网球拍吗？
+gymvisit|tennis net|网球网|The tennis net is sagging in the middle.|网球网中间有点下垂。
+gymvisit|table tennis paddle|乒乓球拍|Can I borrow a table tennis paddle?|我能借个乒乓球拍吗？
+gymvisit|ping-pong ball|乒乓球|The ping-pong ball rolled under the bench.|乒乓球滚到长凳下面了。
+gymvisit|volleyball|排球|Does anyone have a volleyball we can use?|谁有排球可以借我们用一下吗？
+gymvisit|pickleball paddle|匹克球拍|Which pickleball paddle would you recommend for a beginner?|你推荐新手用哪款匹克球拍？
+gymvisit|squash racket|壁球拍|Can I get my squash racket restrung here?|这里能给壁球拍重新穿线吗？
+gymvisit|golf club|高尔夫球杆|Can I rent a set of golf clubs?|我能租一套高尔夫球杆吗？
+gymvisit|golf ball|高尔夫球|Did you see where my golf ball landed?|你看见我的高尔夫球落在哪儿了吗？
+gymvisit|golf tee|高尔夫球座|Do you have a spare golf tee?|你有多余的高尔夫球座吗？
+#training
+gymvisit|barbell|杠铃|How much does the barbell weigh on its own?|这根杠铃杆本身有多重？
+gymvisit|weight plate|杠铃片|Are you still using these weight plates?|这些杠铃片你还在用吗？
+gymvisit|weight bench|举重凳|Can I use this weight bench when you're done?|你用完以后我可以用这张举重凳吗？
+gymvisit|squat rack|深蹲架|How many sets do you have left on the squat rack?|这个深蹲架你还要用几组？|在健身房问 How many sets do you have left? 就是在问对方还要练几组。
+gymvisit|pull-up bar|引体向上杆|Is there a pull-up bar in this gym?|这个健身房有引体向上杆吗？
+gymvisit|resistance band|弹力带|Do you have a lighter resistance band?|有没有阻力小一点的弹力带？
+gymvisit|medicine ball|健身实心球|Which medicine ball is the lightest?|哪个健身实心球最轻？
+gymvisit|exercise ball|瑜伽球|Can I borrow an exercise ball for class?|我能借个瑜伽球上课吗？
+clubs|treadmill|跑步机|Is there a time limit on the treadmill?|跑步机有使用时限吗？
+gymvisit|elliptical|椭圆机|Is anyone using this elliptical?|这台椭圆机有人用吗？
+gymvisit|stationary bike|健身单车|How do I adjust the seat on this stationary bike?|这台健身单车的座椅怎么调？
+gymvisit|rowing machine|划船机|Is the rowing machine out of order?|这台划船机坏了吗？
+gymvisit|stair climber|登阶机|Where's the stair climber?|登阶机在哪儿？
+gymvisit|foam roller|泡沫轴|Do you keep the foam rollers by the mats?|泡沫轴是放在垫子旁边吗？
+gymvisit|yoga block|瑜伽砖|Will we need one yoga block or two?|我们要用一块还是两块瑜伽砖？
+gymvisit|ankle weights|负重脚环|Are these ankle weights sold in pairs?|这种负重脚环是成对卖的吗？
+gymvisit|punching bag|拳击沙袋|Can I use the punching bag after class?|下课后我能用拳击沙袋吗？
+gymvisit|wrestling mat|摔跤垫|Where do we put the wrestling mats after practice?|训练完把摔跤垫放在哪儿？
+gymvisit|baton|接力棒|I dropped the baton on the last leg of the relay.|我在接力赛最后一棒掉棒了。|leg 在接力赛里指一段赛程。
+gymvisit|hurdle|跨栏架|How high is this hurdle?|这个栏架有多高？
+gymvisit|starting block|起跑器|Can I move my starting blocks back a bit?|我能把起跑器往后挪一点吗？
+gymvisit|balance beam|平衡木|She did her routine on the balance beam.|她在平衡木上完成了整套动作。
+gymvisit|gymnastic rings|吊环|Can you lower the gymnastic rings?|能把吊环放低一点吗？
+gymvisit|discus|铁饼|How far did he throw the discus?|他把铁饼扔了多远？
+gymvisit|vaulting horse|跳马|Where do we store the vaulting horse?|跳马器械平时收在哪儿？
+#winterplay
+gymvisit|skis|双板滑雪板|Can I rent skis for half a day?|双板能租半天吗？
+gymvisit|ski poles|滑雪杖|Does the rental include ski poles?|租金包含滑雪杖吗？
+gymvisit|ski boots|滑雪靴|These ski boots pinch my toes.|这双滑雪靴挤脚趾。
+gymvisit|ski goggles|滑雪镜|My ski goggles keep fogging up.|我的滑雪镜老是起雾。
+gymvisit|snowboard|单板滑雪板|Can I swap these skis for a snowboard?|我能把这副双板换成单板吗？
+gymvisit|sled|雪橇|Can we take the sled down that hill?|咱们能坐雪橇从那个坡滑下去吗？
+gymvisit|snowshoes|雪地鞋|Where can we rent snowshoes for the trail?|走这条雪道穿的雪地鞋在哪儿能租到？
+gymvisit|ice skates|冰鞋|Can I try these ice skates in a size eight?|我能试试这款八码的冰鞋吗？
+gymvisit|hockey stick|冰球杆|I left my hockey stick in the locker room.|我的冰球杆落在更衣室了。
+gymvisit|hockey puck|冰球|The hockey puck went over the boards.|冰球飞过了场边的挡板。
+gymvisit|golf bag|高尔夫球包|Can I leave my golf bag at the front desk?|我能把高尔夫球包存在前台吗？
+gymvisit|bowling ball|保龄球|Do you have a lighter bowling ball?|有没有轻一点的保龄球？
+gymvisit|bowling pin|保龄球瓶|I only knocked down one bowling pin.|我只打倒了一个保龄球瓶。
+gymvisit|pool cue|台球杆|Is there a shorter pool cue?|有短一点的台球杆吗？
+gymvisit|pool table|台球桌|Can we book a pool table for an hour?|我们能订一小时台球桌吗？
+gymvisit|dartboard|飞镖盘|How far are we supposed to stand from the dartboard?|我们应该站在离飞镖盘多远的地方？
+gymvisit|dart|飞镖|One of my darts hit the outer ring.|我的一支飞镖扎中了外圈。
+gymvisit|chessboard|国际象棋棋盘|Let's set up the chessboard by the window.|咱们把国际象棋棋盘摆在窗边吧。
+gymvisit|pawn|兵棋子|You left your pawn behind.|你落了一颗兵没拿。
+gymvisit|dominoes|多米诺骨牌|Who wants to play dominoes?|谁想玩多米诺骨牌？
+gymvisit|checkers|西洋跳棋|Do you know how to play checkers?|你会下西洋跳棋吗？|英国常把这种棋叫 draughts。
+gymvisit|mahjong tiles|麻将牌|We're missing one of the mahjong tiles.|我们少了一张麻将牌。
+gymvisit|bingo card|宾果卡|Where do I get a bingo card?|我在哪儿领宾果卡？
+gymvisit|puzzle cube|魔方|How fast can you solve a puzzle cube?|你能多快还原一个魔方？
+gymvisit|beanbag|沙包|Try tossing the beanbag through the hole.|试试把沙包从那个洞扔过去。
+#backcountry
+hobby|tent pole|帐篷杆|One of the tent poles is bent.|有根帐篷杆弯了。
+hobby|tent peg|地钉|We're missing two tent pegs.|我们少了两根地钉。|在美国户外用品店也常说 tent stakes。
+hobby|rainfly|帐篷外帐|Does the tent come with a rainfly?|这顶帐篷配防雨外帐吗？
+hobby|groundsheet|帐篷地布|Is the groundsheet sold separately?|帐篷地布要单买吗？
+bedtime|air mattress|充气床垫|The air mattress went flat overnight.|充气床垫睡了一夜就瘪了。
+hobby|sleeping pad|防潮睡垫|Does this sleeping pad roll up small enough for my backpack?|这块睡垫卷起来能塞进我的背包吗？
+campsite|camping stove|露营炉|Do you rent camping stoves?|你们出租露营炉吗？
+campsite|mess kit|野餐餐具套装|Does this mess kit include a cup?|这套野餐餐具有杯子吗？
+campsite|canteen|军用水壶|Where can I fill up my canteen?|我在哪儿能把水壶灌满？
+campsite|hydration pack|水袋背包|How much water does this hydration pack hold?|这个水袋背包能装多少水？
+campsite|trekking pole|登山杖|Can I adjust the length of this trekking pole?|这根登山杖能调长度吗？
+campsite|binoculars|双筒望远镜|Can I borrow your binoculars for a minute?|能借你的双筒望远镜看一下吗？
+campsite|trail marker|步道标记|I haven't seen a trail marker for a while.|我好一会儿没看到步道标记了。
+campsite|climbing rope|攀岩绳|How long is this climbing rope?|这根攀岩绳有多长？
+campsite|climbing harness|攀岩安全带|Is a climbing harness included in the rental?|租金里包含攀岩安全带吗？
+campsite|chalk bag|攀岩粉袋|I left my chalk bag at the climbing gym.|我的攀岩粉袋落在攀岩馆了。
+campsite|pocketknife|折叠小刀|My pocketknife has a bottle opener.|我的折叠小刀上有个开瓶器。
+campsite|firewood|柴火|Does the campground sell firewood?|营地有柴火卖吗？
+campsite|bug spray|驱虫喷雾|Did anyone pack bug spray?|有人带驱虫喷雾了吗？
+campsite|fire pit|户外火盆|Does each campsite have a fire pit?|每个营位都有火坑吗？
+campsite|picnic table|野餐桌|Let's eat at the picnic table by the lake.|咱们去湖边那张野餐桌吃吧。
+campsite|pine cone|松果|A pine cone landed on the tent.|一颗松果掉在了帐篷上。
+campsite|log|原木|There's a fallen log across the path.|一根倒下的树干横在小路上。
+campsite|bark|树皮|The bark is peeling off this tree.|这棵树的树皮在脱落。|这里 bark 是树皮。说狗叫时也会用 bark。
+campsite|solar light|太阳能灯|The solar lights come on at dusk.|这些太阳能灯一到黄昏就会亮。
+#waterside
+campsite|swim cap|泳帽|Do I need a swim cap to use this pool?|进这个泳池要戴泳帽吗？
+campsite|swim goggles|泳镜|My swim goggles are leaking.|我的泳镜进水了。
+campsite|swim fins|脚蹼|Are these swim fins adjustable?|这副脚蹼能调大小吗？
+campsite|diving mask|潜水面镜|Can I try on a smaller diving mask?|我能试试小一号的潜水面镜吗？
+campsite|kickboard|浮板|Can I borrow a kickboard from the pool desk?|我能在泳池前台借块浮板吗？
+campsite|pool noodle|泡沫浮条|Where do the pool noodles go after class?|下课后泡沫浮条放哪儿？
+campsite|beach ball|沙滩球|Could you toss our beach ball back?|能把我们的沙滩球扔回来吗？
+campsite|beach umbrella|沙滩伞|How much is it to rent a beach umbrella for the day?|租一把沙滩伞一天多少钱？
+campsite|beach chair|沙滩椅|Are the beach chairs included in that price?|这个价格包含沙滩椅吗？
+campsite|sandcastle|沙堡|The waves washed away our sandcastle.|海浪冲走了我们堆的沙堡。
+campsite|seashell|贝壳|Look at the pattern on this seashell.|看看这个贝壳上的花纹。
+campsite|driftwood|浮木|There's a lot of driftwood on the beach today.|今天海滩上有很多浮木。
+campsite|fishing reel|渔线轮|The handle on my fishing reel is loose.|我的渔线轮手柄松了。
+campsite|fishing line|鱼线|My fishing line got tangled.|我的鱼线缠住了。
+campsite|fishing hook|鱼钩|Do you sell fishing hooks in smaller sizes?|你们有小一号的鱼钩吗？
+campsite|lure|拟饵|What kind of lure is that?|那是哪种拟饵？
+campsite|bobber|鱼漂|I can't see my bobber in the glare.|水面反光，我看不清鱼漂。
+campsite|landing net|抄网|Could you pass me the landing net?|能把抄网递给我吗？
+campsite|waders|涉水裤|Do you rent waders here?|这里出租涉水裤吗？
+campsite|bait|鱼饵|Where's the nearest bait shop?|最近的鱼饵店在哪儿？
+campsite|reed|芦苇|There's a duck hiding in the reeds.|芦苇丛里藏着一只鸭子。
+campsite|cattail|香蒲|Those brown spikes are cattails.|那些长着棕色棒状花穗的是香蒲。
+campsite|acorn|橡子|I found an acorn under the oak tree.|我在橡树下捡到一颗橡子。
+campsite|fern|蕨类植物|There's a fern growing between the rocks.|石缝里长着一株蕨类植物。
+campsite|moss|苔藓|The rocks by the creek are covered in moss.|溪边的石头上长满了苔藓。
+#atdiner
+diner|menu|菜单|Could we see the kids' menu?|能给我们看看儿童菜单吗？
+diner|menu board|点餐牌|I can't read the menu board from back here.|我站在后面看不清点餐牌。
+diner|reservation sign|预订桌牌|There's a reservation sign on that table.|那张桌上有个预订牌。
+diner|table number|桌号牌|What's our table number?|我们是几号桌？
+diner|restaurant pager|取餐呼叫器|The restaurant pager just buzzed. Our table's ready.|餐厅的呼叫器振动了，轮到我们入座了。
+diner|check holder|账单夹|I left my card in the check holder.|我的卡落在账单夹里了。
+diner|pizza box|披萨盒|Can I get a smaller pizza box for the leftovers?|能给我个小一点的披萨盒打包剩下的吗？
+diner|wine list|酒单|Could we have the wine list, please?|能给我们看看酒单吗？
+diner|chafing dish|自助餐保温炉|What's in the last chafing dish?|最后那个保温餐炉里是什么菜？
+diner|salad bar|沙拉台|Is the salad bar included in the price?|这个价格包含自助沙拉吗？
+diner|sneeze guard|食物防护罩|The plates are right next to the sneeze guard.|盘子就在食物防护罩旁边。|自助餐台上挡飞沫的透明罩常叫 sneeze guard。
+diner|soup kettle|保温汤桶|Is there any soup left in the soup kettle?|保温汤桶里还有汤吗？
+diner|coffee urn|大容量咖啡桶|Which coffee urn has the decaf?|哪个咖啡桶里是低因咖啡？
+diner|breakfast burrito|早餐卷饼|Can I get a breakfast burrito without cheese?|能给我来个不加奶酪的早餐卷饼吗？
+diner|eggs Benedict|班尼迪克蛋|I'll have the eggs Benedict with the sauce on the side.|我要班尼迪克蛋，酱汁另放。
+diner|hard-boiled egg|水煮蛋|Could I get a hard-boiled egg with my salad?|我的沙拉能配个全熟水煮蛋吗？
+diner|fried egg|煎蛋|Can you put a fried egg on top?|上面能加个煎蛋吗？
+diner|avocado toast|牛油果吐司|Does the avocado toast come with anything else?|牛油果吐司还配别的吗？
+diner|breakfast sausage|早餐肠|Do you have chicken breakfast sausage?|你们有鸡肉早餐肠吗？
+diner|biscuits and gravy|美式松饼配肉汁|Is that a full order of biscuits and gravy?|那是一整份美式松饼配肉汁吗？|美国这里的 biscuits 是咸口松软的小圆饼，英式英语中的 biscuits 常指饼干。
+diner|crab cakes|蟹肉饼|How many crab cakes come in an order?|一份有几个蟹肉饼？
+diner|clam chowder|蛤蜊浓汤|I'd like a cup of clam chowder, please.|请来一小杯蛤蜊浓汤。|美式餐厅点汤常选 cup 或 bowl，前者通常是小份。
+diner|fish sticks|鱼条|Are the fish sticks on the kids' menu?|儿童菜单上有炸鱼条吗？
+diner|fish tacos|鱼肉塔可|Can I mix and match the fish tacos?|一份鱼肉塔可里能搭配不同口味吗？
+diner|lobster roll|龙虾卷|Is the lobster roll served warm or cold?|龙虾卷是热的还是冷的？
+#mains
+diner|shrimp cocktail|鸡尾酒虾|Let's split a shrimp cocktail to start.|我们先点份鸡尾酒虾分着吃吧。
+diner|grilled salmon|烤三文鱼|What sides come with the grilled salmon?|烤三文鱼配什么菜？
+diner|tuna sandwich|金枪鱼三明治|Could you toast the bread for my tuna sandwich?|我的金枪鱼三明治能把面包烤一下吗？
+diner|seafood platter|海鲜拼盘|Is the seafood platter enough for two?|这份海鲜拼盘够两个人吃吗？
+diner|paella|西班牙海鲜饭|How long does the paella take?|西班牙海鲜饭要等多久？
+diner|chicken tenders|鸡柳|Do the chicken tenders come with a dipping sauce?|鸡柳配蘸酱吗？
+diner|rotisserie chicken|旋转烤鸡|Can I get half a rotisserie chicken?|旋转烤鸡能买半只吗？
+diner|barbecue ribs|烤肋排|Can we get a half rack of barbecue ribs?|能给我们来半扇烤肋排吗？
+diner|pulled pork|手撕猪肉|I'd like the pulled pork on a bun.|我想要手撕猪肉夹面包。
+diner|meatloaf|烤肉糜卷|Is there pork in the meatloaf?|这份烤肉糜卷里有猪肉吗？
+diner|pot roast|慢炖牛肉|Is the pot roast today's special?|今天的特餐是慢炖牛肉吗？
+diner|chili con carne|辣味炖肉|Does your chili con carne have beans in it?|你们的辣味炖肉里有豆子吗？
+diner|shepherd's pie|牧羊人派|Is the shepherd's pie made with lamb?|这份牧羊人派用的是羊肉吗？
+diner|beef stew|炖牛肉块|Can I get some bread with my beef stew?|能给我的炖牛肉配点面包吗？
+diner|falafel|炸豆丸子|Can I get the falafel in a wrap?|炸豆丸子能做成卷饼吗？
+diner|guacamole|鳄梨酱|Is there an extra charge for guacamole?|加鳄梨酱要另外收费吗？
+diner|potato salad|土豆沙拉|Can I swap the fries for potato salad?|我能把薯条换成土豆沙拉吗？
+diner|Greek salad|希腊沙拉|Please leave the olives off the Greek salad.|希腊沙拉请别放橄榄。
+diner|bruschetta|意式烤面包片|How many pieces of bruschetta do we get?|这份意式烤面包片有几片？
+diner|mozzarella sticks|炸芝士条|Could we get extra sauce for the mozzarella sticks?|炸芝士条能多配点酱吗？
+diner|risotto|意大利烩饭|Is the mushroom risotto made with vegetable stock?|蘑菇烩饭是用蔬菜高汤做的吗？
+diner|gnocchi|意式土豆团子|What sauce comes with the gnocchi?|意式土豆团子配什么酱？
+diner|summer roll|越南生春卷|Does the summer roll have shrimp in it?|越南生春卷里有虾吗？
+diner|samosa|咖喱角|Is the samosa filled with potatoes?|这个咖喱角是土豆馅的吗？
+diner|biryani|印度香饭|Could we share a chicken biryani?|我们可以分着吃一份鸡肉香饭吗？
+#dimsum
+diner|soup dumplings|小笼包|Do the soup dumplings come in baskets of six?|小笼包是一笼六个吗？
+diner|potstickers|锅贴|Could we get an order of pork potstickers?|能给我们来份猪肉锅贴吗？
+diner|shrimp dumplings|虾饺|Have the shrimp dumplings come out yet?|虾饺出笼了吗？|点心菜单上也常写 har gow。
+diner|siu mai|烧卖|Is the siu mai made with pork and shrimp?|烧卖是猪肉虾仁馅的吗？
+diner|rice noodle rolls|肠粉|I'd like the rice noodle rolls with beef.|我要牛肉肠粉。
+diner|egg tart|蛋挞|Could you box up two egg tarts for me?|能给我打包两个蛋挞吗？
+diner|sesame balls|芝麻球|What's inside the sesame balls?|芝麻球里是什么馅？
+diner|turnip cake|萝卜糕|Can you pan-fry the turnip cake until it's crispy?|萝卜糕能煎得脆一点吗？
+diner|sticky rice dumpling|粽子|Is this sticky rice dumpling sweet or savory?|这个粽子是甜的还是咸的？|介绍粽子也可以直接用 zongzi，再补一句 wrapped in leaves。
+diner|mooncake|月饼|Could you cut the mooncake into quarters?|能把月饼切成四等份吗？
+diner|roast duck|烤鸭|Can we get a half order of roast duck?|烤鸭能点半份吗？
+diner|barbecued pork|叉烧|I'll have the barbecued pork over rice.|我要一份叉烧饭。|在粤菜馆也常听到 char siu。
+diner|sweet and sour pork|咕咾肉|Could we have the sweet and sour pork without pineapple?|咕咾肉可以不放菠萝吗？
+diner|mapo tofu|麻婆豆腐|How spicy is the mapo tofu?|麻婆豆腐有多辣？
+diner|kung pao chicken|宫保鸡丁|Does the kung pao chicken come with peanuts?|宫保鸡丁里有花生吗？
+diner|tomato and egg stir-fry|番茄炒蛋|I make tomato and egg stir-fry when I'm short on time.|我赶时间时会做番茄炒蛋。
+diner|beef noodle soup|牛肉面|Can I get the beef noodle soup with wide noodles?|牛肉面能换成宽面吗？
+diner|tea egg|茶叶蛋|Could I add a tea egg to that?|能再加个茶叶蛋吗？
+diner|steamed egg|蒸蛋|Does the steamed egg have anything on top?|蒸蛋上面有配料吗？
+diner|pickled mustard greens|酸菜|Could you put the pickled mustard greens in a separate bowl?|能把酸菜单独放在小碗里吗？
+diner|sashimi|刺身|Can we order the sashimi by the piece?|刺身可以按片点吗？
+diner|udon|乌冬面|Do you have udon in a smaller size?|乌冬面有小份的吗？
+diner|soba|荞麦面|Can I get the soba served cold?|荞麦面能做成凉的吗？
+diner|pork cutlet|炸猪排|Does the pork cutlet come with shredded cabbage?|炸猪排配卷心菜丝吗？
+diner|octopus balls|章鱼烧|How many octopus balls are in a tray?|一盒有几个章鱼烧？|菜单上常写 takoyaki。
+#dessertcase
+diner|mochi|麻糬|What flavors of mochi do you have?|麻糬有哪些口味？
+diner|pad thai|泰式炒河粉|Can I get pad thai with tofu instead of shrimp?|泰式炒河粉里的虾能换成豆腐吗？
+diner|pecan pie|碧根果派|Can I get a slice of pecan pie to go?|能给我打包一块碧根果派吗？
+diner|pumpkin pie|南瓜派|Is pumpkin pie still on the menu?|现在还有南瓜派吗？
+diner|lemon bar|柠檬方糕|How tart is the lemon bar?|这块柠檬方糕有多酸？
+diner|carrot cake|胡萝卜蛋糕|Does your carrot cake have walnuts in it?|你们的胡萝卜蛋糕里有核桃吗？
+diner|sponge cake|海绵蛋糕|Is this a sponge cake or a cheesecake?|这是海绵蛋糕还是芝士蛋糕？
+diner|pound cake|磅蛋糕|Could you cut me a thin slice of pound cake?|能给我切一薄片磅蛋糕吗？
+diner|fruitcake|果干蛋糕|We brought a fruitcake to the party.|我们带了个果干蛋糕去聚会。
+diner|éclair|闪电泡芙|What's the éclair filled with?|这个闪电泡芙里是什么馅？
+diner|cream puff|奶油泡芙|Can you pack the cream puffs separately?|奶油泡芙能分开装吗？
+diner|macarons|马卡龙|Can I pick six different macarons for the box?|这盒马卡龙可以挑六种不同的口味吗？
+diner|tiramisu|提拉米苏|Does the tiramisu contain alcohol?|提拉米苏里有酒吗？
+diner|churros|西班牙油条|Do the churros come with chocolate sauce?|西班牙油条配巧克力酱吗？
+diner|baklava|果仁蜜饼|I'd like a small piece of baklava.|我想要一小块果仁蜜饼。
+diner|bread pudding|面包布丁|Is the bread pudding served warm?|面包布丁是热着上的吗？
+diner|rice pudding|米布丁|Could I get some cinnamon on my rice pudding?|我的米布丁能撒点肉桂粉吗？
+diner|crème brûlée|焦糖炖蛋|Let's share a crème brûlée.|咱们分一份焦糖炖蛋吧。
+diner|gelatin dessert|果冻|What flavor is the gelatin dessert?|这个果冻是什么口味的？
+diner|sundae|圣代|Can you make the sundae without nuts?|圣代可以不放坚果吗？
+diner|ice cream sandwich|冰淇淋三明治|My ice cream sandwich is melting.|我的冰淇淋三明治快化了。
+coffee|sorbet|雪葩|What flavors of sorbet do you have today?|今天的雪葩有什么口味？
+diner|frozen yogurt|冻酸奶|Is the frozen yogurt priced by weight?|冻酸奶是称重计价吗？
+diner|shaved ice|刨冰|Can I get two flavors on the shaved ice?|刨冰可以选两种口味吗？
+diner|sprinkles|彩色糖针|Could I get rainbow sprinkles on top?|上面能撒点彩色糖针吗？
+#storefront
+retail|checkout counter|收银台|Is that checkout counter open?|那个收银台开着吗？
+retail|checkout divider|结账分隔棒|Could you pass me the checkout divider?|能把结账分隔棒递给我吗？
+retail|security tag|防盗扣|The security tag is still on my jacket.|我夹克上的防盗扣还没取下来。
+retail|shelf label|货架标签|The shelf label showed a lower price.|货架标签上的价格更低。
+produce|coupon|优惠券|Can I use this coupon on sale items?|打折商品可以用这张优惠券吗？
+retail|gift card|礼品卡|Could you check the balance on this gift card?|能帮我查一下这张礼品卡的余额吗？
+produce|loyalty card|会员卡|Can you look up my loyalty card by phone number?|能用手机号查到我的会员卡吗？
+retail|store flyer|商店传单|I saw this deal in your store flyer.|我在你们的商店传单上看到了这个优惠。
+retail|mannequin|服装模特道具|Do you have the jacket on that mannequin in a medium?|模特身上那件夹克有中码吗？
+retail|display rack|陈列架|There's another size on the display rack.|陈列架上还有别的尺码。
+retail|freezer case|冷冻展示柜|The frozen dumplings are in the last freezer case.|速冻饺子在最后一个冷柜里。
+retail|banner|横幅|The banner says the sale ends today.|横幅上说促销今天结束。
+retail|awning|遮阳篷|I'll wait under the striped awning.|我在条纹遮阳篷下面等。
+retail|shop sign|店铺招牌|Look for the shop sign with a loaf of bread on it.|找一下画着面包的店铺招牌。
+retail|sandwich board|人字广告牌|The lunch specials are on the sandwich board outside.|午餐特价菜写在门外的人字广告牌上。|sandwich board 这里指两面都可以写字的广告牌。
+retail|greeting card|贺卡|Do you sell greeting cards near the register?|收银台附近有贺卡卖吗？
+retail|wrapping paper|礼品包装纸|Is there enough wrapping paper for this box?|包装纸够包这个盒子吗？
+retail|gift bow|礼物蝴蝶结|Can you add a gift bow?|可以加个礼物蝴蝶结吗？
+retail|gift tag|礼物标签|Can I write a message on the gift tag?|我能在礼物标签上写句话吗？
+retail|birthday candle|生日蜡烛|I forgot to buy birthday candles.|我忘了买生日蜡烛。
+retail|cake topper|蛋糕插牌|Is the cake topper included in the price?|价格里包含蛋糕插牌吗？
+diner|wafer|威化饼|Could I get an extra wafer with my ice cream?|我的冰淇淋能多配一片威化饼吗？
+diner|fortune cookie|幸运饼干|What does your fortune cookie say?|你的幸运饼干里写的是什么？
+diner|fudge|软巧克力糖|Can I sample the chocolate fudge?|我能尝尝巧克力软糖吗？
+diner|granola bar|谷物棒|Is this granola bar sold individually?|这个谷物棒可以单买吗？
+#paydesk
+cash|check|支票|Would you like to cash this check?|您要把这张支票兑现吗？|美国英语里银行的支票和餐馆的账单都可以叫 check。
+cash|deposit slip|存款单|Where can I get a deposit slip?|我在哪儿能拿到存款单？
+apps|debit card|借记卡|Can I pay with a debit card?|能用借记卡付款吗？
+cash|piggy bank|存钱罐|I put my spare change in a piggy bank.|我把零钱放进存钱罐。
+cash|penny|一美分硬币|I'm one penny short.|我还差一美分。
+cash|nickel|五美分硬币|Have you got a nickel?|你有一枚五美分硬币吗？
+cash|dime|十美分硬币|I found a dime in my pocket.|我在口袋里发现一枚十美分硬币。
+cash|quarter|二十五美分硬币|Can I get four quarters for a dollar?|我能用一美元换四枚二十五美分硬币吗？
+cash|coin roll|硬币卷|Can I get a coin roll with ten dollars in quarters?|可以给我一卷总值十美元的二十五美分硬币吗？
+lease|money order|汇票|Where can I buy a money order?|我能在哪儿买汇票？
+lease|bank statement|银行对账单|Can I get a printed copy of my bank statement?|能给我打印一份银行对账单吗？
+cash|safe deposit box|银行保管箱|Do you have any small safe deposit boxes available?|还有空的小号银行保管箱吗？
+porch|postcard|明信片|How much is it to mail this postcard?|寄这张明信片多少钱？
+home|packing slip|装箱单|The packing slip lists three items, but I only got two.|装箱单上写着三件，我只收到两件。
+home|shipping label|快递面单|Can you print the return shipping label for me?|能帮我打印退货面单吗？
+home|moving blanket|搬家保护毯|We wrapped the table in a moving blanket.|我们用搬家保护毯把桌子裹了起来。
+home|shrink wrap|热缩膜|Is there any shrink wrap left?|还剩热缩膜吗？
+retail|invitation|请柬|Did you get the invitation in the mail?|你收到邮寄的请柬了吗？
+retail|piñata|彩罐|Does the piñata come filled with candy?|这个彩罐里面已经装好糖了吗？
+retail|bouquet|花束|Can you put together a bouquet for around thirty dollars?|能帮我搭一束三十美元左右的花吗？
+retail|corsage|胸花或腕花|Do I need to order the corsage in advance?|我需要提前订腕花吗？
+retail|wedding ring|婚戒|Could you resize my wedding ring?|能把我的婚戒改一下尺寸吗？
+retail|engagement ring|订婚戒指|Does the engagement ring come with a matching band?|这枚订婚戒指有配套的戒圈吗？
+retail|guest book|宾客签到簿|Where do we sign the guest book?|我们在哪儿签宾客签到簿？
+retail|red envelope|红包|Can I buy a pack of red envelopes?|我能买一包红包吗？
+#toolbench
+tools|jigsaw|曲线锯|Can I rent a jigsaw for the day?|我能租一天曲线锯吗？|五金店里的 jigsaw 指曲线锯，玩具店里的 jigsaw puzzle 是拼图。
+tools|miter saw|斜切锯|Does the miter saw come with a stand?|这台斜切锯带支架吗？
+tools|chainsaw|链锯|Is that chainsaw battery-powered?|那台链锯是用电池的吗？
+tools|hand plane|木刨|Do you have a smaller hand plane?|有小一点的木刨吗？
+tools|chisel|凿子|What width is this chisel?|这把凿子有多宽？
+tools|file|锉刀|I'm looking for a flat file for metal.|我想找一把锉金属用的平锉。|在工具箱里 file 指锉刀，在电脑上则是文件。
+tools|rasp|粗齿锉|Is that a file or a rasp?|那是普通锉刀还是粗齿锉？
+tools|crowbar|撬棍|Has anyone seen the crowbar?|有人看见撬棍了吗？
+tools|sledgehammer|大锤|How heavy is this sledgehammer?|这把大锤有多重？
+tools|torque wrench|扭矩扳手|Can I borrow your torque wrench?|能借用一下你的扭矩扳手吗？
+tools|ratchet|棘轮扳手|Does this socket fit my ratchet?|这个套筒配我的棘轮扳手吗？
+tools|hex bit|六角批头|Do you have a four-millimeter hex bit?|你们有四毫米的六角批头吗？
+tools|locking pliers|大力钳|Where are the locking pliers?|大力钳放在哪儿了？
+tools|wire stripper|剥线钳|Do you have a wire stripper with a built-in cutter?|有带剪线功能的剥线钳吗？
+tools|bolt cutters|断线钳|How much is it to rent bolt cutters?|租断线钳多少钱？
+tools|tin snips|铁皮剪|Are these tin snips for straight cuts?|这把铁皮剪是用来直剪的吗？
+tools|caliper|卡尺|Can I check the diameter with your caliper?|能借你的卡尺量一下直径吗？
+tools|stud finder|墙体探测器|I need a stud finder for the wall shelves.|我要装壁架，需要个墙体探测器。|美国家装里 stud 指墙内的竖向龙骨。
+tools|laser level|激光水平仪|Does this laser level come with a tripod?|这个激光水平仪带三脚架吗？
+tools|plumb bob|线坠|Is that a plumb bob hanging from the string?|绳子上吊着的是线坠吗？
+tools|chalk line|墨斗|Where can I get refill chalk for this chalk line?|这个弹线墨斗用的补充粉在哪儿买？
+tools|combination square|组合角尺|Can I borrow a combination square to check the angle?|能借把组合角尺量一下角度吗？
+tools|multimeter|万用表|Are the test leads included with the multimeter?|万用表附带表笔吗？
+tools|voltage tester|测电笔|Is this a non-contact voltage tester?|这是非接触式测电笔吗？
+tools|soldering iron|电烙铁|Do you sell replacement tips for this soldering iron?|有这款电烙铁的替换烙铁头吗？
+#renovate
+paint|solder|焊锡|Do you sell lead-free solder?|有无铅焊锡吗？
+paint|paint stirrer|搅漆棒|Could I get a paint stirrer with this can?|买这桶漆能给我根搅漆棒吗？
+paint|putty knife|油灰刀|I need a wider putty knife.|我需要宽一点的油灰刀。
+paint|wallpaper scraper|墙纸刮刀|Does the wallpaper scraper have a replaceable blade?|这把墙纸刮刀能换刀片吗？
+paint|drop cloth|防污罩布|We laid a drop cloth over the floor.|我们在地板上铺了防尘布。
+paint|orbital sander|轨道砂光机|What size sanding discs fit this orbital sander?|这台轨道砂光机用多大的砂纸圆片？
+paint|heat gun|热风枪|Does this heat gun have different settings?|这把热风枪有不同的档位吗？
+paint|glue gun|热熔胶枪|We're out of sticks for the glue gun.|热熔胶枪的胶棒用完了。
+paint|tool belt|工具腰带|The tape measure is on my tool belt.|卷尺挂在我的工具腰带上。
+paint|face shield|防护面屏|Is there a replacement visor for this face shield?|这种防护面屏有替换面罩吗？
+paint|coveralls|连体工作服|Do these coveralls come in a shorter length?|这款连体工作服有短一点的吗？
+paint|extension ladder|伸缩梯|Do you deliver extension ladders?|伸缩梯可以送货吗？
+paint|scaffolding|脚手架|How long will the scaffolding be up?|脚手架还要搭多久？
+paint|shop vacuum|工业吸尘器|Which filter fits this shop vacuum?|这台工业吸尘器用哪种滤芯？|北美口语里也常说 shop vac。
+paint|caulk|填缝胶|The caulk around the bathtub is peeling.|浴缸边的填缝胶翘起来了。
+tools|lumber|木料|Can you cut the lumber to length here?|你们能把木料按需要的长度切好吗？
+tools|plywood|胶合板|I need half a sheet of plywood.|我要半张胶合板。
+paint|drywall|石膏板|There's a hole in the drywall behind the door.|门后的石膏板上有个洞。
+paint|brick|砖头|Can I buy just a few bricks?|我能只买几块砖吗？
+paint|cinder block|空心砌块|How heavy is one cinder block?|一块空心砌块有多重？
+paint|cement|水泥|How much does a bag of cement cost?|一袋水泥多少钱？
+paint|gravel|碎石|Can you deliver the gravel on Friday?|碎石能周五送到吗？
+paint|sand|沙子|Where do you keep the bags of sand?|袋装沙子放在哪儿？
+paint|insulation|隔热棉|Does the attic have any insulation?|阁楼有隔热层吗？
+paint|roof shingle|屋面瓦|A roof shingle came loose in the storm.|暴风雨把屋顶的一片瓦刮松了。
+#fastenfix
+tools|anchor bolt|地脚螺栓|Do you have a longer anchor bolt?|有更长一点的地脚螺栓吗？
+tools|wall plug|膨胀管|Are these wall plugs included with the shelf?|这些膨胀管是买搁板附送的吗？|在美国，固定在墙里的这种配件也常叫 wall anchors。
+tools|wing nut|蝶形螺母|I dropped the wing nut under the workbench.|我把蝶形螺母掉在工作台下面了。
+tools|locknut|锁紧螺母|Does this locknut fit the bolt?|这个防松螺母配这根螺栓吗？
+bench|washer|垫圈|I'm missing a washer for this bolt.|这根螺栓少了一个垫圈。|五金里的 washer 是垫圈，洗衣房里的 washer 是洗衣机。
+tools|eye bolt|吊环螺栓|What size is the opening in this eye bolt?|这个吊环螺栓的孔有多大？
+tools|thumbscrew|手拧螺丝|One of the thumbscrews is missing.|少了一颗手拧螺丝。
+tools|dowel|木榫|The wooden dowel is stuck in the hole.|木榫卡在孔里了。
+tools|bracket|支架|The shelf bracket is bent.|搁板支架弯了。
+tools|hose clamp|喉箍|Can I get a smaller hose clamp?|能给我拿个小一号的喉箍吗？
+bench|spring|弹簧|The spring popped out when I opened the lid.|我一打开盖子，弹簧就蹦了出来。
+tools|chain|链条|Is this chain sold by the foot?|这条链子是按英尺卖吗？
+tools|pulley|滑轮|The pulley squeaks when it turns.|滑轮一转就吱吱响。
+tools|caster|万向轮|One caster on my chair won't roll.|我椅子上的一个万向轮不转了。
+tools|rubber foot|橡胶脚垫|The blender is missing a rubber foot.|搅拌机少了一个橡胶脚垫。
+tools|shackle|卸扣|Do you have a replacement pin for this shackle?|这种卸扣有替换销吗？
+tools|epoxy|环氧胶|Does this epoxy dry clear?|这种环氧胶干了以后是透明的吗？
+wardrobe|sliding door|推拉门|The sliding door keeps coming off the track.|这扇推拉门老是脱轨。
+porch|screen door|纱门|There's a tear in the screen door.|纱门破了个口子。
+porch|storm door|外层防风门|The storm door won't close all the way.|外面的防风门关不严。
+foyer|doorframe|门框|Can you measure the inside of the doorframe?|能量一下门框内侧的尺寸吗？
+foyer|door closer|闭门器|The door closer slams the door shut.|闭门器会让门砰地关上。
+repair|door latch|门闩|The door latch won't catch.|门闩扣不上。
+foyer|threshold|门槛|The rug keeps catching on the threshold.|地毯老是卡在门槛上。
+repair|weather stripping|密封条|The weather stripping is coming loose around the door.|门边的密封条松脱了。
+#housefix
+repair|door sweep|门底挡风条|There's a gap under the door sweep.|门底挡风条下面有条缝。
+repair|window screen|纱窗|Could you replace the torn window screen?|能换一下破了的纱窗吗？
+repair|window latch|窗扣|The window latch is broken.|窗扣坏了。
+parlor|windowsill|窗台|There's water pooling on the windowsill.|窗台上有积水。
+repair|window frame|窗框|Cold air is coming in around the window frame.|冷风从窗框周围灌进来。
+repair|curtain rod|窗帘杆|Does this curtain rod extend to six feet?|这根窗帘杆能拉到六英尺长吗？
+repair|curtain ring|窗帘环|How many curtain rings come in a pack?|一包有几个窗帘环？
+repair|curtain tieback|窗帘绑带|I can't find the other curtain tieback.|我找不到另一条窗帘绑带了。
+repair|roller shade|卷帘|The roller shade won't roll back up.|卷帘收不上去了。
+repair|blackout curtain|遮光帘|Do these blackout curtains come as a pair?|这种遮光窗帘是两片一组卖吗？
+repair|skylight|天窗|The skylight leaks when it rains.|下雨时天窗漏水。
+repair|thermostat|温控器|Can we turn the thermostat down a couple of degrees?|我们能把温控器调低几度吗？
+repair|radiator|暖气片|The radiator in the bedroom is cold.|卧室的暖气片不热。
+repair|space heater|便携取暖器|Are space heaters allowed in the building?|楼里允许用便携取暖器吗？
+repair|vent cover|风口盖板|The vent cover keeps rattling.|风口盖板一直哗啦响。
+repair|circuit breaker|断路器|The circuit breaker keeps tripping.|断路器老是跳闸。
+repair|electrical panel|配电箱|Where's the electrical panel for this unit?|这套公寓的配电箱在哪儿？
+repair|fuse|保险丝|Is this a blown fuse?|这个保险丝是不是熔断了？
+repair|electric meter|电表|I need a photo of the electric meter.|我需要一张电表的照片。
+repair|water meter|水表|Could you check the water meter reading?|能帮忙看一下水表读数吗？
+repair|gas meter|燃气表|Which gas meter belongs to our apartment?|哪个燃气表是我们这户的？
+repair|light fixture|固定灯具|The light fixture above the mirror is flickering.|镜子上方的灯具在闪。
+repair|dimmer switch|调光开关|Is this switch a dimmer switch?|这个开关能调节亮度吗？
+repair|motion sensor|感应器|The motion sensor isn't picking up any movement.|感应器检测不到移动。
+repair|doorbell chime|门铃响铃器|I can barely hear the doorbell chime upstairs.|我在楼上几乎听不见门铃声。
+#schoolday
+welcome|school uniform|校服|Where do we buy the school uniform?|我们去哪儿买校服？
+welcome|combination lock|密码锁|I forgot the code for my combination lock.|我忘了密码锁的密码。
+welcome|diploma|毕业证书|When will I get my diploma in the mail?|我的毕业证书什么时候能寄到？
+welcome|graduation gown|毕业礼服|Can I rent a graduation gown?|我能租一件毕业礼服吗？
+welcome|mortarboard|学位帽|Which side of the mortarboard does the tassel go on?|学位帽上的流苏放哪边？|典礼上常把学位帽和毕业袍合称 cap and gown。
+welcome|yearbook|毕业纪念册|Will you sign my yearbook?|你愿意在我的毕业纪念册上签个名吗？
+welcome|student ID|学生证|Can I pick up my student ID there too?|我也能在那里领学生证吗？
+class|textbook|教科书|Is the older edition of the textbook okay?|课本用旧版可以吗？
+welcome|workbook|练习册|Do we write our answers in the workbook?|答案直接写在练习册里吗？
+library|dictionary|词典|Can we use a dictionary during the exam?|考试时可以用词典吗？
+library|atlas|地图集|Could you show me where it is in the atlas?|能在地图册上指给我看它在哪儿吗？
+welcome|globe|地球仪|Can you find our city on the globe?|你能在地球仪上找到我们的城市吗？
+welcome|report card|成绩单|When do report cards come out?|成绩单什么时候发？
+welcome|answer sheet|答题卡|I marked the wrong row on the answer sheet.|我在答题卡上涂错行了。
+welcome|flashcards|单词卡|I made flashcards for the new words.|我给这些生词做了单词卡。
+welcome|abacus|算盘|Can you show me how to count on an abacus?|你能教我用算盘数数吗？
+welcome|chalkboard|黑板|I can't see the chalkboard from the back row.|我坐最后一排看不清黑板。
+welcome|board eraser|板擦|Has anyone seen the board eraser?|谁看见黑板擦了？
+welcome|trophy|奖杯|Our team took home the trophy.|我们队捧回了奖杯。
+welcome|medal|奖牌|She won a silver medal in the relay.|她在接力赛中拿了银牌。
+welcome|flagpole|旗杆|Let's meet by the flagpole after school.|放学后我们在旗杆旁边见。
+welcome|statue|雕像|Turn right at the statue in front of the library.|到图书馆前的雕像那儿右转。
+welcome|fountain|喷泉|I'll wait by the fountain in the courtyard.|我在院子里的喷泉旁边等。
+welcome|book light|阅读夹灯|Can I borrow your book light? My roommate's asleep.|我室友睡了，能借一下你的阅读夹灯吗？
+welcome|model airplane|飞机模型|We built a model airplane for the science fair.|我们为科学展做了一架飞机模型。
+#scienceclass
+class|microscope|显微镜|Is it my turn to use the microscope?|轮到我用显微镜了吗？
+class|microscope slide|载玻片|Where do the clean microscope slides go?|干净的载玻片放哪儿？
+class|magnifying glass|放大镜|I need a magnifying glass to read the tiny print.|我得用放大镜才能看清这些小字。
+class|telescope|望远镜|Can I look through the telescope?|我能用望远镜看一下吗？
+class|prism|三棱镜|Look at the rainbow the prism makes.|快看棱镜折射出的彩虹。
+class|convex lens|凸透镜|Which one is the convex lens?|哪一个是凸透镜？
+class|horseshoe magnet|马蹄形磁铁|Did you bring the horseshoe magnet?|你带马蹄形磁铁了吗？
+class|tuning fork|音叉|Can you still hear the tuning fork?|你还能听到音叉的声音吗？
+class|pendulum|摆锤|The pendulum is still swinging.|摆锤还在摆动。
+class|beaker|烧杯|Is this your beaker or mine?|这个烧杯是你的还是我的？
+class|graduated cylinder|量筒|Where's the graduated cylinder?|量筒在哪儿？
+class|flask|烧瓶|Is this the flask you were looking for?|这是你要找的烧瓶吗？
+class|test tube|试管|There's a crack in this test tube.|这支试管有条裂纹。
+class|test tube rack|试管架|Can you pass me the test tube rack?|能把试管架递给我吗？
+class|glass rod|玻璃棒|I put the glass rod on the tray.|我把玻璃棒放在托盘上了。
+class|lab coat|实验服|Do I need my own lab coat for this class?|上这门课要自备实验服吗？
+class|balance scale|天平|Is the balance scale level?|天平放平了吗？
+class|solar panel|太阳能板|Our model car has a little solar panel on top.|我们的模型车顶部有一块小太阳能板。
+class|resistor|电阻器|What do the stripes on this resistor mean?|这个电阻器上的色环是什么意思？
+class|capacitor|电容器|Which symbol on the diagram stands for a capacitor?|图中哪个符号代表电容器？
+class|magnet wire|漆包线|How much magnet wire is left on the spool?|线轴上还剩多少漆包线？
+class|fluorescent tube|日光灯管|The fluorescent tube above my desk is flickering.|我书桌上方的日光灯管一直闪。
+class|halogen bulb|卤素灯泡|Is that a halogen bulb or an LED bulb?|那是卤素灯泡还是LED灯泡？
+class|LED strip|灯带|How long is this LED strip?|这条灯带有多长？
+class|lantern battery|方形手提灯电池|Do you sell a six-volt lantern battery?|有六伏的手提灯电池吗？
+#studioarts
+class|sketchbook|素描本|Do I need a new sketchbook for this course?|这门课需要新的素描本吗？
+class|easel|画架|Could you move the easel closer to the window?|能把画架挪到窗边一点吗？
+class|canvas|画布|What size canvas should I bring?|我该带多大尺寸的画布？
+class|palette|调色板|I mixed the colors on my palette.|我在调色板上调了颜色。
+class|palette knife|调色刀|Have you seen my palette knife?|你看见我的调色刀了吗？
+class|watercolors|水彩颜料|We're painting with watercolors today.|我们今天画水彩。
+class|acrylic paint|丙烯颜料|Do you sell acrylic paint by the tube?|丙烯颜料可以单支买吗？
+class|charcoal stick|炭条|My charcoal stick snapped in half.|我的炭条断成两截了。
+class|pastels|粉彩棒|Are these oil pastels or soft pastels?|这些是油画棒还是软粉彩棒？
+class|crayon|蜡笔|Could I use your green crayon?|我能用一下你的绿色蜡笔吗？
+class|colored pencil|彩色铅笔|I need a sharper colored pencil for the details.|画细节我需要一支削得更尖的彩铅。
+class|felt-tip pen|水彩笔|This felt-tip pen has dried out.|这支水彩笔干了。
+class|calligraphy brush|毛笔|How do you hold a calligraphy brush?|毛笔怎么握？
+class|inkstone|砚台|This inkstone belonged to my grandfather.|这方砚台是我爷爷以前用的。
+class|kneaded eraser|可塑橡皮|Can I borrow a kneaded eraser?|能借我一块可塑橡皮吗？
+class|blending stump|擦笔|Do you use a blending stump for the shadows?|画阴影时你会用擦笔吗？
+class|craft knife|手工刻刀|Where do we put the craft knives after class?|下课后手工刻刀放在哪儿？
+class|paper punch|手工打花器|I need a star-shaped paper punch.|我想要一个星形的打花器。
+class|origami paper|折纸用纸|Is the origami paper colored on both sides?|这种折纸两面都有颜色吗？
+class|paper crane|千纸鹤|Can you teach me to fold a paper crane?|你能教我折千纸鹤吗？
+class|pom-pom|绒球|I glued a pom-pom to the top of the hat.|我把一个绒球粘在了帽子顶上。
+class|pipe cleaner|扭扭棒|We made the legs out of pipe cleaners.|我们用扭扭棒做了腿。|手工课里的 pipe cleaners 指可以弯折的绒毛铁丝。
+class|glitter|亮粉|I got glitter all over my sleeves.|我的袖子上沾满了亮粉。
+class|sequins|亮片|How many sequins do you need for the costume?|这套演出服要用多少亮片？
+class|beads|串珠|Let's sort the beads by color.|咱们把串珠按颜色分一分吧。
+#craftroom
+clubs|feather|羽毛|I found a feather on the playground.|我在操场上捡到一根羽毛。
+clubs|popsicle stick|雪糕棒|We built a bridge out of popsicle sticks.|我们用雪糕棒搭了一座桥。
+clubs|craft foam|泡沫手工纸|Does this craft foam have a sticky back?|这种手工泡沫片背面带胶吗？
+clubs|pottery wheel|拉坯机|How do I reserve a pottery wheel?|我怎么预约拉坯机？
+clubs|clay|陶土|Is the clay included in the class fee?|课费里包含陶土吗？
+clubs|kiln|陶窑|When will my bowl come out of the kiln?|我的碗什么时候能出窑？
+clubs|mosaic|马赛克拼画|Our class made a mosaic for the school entrance.|我们班给校门口做了一幅马赛克拼画。
+clubs|cross-stitch|十字绣|I'm learning cross-stitch at the craft club.|我在手工社学十字绣。
+clubs|tassel|流苏|The tassel came off my bookmark.|书签上的流苏掉了。
+clubs|paper lantern|纸灯笼|We're making paper lanterns for the festival.|我们在给节日做纸灯笼。
+clubs|wreath|花环|Let's hang the wreath on the door.|我们把花环挂在门上吧。
+clubs|garland|装饰彩串|Is the garland long enough to go across the stage?|这条装饰彩串够长吗？能横跨舞台吗？
+clubs|confetti|五彩纸屑|Who brought the confetti?|谁带了五彩纸屑？
+clubs|play dough|彩泥|The play dough dried out overnight.|彩泥放了一夜变干了。
+clubs|finger paint|手指画颜料|Does this finger paint wash out of clothes?|这种手指画颜料沾到衣服上能洗掉吗？
+clubs|coloring book|涂色本|Pick a page in the coloring book.|在涂色本里选一页吧。
+clubs|party hat|派对帽|Do we have enough party hats for everyone?|派对帽够每人一顶吗？
+clubs|party horn|派对吹卷|The party horn unrolls when you blow into it.|一吹这个派对喇叭，纸卷就展开了。
+clubs|scrapbook|剪贴簿|I'm putting together a scrapbook of our school trip.|我在做一本学校旅行剪贴簿。
+clubs|photo corner|照片角贴|Can I get a pack of photo corners?|能给我拿一包照片角贴吗？
+clubs|stamp album|集邮册|There's a blank page in my stamp album.|我的集邮册里还有一页空白。
+clubs|beading wire|串珠线|Will this beading wire fit through those beads?|这根串珠线能穿过那些珠子吗？
+clubs|embroidery floss|绣线|I need two more colors of embroidery floss.|我还需要两种颜色的绣线。
+sewing|fabric scissors|裁布剪|Which of these are the fabric scissors?|哪一把是裁布剪？
+clubs|iron-on patch|熨烫布贴|Is this an iron-on patch or a sew-on patch?|这块布贴是熨上去的还是缝上去的？
+#yardgear
+green|seedling|幼苗|How often do you water these seedlings?|你多久给这些幼苗浇一次水？
+green|compost|堆肥|Can I buy compost by the bag?|堆肥能按袋买吗？
+green|mulch|覆盖碎木|We spread mulch around the trees.|我们在树周围铺了覆盖用的碎木。
+green|fertilizer|肥料|Is the fertilizer included in the price?|价钱里包括肥料吗？
+green|peat moss|泥炭藓|Do you sell potting mix without peat moss?|有不含泥炭藓的盆栽土吗？
+green|plant label|植物标签|The writing on the plant label has faded.|植物标签上的字褪色了。
+green|raised bed|高架种植床|We grow herbs in a raised bed.|我们在高架种植床里种香草。
+green|tomato cage|番茄支架|Is this tomato cage tall enough?|这个番茄支架够高吗？
+green|greenhouse|温室|The seedlings are in the greenhouse.|幼苗在温室里。
+green|rain barrel|集雨桶|How much water does this rain barrel hold?|这个集雨桶能装多少水？
+green|hose reel|水管卷盘|The handle on the hose reel broke.|水管卷盘的手柄坏了。
+green|sprinkler|洒水器|The sprinkler comes on at six.|洒水器六点开启。
+green|drip line|滴灌管|There's a leak in the drip line.|滴灌管有一处漏水。
+green|garden fork|园艺叉|Can I borrow a garden fork?|能借我一把园艺叉吗？
+green|pitchfork|干草叉|Where do you keep the pitchfork for the hay?|叉干草用的叉子放在哪里？
+green|string trimmer|打草机|Does the string trimmer come with a battery?|这台打草机带电池吗？|在美国口语中也可能听到 weed whacker。
+green|stepping stone|踏脚石|One of the stepping stones is loose.|有块踏脚石松了。
+green|garden arch|花园拱门|We hung lights on the garden arch.|我们在花园拱门上挂了灯。
+campsite|dry bag|防水袋|Can I put my phone in your dry bag?|能把手机放进你的防水袋吗？
+hobby|picnic blanket|野餐垫|Let's spread the picnic blanket under that tree.|咱们把野餐垫铺在那棵树下吧。
+campsite|folding shovel|折叠铲|I packed a folding shovel in the trunk.|我在后备厢放了一把折叠铲。
+campsite|guyline|帐篷防风绳|One of the guylines on our tent came loose.|我们帐篷的一根防风绳松了。
+campsite|camping cot|折叠行军床|Would you rather sleep on a camping cot or a sleeping pad?|你想睡折叠行军床还是睡垫？
+campsite|bear canister|防熊食物罐|Can we rent a bear canister at the visitor center?|游客中心能租到防熊食物罐吗？
+campsite|gaiters|防护绑腿|Do these gaiters fit over hiking boots?|这副防护绑腿能套在登山靴外面吗？
 `.trim();
 
 // 新词按任务放入原课程，避免在长词表末尾单独生成只有一张卡的练习。
@@ -1526,6 +2046,26 @@ const dailyTopics={
 };
 
 const communityTopics={
+  "courts": "球场与球具",
+  "training": "健身房与田径",
+  "winterplay": "冰雪与休闲运动",
+  "backcountry": "露营与徒步",
+  "waterside": "戏水与钓鱼",
+  "atdiner": "餐厅点单与早午餐",
+  "mains": "主菜与配菜",
+  "dimsum": "点心与亚洲菜",
+  "dessertcase": "甜品与小吃",
+  "storefront": "购物与结账",
+  "paydesk": "付款、寄件与送礼",
+  "toolbench": "维修工具与量具",
+  "renovate": "施工与修补材料",
+  "fastenfix": "五金与门件",
+  "housefix": "门窗与家用设施",
+  "schoolday": "校园与毕业季",
+  "scienceclass": "科学课与实验器材",
+  "studioarts": "画室与美术用品",
+  "craftroom": "手工课与社团",
+  "yardgear": "庭院与户外装备",
   "streetcars": "街头常见车型",
   "workfleet": "工程车与骑行出行",
   "autocare": "汽车零件与养护",

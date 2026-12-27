@@ -12,7 +12,7 @@ for(const l of lessons){
   ids.add(l.id);
   assert.ok(['生活','学习','出行','社交','数字生活','租房','医疗','银行','驾驶','职场','校园','学术研究','生活图解','居家英语'].includes(l.group),l.id);
   assert.ok([l.title,l.en,l.goal,l.tip,l.words,l.talk,challenges[l.id]].every(v=>v && !/[<>]/.test(v)),l.id);
-  assert.ok(Number.isInteger(l.art)&&l.art>=0&&(l.art<44||l.art>=48&&l.art<80),l.id);
+  assert.ok(Number.isInteger(l.art)&&l.art>=0&&(l.art<44||l.art>=48&&l.art<84),l.id);
   const keys=new Set();
   for(const row of l.words.split('\n')){
     const [en]=parts(row,l.path?2:4,5,l.id);
@@ -98,7 +98,8 @@ for(const [id,n] of Object.entries(artForPicture)){
 const fs=require('node:fs'),path=require('node:path');
 const root=path.join(__dirname,'..');
 assert.ok(fs.existsSync(path.join(root,'assets/atlas/fieldtrips.webp')));
-for(const [i,id] of ['babyshop','petshop','transfers','examvisit'].entries()){
+assert.ok(fs.existsSync(path.join(root,'assets/atlas/weekend.webp')));
+for(const [i,id] of ['babyshop','petshop','transfers','examvisit','gymvisit','campsite','diner','retail'].entries()){
   assert.equal(lessons.find(l=>l.id===id).art,76+i,id);
   assert.equal(pictureWords[id].length,6,id);
 }
@@ -255,6 +256,23 @@ for(const [key,sheet,other] of [
   ['transfers-anchor','waterways','tools-anchor'],
   ['meeting-reflector','avstudio','hobby-reflector'],
   ['onboarding-led','workdevices','interview-led']
+]){
+  assert.equal(book.get(key).tile.sheet,sheet,key);
+  assert.notEqual(book.get(other).tile?.sheet,sheet,other);
+}
+
+for(const id of ['gymvisit','campsite','diner','retail']){
+  for(const [en] of pictureWords[id]){
+    const w=book.get(id+'-'+en.toLowerCase());
+    assert.ok(w.ex&&w.cn,id+' '+en);
+  }
+}
+for(const [key,sheet,other] of [
+  ['campsite-bark','backcountry','petshop-bark'],
+  ['tools-file','toolbench','apps-file'],
+  ['bench-washer','fastenfix','laundry-washer'],
+  ['cash-check','paydesk','coffee-check'],
+  ['class-canvas','studioarts','sewing-canvas']
 ]){
   assert.equal(book.get(key).tile.sheet,sheet,key);
   assert.notEqual(book.get(other).tile?.sheet,sheet,other);

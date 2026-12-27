@@ -9,6 +9,8 @@ function readPairs(list){
 }
 // The four scenes on fieldtrips.webp follow the original 16 visual and 12 home scenes.
 const fieldTripIds=['babyshop','petshop','transfers','examvisit'];
+const weekendIds=['gymvisit','campsite','diner','retail'];
+const extraArtIds=[...fieldTripIds,...weekendIds];
 const coursePaths=new Map();
 const inContext=[];
 let current,groupName;
@@ -50,7 +52,7 @@ for(const line of (pathData+'\n'+visualData+'\n'+houseData).split('\n').filter(B
     default:{
       const [id,title,en,goal,tip]=line.split('|');
       coursePaths.get(groupName).push(id);
-      const idx=fieldTripIds.indexOf(id);
+      const idx=extraArtIds.indexOf(id);
       const position=coursePaths.get(groupName).length;
       let art=lessons.length;
       if(idx>=0)art=76+idx;
@@ -153,3 +155,9 @@ const words=lessons.flatMap(l=>{
 const book=new Map(words.map(w=>[w.key,w]));
 const movedKeys=Object.entries({'hit me up':'apps','my bad':'gate','fancy a coffee?':'coffee','cheers':'taxi','knackered':'flight'})
   .map(([en,id])=>[cardKey('friends',en),cardKey(id,en)]);
+
+for(const [id,en,ex,cn] of weekendExamples){
+  const item=book.get(cardKey(id,en));
+  if(!item||item.tile)throw Error('Unexpected scene marker '+id+' '+en);
+  Object.assign(item,{ex,cn});
+}

@@ -538,3 +538,24 @@ html:lang(en) .tip b{margin-right:6px}
 .errandScenes{margin-bottom:34px}
 @media(min-width:901px){.errandScenes .grid{grid-template-columns:repeat(4,minmax(0,1fr))}}
 @media(max-width:900px){.errandScenes .grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.tile.courts{background-image:url(assets/atlas/courts.webp)}
+.tile.training{background-image:url(assets/atlas/training.webp)}
+.tile.winterplay{background-image:url(assets/atlas/winterplay.webp)}
+.tile.backcountry{background-image:url(assets/atlas/backcountry.webp)}
+.tile.waterside{background-image:url(assets/atlas/waterside.webp)}
+.tile.atdiner{background-image:url(assets/atlas/atdiner.webp)}
+.tile.mains{background-image:url(assets/atlas/mains.webp)}
+.tile.dimsum{background-image:url(assets/atlas/dimsum.webp)}
+.tile.dessertcase{background-image:url(assets/atlas/dessertcase.webp)}
+.tile.storefront{background-image:url(assets/atlas/storefront.webp)}
+.tile.paydesk{background-image:url(assets/atlas/paydesk.webp)}
+.tile.toolbench{background-image:url(assets/atlas/toolbench.webp)}
+.tile.renovate{background-image:url(assets/atlas/renovate.webp)}
+.tile.fastenfix{background-image:url(assets/atlas/fastenfix.webp)}
+.tile.housefix{background-image:url(assets/atlas/housefix.webp)}
+.tile.schoolday{background-image:url(assets/atlas/schoolday.webp)}
+.tile.scienceclass{background-image:url(assets/atlas/scienceclass.webp)}
+.tile.studioarts{background-image:url(assets/atlas/studioarts.webp)}
+.tile.craftroom{background-image:url(assets/atlas/craftroom.webp)}
+.tile.yardgear{background-image:url(assets/atlas/yardgear.webp)}
+.art.weekend{background-image:url(assets/atlas/weekend.webp);background-size:200% 200%}

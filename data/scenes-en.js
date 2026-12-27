@@ -44,6 +44,10 @@ mentor|Explain your research interest and turn a broad topic into a specific que
 analysis|Explain your sample, how you handled missing data and what the results support.|A listener wants to know how precise the estimate is.|A confidence interval describes uncertainty around the estimate.|Checking the sample size|Questions in a research meeting
 conference|Present a finding, clarify a question and explain what you haven’t tested.|You missed the last few words of a question.|“Catch” means hear or understand. Say which part you want repeated.|A time reminder|Continuing over coffee
 revision|Read an editorial decision and explain where you revised the paper.|You clarified the sampling procedure on page six. Tell the reviewer.|A specific response says what changed and where to find it.|Sharing revision work|The last check
+gymvisit|Ask about day passes, check the locker policy and share equipment.|Someone is resting between sets. Ask to use the rack while they rest.|“Work in” means to take turns on the same equipment.|Waiting for equipment|Checking whether a bench is free
+campsite|Check in, rent equipment and ask about the length of a trail.|Ask how far you will have to carry your gear from the parking lot.|Name the starting point to get the walking distance.|Returning borrowed equipment|Checking trail mileage
+diner|Ask for a table, change a side and pay separately.|Four people want to pay for what they each ordered, not equal shares.|Separate checks allow each guest to pay for their own order.|Taking time to choose|Asking for dressing
+retail|Ask for a price check, use a discount and arrange an exchange.|The register shows a higher price than the shelf. Ask the cashier to check.|Mention the lower shelf price when asking for a price check.|Checking for a duplicate charge|Exchanging a size
 babyshop|Ask to fold a stroller and check which accessories are included.|You want to know whether the stroller price includes a rain cover.|Ask what it comes with to check what the price includes.|Asking for a demonstration|Packing the diaper bag
 petshop|Choose a harness, ask about fit and talk to other dog owners.|Your dog is nervous. Ask the other owner to keep a little distance.|Asking for a little space politely sets a boundary.|Exchanging an item|Meeting a dog
 transfers|Find the right stop, change buses and ask the driver for a reminder.|You are on the bus. Ask the driver to remind you at Pine Street.|“Let me know” asks for a reminder.|Checking the direction|Asking about arrival time
@@ -126,6 +130,10 @@ mentor|Mention a specific paper you’ve read, explain your research question an
 analysis|An association means two things are related. A claim about a causal effect goes further. Explain what the evidence supports.
 conference|Try restating the question before you answer. “We haven’t tested that yet” is a clear way to acknowledge a limit.
 revision|“Revise and resubmit” is an invitation to send a revised paper. The editor still has to make a decision.
+gymvisit|A rep is one repetition. A set is a group of reps. Ask “Can I work in?” to take turns between sets.
+campsite|A campground is the whole area. A campsite can be your individual spot. Use the site number when asking for directions.
+diner|Americans often ask for the check. In Britain, ask for the bill. Ask for separate checks to pay for individual orders.
+retail|“Ring up” describes entering a price at the register. “It rang up at ten dollars” means that was the price shown at checkout.
 babyshop|“Included” means it comes with the purchase. “Sold separately” means it costs extra.
 petshop|In the US a dog walks on a leash. “May I pet your dog?” asks permission to touch the dog.
 transfers|Get on and get off a bus or train. Say “change buses” or “transfer” when switching routes.

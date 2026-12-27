@@ -3,39 +3,6 @@ P0259,hair extension,接发片,Beauty and hair,梳妆与美发,beauty
 P0260,wig,假发,Beauty and hair,梳妆与美发,beauty
 P0262,barber cape,理发围布,Beauty and hair,梳妆与美发,beauty
 P0266,shower mirror,防雾镜,Beauty and hair,梳妆与美发,beauty
-P0358,sliding door,推拉门,Home fixtures,门窗与水电,fixtures
-P0359,screen door,纱门,Home fixtures,门窗与水电,fixtures
-P0360,storm door,外层防风门,Home fixtures,门窗与水电,fixtures
-P0361,doorframe,门框,Home fixtures,门窗与水电,fixtures
-P0362,door closer,闭门器,Home fixtures,门窗与水电,fixtures
-P0363,door latch,门闩,Home fixtures,门窗与水电,fixtures
-P0364,threshold,门槛,Home fixtures,门窗与水电,fixtures
-P0365,weather stripping,密封条,Home fixtures,门窗与水电,fixtures
-P0366,door sweep,门底挡风条,Home fixtures,门窗与水电,fixtures
-P0367,window screen,纱窗,Home fixtures,门窗与水电,fixtures
-P0368,window latch,窗扣,Home fixtures,门窗与水电,fixtures
-P0369,windowsill,窗台,Home fixtures,门窗与水电,fixtures
-P0370,window frame,窗框,Home fixtures,门窗与水电,fixtures
-P0371,curtain rod,窗帘杆,Home fixtures,门窗与水电,fixtures
-P0372,curtain ring,窗帘环,Home fixtures,门窗与水电,fixtures
-P0373,curtain tieback,窗帘绑带,Home fixtures,门窗与水电,fixtures
-P0374,roller shade,卷帘,Home fixtures,门窗与水电,fixtures
-P0375,blackout curtain,遮光帘,Home fixtures,门窗与水电,fixtures
-P0376,skylight,天窗,Home fixtures,门窗与水电,fixtures
-P0377,thermostat,温控器,Home fixtures,门窗与水电,fixtures
-P0378,radiator,散热暖气片,Home fixtures,门窗与水电,fixtures
-P0379,space heater,便携取暖器,Home fixtures,门窗与水电,fixtures
-P0384,vent cover,风口盖板,Home fixtures,门窗与水电,fixtures
-P0385,circuit breaker,断路器,Home fixtures,门窗与水电,fixtures
-P0386,electrical panel,配电箱,Home fixtures,门窗与水电,fixtures
-P0387,fuse,保险丝,Home fixtures,门窗与水电,fixtures
-P0388,electric meter,电表,Home fixtures,门窗与水电,fixtures
-P0389,water meter,水表,Home fixtures,门窗与水电,fixtures
-P0390,gas meter,燃气表,Home fixtures,门窗与水电,fixtures
-P0397,light fixture,灯具底座,Home fixtures,门窗与水电,fixtures
-P0398,dimmer switch,调光开关,Home fixtures,门窗与水电,fixtures
-P0399,motion sensor,感应器,Home fixtures,门窗与水电,fixtures
-P0400,doorbell chime,门铃响铃器,Home fixtures,门窗与水电,fixtures
 P0401,surge protector,浪涌保护器,Home fixtures,门窗与水电,fixtures
 P0402,outlet cover,插座保护盖,Home fixtures,门窗与水电,fixtures
 P0403,light socket,灯座,Home fixtures,门窗与水电,fixtures
@@ -50,423 +17,6 @@ P0723,lace trim,蕾丝花边,Garment details,衣物部件与纺织,seams
 P0724,denim,牛仔布,Garment details,衣物部件与纺织,seams
 P0725,velvet,天鹅绒,Garment details,衣物部件与纺织,seams
 P0726,felt,毛毡,Garment details,衣物部件与纺织,seams
-P0792,chessboard,国际象棋棋盘,Toys and games,玩具与亲子游戏,toys
-P0793,pawn,兵棋子,Toys and games,玩具与亲子游戏,toys
-P0794,dominoes,多米诺骨牌,Toys and games,玩具与亲子游戏,toys
-P0795,checkers,西洋跳棋,Toys and games,玩具与亲子游戏,toys
-P0796,mahjong tiles,麻将牌,Toys and games,玩具与亲子游戏,toys
-P0797,bingo card,宾果卡,Toys and games,玩具与亲子游戏,toys
-P0798,puzzle cube,魔方,Toys and games,玩具与亲子游戏,toys
-P0800,play dough,彩泥,Toys and games,玩具与亲子游戏,toys
-P0801,finger paint,手指画颜料,Toys and games,玩具与亲子游戏,toys
-P0802,coloring book,涂色本,Toys and games,玩具与亲子游戏,toys
-P0805,party hat,派对帽,Toys and games,玩具与亲子游戏,toys
-P0806,party horn,派对吹卷,Toys and games,玩具与亲子游戏,toys
-P0807,beanbag,沙包,Toys and games,玩具与亲子游戏,toys
-P0903,anchor bolt,地脚螺栓,Hardware,五金与常见耗材,hardware
-P0904,wall plug,膨胀管,Hardware,五金与常见耗材,hardware
-P0905,wing nut,蝶形螺母,Hardware,五金与常见耗材,hardware
-P0906,locknut,防松螺母,Hardware,五金与常见耗材,hardware
-P0907,washer,垫圈,Hardware,五金与常见耗材,hardware
-P0908,eye bolt,吊环螺栓,Hardware,五金与常见耗材,hardware
-P0909,thumbscrew,手拧螺丝,Hardware,五金与常见耗材,hardware
-P0910,dowel,木榫,Hardware,五金与常见耗材,hardware
-P0911,bracket,角码,Hardware,五金与常见耗材,hardware
-P0912,hose clamp,喉箍,Hardware,五金与常见耗材,hardware
-P0913,spring,弹簧,Hardware,五金与常见耗材,hardware
-P0914,chain,链条,Hardware,五金与常见耗材,hardware
-P0915,pulley,滑轮,Hardware,五金与常见耗材,hardware
-P0917,caster,万向轮,Hardware,五金与常见耗材,hardware
-P0918,rubber foot,橡胶脚垫,Hardware,五金与常见耗材,hardware
-P0919,shackle,卸扣,Hardware,五金与常见耗材,hardware
-P0925,epoxy,环氧胶,Hardware,五金与常见耗材,hardware
-P0926,caulk,填缝胶,Hardware,五金与常见耗材,hardware
-P0927,lumber,木料,Hardware,五金与常见耗材,hardware
-P0928,plywood,胶合板,Hardware,五金与常见耗材,hardware
-P0929,drywall,石膏板,Hardware,五金与常见耗材,hardware
-P0930,brick,砖头,Hardware,五金与常见耗材,hardware
-P0931,cinder block,空心砌块,Hardware,五金与常见耗材,hardware
-P0932,cement,水泥,Hardware,五金与常见耗材,hardware
-P0933,gravel,碎石,Hardware,五金与常见耗材,hardware
-P0934,sand,沙子,Hardware,五金与常见耗材,hardware
-P0935,insulation,隔热棉,Hardware,五金与常见耗材,hardware
-P0936,roof shingle,屋面瓦,Hardware,五金与常见耗材,hardware
-P0937,jigsaw,曲线锯,Home repairs,家居维修与装修,repair
-P0938,miter saw,斜切锯,Home repairs,家居维修与装修,repair
-P0939,chainsaw,链锯,Home repairs,家居维修与装修,repair
-P0940,hand plane,木刨,Home repairs,家居维修与装修,repair
-P0941,chisel,凿子,Home repairs,家居维修与装修,repair
-P0942,file,锉刀,Home repairs,家居维修与装修,repair
-P0943,rasp,粗齿锉,Home repairs,家居维修与装修,repair
-P0944,crowbar,撬棍,Home repairs,家居维修与装修,repair
-P0945,sledgehammer,大锤,Home repairs,家居维修与装修,repair
-P0946,torque wrench,扭矩扳手,Home repairs,家居维修与装修,repair
-P0947,ratchet,棘轮扳手,Home repairs,家居维修与装修,repair
-P0948,hex bit,六角批头,Home repairs,家居维修与装修,repair
-P0949,locking pliers,大力钳,Home repairs,家居维修与装修,repair
-P0950,wire stripper,剥线钳,Home repairs,家居维修与装修,repair
-P0951,bolt cutters,断线钳,Home repairs,家居维修与装修,repair
-P0952,tin snips,铁皮剪,Home repairs,家居维修与装修,repair
-P0953,caliper,卡尺,Home repairs,家居维修与装修,repair
-P0954,stud finder,墙体探测器,Home repairs,家居维修与装修,repair
-P0955,laser level,激光水平仪,Home repairs,家居维修与装修,repair
-P0956,plumb bob,线坠,Home repairs,家居维修与装修,repair
-P0957,chalk line,墨斗,Home repairs,家居维修与装修,repair
-P0958,combination square,组合角尺,Home repairs,家居维修与装修,repair
-P0959,multimeter,万用表,Home repairs,家居维修与装修,repair
-P0960,voltage tester,测电笔,Home repairs,家居维修与装修,repair
-P0961,soldering iron,电烙铁,Home repairs,家居维修与装修,repair
-P0962,solder,焊锡,Home repairs,家居维修与装修,repair
-P0963,paint stirrer,搅漆棒,Home repairs,家居维修与装修,repair
-P0964,putty knife,油灰刀,Home repairs,家居维修与装修,repair
-P0965,wallpaper scraper,墙纸刮刀,Home repairs,家居维修与装修,repair
-P0966,drop cloth,防尘布,Home repairs,家居维修与装修,repair
-P0967,orbital sander,轨道砂光机,Home repairs,家居维修与装修,repair
-P0968,heat gun,热风枪,Home repairs,家居维修与装修,repair
-P0969,glue gun,热熔胶枪,Home repairs,家居维修与装修,repair
-P0970,tool belt,工具腰带,Home repairs,家居维修与装修,repair
-P0971,face shield,防护面屏,Home repairs,家居维修与装修,repair
-P0972,coveralls,连体工作服,Home repairs,家居维修与装修,repair
-P0973,extension ladder,伸缩梯,Home repairs,家居维修与装修,repair
-P0974,scaffolding,脚手架,Home repairs,家居维修与装修,repair
-P0975,shop vacuum,工业吸尘器,Home repairs,家居维修与装修,repair
-P0976,seedling,幼苗,Gardening supplies,院子与园艺材料,plants
-P0977,compost,堆肥,Gardening supplies,院子与园艺材料,plants
-P0978,mulch,覆盖碎木,Gardening supplies,院子与园艺材料,plants
-P0979,fertilizer,肥料,Gardening supplies,院子与园艺材料,plants
-P0980,peat moss,泥炭藓,Gardening supplies,院子与园艺材料,plants
-P0981,plant label,植物标签,Gardening supplies,院子与园艺材料,plants
-P0982,raised bed,高架种植床,Gardening supplies,院子与园艺材料,plants
-P0983,tomato cage,番茄支架,Gardening supplies,院子与园艺材料,plants
-P0984,greenhouse,温室,Gardening supplies,院子与园艺材料,plants
-P0985,rain barrel,集雨桶,Gardening supplies,院子与园艺材料,plants
-P0986,hose reel,水管卷盘,Gardening supplies,院子与园艺材料,plants
-P0987,sprinkler,洒水器,Gardening supplies,院子与园艺材料,plants
-P0988,drip line,滴灌管,Gardening supplies,院子与园艺材料,plants
-P0989,garden fork,园艺叉,Gardening supplies,院子与园艺材料,plants
-P0990,pitchfork,干草叉,Gardening supplies,院子与园艺材料,plants
-P0991,string trimmer,打草机,Gardening supplies,院子与园艺材料,plants
-P0992,stepping stone,踏脚石,Gardening supplies,院子与园艺材料,plants
-P0993,garden arch,花园拱门,Gardening supplies,院子与园艺材料,plants
-P0994,solar light,太阳能灯,Gardening supplies,院子与园艺材料,plants
-P0995,fire pit,户外火盆,Gardening supplies,院子与园艺材料,plants
-P1025,school uniform,校服,School and office,校园与办公,campus
-P1027,combination lock,密码锁,School and office,校园与办公,campus
-P1028,diploma,毕业证书,School and office,校园与办公,campus
-P1029,graduation gown,毕业礼服,School and office,校园与办公,campus
-P1030,mortarboard,学位帽,School and office,校园与办公,campus
-P1031,yearbook,毕业纪念册,School and office,校园与办公,campus
-P1032,student ID,学生证,School and office,校园与办公,campus
-P1033,textbook,课本,School and office,校园与办公,campus
-P1034,workbook,练习册,School and office,校园与办公,campus
-P1035,dictionary,词典,School and office,校园与办公,campus
-P1036,atlas,地图册,School and office,校园与办公,campus
-P1037,globe,地球仪,School and office,校园与办公,campus
-P1038,report card,成绩单,School and office,校园与办公,campus
-P1039,answer sheet,答题卡,School and office,校园与办公,campus
-P1040,flashcards,单词卡,School and office,校园与办公,campus
-P1041,abacus,算盘,School and office,校园与办公,campus
-P1043,chalkboard,黑板,School and office,校园与办公,campus
-P1044,board eraser,板擦,School and office,校园与办公,campus
-P1045,trophy,奖杯,School and office,校园与办公,campus
-P1046,medal,奖牌,School and office,校园与办公,campus
-P1060,sketchbook,素描本,Arts and crafts,美术与手工,art
-P1061,easel,画架,Arts and crafts,美术与手工,art
-P1062,canvas,画布,Arts and crafts,美术与手工,art
-P1063,palette,调色板,Arts and crafts,美术与手工,art
-P1064,palette knife,调色刀,Arts and crafts,美术与手工,art
-P1065,watercolors,水彩颜料,Arts and crafts,美术与手工,art
-P1066,acrylic paint,丙烯颜料,Arts and crafts,美术与手工,art
-P1067,charcoal stick,炭条,Arts and crafts,美术与手工,art
-P1068,pastels,粉彩棒,Arts and crafts,美术与手工,art
-P1069,crayon,蜡笔,Arts and crafts,美术与手工,art
-P1070,colored pencil,彩色铅笔,Arts and crafts,美术与手工,art
-P1071,felt-tip pen,水彩笔,Arts and crafts,美术与手工,art
-P1072,calligraphy brush,毛笔,Arts and crafts,美术与手工,art
-P1073,inkstone,砚台,Arts and crafts,美术与手工,art
-P1074,kneaded eraser,可塑橡皮,Arts and crafts,美术与手工,art
-P1075,blending stump,擦笔,Arts and crafts,美术与手工,art
-P1076,craft knife,手工刻刀,Arts and crafts,美术与手工,art
-P1077,paper punch,手工打花器,Arts and crafts,美术与手工,art
-P1078,origami paper,折纸用纸,Arts and crafts,美术与手工,art
-P1079,paper crane,千纸鹤,Arts and crafts,美术与手工,art
-P1080,pom-pom,绒球,Arts and crafts,美术与手工,art
-P1081,pipe cleaner,扭扭棒,Arts and crafts,美术与手工,art
-P1082,glitter,亮粉,Arts and crafts,美术与手工,art
-P1083,sequins,亮片,Arts and crafts,美术与手工,art
-P1084,beads,串珠,Arts and crafts,美术与手工,art
-P1085,feather,羽毛,Arts and crafts,美术与手工,art
-P1086,popsicle stick,雪糕棒,Arts and crafts,美术与手工,art
-P1087,craft foam,泡沫手工纸,Arts and crafts,美术与手工,art
-P1088,pottery wheel,拉坯机,Arts and crafts,美术与手工,art
-P1089,clay,陶土,Arts and crafts,美术与手工,art
-P1090,kiln,陶窑,Arts and crafts,美术与手工,art
-P1091,mosaic,马赛克拼画,Arts and crafts,美术与手工,art
-P1092,cross-stitch,十字绣,Arts and crafts,美术与手工,art
-P1093,tassel,流苏,Arts and crafts,美术与手工,art
-P1094,paper lantern,纸灯笼,Arts and crafts,美术与手工,art
-P1095,wreath,花环,Arts and crafts,美术与手工,art
-P1096,garland,装饰彩串,Arts and crafts,美术与手工,art
-P1097,confetti,五彩纸屑,Arts and crafts,美术与手工,art
-P1098,microscope,显微镜,Science classroom,自然科学课堂,lab
-P1099,microscope slide,载玻片,Science classroom,自然科学课堂,lab
-P1100,magnifying glass,放大镜,Science classroom,自然科学课堂,lab
-P1101,telescope,望远镜,Science classroom,自然科学课堂,lab
-P1102,prism,三棱镜,Science classroom,自然科学课堂,lab
-P1103,convex lens,凸透镜,Science classroom,自然科学课堂,lab
-P1104,horseshoe magnet,马蹄形磁铁,Science classroom,自然科学课堂,lab
-P1105,tuning fork,音叉,Science classroom,自然科学课堂,lab
-P1106,pendulum,摆锤,Science classroom,自然科学课堂,lab
-P1107,beaker,烧杯,Science classroom,自然科学课堂,lab
-P1108,graduated cylinder,量筒,Science classroom,自然科学课堂,lab
-P1109,flask,烧瓶,Science classroom,自然科学课堂,lab
-P1110,test tube,试管,Science classroom,自然科学课堂,lab
-P1111,test tube rack,试管架,Science classroom,自然科学课堂,lab
-P1112,glass rod,玻璃棒,Science classroom,自然科学课堂,lab
-P1113,lab coat,实验服,Science classroom,自然科学课堂,lab
-P1114,balance scale,天平,Science classroom,自然科学课堂,lab
-P1115,solar panel,太阳能板,Science classroom,自然科学课堂,lab
-P1120,resistor,电阻器,Science classroom,自然科学课堂,lab
-P1121,capacitor,电容器,Science classroom,自然科学课堂,lab
-P1124,magnet wire,漆包线,Science classroom,自然科学课堂,lab
-P1181,checkout counter,收银台,Retail and payments,商店与付款,checkout
-P1184,checkout divider,结账分隔棒,Retail and payments,商店与付款,checkout
-P1186,security tag,防盗扣,Retail and payments,商店与付款,checkout
-P1187,shelf label,货架标签,Retail and payments,商店与付款,checkout
-P1188,coupon,优惠券,Retail and payments,商店与付款,checkout
-P1189,gift card,礼品卡,Retail and payments,商店与付款,checkout
-P1190,loyalty card,会员卡,Retail and payments,商店与付款,checkout
-P1191,store flyer,商店传单,Retail and payments,商店与付款,checkout
-P1192,mannequin,服装模特道具,Retail and payments,商店与付款,checkout
-P1193,display rack,陈列架,Retail and payments,商店与付款,checkout
-P1194,freezer case,冷冻展示柜,Retail and payments,商店与付款,checkout
-P1195,check,支票,Retail and payments,商店与付款,checkout
-P1196,deposit slip,存款单,Retail and payments,商店与付款,checkout
-P1197,debit card,借记卡,Retail and payments,商店与付款,checkout
-P1198,piggy bank,存钱罐,Retail and payments,商店与付款,checkout
-P1200,penny,一美分硬币,Retail and payments,商店与付款,checkout
-P1201,nickel,五美分硬币,Retail and payments,商店与付款,checkout
-P1202,dime,十美分硬币,Retail and payments,商店与付款,checkout
-P1203,quarter,二十五美分硬币,Retail and payments,商店与付款,checkout
-P1204,coin roll,硬币卷,Retail and payments,商店与付款,checkout
-P1206,money order,汇票,Retail and payments,商店与付款,checkout
-P1207,bank statement,银行对账单,Retail and payments,商店与付款,checkout
-P1209,safe deposit box,银行保管箱,Retail and payments,商店与付款,checkout
-P1210,postcard,明信片,Mail and moving,邮寄与搬家,delivery
-P1212,packing slip,装箱单,Mail and moving,邮寄与搬家,delivery
-P1213,shipping label,快递面单,Mail and moving,邮寄与搬家,delivery
-P1216,moving blanket,搬家保护毯,Mail and moving,邮寄与搬家,delivery
-P1221,shrink wrap,热缩膜,Mail and moving,邮寄与搬家,delivery
-P1224,menu,菜单,Eating out,餐厅与外卖,eatout
-P1225,menu board,点餐牌,Eating out,餐厅与外卖,eatout
-P1226,reservation sign,预订桌牌,Eating out,餐厅与外卖,eatout
-P1227,table number,桌号牌,Eating out,餐厅与外卖,eatout
-P1228,restaurant pager,取餐呼叫器,Eating out,餐厅与外卖,eatout
-P1229,check holder,账单夹,Eating out,餐厅与外卖,eatout
-P1230,pizza box,披萨盒,Eating out,餐厅与外卖,eatout
-P1239,wine list,酒单,Eating out,餐厅与外卖,eatout
-P1245,chafing dish,自助餐保温炉,Eating out,餐厅与外卖,eatout
-P1246,salad bar,沙拉台,Eating out,餐厅与外卖,eatout
-P1247,sneeze guard,食物防护罩,Eating out,餐厅与外卖,eatout
-P1248,soup kettle,保温汤桶,Eating out,餐厅与外卖,eatout
-P1249,coffee urn,大容量咖啡桶,Eating out,餐厅与外卖,eatout
-P1253,breakfast burrito,早餐卷饼,Menu favorites,点餐常见菜品,menu
-P1254,eggs Benedict,班尼迪克蛋,Menu favorites,点餐常见菜品,menu
-P1255,hard-boiled egg,水煮蛋,Menu favorites,点餐常见菜品,menu
-P1256,fried egg,煎蛋,Menu favorites,点餐常见菜品,menu
-P1257,avocado toast,牛油果吐司,Menu favorites,点餐常见菜品,menu
-P1258,breakfast sausage,早餐肠,Menu favorites,点餐常见菜品,menu
-P1259,biscuits and gravy,美式饼干配肉汁,Menu favorites,点餐常见菜品,menu
-P1260,crab cakes,蟹肉饼,Menu favorites,点餐常见菜品,menu
-P1261,clam chowder,蛤蜊浓汤,Menu favorites,点餐常见菜品,menu
-P1262,fish sticks,鱼条,Menu favorites,点餐常见菜品,menu
-P1263,fish tacos,鱼肉塔可,Menu favorites,点餐常见菜品,menu
-P1264,lobster roll,龙虾卷,Menu favorites,点餐常见菜品,menu
-P1265,shrimp cocktail,鸡尾酒虾,Menu favorites,点餐常见菜品,menu
-P1266,grilled salmon,烤三文鱼,Menu favorites,点餐常见菜品,menu
-P1267,tuna sandwich,金枪鱼三明治,Menu favorites,点餐常见菜品,menu
-P1268,seafood platter,海鲜拼盘,Menu favorites,点餐常见菜品,menu
-P1269,paella,西班牙海鲜饭,Menu favorites,点餐常见菜品,menu
-P1270,chicken tenders,鸡柳,Menu favorites,点餐常见菜品,menu
-P1271,rotisserie chicken,旋转烤鸡,Menu favorites,点餐常见菜品,menu
-P1272,barbecue ribs,烤肋排,Menu favorites,点餐常见菜品,menu
-P1273,pulled pork,手撕猪肉,Menu favorites,点餐常见菜品,menu
-P1274,meatloaf,烤肉糜卷,Menu favorites,点餐常见菜品,menu
-P1275,pot roast,炖牛肉,Menu favorites,点餐常见菜品,menu
-P1276,chili con carne,辣豆炖牛肉,Menu favorites,点餐常见菜品,menu
-P1277,shepherd's pie,牧羊人派,Menu favorites,点餐常见菜品,menu
-P1278,beef stew,炖牛肉块,Menu favorites,点餐常见菜品,menu
-P1279,falafel,炸豆丸子,Menu favorites,点餐常见菜品,menu
-P1280,guacamole,鳄梨酱,Menu favorites,点餐常见菜品,menu
-P1281,potato salad,土豆沙拉,Menu favorites,点餐常见菜品,menu
-P1282,Greek salad,希腊沙拉,Menu favorites,点餐常见菜品,menu
-P1283,bruschetta,意式烤面包片,Menu favorites,点餐常见菜品,menu
-P1284,mozzarella sticks,炸芝士条,Menu favorites,点餐常见菜品,menu
-P1285,risotto,意大利烩饭,Menu favorites,点餐常见菜品,menu
-P1286,gnocchi,意式土豆团子,Menu favorites,点餐常见菜品,menu
-P1287,soup dumplings,小笼包,Dim sum and street food,点心与街边小吃,asianfood
-P1288,potstickers,锅贴,Dim sum and street food,点心与街边小吃,asianfood
-P1289,shrimp dumplings,虾饺,Dim sum and street food,点心与街边小吃,asianfood
-P1290,siu mai,烧卖,Dim sum and street food,点心与街边小吃,asianfood
-P1291,rice noodle rolls,肠粉,Dim sum and street food,点心与街边小吃,asianfood
-P1292,egg tart,蛋挞,Dim sum and street food,点心与街边小吃,asianfood
-P1293,sesame balls,芝麻球,Dim sum and street food,点心与街边小吃,asianfood
-P1294,turnip cake,萝卜糕,Dim sum and street food,点心与街边小吃,asianfood
-P1295,sticky rice dumpling,粽子,Dim sum and street food,点心与街边小吃,asianfood
-P1296,mooncake,月饼,Dim sum and street food,点心与街边小吃,asianfood
-P1297,roast duck,烤鸭,Dim sum and street food,点心与街边小吃,asianfood
-P1298,barbecued pork,叉烧,Dim sum and street food,点心与街边小吃,asianfood
-P1299,sweet and sour pork,咕咾肉,Dim sum and street food,点心与街边小吃,asianfood
-P1300,mapo tofu,麻婆豆腐,Dim sum and street food,点心与街边小吃,asianfood
-P1301,kung pao chicken,宫保鸡丁,Dim sum and street food,点心与街边小吃,asianfood
-P1302,tomato and egg stir-fry,番茄炒蛋,Dim sum and street food,点心与街边小吃,asianfood
-P1303,beef noodle soup,牛肉面,Dim sum and street food,点心与街边小吃,asianfood
-P1304,tea egg,茶叶蛋,Dim sum and street food,点心与街边小吃,asianfood
-P1305,steamed egg,蒸蛋,Dim sum and street food,点心与街边小吃,asianfood
-P1306,pickled mustard greens,酸菜,Dim sum and street food,点心与街边小吃,asianfood
-P1307,sashimi,刺身,Dim sum and street food,点心与街边小吃,asianfood
-P1308,udon,乌冬面,Dim sum and street food,点心与街边小吃,asianfood
-P1309,soba,荞麦面,Dim sum and street food,点心与街边小吃,asianfood
-P1310,pork cutlet,炸猪排,Dim sum and street food,点心与街边小吃,asianfood
-P1311,octopus balls,章鱼烧,Dim sum and street food,点心与街边小吃,asianfood
-P1312,mochi,麻糬,Dim sum and street food,点心与街边小吃,asianfood
-P1313,pad thai,泰式炒河粉,Dim sum and street food,点心与街边小吃,asianfood
-P1314,summer roll,越南生春卷,Dim sum and street food,点心与街边小吃,asianfood
-P1315,samosa,咖喱角,Dim sum and street food,点心与街边小吃,asianfood
-P1316,biryani,印度香饭,Dim sum and street food,点心与街边小吃,asianfood
-P1317,pecan pie,碧根果派,Sweet treats,甜食与烘焙,treats
-P1318,pumpkin pie,南瓜派,Sweet treats,甜食与烘焙,treats
-P1319,lemon bar,柠檬方糕,Sweet treats,甜食与烘焙,treats
-P1320,carrot cake,胡萝卜蛋糕,Sweet treats,甜食与烘焙,treats
-P1321,sponge cake,海绵蛋糕,Sweet treats,甜食与烘焙,treats
-P1322,pound cake,磅蛋糕,Sweet treats,甜食与烘焙,treats
-P1323,fruitcake,果干蛋糕,Sweet treats,甜食与烘焙,treats
-P1324,éclair,闪电泡芙,Sweet treats,甜食与烘焙,treats
-P1325,cream puff,奶油泡芙,Sweet treats,甜食与烘焙,treats
-P1326,macarons,马卡龙,Sweet treats,甜食与烘焙,treats
-P1327,tiramisu,提拉米苏,Sweet treats,甜食与烘焙,treats
-P1328,churros,西班牙油条,Sweet treats,甜食与烘焙,treats
-P1329,baklava,果仁蜜饼,Sweet treats,甜食与烘焙,treats
-P1330,bread pudding,面包布丁,Sweet treats,甜食与烘焙,treats
-P1331,rice pudding,米布丁,Sweet treats,甜食与烘焙,treats
-P1332,crème brûlée,焦糖炖蛋,Sweet treats,甜食与烘焙,treats
-P1333,gelatin dessert,果冻,Sweet treats,甜食与烘焙,treats
-P1334,sundae,圣代,Sweet treats,甜食与烘焙,treats
-P1335,ice cream sandwich,冰淇淋三明治,Sweet treats,甜食与烘焙,treats
-P1336,sorbet,雪葩,Sweet treats,甜食与烘焙,treats
-P1337,frozen yogurt,冻酸奶,Sweet treats,甜食与烘焙,treats
-P1338,shaved ice,刨冰,Sweet treats,甜食与烘焙,treats
-P1339,sprinkles,彩色糖针,Sweet treats,甜食与烘焙,treats
-P1340,wafer,威化饼,Sweet treats,甜食与烘焙,treats
-P1341,fortune cookie,幸运饼干,Sweet treats,甜食与烘焙,treats
-P1342,fudge,软巧克力糖,Sweet treats,甜食与烘焙,treats
-P1343,granola bar,谷物棒,Sweet treats,甜食与烘焙,treats
-P1482,basketball hoop,篮球筐,Ball sports,球类运动,sport
-P1483,backboard,篮板,Ball sports,球类运动,sport
-P1484,scoreboard,计分牌,Ball sports,球类运动,sport
-P1485,whistle,哨子,Ball sports,球类运动,sport
-P1486,soccer goal,足球门,Ball sports,球类运动,sport
-P1487,shin guards,护胫板,Ball sports,球类运动,sport
-P1488,goalkeeper gloves,守门员手套,Ball sports,球类运动,sport
-P1489,cleats,钉鞋,Ball sports,球类运动,sport
-P1490,baseball,棒球,Ball sports,球类运动,sport
-P1491,batting helmet,击球头盔,Ball sports,球类运动,sport
-P1492,home plate,本垒板,Ball sports,球类运动,sport
-P1493,softball,垒球,Ball sports,球类运动,sport
-P1494,football helmet,橄榄球头盔,Ball sports,球类运动,sport
-P1495,shoulder pads,护肩,Ball sports,球类运动,sport
-P1496,rugby ball,英式橄榄球,Ball sports,球类运动,sport
-P1497,tennis racket,网球拍,Ball sports,球类运动,sport
-P1498,tennis net,网球网,Ball sports,球类运动,sport
-P1499,table tennis paddle,乒乓球拍,Ball sports,球类运动,sport
-P1500,ping-pong ball,乒乓球,Ball sports,球类运动,sport
-P1501,volleyball,排球,Ball sports,球类运动,sport
-P1502,pickleball paddle,匹克球拍,Ball sports,球类运动,sport
-P1503,squash racket,壁球拍,Ball sports,球类运动,sport
-P1504,golf club,高尔夫球杆,Ball sports,球类运动,sport
-P1505,golf ball,高尔夫球,Ball sports,球类运动,sport
-P1506,golf tee,高尔夫球座,Ball sports,球类运动,sport
-P1507,golf bag,高尔夫球包,Ball sports,球类运动,sport
-P1508,bowling ball,保龄球,Ball sports,球类运动,sport
-P1509,bowling pin,保龄球瓶,Ball sports,球类运动,sport
-P1510,pool cue,台球杆,Ball sports,球类运动,sport
-P1511,pool table,台球桌,Ball sports,球类运动,sport
-P1512,dartboard,飞镖盘,Ball sports,球类运动,sport
-P1513,dart,飞镖,Ball sports,球类运动,sport
-P1514,barbell,杠铃,Fitness and winter sports,健身与冰雪运动,exercise
-P1515,weight plate,杠铃片,Fitness and winter sports,健身与冰雪运动,exercise
-P1516,weight bench,举重凳,Fitness and winter sports,健身与冰雪运动,exercise
-P1517,squat rack,深蹲架,Fitness and winter sports,健身与冰雪运动,exercise
-P1518,pull-up bar,引体向上杆,Fitness and winter sports,健身与冰雪运动,exercise
-P1519,resistance band,弹力带,Fitness and winter sports,健身与冰雪运动,exercise
-P1520,medicine ball,健身实心球,Fitness and winter sports,健身与冰雪运动,exercise
-P1521,exercise ball,瑜伽球,Fitness and winter sports,健身与冰雪运动,exercise
-P1522,treadmill,跑步机,Fitness and winter sports,健身与冰雪运动,exercise
-P1523,elliptical,椭圆机,Fitness and winter sports,健身与冰雪运动,exercise
-P1524,stationary bike,健身单车,Fitness and winter sports,健身与冰雪运动,exercise
-P1525,rowing machine,划船机,Fitness and winter sports,健身与冰雪运动,exercise
-P1526,stair climber,登阶机,Fitness and winter sports,健身与冰雪运动,exercise
-P1527,foam roller,泡沫轴,Fitness and winter sports,健身与冰雪运动,exercise
-P1528,yoga block,瑜伽砖,Fitness and winter sports,健身与冰雪运动,exercise
-P1529,ankle weights,负重脚环,Fitness and winter sports,健身与冰雪运动,exercise
-P1530,punching bag,拳击沙袋,Fitness and winter sports,健身与冰雪运动,exercise
-P1531,wrestling mat,摔跤垫,Fitness and winter sports,健身与冰雪运动,exercise
-P1532,baton,接力棒,Fitness and winter sports,健身与冰雪运动,exercise
-P1533,hurdle,跨栏架,Fitness and winter sports,健身与冰雪运动,exercise
-P1534,starting block,起跑器,Fitness and winter sports,健身与冰雪运动,exercise
-P1535,balance beam,平衡木,Fitness and winter sports,健身与冰雪运动,exercise
-P1536,gymnastic rings,吊环,Fitness and winter sports,健身与冰雪运动,exercise
-P1537,discus,铁饼,Fitness and winter sports,健身与冰雪运动,exercise
-P1538,vaulting horse,跳马,Fitness and winter sports,健身与冰雪运动,exercise
-P1539,skis,双板滑雪板,Fitness and winter sports,健身与冰雪运动,exercise
-P1540,ski poles,滑雪杖,Fitness and winter sports,健身与冰雪运动,exercise
-P1541,ski boots,滑雪靴,Fitness and winter sports,健身与冰雪运动,exercise
-P1542,ski goggles,滑雪镜,Fitness and winter sports,健身与冰雪运动,exercise
-P1543,snowboard,单板滑雪板,Fitness and winter sports,健身与冰雪运动,exercise
-P1544,sled,雪橇,Fitness and winter sports,健身与冰雪运动,exercise
-P1545,snowshoes,雪地鞋,Fitness and winter sports,健身与冰雪运动,exercise
-P1546,ice skates,冰鞋,Fitness and winter sports,健身与冰雪运动,exercise
-P1547,hockey stick,冰球杆,Fitness and winter sports,健身与冰雪运动,exercise
-P1548,hockey puck,冰球,Fitness and winter sports,健身与冰雪运动,exercise
-P1549,swim cap,泳帽,Beach and camping,沙滩与露营,outside
-P1550,swim goggles,泳镜,Beach and camping,沙滩与露营,outside
-P1551,swim fins,脚蹼,Beach and camping,沙滩与露营,outside
-P1553,diving mask,潜水面镜,Beach and camping,沙滩与露营,outside
-P1554,kickboard,浮板,Beach and camping,沙滩与露营,outside
-P1555,pool noodle,泡沫浮条,Beach and camping,沙滩与露营,outside
-P1557,beach ball,沙滩球,Beach and camping,沙滩与露营,outside
-P1562,beach umbrella,沙滩伞,Beach and camping,沙滩与露营,outside
-P1563,beach chair,沙滩椅,Beach and camping,沙滩与露营,outside
-P1564,sandcastle,沙堡,Beach and camping,沙滩与露营,outside
-P1565,seashell,贝壳,Beach and camping,沙滩与露营,outside
-P1566,driftwood,浮木,Beach and camping,沙滩与露营,outside
-P1567,tent pole,帐篷杆,Beach and camping,沙滩与露营,outside
-P1568,tent peg,地钉,Beach and camping,沙滩与露营,outside
-P1569,rainfly,帐篷外帐,Beach and camping,沙滩与露营,outside
-P1570,groundsheet,防潮地布,Beach and camping,沙滩与露营,outside
-P1571,air mattress,充气床垫,Beach and camping,沙滩与露营,outside
-P1572,sleeping pad,睡垫,Beach and camping,沙滩与露营,outside
-P1573,camping stove,露营炉,Beach and camping,沙滩与露营,outside
-P1574,mess kit,野餐餐具套装,Beach and camping,沙滩与露营,outside
-P1575,canteen,军用水壶,Beach and camping,沙滩与露营,outside
-P1576,hydration pack,水袋背包,Beach and camping,沙滩与露营,outside
-P1577,trekking pole,登山杖,Beach and camping,沙滩与露营,outside
-P1578,binoculars,双筒望远镜,Beach and camping,沙滩与露营,outside
-P1579,trail marker,步道标记,Beach and camping,沙滩与露营,outside
-P1580,climbing rope,攀岩绳,Beach and camping,沙滩与露营,outside
-P1581,climbing harness,攀岩安全带,Beach and camping,沙滩与露营,outside
-P1582,chalk bag,攀岩粉袋,Beach and camping,沙滩与露营,outside
-P1583,pocketknife,折叠小刀,Beach and camping,沙滩与露营,outside
-P1584,firewood,柴火,Beach and camping,沙滩与露营,outside
-P1585,bug spray,驱虫喷雾,Beach and camping,沙滩与露营,outside
-P1586,fishing reel,渔线轮,Beach and camping,沙滩与露营,outside
-P1587,fishing line,鱼线,Beach and camping,沙滩与露营,outside
-P1588,fishing hook,鱼钩,Beach and camping,沙滩与露营,outside
-P1589,lure,拟饵,Beach and camping,沙滩与露营,outside
-P1590,bobber,鱼漂,Beach and camping,沙滩与露营,outside
-P1592,landing net,抄网,Beach and camping,沙滩与露营,outside
-P1593,waders,涉水裤,Beach and camping,沙滩与露营,outside
-P1594,bait,鱼饵,Beach and camping,沙滩与露营,outside
 P1595,piano,钢琴,Music and rehearsal,乐器与排练,music
 P1596,grand piano,三角钢琴,Music and rehearsal,乐器与排练,music
 P1597,digital piano,电钢琴,Music and rehearsal,乐器与排练,music
@@ -517,28 +67,7 @@ P1641,capo,变调夹,Music and rehearsal,乐器与排练,music
 P1642,violin bow,小提琴弓,Music and rehearsal,乐器与排练,music
 P1643,tuning peg,弦钮,Music and rehearsal,乐器与排练,music
 P1644,guitar strap,吉他背带,Music and rehearsal,乐器与排练,music
-P1670,banner,横幅,Neighborhood fixtures,社区与公共设施,street
-P1672,awning,遮阳篷,Neighborhood fixtures,社区与公共设施,street
-P1673,shop sign,店铺招牌,Neighborhood fixtures,社区与公共设施,street
-P1674,sandwich board,人字广告牌,Neighborhood fixtures,社区与公共设施,street
-P1675,flagpole,旗杆,Neighborhood fixtures,社区与公共设施,street
-P1676,statue,雕像,Neighborhood fixtures,社区与公共设施,street
-P1677,fountain,喷泉,Neighborhood fixtures,社区与公共设施,street
-P1678,picnic table,野餐桌,Neighborhood fixtures,社区与公共设施,street
-P1679,invitation,请柬,Celebrations,节日与聚会,celebrate
-P1680,greeting card,贺卡,Celebrations,节日与聚会,celebrate
-P1682,wrapping paper,礼品包装纸,Celebrations,节日与聚会,celebrate
-P1683,gift bow,礼物蝴蝶结,Celebrations,节日与聚会,celebrate
-P1684,gift tag,礼物标签,Celebrations,节日与聚会,celebrate
-P1685,birthday candle,生日蜡烛,Celebrations,节日与聚会,celebrate
-P1686,cake topper,蛋糕插牌,Celebrations,节日与聚会,celebrate
-P1687,piñata,彩罐,Celebrations,节日与聚会,celebrate
-P1688,bouquet,花束,Celebrations,节日与聚会,celebrate
-P1689,corsage,胸花,Celebrations,节日与聚会,celebrate
 P1690,wedding veil,婚纱头纱,Celebrations,节日与聚会,celebrate
-P1691,wedding ring,婚戒,Celebrations,节日与聚会,celebrate
-P1692,engagement ring,订婚戒指,Celebrations,节日与聚会,celebrate
-P1693,guest book,宾客签到簿,Celebrations,节日与聚会,celebrate
 P1695,flower basket,花篮,Celebrations,节日与聚会,celebrate
 P1696,Christmas tree,圣诞树,Celebrations,节日与聚会,celebrate
 P1697,ornament,圣诞挂饰,Celebrations,节日与聚会,celebrate
@@ -547,7 +76,6 @@ P1699,gingerbread house,姜饼屋,Celebrations,节日与聚会,celebrate
 P1700,snow globe,水晶雪景球,Celebrations,节日与聚会,celebrate
 P1701,jack-o'-lantern,南瓜灯,Celebrations,节日与聚会,celebrate
 P1702,Easter egg,复活节彩蛋,Celebrations,节日与聚会,celebrate
-P1703,red envelope,红包,Celebrations,节日与聚会,celebrate
 P1704,sparkler,仙女棒,Celebrations,节日与聚会,celebrate
 P1705,oak,橡树,Trees and shrubs,公园与街道植物,trees
 P1706,maple,枫树,Trees and shrubs,公园与街道植物,trees
@@ -569,23 +97,15 @@ P1721,cypress,柏树,Trees and shrubs,公园与街道植物,trees
 P1722,redwood,红杉树,Trees and shrubs,公园与街道植物,trees
 P1723,eucalyptus,桉树,Trees and shrubs,公园与街道植物,trees
 P1724,olive tree,橄榄树,Trees and shrubs,公园与街道植物,trees
-P1725,pine cone,松果,Trees and shrubs,公园与街道植物,trees
-P1726,acorn,橡子,Trees and shrubs,公园与街道植物,trees
 P1727,tree stump,树桩,Trees and shrubs,公园与街道植物,trees
-P1728,log,原木,Trees and shrubs,公园与街道植物,trees
 P1729,branch,树枝,Trees and shrubs,公园与街道植物,trees
 P1730,tree trunk,树干,Trees and shrubs,公园与街道植物,trees
-P1731,bark,树皮,Trees and shrubs,公园与街道植物,trees
 P1732,root,树根,Trees and shrubs,公园与街道植物,trees
 P1733,leaf,树叶,Trees and shrubs,公园与街道植物,trees
 P1734,twig,细枝,Trees and shrubs,公园与街道植物,trees
 P1735,hedge,树篱,Trees and shrubs,公园与街道植物,trees
 P1736,ivy,常春藤,Trees and shrubs,公园与街道植物,trees
-P1737,fern,蕨类植物,Trees and shrubs,公园与街道植物,trees
-P1738,moss,苔藓,Trees and shrubs,公园与街道植物,trees
 P1739,clover,三叶草,Trees and shrubs,公园与街道植物,trees
-P1740,reed,芦苇,Trees and shrubs,公园与街道植物,trees
-P1741,cattail,香蒲,Trees and shrubs,公园与街道植物,trees
 P1742,dandelion,蒲公英,Trees and shrubs,公园与街道植物,trees
 P1743,thistle,蓟,Trees and shrubs,公园与街道植物,trees
 P1744,mistletoe,槲寄生,Trees and shrubs,公园与街道植物,trees
@@ -662,24 +182,11 @@ P1819,acorn squash,橡果南瓜,More vegetables,菜场里的蔬菜,vegplus
 P1820,celeriac,根芹,More vegetables,菜场里的蔬菜,vegplus
 P1821,rutabaga,芜菁甘蓝,More vegetables,菜场里的蔬菜,vegplus
 P1877,magnifying lamp,放大镜灯,Hobbies and repairs,休闲和修补,hobbytools
-P1878,model airplane,飞机模型,Hobbies and repairs,休闲和修补,hobbytools
-P1879,scrapbook,剪贴簿,Hobbies and repairs,休闲和修补,hobbytools
-P1880,photo corner,照片角贴,Hobbies and repairs,休闲和修补,hobbytools
-P1881,book light,阅读夹灯,Hobbies and repairs,休闲和修补,hobbytools
-P1883,stamp album,集邮册,Hobbies and repairs,休闲和修补,hobbytools
-P1885,beading wire,串珠线,Hobbies and repairs,休闲和修补,hobbytools
-P1886,embroidery floss,绣线,Hobbies and repairs,休闲和修补,hobbytools
 P1887,knitting loom,编织架,Hobbies and repairs,休闲和修补,hobbytools
 P1888,rotary cutter,滚轮裁刀,Hobbies and repairs,休闲和修补,hobbytools
 P1889,quilting ruler,拼布尺,Hobbies and repairs,休闲和修补,hobbytools
-P1890,fabric scissors,裁布剪,Hobbies and repairs,休闲和修补,hobbytools
-P1891,iron-on patch,熨烫布贴,Hobbies and repairs,休闲和修补,hobbytools
 P1915,recessed light,嵌入式筒灯,Home power and lighting,照明与家庭设备,power
 P1916,track light,轨道灯,Home power and lighting,照明与家庭设备,power
-P1917,fluorescent tube,日光灯管,Home power and lighting,照明与家庭设备,power
-P1918,halogen bulb,卤素灯泡,Home power and lighting,照明与家庭设备,power
-P1919,LED strip,灯带,Home power and lighting,照明与家庭设备,power
-P1920,lantern battery,方形手提灯电池,Home power and lighting,照明与家庭设备,power
 P1927,boiler,锅炉,Home power and lighting,照明与家庭设备,power
 P1928,furnace,暖气炉,Home power and lighting,照明与家庭设备,power
 P1929,sump pump,集水坑排水泵,Home power and lighting,照明与家庭设备,power

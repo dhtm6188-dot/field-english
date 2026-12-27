@@ -272,6 +272,51 @@ examvisit|进入诊室做检查|In the exam room|认出诊室设备，确认接�
 +请对方等一下|A|Could we pause for a moment?|我们能暂停一下吗？|Of course. Take your time.|当然，不着急。|pause for a moment|暂停一会儿|想先停一停时可以直接提出。
 +听不懂术语|B|Do you have any questions?|你有什么问题吗？|Could you put that in plain language?|能用通俗的话解释一下吗？|in plain language|用通俗的话|请对方把术语换成日常用语。
 ?你没有听清下一步要做什么，想请对方慢一点再讲一遍。|Do you understand the next step?|你明白下一步了吗？|Could you go over it again more slowly?|Yes, everything is clear.|How much is the parking fee?|go over it again 是把内容再讲一遍。
+
+gymvisit|第一次去健身房|At the gym|问清体验卡和储物柜怎么用，礼貌地和别人轮流用器械。|在健身房里 a set 是一组动作，a rep 是一次。问 Can I work in? 是想趁对方组间休息轮流用器械。
+!treadmill跑步机:19,43/weight bench举重凳:61,56/stationary bike健身单车:86,35/exercise ball瑜伽球:89,71/barbell杠铃:34,80/yoga block瑜伽砖:12,84
+@办卡与入场|day pass单日通行证/trial class体验课/drop-in fee单次费用/guest pass访客卡/membership会籍/monthly fee月费/sign-up fee入会费/check in签到/front desk前台/changing room更衣室/locker储物柜/bring my own lock自备锁/towel service毛巾服务/group class团体课/waitlist候补名单/book a spot预约名额
+@轮流用器械|free weights自由重量器械/dumbbells哑铃/workout锻炼/warm up热身/cool down放松整理/stretch拉伸/reps重复次数/one more set再练一组/rest between sets组间休息/take turns轮流/adjust the seat调节座椅/lower the incline降低坡度/increase the speed提高速度/wipe down擦拭干净/put the weights back把配重放回原处
+>Hi, do you have day passes?|你好，这儿可以办单日卡吗？|Yes. You can get one at the front desk.|可以，去前台就能办。
+>Does that include a locker?|费用里包含储物柜吗？|Yes, but you'll need your own lock.|包含，不过要自带锁。
+>Can I rent one here?|能在这里租一把吗？|Sure. Just bring it back before you leave.|可以，走之前还回来就行。
++等着用器械|A|Mind if I work in?|介意我和你轮流用吗？|Go ahead. I'm resting between sets.|你用吧，我正在组间休息。|work in|轮流用同一台器械|先问正在用的人，尤其是对方只是在休息时。
++确认是否用完|B|Are you still using this bench?|你还在用这张凳子吗？|No, it's all yours.|不用了，你用吧。|all yours|你用吧|表示现在可以让给对方使用。
+?对方还在用深蹲架，你想趁他休息时轮流用。|I've got two sets left.|我还剩两组。|Mind if I work in?|Where do I check in?|Is the locker room open?|work in 表示加入对方的组间空档轮流练习。
+campsite|露营报到与徒步|At the campground|在营地确认预订和设施，问清装备租借、路线和退营时间。|campground 通常指整片营地，campsite 常指分配给你的一块营位。可以直接用营位编号问路。
+!tent帐篷:27,41/sleeping pad防潮睡垫:22,74/camping stove露营炉:81,33/picnic table野餐桌:68,52/fire pit户外火盆:53,82/firewood柴火:89,79
+@入住营地|campground露营地/campsite营位/reservation预订/site number营位编号/tent site帐篷营位/RV site房车营位/walk-in site步行进入的营位/drive-in site可开车进入的营位/fully booked订满了/one night一晚/extra vehicle额外车辆/parking pass停车证/check-in time入住时间/checkout time退营时间/camp host营地接待员/ranger station护林站
+@找设施与借装备|drinking water饮用水/water spigot室外水龙头/refill station饮水补充点/restroom卫生间/shower block公共淋浴间/dishwashing station洗碗区/recycling bin回收桶/trash bag垃圾袋/food locker食物储物柜/quiet hours安静时段/rental desk租借柜台/rental fee租金/return by在指定时间前归还/missing part缺少的部件/stuff sack收纳袋/stake bag地钉袋/packed size收纳尺寸
+@问清步道情况|trailhead步道起点/loop trail环线步道/out and back原路往返/round trip往返全程/one way单程/distance距离/elevation gain累计爬升/steep陡峭的/muddy泥泞的/shaded有树荫的/fork in the trail步道岔口/viewpoint观景点/bridge桥/creek小溪/closed for repairs因维修关闭/trail map步道地图
+>We have a reservation under Chen.|我们用陈这个姓订了营位。|You're at site twelve by the lake.|你们在湖边的十二号营位。
+>Can we park next to our tent?|车能停在帐篷旁边吗？|Your site is a walk-in site. The lot is just across the path.|你们是步入式营位，停车场就在小路对面。
+>Is there a cart we can borrow?|有能借用的小推车吗？|Yes, right beside the office.|有，就在办公室旁边。
++约好归还时间|A|When do you need it back?|什么时候要还给你？|By six this evening.|今晚六点前。|need it back|需要归还|借用装备时可以这样确认时间。
++确认里程|B|The overlook is two miles from here.|观景台离这里两英里。|Is that one way or round trip?|这是单程还是往返？|one way or round trip|单程还是往返|问清标出的里程是否包含回程。
+?营地说空着的是步入式营位，你想弄清要搬着装备走多远。|We have one walk-in site left.|我们还剩一个步入式营位。|How far is it from the parking lot?|Can I get a later checkout?|Which trail goes to the lake?|from the parking lot 指从停车场出发，能直接问出要搬运装备的距离。
+diner|在餐厅点菜与结账|At a restaurant|从等位、点菜、换配菜到分开结账，听懂服务员的追问。|美国餐馆常说 check，英国常说 bill。问 Could we get separate checks? 是希望各付各的。
+!menu菜单:20,52/table number桌号牌:51,29/fried egg煎蛋:70,42/coffee cup咖啡杯:84,60/avocado toast牛油果吐司:47,81/fork餐叉:75,83
+@等位与选座|party of two两人用餐/walk-in没预约的客人/wait time等位时间/booth卡座/counter seat吧台座位/patio露台/window seat靠窗座位/high chair儿童餐椅/table for four四人桌
+@换配菜与口味|side dish配菜/daily special今日特餐/main course主菜/house dressing招牌沙拉酱/extra crispy特别脆/less ice少冰/no onions不要洋葱/substitute换成另一种配料/refill续杯
+@打包和分账|leftovers剩菜/to-go box打包盒/itemized bill明细账单/separate checks分开的账单/split evenly平均分摊/service charge服务费/tip小费/receipt收据
+>How would you like your eggs?|鸡蛋想怎么做？|Sunny-side up, please.|请做单面煎蛋。
+>Would you like toast or potatoes with that?|配吐司还是土豆？|Could I swap the potatoes for fruit?|土豆可以换成水果吗？
+>That's a dollar extra. Is that okay?|要多收一美元，可以吗？|That's fine. Thanks for letting me know.|可以，谢谢你提前告诉我。
++还没想好点什么|B|Are you ready to order?|可以点餐了吗？|Could we have another minute?|能再给我们一点时间吗？|another minute|再给一点时间|不用真的只等一分钟，这是常用的委婉说法。
++确认调料|B|Should I toss the salad with the dressing?|要帮你把沙拉酱拌进去吗？|On the side, please.|请另外放。|on the side|另放在旁边|可以用来要求把酱汁单独装。
+?你们四个人想各付自己点的菜，不想平摊。|How would you like to pay?|想怎么结账？|Could we get separate checks, please?|Let's split it evenly.|I'll get this one.|separate checks 表示分别出账单，split it evenly 表示平均分摊。
+retail|购物付款与退换|At the checkout|发现标价和结账金额不同时请店员核对，询问付款、退货和换货。|ring up 是收银员扫码计价。It rang up at ten dollars 指收银机显示十美元。
+!basket购物篮:23,69/checkout divider结账分隔棒:56,69/barcode scanner条码扫描器:57,24/cash register收银机:73,24/card reader刷卡器:75,61/receipt printer小票打印机:89,48
+@找货与询价|aisle货架过道/end of the aisle过道尽头/in stock有现货/sold out售罄/back in stock重新到货/unit price单位价格/price per pound每磅价格/price tag价签/clearance清仓/sale price促销价/regular price原价/member price会员价/price match匹配其他商家的低价/buy one get one free买一送一/limit per customer每位顾客限购数量
+@付款与优惠|checkout line结账队伍/self-checkout自助结账/digital coupon电子优惠券/rewards points积分/scan the code扫码/discount折扣/subtotal小计/sales tax销售税/total总额/tap to pay感应付款/insert the card插卡/swipe刷卡/cash back刷卡时提取现金/change找零/paper receipt纸质小票/email receipt电子邮件收据/bring my own bag自带购物袋
+@结账遇到问题|price check核价/ring up扫码计价/double charge重复扣款/missing discount未扣除的折扣/expired coupon过期优惠券/wrong item商品不对/wrong quantity数量有误/void an item取消一件商品/take it off去掉这件/split the payment分开付款/remaining balance剩余金额/declined交易被拒/try another card换一张卡试试/contactless非接触式付款/enter my PIN输入支付密码/cover the difference补差价/keep the change不用找零/count the change清点找零/receipt number小票编号/speak to a manager找经理沟通
+@退换与退款|customer service desk客服台/return policy退货政策/return window可退货期限/proof of purchase购买凭证/gift receipt礼品收据/return label退货标签/original packaging原包装/unopened未拆封的/defective有瑕疵的/wrong size尺码不合适/exchange换货/refund退款/store credit店内消费额度/original payment method原付款方式/return shipping退货运费/final sale售出后不退换
+>Did you find everything you needed?|要买的东西都找到了吗？|Yes, thanks. Could you check the price on this?|找到了，谢谢。能核对一下这件的价格吗？
+>It's showing twelve dollars.|这边显示十二美元。|The shelf label said nine ninety-nine.|货架上的标签写的是九块九毛九。
+>That's the member price. Do you have a phone number with us?|那是会员价，您在我们这儿登记过手机号吗？|Yes. Can I type it in here?|有，我能自己在这里输入吗？
++核对重复收费|B|Is there a problem with the receipt?|小票有什么问题吗？|I think I was charged twice for this.|这件好像收了我两次钱。|charged twice|被收了两次钱|用 I think 开头，方便对方先查一下。
++退换尺码|B|Would you like a refund?|您想要退款吗？|Could I exchange it for a larger size instead?|我能换大一号吗？|exchange it for|把它换成|后面接想换的东西或尺码。
+?收银机上的金额比货架标价高，你想请店员查一下。|Is everything okay?|都没问题吗？|Could you check the price? It was less on the shelf.|Can I get a bag?|I'll pay by card.|check the price 是请对方核对价格，可以补充看到的标价。
 `.trim();
 
 // 旧课的场景图。先匹配本课已有词条，新物件才另加词卡。
@@ -314,3 +359,16 @@ analysis|scatterplot散点图:34,31/bar chart条形图:71,29/table表格:33,57/l
 conference|presenter报告人:30,30/clicker翻页器:35,59/line chart折线图:64,21/bar chart条形图:77,36/audience听众:73,75
 revision|manuscript稿件:48,35/glasses眼镜:75,55/pen笔:54,78/coffee cup咖啡杯:77,14/laptop笔记本电脑:12,23/figure图:34,50
 `.trim();
+
+// Examples for scene markers that do not already have a tile in the same lesson.
+const weekendExamples=[
+  ['gymvisit','treadmill','Is anyone using this treadmill?','这台跑步机有人用吗？'],
+  ['campsite','sleeping pad','I left my sleeping pad inside the tent.','我把睡垫落在帐篷里了。'],
+  ['diner','coffee cup','Could I get a clean coffee cup?','能给我换个干净的咖啡杯吗？'],
+  ['diner','fork','Could we get another fork, please?','麻烦再给我们一把叉子好吗？'],
+  ['retail','basket','Where should I put the empty basket?','空购物篮放哪儿？'],
+  ['retail','barcode scanner',"The barcode scanner isn't picking this up.",'条码扫描器扫不出这件东西。'],
+  ['retail','cash register','Is this cash register open?','这台收银机可以结账吗？'],
+  ['retail','card reader','The card reader says to try again.','刷卡器提示再试一次。'],
+  ['retail','receipt printer','The receipt printer is out of paper.','小票打印机没纸了。']
+];

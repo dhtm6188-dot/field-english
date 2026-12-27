@@ -2,10 +2,10 @@
 
 [English](README.md) · **简体中文** · [在线学习](https://dhtm6188-dot.github.io/field-english/?lang=zh) · [看图认词](https://dhtm6188-dot.github.io/field-english/?lang=zh#atlas) · [多语试用版](https://dhtm6188-dot.github.io/field-english/compare.html?ui=zh) · [提交场景](https://github.com/dhtm6188-dot/field-english/issues/new?template=scene.md) · [商用授权说明](COMMERCIAL.md)
 
-**完整课程目前支持中文（简体）与英语对照，界面可切换中英文。** 从厨房里的一只碗到机场柜台的一句问话，你可以在 76 个生活场景里点图认物、听例句、练习接话。
+**完整课程目前支持中文（简体）与英语对照，界面可切换中英文。** 从厨房里的一只碗到机场柜台的一句问话，你可以在 80 个生活场景里点图认物、听例句、练习接话。
 
 <!-- picture-progress -->
-**已配图 2,313 / 3,000 · 77.1%** · [待补 687 种](docs/PICTURES-TODO.md) · [搜索、查认领和投稿](https://dhtm6188-dot.github.io/field-english/pictures.html) · [待补 CSV](docs/pictures-todo.csv)
+**已配图 2,806 / 3,000 · 93.5%** · [待补 194 种](docs/PICTURES-TODO.md) · [搜索、查认领和投稿](https://dhtm6188-dot.github.io/field-english/pictures.html) · [待补 CSV](docs/pictures-todo.csv)
 <!-- end-picture-progress -->
 
 **欢迎各地的朋友一起补充日语、法语、西班牙语和其他语言。** 选一张图，告诉我们你平时怎么叫它，或写一句你在这个场景里真的会说的话。只写一个词也可以，无需编程。
@@ -17,9 +17,13 @@
 
 日语、法语、西班牙语目前仅在[多语对照试用版](https://dhtm6188-dot.github.io/field-english/compare.html?ui=zh)中提供，共 8 个场景、32 句对话。
 
-![母婴、宠物、公交和诊室场景与出行图卡](docs/atlas.png)
+![健身房、营地、餐厅和超市互动场景](docs/atlas.png)
 
 ## 现阶段优先补图
+
+**新添 500 张图卡和 4 个互动场景。** 健身时想跟别人轮流用器械，可以问 “Mind if I work in?” 结账时发现被收了两次钱，可以说 “I think I was charged twice for this.”
+
+[在健身房轮流用器械](https://dhtm6188-dot.github.io/field-english/?lang=zh#lesson/gymvisit/picture) · [露营报到](https://dhtm6188-dot.github.io/field-english/?lang=zh#lesson/campsite/picture) · [点菜与分账](https://dhtm6188-dot.github.io/field-english/?lang=zh#lesson/diner/picture) · [购物核价](https://dhtm6188-dot.github.io/field-english/?lang=zh#lesson/retail/picture) · [维修工具](https://dhtm6188-dot.github.io/field-english/?lang=zh#deck/toolbench) · [校园用品](https://dhtm6188-dot.github.io/field-english/?lang=zh#deck/schoolday)
 
 **新增 450 张图卡和 4 个互动场景。** 先点图认出物品，再切到「情景对话」练开口。试试请司机提醒你下车，或让医护人员放慢语速再解释一遍。
 
@@ -35,7 +39,7 @@
 
 **第一批共建选题已补齐 200 张图卡**，每组 25 张，配中英例句。试试[面包与早餐](https://dhtm6188-dot.github.io/field-english/?lang=zh#deck/bakery)、[快餐与简餐](https://dhtm6188-dot.github.io/field-english/?lang=zh#deck/quickmeal)、[中餐与亚洲家常菜](https://dhtm6188-dot.github.io/field-english/?lang=zh#deck/homemeal)、[菜场与果摊](https://dhtm6188-dot.github.io/field-english/?lang=zh#deck/market)、[零食与甜点](https://dhtm6188-dot.github.io/field-english/?lang=zh#deck/snacks)、[上下班与换乘](https://dhtm6188-dot.github.io/field-english/?lang=zh#deck/commute)、[衣橱里的常穿款](https://dhtm6188-dot.github.io/field-english/?lang=zh#deck/dress)、[家用护理与药房](https://dhtm6188-dot.github.io/field-english/?lang=zh#deck/carekit)。
 
-目前已收录 **2,313 / 3,000 种配图物品**，下一步优先给常用、容易混淆的东西补图和例句。同一只碗可以出现在厨房、餐桌和餐馆，统计时只算一次。不同语言的贡献者可以指着同一张图，给出各自习惯的说法。[查看统计口径](docs/INVENTORY.md)。
+目前已收录 **2,806 / 3,000 种配图物品**，下一步优先给常用、容易混淆的东西补图和例句。同一只碗可以出现在厨房、餐桌和餐馆，统计时只算一次。不同语言的贡献者可以指着同一张图，给出各自习惯的说法。[查看统计口径](docs/INVENTORY.md)。
 
 从常要开口问的一句话开始，比如「我有线，能借个充电头吗？」这里有 150 张日常图卡，分为[洗漱与护理](https://dhtm6188-dot.github.io/field-english/?lang=zh#deck/groom)、[洗衣与清洁](https://dhtm6188-dot.github.io/field-english/?lang=zh#deck/tidy)、[厨房与打包](https://dhtm6188-dot.github.io/field-english/?lang=zh#deck/packed)、[手机与电脑](https://dhtm6188-dot.github.io/field-english/?lang=zh#deck/digital)、[购物与出行](https://dhtm6188-dot.github.io/field-english/?lang=zh#deck/errands)、[学习与办公](https://dhtm6188-dot.github.io/field-english/?lang=zh#deck/supplies)。每组 25 张，可以听单词、听整句，也可以看图选词。
 
@@ -68,10 +72,10 @@
 
 ![这怎么说？学习首页](docs/preview.png)
 
-从顶部「看图认词」进入，也可以直接在页面地址末尾加 `#atlas`。76 张场景图有 486 个可点标记。另有 2,150 张物品图卡和 40 张动作图卡，全部配有双语例句。部分词同时出现在场景图和单图里，合计对应 2,580 张课程词卡。
+从顶部「看图认词」进入，也可以直接在页面地址末尾加 `#atlas`。80 张场景图有 510 个可点标记。另有 2,650 张物品图卡和 40 张动作图卡，全部配有双语例句。部分词同时出现在场景图和单图里，合计对应 3,090 张课程词卡。
 
 - 从「走进家里的六个空间」进入玄关、客厅、卧室、厨房、阳台或车库。每个房间有两张可点的场景图和三组物品单图。点「听句找图」听一整句话，选择对应动作。物品图集也能听句选图。设备无法发声时可显示英文。
-- 「已收录」是配图实物、食材和部件的估计种数。当前合计 2,313 种。展开可查看自己练过的种数，单纯点开图片不计入已练。规则和去重示例见[物品统计](docs/INVENTORY.md)。
+- 「已收录」是配图实物、食材和部件的估计种数。当前合计 2,806 种。展开可查看自己练过的种数，单纯点开图片不计入已练。规则和去重示例见[物品统计](docs/INVENTORY.md)。
 - 选「衬衫与领口」，先隐藏标记，试着说出衣领、袖口和门襟，再点数字查看释义。选「肉类与切法」，比较薄片、牛肉条、牛肉块和牛肉馅。
 - 选单图卡看大图，听单词或例句。电脑上可用左右方向键换图，按 Esc 退出。
 - 在「看图选词」里辨认物品或问号所在的位置。在「听词找图」里听发音点图，也可以点「显示英文」。每轮至多 10 题，优先抽取尚未练过的词。
@@ -79,26 +83,26 @@
 
 ## 词库怎么用
 
-76 个场景共 709 组、9,752 条场景词卡，按英文写法去重后是 8,227 个词、短语或整句。另有 380 轮对话、76 道现场挑战。每课前 3 轮是连续对话，后 2 轮是另外两个小情境。打开参考回答就能看到口语提示。
+80 个场景共 750 组、10,387 条场景词卡，按英文写法去重后是 8,773 个词、短语或整句。另有 400 轮对话、80 道现场挑战。每课前 3 轮是连续对话，后 2 轮是另外两个小情境。打开参考回答就能看到口语提示。
 
 | 板块 | 词卡 | 可以从这里开始 |
 | --- | ---: | --- |
-| 居家英语 | 1,482 | 玄关、客厅、卧室、厨房、阳台、车库，每个空间两课 |
-| 生活图解 | 2,377 | 工具、卫浴、穿搭、肉柜、调料、汽车、母婴、宠物、公交、诊室 |
-| 租房 | 446 | 预约看房、申请与签约、公寓报修、退租与押金 |
+| 居家英语 | 1,499 | 玄关、客厅、卧室、厨房、阳台、车库，每个空间两课 |
+| 生活图解 | 2,873 | 健身、露营、点菜、购物、工具、穿搭、母婴、宠物、公交、诊室等 |
+| 租房 | 468 | 预约看房、申请与签约、公寓报修、退租与押金 |
 | 医疗 | 472 | 打电话约诊、描述症状、药房取药、核对医保账单 |
-| 银行 | 424 | 到银行开户、取现与存支票、转账与缴费、丢卡与陌生扣款 |
+| 银行 | 427 | 到银行开户、取现与存支票、转账与缴费、丢卡与陌生扣款 |
 | 驾驶 | 466 | 租车与取车、听导航、加油充电与停车、车辆故障与求助 |
 | 职场 | 510 | 投简历与面试、入职与办公设备、汇报进度、交接与请假 |
-| 校园 | 422 | 新生报到、宿舍入住、选课候补、社团与食堂 |
+| 校园 | 466 | 新生报到、宿舍入住、选课候补、社团与食堂 |
 | 学术研究 | 444 | 联系导师、数据与实证、学术报告、投稿与返修 |
 | 出行 | 1,014 | 听清 B15 和 B50、描述破损的箱子、告诉司机你在哪一侧 |
-| 生活 | 941 | 按磅买菜、切丁和焯水、点牛排、跟室友分工、报修 |
-| 学习 | 388 | 课程候补、问助教、找文献、看回归表、投论文 |
+| 生活 | 944 | 按磅买菜、切丁和焯水、点牛排、跟室友分工、报修 |
+| 学习 | 438 | 课程候补、问助教、找文献、看回归表、投论文 |
 | 数字生活 | 220 | 查路线、发定位、邮件抄送、开文档权限、线上开会 |
 | 社交 | 146 | 约时间、改期、带菜聚会、告辞、约下一次 |
 
-- 「先学这些」保留短练习。扩展词卡按物品和任务分组。2,739 张卡另配双语例句，其余卡以英汉对照为主。每张都可以朗读、收藏和自评。
+- 「先学这些」保留短练习。扩展词卡按物品和任务分组。3,260 张卡另配双语例句，其余卡以英汉对照为主。每张都可以朗读、收藏和自评。
 - 搜 **cabbage** 先看到超市的「卷心菜」，再展开开放词网看其他词义。搜 **zebra** 可直接查看词网补充的结果。开放词网按编号自动对齐 50,960 个英文词头，词性和中文释义可能有偏差或缺漏。查词结果按词义独立收藏。
 - 两套数据有重叠，不能把两列数字直接相加。口径、来源和再分发声明见[数据说明](docs/SOURCES.md)。
 
