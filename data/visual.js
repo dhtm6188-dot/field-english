@@ -317,6 +317,52 @@ retail|购物付款与退换|At the checkout|发现标价和结账金额不同�
 +核对重复收费|B|Is there a problem with the receipt?|小票有什么问题吗？|I think I was charged twice for this.|这件好像收了我两次钱。|charged twice|被收了两次钱|用 I think 开头，方便对方先查一下。
 +退换尺码|B|Would you like a refund?|您想要退款吗？|Could I exchange it for a larger size instead?|我能换大一号吗？|exchange it for|把它换成|后面接想换的东西或尺码。
 ?收银机上的金额比货架标价高，你想请店员查一下。|Is everything okay?|都没问题吗？|Could you check the price? It was less on the shelf.|Can I get a bag?|I'll pay by card.|check the price 是请对方核对价格，可以补充看到的标价。
+
+musicshop|租乐器与预约琴房|Renting an instrument|问清乐器租金、随附配件和琴房的空闲时间。|按小时租用可以说 by the hour，按月租用说 by the month。问配件是否另收费时，可以问 Is that included?
+!piano钢琴:23,41/piano bench琴凳:37,67/metronome节拍器:25,13/music stand谱架:59,35/cello大提琴:79,38/saxophone萨克斯管:90,66
+@挑选乐器|music store乐器店/instrument乐器/string instrument弦乐器/woodwind木管乐器/brass instrument铜管乐器/percussion打击乐器/acoustic guitar原声吉他/keyboard电子键盘乐器/drum kit架子鼓/beginner初学者/full-size全尺寸的/three-quarter size四分之三尺寸/left-handed左手用的/secondhand二手的/try it out试一试/compare the sound比较音色/comfortable to hold拿着舒服
+@租期与配件|rental fee租金/monthly rate月租费/one-time fee一次性费用/security deposit押金/rental agreement租赁合同/return date归还日期/renew the rental续租/late fee逾期费/normal wear and tear正常磨损/damage损坏/carrying case便携琴盒/hard case硬壳琴盒/gig bag乐器软包/shoulder rest肩托/reed哨片/mouthpiece吹嘴/spare strings备用琴弦/tuner调音器/amplifier音箱/power cable电源线
+@约琴房和排练|practice room琴房/rehearsal room排练室/soundproof隔音的/time slot时段/available有空的/reserve a room预订房间/by the hour按小时/half an hour半小时/extend the booking延长预订/cancel a reservation取消预订/double-booked重复预订的/lesson上课时段/private lesson一对一课程/group lesson团体课/trial lesson体验课/instructor老师/band乐队/orchestra管弦乐团/rehearsal排练/audition试演/tune up调音/out of tune走音
+>I'd like to rent a cello for a month.|我想租一把大提琴，租一个月。|Sure. Do you need a case as well?|好的，琴盒也需要吗？
+>Is that included in the rent?|租金里包含琴盒吗？|Yes, the case and bow are included.|包含，琴盒和弓都在内。
+>Can I try it somewhere quiet?|我能找个安静的地方试试吗？|The practice room on the left is free.|左边那间琴房正空着。
++确认琴房时段|B|How long do you need the room for?|琴房要用多久？|Could I book it for an hour?|能订一个小时吗？|book it for an hour|预订一小时|for 后接使用时长。
++排练前调音|A|Give me a minute to tune up.|给我一分钟调个音。|Sure. I'll set up the stands.|好，我去摆谱架。|give me a minute|稍等我一下|口语里不一定正好是一分钟。
+?你想确认月租里是否包含琴盒。|Do you need a case?|你需要琴盒吗？|Is the case included in the monthly rate?|Where is the concert hall?|Can I change the lesson time?|included in the monthly rate 表示已经算进月租。
+florist|花店订花与配送|Ordering flowers|按预算选一束花，指定颜色，确认送达时间和贺卡内容。|a stem 是一枝花，a bunch 是一把花，a bouquet 通常是一束搭配好的花。
+!fiddle-leaf fig琴叶榕:11,22/rose玫瑰:28,41/tulip郁金香:53,39/lily百合花:81,37/scissors剪刀:43,86/ribbon丝带:80,84
+@选花与配色|florist花艺师/flower shop花店/bouquet花束/bunch一把花/dozen一打/single stem单枝/cut flowers鲜切花/mixed flowers混合花材/centerpiece桌花/arrangement插花作品/greenery配叶/filler flowers配花/seasonal当季的/in bloom开花中/fragrant有香味的/unscented无香味的/soft colors柔和的颜色/pastel shades淡彩色调/bright colors鲜亮的颜色/mostly white以白色为主/a pop of color一抹亮色
+@包装与预算|budget预算/price range价格区间/per stem每枝/by the bunch按把/under forty dollars四十美元以内/around thirty dollars三十美元左右/vase花瓶/glass jar玻璃罐/flowerpot花盆/wrapping paper包装纸/tissue paper薄包装纸/twine细绳/gift wrap礼品包装/hand-tied手绑的/wrap separately分开包装/trim the ends修剪末端/shorten the stems剪短花茎/leave out不放/substitute换用别的/extra charge额外费用
+@送花与落款|same-day delivery当天配送/delivery window配送时间段/delivery fee配送费/pickup time自取时间/order confirmation订单确认/recipient收花人/sender送花人/delivery address送货地址/apartment number公寓门牌号/front desk前台/leave a note留个便条/call ahead提前打电话/sign the card在卡片上署名/blank card空白卡片/personal message个人留言/birthday生日/anniversary周年纪念日/housewarming乔迁之喜/congratulations恭喜/get well soon早日康复/thank-you gift答谢礼物/special request特殊要求
+>What are the flowers for?|这花是送什么场合的？|It's my friend's birthday.|我朋友过生日。
+>Do you have a budget in mind?|你有预算吗？|I'd like to stay under forty dollars.|我想控制在四十美元以内。
+>How about yellow tulips with some greenery?|黄郁金香配点绿叶怎么样？|That sounds lovely. Could you add a card?|听起来很好，能加张卡片吗？
++送花上门|B|Will someone be home to take the flowers?|家里有人收花吗？|Could you leave them at the front desk?|可以交给前台吗？|leave them at the front desk|把花留在前台|them 指前面提到的 flowers。
++确认搭配|A|Can we go with the pink ones?|咱们就选粉色的好吗？|Of course. I'll wrap them up.|当然，我给你包起来。|go with the pink ones|就选粉色的|go with 在挑选商品时可以表示选定。
+?你只有三十美元预算，希望这个价格已经包含花瓶。|Would you like a vase as well?|您也想要个花瓶吗？|Could you do thirty dollars including the vase?|I can pick it up at noon.|Are these in season?|including the vase 明确说明三十美元是含花瓶的总预算。
+marketday|逛农夫市集|At the farmers market|问清按重量、按个还是按把计价，挑成熟度，确认今天能买到什么。|听到 each 是按个，per pound 是按磅，a bunch 是一把。标价没写明时可以直接问 Is that per pound or each?
+!green bell pepper青椒:22,40/scale秤:50,44/eggplant茄子:80,42/carrot胡萝卜:17,78/broccoli西兰花:50,77/tomato番茄:82,74
+@摊位与称重|farmers market农夫市集/vendor摊主/produce stand果蔬摊/stall摊位/crate板条箱/price sign价牌/price per pound每磅价格/each每个/per bag每袋/by weight按重量/a bunch一把/a head of lettuce一棵生菜/an ear of corn一根玉米/a bulb of garlic一头蒜/a clove of garlic一瓣蒜/a pint of berries一品脱莓果/half a pound半磅/a quarter pound四分之一磅/two pounds两磅/ounce盎司/weigh it称一下/round up往上凑/just under a pound差一点一磅
+@挑新鲜和成熟度|in season当季的/locally grown本地种植的/freshly picked刚摘的/ripe成熟的/unripe没熟的/overripe熟过头的/firm偏硬的/soft软的/juicy多汁的/crisp脆的/tender鲜嫩的/sweet甜的/tart酸的/bitter苦的/mild味道温和的/seedless无籽的/bruised碰伤的/blemish表面瑕疵/wilted打蔫的/ready to eat现在能吃/for tonight今晚吃/last a few days能放几天/pick one out挑一个
+@装袋与付款|reusable bag可重复使用的袋子/paper bag纸袋/produce bag果蔬袋/small bills小面额纸币/loose change零钱/cash only只收现金/card reader刷卡器/tap to pay感应付款/sold out卖完了/back next week下周再来/free sample免费试吃/mix and match自由搭配/separate bags分开装袋/keep the greens on保留菜叶/trim the tops剪掉顶端/cut it in half切成两半/that's enough够了/that's all就这些/altogether总共/how much do I owe you我该付多少钱
+>How much are the tomatoes?|番茄怎么卖？|Three dollars a pound.|三美元一磅。
+>Could you pick out a couple for tonight?|能帮我挑两个今晚吃的吗？|These two are ripe. Would you like anything else?|这两个熟了。还要别的吗？
+>Just a bunch of carrots, please.|再来一把胡萝卜就好。|Would you like the tops left on?|胡萝卜叶子要留着吗？
++确认计价方式|B|Those are two dollars.|那些两美元。|Is that for the whole bunch?|是一整把两美元吗？|the whole bunch|一整把|问清价钱是单根的还是整把的。
++确认付款方式|A|Do you take cards?|可以刷卡吗？|Sorry, cash only today.|抱歉，今天只收现金。|take cards|接受刷卡|take 在这里是接受某种付款方式。
+?摊主说丝瓜两美元，你想知道是每磅还是每根。|It's two dollars.|两美元。|Is that per pound or each?|Could I get a bag?|Are these local?|per pound 问每磅的价格，each 问单个的价格。
+holidayvisit|节日聚会与送礼|Holiday gatherings|回应邀请，确认带什么，到了以后问礼物放哪儿，离开时向主人道谢。|What can I bring? 是在问主人希望你带点什么。具体安排听主人的回复，节日和家庭习惯各有不同。
+!Christmas tree圣诞树:19,35/gift box礼盒:12,74/gingerbread house姜饼屋:43,58/candy cane拐杖糖:54,86/snow globe水晶雪景球:75,60/wreath花环:85,18
+@回复邀请|invitation请柬/host主人/guest来宾/plus-one可携带的一位同伴/RSVP回复是否出席/head count出席人数/dress code着装要求/casual休闲的/dress up穿得正式些/holiday party节日派对/potluck各带一道菜的聚餐/open house开放时段内的招待会/drop by顺道拜访/stop in短暂拜访/bring a friend带朋友来/bring the kids带孩子来/come over到家里来/make it能出席/turn down an invitation婉拒邀请/running late要迟到/stay for dinner留下吃晚饭
+@带一道菜|appetizer开胃小吃/main dish主菜/side dish配菜/dessert甜点/drinks饮料/nonalcoholic不含酒精的/vegetarian素食的/dietary restrictions饮食限制/food allergy食物过敏/homemade自制的/store-bought买现成的/enough for six够六个人吃/serving spoon公用分菜勺/serving tray上菜托盘/napkins餐巾纸/paper plates纸盘/ice bucket冰桶/pitcher饮料壶/baking dish烤盘/leftovers剩菜/label the dish标明菜名
+@包装与交换礼物|gift exchange礼物交换/spending limit预算上限/draw names抽签决定送礼对象/wish list心愿单/host gift送给主人的礼物/gift bag礼品袋/gift tag礼物标签/gift card礼品卡/gift receipt礼品收据/wrapping paper包装纸/ribbon丝带/bow蝴蝶结/tape胶带/wrap a present包礼物/unwrap a gift拆礼物/surprise惊喜/handmade手工做的/keepsake纪念品/greeting card贺卡/stocking圣诞袜/tree topper树顶装饰
+@做客与告别|doorbell门铃/coat rack衣帽架/take off my shoes脱鞋/leave my coat放外套/introduce myself自我介绍/help yourself请自取/pass the plate递盘子/make a toast举杯祝酒/group photo合影/take a picture拍照/clear the table收桌子/wash the dishes洗碗/pack up打包/head out动身离开/get going该走了/call a ride叫车/get home到家/thank-you note感谢卡/thanks for having us谢谢你招待我们/see you soon回头见/happy holidays节日快乐/keep in touch保持联系/drive home开车回家/lend a hand搭把手/let me know告诉我一声/leave a little early稍微早走一点/put on my coat穿上外套/walk you to the door送你到门口
+>Are you free for dinner on Saturday?|周六有空来吃晚饭吗？|Yes, we'd love to come. What can we bring?|有，我们很想来。带点什么好呢？
+>Could you bring something for dessert?|能带点甜点吗？|Sure. How many people are coming?|没问题。会来多少人？
+>There'll be eight of us.|我们一共八个人。|Great, I'll bring a pie.|好，那我带个派来。
++到门口时|B|Come on in!|快进来！|Should I take my shoes off?|我要脱鞋吗？|take my shoes off|脱掉我的鞋|到别人家可以直接问主人的习惯。
++离开聚会时|A|We should head out soon.|我们差不多该走了。|Thanks for coming!|谢谢你们来！|head out soon|一会儿就走|用来告诉主人自己准备离开。
+?你想答应朋友的聚餐邀请，并问对方需要你带什么。|Can you come over on Sunday?|周日能来我家吗？|I'd love to. What can I bring?|Sorry, I can't make it.|Can I have a receipt?|I'd love to 表示欣然接受邀请，接着问带什么合适。
 `.trim();
 
 // 旧课的场景图。先匹配本课已有词条，新物件才另加词卡。
@@ -371,4 +417,17 @@ const weekendExamples=[
   ['retail','cash register','Is this cash register open?','这台收银机可以结账吗？'],
   ['retail','card reader','The card reader says to try again.','刷卡器提示再试一次。'],
   ['retail','receipt printer','The receipt printer is out of paper.','小票打印机没纸了。']
+];
+
+const neighborhoodExamples=[
+  ['florist','scissors','Could I borrow your scissors to cut the ribbon?','我能借你的剪刀剪一下丝带吗？'],
+  ['florist','ribbon','Can you tie it with a red ribbon?','能用红丝带把它扎起来吗？'],
+  ['marketday','green bell pepper','I only need one green bell pepper.','我只需要一个青椒。'],
+  ['marketday','scale','Could you put these on the scale for me?','能把这些放到秤上帮我称一下吗？'],
+  ['marketday','eggplant','Can I get two of the long, thin eggplants?','能给我拿两根细长的茄子吗？'],
+  ['marketday','carrot','Could I buy just one carrot?','我能只买一根胡萝卜吗？'],
+  ['marketday','broccoli','Is that price for one head of broccoli?','这个价格是一颗西兰花的价钱吗？'],
+  ['marketday','tomato','Are these tomatoes ripe enough for tonight?','这些番茄够熟吗？我想今晚就吃。'],
+  ['holidayvisit','gift box','Is there room for one more gift box under the tree?','树下还放得下一个礼盒吗？'],
+  ['holidayvisit','wreath','How did you hang the wreath on the door?','你是怎么把花环挂到门上的？']
 ];

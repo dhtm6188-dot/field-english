@@ -96,21 +96,6 @@ function topNav(active){
   `<a href="#${page}" ${active===page?'class="active" aria-current="page"':''}>${icon(i)}${labelFor(title)}</a>`).join('')+
     `<a class="compareLink" href="compare.html?ui=${english?'en':'zh'}">${icon('translate')}${ui('多语对照','Compare')}</a>`;
 }
-function art(l,map=false){
-  const number=map?(artForPicture[l.id]??l.art):l.art;
-  if(extraArtIds.includes(l.id)){
-    const sheet=weekendIds.includes(l.id)?'weekend':'fieldtrips';
-    const cell=extraArtIds.indexOf(l.id)%4;
-    return `<div class="photo" aria-hidden="true"><div class="art ${sheet}" style="--x:${cell%2*100}%;--y:${Math.floor(cell/2)*100}%"></div></div>`;
-  }
-  if(l.room){
-    const n=number-64;
-    return `<div class="photo roomPhoto" aria-hidden="true"><div class="art rooms" style="--x:${(n%3)*50}%;--y:${Math.floor(n/3)*100/3}%"></div></div>`;
-  }
-  const sheet=['original','living','campus','plates'][Math.floor(number/16)];
-  const cell=number%16;
-  return `<div class="photo" aria-hidden="true"><div class="art ${sheet}" style="--x:${cell%4*100/3}%;--y:${Math.floor(cell/4)*100/3}%"></div></div>`;
-}
 const courseGroups=[...new Set(['全部','居家英语','生活图解','出行','生活',...coursePaths.keys(),'学习','社交','数字生活'])];
 function adjacent(l){
   const route=coursePaths.get(l.group)||journey;
@@ -341,7 +326,7 @@ function search(){
 }
 function render(reset=true){
   stopSpeech();
-  const [page,id,tab]=location.hash.slice(1).split('/');
+  const [page,id,tab,marker]=location.hash.slice(1).split('/');
   if($('#viewer').open)$('#viewer').close();
   if(page!=='visual')drill=null;
   if(page!=='practice')quiz=null;
@@ -352,12 +337,25 @@ function render(reset=true){
   topNav(album?'atlas':special.includes(page)?page:page==='practice'&&special.includes(id)?id:'explore');
   if(page==='atlas')main.innerHTML=gallery();
   else if(page==='room'&&Object.hasOwn(rooms,id))main.innerHTML=roomPage(id);
-  else if(page==='deck'&&Object.hasOwn(deckTitles,id))main.innerHTML=deck(id);
+  else if(page==='deck'&&Object.hasOwn(deckTitles,id)){
+    main.innerHTML=deck(id);
+    const thumb=main.querySelectorAll('[data-thumb]')[Number(tab)-1];
+    if(thumb)openTile(thumb,0,false);
+  }
   else if(page==='visual'&&(Object.hasOwn(maps,id)||Object.hasOwn(deckTitles,id)||Object.hasOwn(rooms,id))&&(['find','name'].includes(tab)||(tab==='sentence'&&(Object.hasOwn(deckTitles,id)||Object.hasOwn(rooms,id))))){
     main.innerHTML=visualRound(id,tab);
     if(!drill.locked)playQuestion();
   }
-  else if(page==='lesson'&&Object.hasOwn(byId,id))main.innerHTML=lesson(byId[id],tab);
+  else if(page==='lesson'&&Object.hasOwn(byId,id)){
+    main.innerHTML=lesson(byId[id],tab);
+    if(tab==='picture'&&marker){
+      const spot=main.querySelectorAll('[data-spot]')[Number(marker)-1];
+      if(spot){
+        identifySpot(spot);
+        $('#identified').scrollIntoView({block:'nearest'});
+      }
+    }
+  }
   else if(page==='practice'&&(Object.hasOwn(byId,id)||special.includes(id)))main.innerHTML=practice(id,byId[id]?.packs[Number(tab)]?Number(tab):0);
   else if(page==='group'){
     group=courseGroups.find(g=>encodeURIComponent(g)===id)||'全部';
@@ -367,6 +365,10 @@ function render(reset=true){
   else if(page==='route')main.innerHTML=route();
   else if(special.includes(page))main.innerHTML=collection(page==='saved');
   else main.innerHTML=home();
+}
+function identifySpot(b){
+  document.querySelectorAll('.spot').forEach(el=>el.classList.toggle('current',el===b));
+  $('#identified').innerHTML=wordRow(book.get(b.dataset.spot));
 }
 function answer(b){
   b.hidden=true;b.nextElementSibling.hidden=false;
@@ -385,8 +387,7 @@ document.addEventListener('click',e=>{
     $('#'+d.more).outerHTML=results(d.more,d.more==='scene'?'场景词卡':'查词结果');
   }
   if(d.spot){
-    document.querySelectorAll('.spot').forEach(el=>el.classList.toggle('current',el===b));
-    $('#identified').innerHTML=wordRow(book.get(d.spot));
+    identifySpot(b);
     speak($('#identified .sound'));
   }
   if(d.choice){

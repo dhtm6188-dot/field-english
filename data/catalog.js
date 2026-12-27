@@ -7,10 +7,11 @@ function readPairs(list){
     return {en:pair.slice(0,boundary),zh:pair.slice(boundary)};
   });
 }
-// The four scenes on fieldtrips.webp follow the original 16 visual and 12 home scenes.
+// Each new sheet adds four scenes after the original 16 visual and 12 home scenes.
 const fieldTripIds=['babyshop','petshop','transfers','examvisit'];
 const weekendIds=['gymvisit','campsite','diner','retail'];
-const extraArtIds=[...fieldTripIds,...weekendIds];
+const neighborhoodIds=['musicshop','florist','marketday','holidayvisit'];
+const extraArtIds=[...fieldTripIds,...weekendIds,...neighborhoodIds];
 const coursePaths=new Map();
 const inContext=[];
 let current,groupName;
@@ -156,7 +157,7 @@ const book=new Map(words.map(w=>[w.key,w]));
 const movedKeys=Object.entries({'hit me up':'apps','my bad':'gate','fancy a coffee?':'coffee','cheers':'taxi','knackered':'flight'})
   .map(([en,id])=>[cardKey('friends',en),cardKey(id,en)]);
 
-for(const [id,en,ex,cn] of weekendExamples){
+for(const [id,en,ex,cn] of [...weekendExamples,...neighborhoodExamples]){
   const item=book.get(cardKey(id,en));
   if(!item||item.tile)throw Error('Unexpected scene marker '+id+' '+en);
   Object.assign(item,{ex,cn});

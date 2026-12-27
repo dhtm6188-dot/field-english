@@ -4,8 +4,8 @@
 
 [Find an object · 搜索选题](https://dhtm6188-dot.github.io/field-english/pictures.html) · [GitHub list · 仓库清单](docs/PICTURES-TODO.md)
 
-1. Pick one ID. Check open issues for that ID before using **Help**. If someone has started, join the existing issue. 先查认领，已有帖子就在原帖补充。
-2. Keep the ID in the title. Offer an original image, a local name or an example. No code required. 保留标题里的编号。可以先认领，也可以直接提供图片、译名或例句。
+1. Search the index and open issues first. The original checklist is complete. Corrections, new objects and everyday examples are welcome. 首期选题已全部收录。请先搜图录和现有帖子，欢迎补充缺词、纠错和例句。
+2. [Open a picture issue](https://github.com/dhtm6188-dot/field-english/issues/new?template=picture.md) with the word and an optional picture ID or link. [提交建议](https://github.com/dhtm6188-dot/field-english/issues/new?template=picture.md)时写上词语，有编号或学习链接可以一并附上。
 3. Show one recognizable object on a plain background. Leave space around it and avoid words, logos and personal information. Describe your source, including any generation tool, and confirm permission under the [project license](LICENSE). 一张图画清一种物品，四周留白，去掉文字、商标和个人信息。说明来源和所用工具，确认有权按项目许可分享。仅认领不涉及授权。
 
 ### Maintaining the list · 维护清单

@@ -44,6 +44,10 @@ mentor|Explain your research interest and turn a broad topic into a specific que
 analysis|Explain your sample, how you handled missing data and what the results support.|A listener wants to know how precise the estimate is.|A confidence interval describes uncertainty around the estimate.|Checking the sample size|Questions in a research meeting
 conference|Present a finding, clarify a question and explain what you haven’t tested.|You missed the last few words of a question.|“Catch” means hear or understand. Say which part you want repeated.|A time reminder|Continuing over coffee
 revision|Read an editorial decision and explain where you revised the paper.|You clarified the sampling procedure on page six. Tell the reviewer.|A specific response says what changed and where to find it.|Sharing revision work|The last check
+musicshop|Rent an instrument, check the accessories and book a practice room.|Find out if the monthly rental includes the case.|Ask whether the case is included in the monthly rate.|Booking a time slot|Tuning up before rehearsal
+florist|Choose a bouquet within budget and arrange delivery.|You want to spend thirty dollars including the vase.|Mention the vase to make your total budget clear.|Arranging delivery|Choosing a color
+marketday|Ask about pricing, ripeness and what is in season.|You need to know if the price is per pound or per luffa.|Ask “per pound or each” to distinguish weight from a price per item.|Checking the price|Asking about payment
+holidayvisit|Reply to an invitation, offer to bring a dish and thank the host.|Accept a dinner invitation and ask what to bring.|Accept with “I’d love to” before offering to bring something.|At the door|Leaving a party
 gymvisit|Ask about day passes, check the locker policy and share equipment.|Someone is resting between sets. Ask to use the rack while they rest.|“Work in” means to take turns on the same equipment.|Waiting for equipment|Checking whether a bench is free
 campsite|Check in, rent equipment and ask about the length of a trail.|Ask how far you will have to carry your gear from the parking lot.|Name the starting point to get the walking distance.|Returning borrowed equipment|Checking trail mileage
 diner|Ask for a table, change a side and pay separately.|Four people want to pay for what they each ordered, not equal shares.|Separate checks allow each guest to pay for their own order.|Taking time to choose|Asking for dressing
@@ -130,6 +134,10 @@ mentor|Mention a specific paper you’ve read, explain your research question an
 analysis|An association means two things are related. A claim about a causal effect goes further. Explain what the evidence supports.
 conference|Try restating the question before you answer. “We haven’t tested that yet” is a clear way to acknowledge a limit.
 revision|“Revise and resubmit” is an invitation to send a revised paper. The editor still has to make a decision.
+musicshop|Ask about rental rates by the hour or by the month. “Is that included?” checks whether an accessory costs extra.
+florist|A stem is a single flower, a bunch is a group and a bouquet is an arrangement.
+marketday|“Each” gives the price for one item and “per pound” gives the price by weight.
+holidayvisit|“What can I bring?” lets the host suggest a contribution. Customs vary by family and occasion.
 gymvisit|A rep is one repetition. A set is a group of reps. Ask “Can I work in?” to take turns between sets.
 campsite|A campground is the whole area. A campsite can be your individual spot. Use the site number when asking for directions.
 diner|Americans often ask for the check. In Britain, ask for the bill. Ask for separate checks to pay for individual orders.

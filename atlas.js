@@ -1,35 +1,3 @@
-// The 5×5 illustrations have individual row boundaries, measured in source pixels.
-// They stay on a single sheet so both the standalone and web editions work offline.
-const boundaries={
-  hardware:[0,265,527,756,1006,1254],
-  closet:[0,255,522,786,996,1254],
-  bathroom:[0,263,511,756,997,1254],
-  spices:[0,256,507,756,987,1254],
-  butcher:[0,256,503,747,978,1254],
-  automotive:[0,270,531,753,1000,1254]
-};
-const columnEdges={
-  hardware:[0,251,492,757,1003,1254],
-  closet:[0,253,502,748,997,1254],
-  bathroom:[0,252,504,752,1003,1254],
-  spices:[0,256,505,751,994,1254],
-  butcher:[0,254,509,748,1003,1254],
-  automotive:[0,253,506,750,1000,1254]
-};
-function tileImage({sheet,slot}){
-  if(['moves','chores'].includes(sheet))return `<span class="tile sceneAction ${sheet}" style="--left:${slot%3*50}%;--top:${Math.floor(slot/3)*100/3}%"></span>`;
-  if(sheet==='actions')return `<span class="tile actions" style="--left:${slot%4*100/3}%;--top:${Math.floor(slot/4)*100/3}%"></span>`;
-  const i=slot%5,j=Math.floor(slot/5);
-  const rowOverrides={
-    automotive:{0:[0,253,506,746,994,1254],2:[0,253,506,750,999,1254],3:[0,253,506,750,971,1254],4:[0,268,519,751,969,1254]},
-    spices:{0:[0,255,506,755,1008,1254]},closet:{4:[0,246,505,747,991,1254]},
-    butcher:{2:[0,259,508,750,1004,1254]}
-  };
-  const x=houseCuts[sheet]?.[j+1]||rowOverrides[sheet]?.[j]||columnEdges[sheet],y=houseCuts[sheet]?.[0]||boundaries[sheet];
-  const start=sheet==='automotive'&&slot===13?730:x[i];
-  const width=x[i+1]-start,height=y[j+1]-y[j];
-  return `<span class="tile ${sheet} slot${slot}" style="aspect-ratio:${width}/${height};--wide:${125400/width}%;--tall:${125400/height}%;--left:${100*start/(1254-width)}%;--top:${100*y[j]/(1254-height)}%"></span>`;
-}
 const visualThemes=[
   ['穿衣与缝补','shirt jeans shoes jacket laundry sewing'],
   ['五金与汽车','tools paint exterior garage'],
@@ -76,7 +44,10 @@ function gallery(){
   return `<section class="albumHead"><div><div class="eyebrow">${ui('图解生活','VISUAL PRACTICE')}</div><h1>${ui('看图认词','Picture library')}</h1>
     <p class="muted">${ui('点图听发音，再试试看图选词、听词找图或听句找图。','Tap a picture to hear a word. Then match pictures with words or spoken sentences.')}</p></div>
     <details class="coverage"><summary>${ui('已收录','Illustrated')} <b>${objectKeys.size.toLocaleString('en-US')}</b> / 3,000 ${ui('种物品','objects')}</summary>
-      <p>${english?`You’ve practiced ${attempted} objects. The count includes ingredients and parts, combines common aliases and excludes actions.`:`你已练过 ${attempted} 种。收录数合并相同物品和常见别名，含食材与部件，动作另算。`} <a href="https://dhtm6188-dot.github.io/field-english/pictures.html">${ui("查看待补清单，参与配图","Help illustrate the next objects")}</a></p></details></section>
+      <p>${english?`You’ve practiced ${attempted} objects. The count includes ingredients and parts, combines common aliases and excludes actions.`:`你已练过 ${attempted} 种。收录数合并相同物品和常见别名，含食材与部件，动作另算。`}</p></details></section>
+    <div class="line space"><h2>${ui('逛店、赶集与聚会','Around the neighborhood')}</h2><a class="link" href="https://dhtm6188-dot.github.io/field-english/pictures.html">${ui('实物图录','Picture index')} ${icon('arrow',16)}</a></div>
+    <div class="errandScenes">${cards(neighborhoodIds.map(id=>byId[id]))}</div>
+    ${collectionRow(neighborhoodCovers,ui('乐器、花木与生活用品','Music, plants and daily life'),'finishSets dailySets freshSets')}
     <div class="line space"><h2>${ui('运动、露营与消费','Sports, dining and shopping')}</h2></div>
     <div class="errandScenes">${cards(weekendIds.map(id=>byId[id]))}</div>
     ${collectionRow(sportCovers,ui('健身与户外','Fitness and outdoors'),'activeSets dailySets freshSets')}
@@ -106,6 +77,7 @@ function collectionRow(covers,title,extra=''){
   return `<div class="line space"><h2>${title}<small>${total} ${ui('张','cards')}</small></h2></div>
     <div class="foodSets ${extra}">${sets.map(({sheet,slot,count})=>`<a href="#deck/${sheet}">${tileImage({sheet,slot})}<div><b>${deckTitles[sheet]}</b><small>${count} ${ui('张图卡','cards')}</small></div></a>`).join('')}</div>`;
 }
+const neighborhoodCovers={strings:1,winds:4,treeline:1,floristcase:0,botany:7,specialty:2,handwork:4,utilities:4,festivities:4};
 const sportCovers={courts:15,training:3,winterplay:4,backcountry:2,waterside:1,yardgear:8};
 const diningCovers={atdiner:14,mains:4,dimsum:0,dessertcase:13,storefront:0,paydesk:3};
 const repairCovers={toolbench:0,renovate:7,fastenfix:2,housefix:11};
@@ -141,7 +113,7 @@ function thumbnails(list){
   return `<div class="thumbs ${['actions','moves','chores'].includes(list[0].tile.sheet)?'motion':''}">${list.map(({w,tile},i)=>`<button class="thumb" data-thumb="${escapeHtml(w.key)}" aria-label="${ui('查看第 ','Picture ')}${i+1}${ui(' 张图','')}" ><span class="num">${i+1}</span>${tileImage(tile)}</button>`).join('')}</div>`;
 }
 let viewer;
-function openTile(button,shift=0){
+function openTile(button,shift=0,play=true){
   if(button){
     viewer={list:[...button.closest('.thumbs').querySelectorAll('[data-thumb]')],origin:button};
     viewer.index=viewer.list.indexOf(button);
@@ -156,7 +128,7 @@ function openTile(button,shift=0){
   if(!dialog.open)dialog.showModal();
   dialog.scrollTop=0;
   dialog.querySelector('[data-close]').focus({preventScroll:true});
-  speak(dialog.querySelector('.sound'));
+  if(play)speak(dialog.querySelector('.sound'));
 }
 function renderMap(l,mode='learn',point){
   return `<div class="map">${art(l,true)}${maps[l.id].map(({w,x,y,index})=>{

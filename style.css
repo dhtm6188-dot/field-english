@@ -559,3 +559,12 @@ html:lang(en) .tip b{margin-right:6px}
 .tile.craftroom{background-image:url(assets/atlas/craftroom.webp)}
 .tile.yardgear{background-image:url(assets/atlas/yardgear.webp)}
 .art.weekend{background-image:url(assets/atlas/weekend.webp);background-size:200% 200%}
+.tile.strings{background-image:url(assets/atlas/strings.webp)}
+.tile.winds{background-image:url(assets/atlas/winds.webp)}
+.tile.treeline{background-image:url(assets/atlas/treeline.webp)}
+.tile.floristcase{background-image:url(assets/atlas/floristcase.webp)}
+.tile.botany{background-image:url(assets/atlas/botany.webp)}
+.tile.specialty{background-image:url(assets/atlas/specialty.webp)}
+.tile.handwork{background-image:url(assets/atlas/handwork.webp)}
+.tile.utilities{background-image:url(assets/atlas/utilities.webp)}
+.art.neighborhood{background-image:url(assets/atlas/neighborhood.webp);background-size:200% 200%}

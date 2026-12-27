@@ -98,4 +98,74 @@ const houseCuts = {"wayout":[[0,253,505,756,1007,1254],[0,251,502,752,1003,1254]
 "scienceclass":[[0,281,541,796,1028,1254],[0,251,498,752,1002,1254],[0,251,502,752,1003,1254],[0,251,502,747,1003,1254],[0,251,502,752,1003,1254],[0,251,502,746,1003,1254]],
 "studioarts":[[0,251,502,752,1003,1254],[0,251,502,752,1003,1254],[0,251,502,752,1012,1254],[0,251,502,752,1003,1254],[0,251,502,752,1003,1254],[0,251,493,752,1003,1254]],
 "craftroom":[[0,252,542,782,1025,1254],[0,258,502,752,1003,1254],[0,251,502,752,1003,1254],[0,251,504,752,1003,1254],[0,259,490,729,1013,1254],[0,279,502,745,1013,1254]],
-"yardgear":[[0,251,502,759,1003,1254],[0,251,502,752,1003,1254],[0,239,502,752,1003,1254],[0,249,502,752,1003,1254],[0,249,502,752,1000,1254],[0,250,499,752,1003,1254]]};
+"yardgear":[[0,251,502,759,1003,1254],[0,251,502,752,1003,1254],[0,239,502,752,1003,1254],[0,249,502,752,1003,1254],[0,249,502,752,1000,1254],[0,250,499,752,1003,1254]],
+"strings":[[0,251,502,753,1022,1254],[0,251,502,752,1003,1254],[0,251,502,752,1003,1254],[0,251,502,752,1003,1254],[0,251,502,752,1003,1254],[0,251,502,752,1003,1254]],
+"winds":[[0,255,502,752,1003,1254],[0,251,502,752,1003,1254],[0,251,502,752,1003,1254],[0,251,502,748,1003,1254],[0,251,502,752,1003,1254],[0,251,502,752,1003,1254]],
+"treeline":[[0,251,502,752,1003,1254],[0,260,504,752,1003,1254],[0,259,502,734,1017,1254],[0,251,485,723,1003,1254],[0,260,502,730,987,1254],[0,248,503,728,1003,1254]],
+"floristcase":[[0,251,502,753,986,1254],[0,251,497,752,1003,1254],[0,251,495,752,1003,1254],[0,251,499,736,1003,1254],[0,251,481,752,977,1254],[0,248,464,751,959,1254]],
+"botany":[[0,251,502,752,995,1254],[0,251,502,752,1003,1254],[0,251,502,752,1003,1254],[0,251,502,752,1003,1254],[0,251,502,752,1003,1254],[0,251,496,749,1003,1254]],
+"specialty":[[0,251,502,752,1003,1254],[0,251,503,752,1003,1254],[0,251,502,752,1003,1254],[0,251,497,752,1003,1254],[0,251,497,744,1003,1254],[0,251,502,722,1003,1254]],
+"handwork":[[0,253,509,751,1004,1254],[0,251,502,752,1003,1254],[0,251,502,752,1003,1254],[0,251,502,752,1003,1254],[0,251,502,752,1003,1254],[0,251,502,752,1003,1254]],
+"utilities":[[0,251,502,752,1003,1254],[0,251,502,752,1003,1254],[0,251,502,752,1003,1254],[0,251,497,754,1003,1254],[0,251,502,752,1003,1254],[0,251,502,752,1003,1254]]};
+
+// Keep study topics together even when a deck crosses a 5×5 image boundary.
+// The course and shared links use deck order. Only the renderer needs these offsets.
+function spriteCell({sheet,slot}){
+  if(sheet==='festivities')return {sheet:'handwork',slot:16+slot};
+  if(sheet==='specialty'){
+    if(slot<3)return {sheet:'botany',slot:22+slot};
+    if(slot>=28)return {sheet:'utilities',slot:slot-8};
+    return {sheet,slot:slot-3};
+  }
+  return {sheet,slot};
+}
+
+// The 5×5 illustrations have individual row boundaries, measured in source pixels.
+// They stay on a single sheet so both the standalone and web editions work offline.
+const boundaries={
+  hardware:[0,265,527,756,1006,1254],
+  closet:[0,255,522,786,996,1254],
+  bathroom:[0,263,511,756,997,1254],
+  spices:[0,256,507,756,987,1254],
+  butcher:[0,256,503,747,978,1254],
+  automotive:[0,270,531,753,1000,1254]
+};
+const columnEdges={
+  hardware:[0,251,492,757,1003,1254],
+  closet:[0,253,502,748,997,1254],
+  bathroom:[0,252,504,752,1003,1254],
+  spices:[0,256,505,751,994,1254],
+  butcher:[0,254,509,748,1003,1254],
+  automotive:[0,253,506,750,1000,1254]
+};
+function tileImage(tile){
+  const {sheet,slot}=spriteCell(tile);
+  if(['moves','chores'].includes(sheet))return `<span class="tile sceneAction ${sheet}" style="--left:${slot%3*50}%;--top:${Math.floor(slot/3)*100/3}%"></span>`;
+  if(sheet==='actions')return `<span class="tile actions" style="--left:${slot%4*100/3}%;--top:${Math.floor(slot/4)*100/3}%"></span>`;
+  const i=slot%5,j=Math.floor(slot/5);
+  const rowOverrides={
+    automotive:{0:[0,253,506,746,994,1254],2:[0,253,506,750,999,1254],3:[0,253,506,750,971,1254],4:[0,268,519,751,969,1254]},
+    spices:{0:[0,255,506,755,1008,1254]},closet:{4:[0,246,505,747,991,1254]},
+    butcher:{2:[0,259,508,750,1004,1254]}
+  };
+  const x=houseCuts[sheet]?.[j+1]||rowOverrides[sheet]?.[j]||columnEdges[sheet],y=houseCuts[sheet]?.[0]||boundaries[sheet];
+  const start=sheet==='automotive'&&slot===13?730:x[i];
+  const width=x[i+1]-start,height=y[j+1]-y[j];
+  return `<span class="tile ${sheet} slot${slot}" style="aspect-ratio:${width}/${height};--wide:${125400/width}%;--tall:${125400/height}%;--left:${100*start/(1254-width)}%;--top:${100*y[j]/(1254-height)}%"></span>`;
+}
+
+function art(l,map=false){
+  const number=map?(artForPicture[l.id]??l.art):l.art;
+  if(extraArtIds.includes(l.id)){
+    const sheet=neighborhoodIds.includes(l.id)?'neighborhood':weekendIds.includes(l.id)?'weekend':'fieldtrips';
+    const cell=extraArtIds.indexOf(l.id)%4;
+    return `<div class="photo" aria-hidden="true"><div class="art ${sheet}" style="--x:${cell%2*100}%;--y:${Math.floor(cell/2)*100}%"></div></div>`;
+  }
+  if(l.room){
+    const n=number-64;
+    return `<div class="photo roomPhoto" aria-hidden="true"><div class="art rooms" style="--x:${(n%3)*50}%;--y:${Math.floor(n/3)*100/3}%"></div></div>`;
+  }
+  const sheet=['original','living','campus','plates'][Math.floor(number/16)];
+  const cell=number%16;
+  return `<div class="photo" aria-hidden="true"><div class="art ${sheet}" style="--x:${cell%4*100/3}%;--y:${Math.floor(cell/4)*100/3}%"></div></div>`;
+}

@@ -1,13 +1,13 @@
 ---
 name: 补一张图 · Contribute a picture
-about: 认领一个编号、交图或提供例句 · Claim an ID, share art or suggest a sentence
-title: "[Picture P____] "
+about: 建议新物品、纠错或提供例句 · Suggest an object, correction or sentence
+title: "[Picture word] "
 ---
 
 <!-- Search open issues for the ID first. If already claimed, join that thread.
 请先用编号搜索未关闭的 Issue，已有认领时直接在原帖补充。 -->
 
-**ID and word · 编号和词语**
+**Word and optional ID or link · 词语与可选编号或链接**
 
 **Claim / submission / correction · 认领、交稿或纠错**
 

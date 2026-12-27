@@ -2028,6 +2028,215 @@ campsite|guyline|帐篷防风绳|One of the guylines on our tent came loose.|我
 campsite|camping cot|折叠行军床|Would you rather sleep on a camping cot or a sleeping pad?|你想睡折叠行军床还是睡垫？
 campsite|bear canister|防熊食物罐|Can we rent a bear canister at the visitor center?|游客中心能租到防熊食物罐吗？
 campsite|gaiters|防护绑腿|Do these gaiters fit over hiking boots?|这副防护绑腿能套在登山靴外面吗？
+#strings
+musicshop|piano|钢琴（图为立式）|Is there a piano in the practice room?|练习室里有钢琴吗？|图中这种是立式钢琴，常说 upright piano。
+musicshop|grand piano|三角钢琴|Can we book the room with the grand piano?|我们能预约有三角钢琴的那间房吗？
+musicshop|digital piano|电钢琴|Can I plug headphones into this digital piano?|这台电钢琴能插耳机吗？
+musicshop|accordion|手风琴|How heavy is this accordion?|这架手风琴有多重？
+musicshop|organ|管风琴|Is that a pipe organ at the back of the hall?|大厅后面那是管风琴吗？
+musicshop|synthesizer|合成器|Can I try the synthesizer on display?|我能试试展出的这台合成器吗？
+musicshop|metronome|节拍器|Could you slow the metronome down a little?|能把节拍器调慢一点吗？
+musicshop|music stand|谱架|Do I need to bring my own music stand?|我需要自己带谱架吗？
+musicshop|piano bench|琴凳|Is the piano bench adjustable?|这张琴凳能调高度吗？
+musicshop|sheet music|乐谱|Where can I buy the sheet music for the concert?|在哪儿可以买到这场音乐会用的乐谱？|说一份乐谱可以用 a copy of the sheet music。
+musicshop|violin|小提琴|Do you rent violins by the month?|你们的小提琴可以按月租吗？
+musicshop|viola|中提琴|Is this case for a violin or a viola?|这个琴盒是装小提琴还是中提琴的？
+musicshop|cello|大提琴|Can I leave my cello here during lunch?|午饭时我能把大提琴放在这儿吗？
+musicshop|double bass|低音提琴|Will the double bass fit in the car?|车里放得下这把低音提琴吗？
+musicshop|harp|竖琴|Do you offer beginner harp lessons?|你们有竖琴入门课吗？
+musicshop|banjo|班卓琴|Is that a five-string banjo?|那是五弦班卓琴吗？
+musicshop|ukulele|尤克里里|Do you have a smaller ukulele for a child?|有没有小一点、适合孩子的尤克里里？
+musicshop|electric guitar|电吉他|Can I try this electric guitar with an amp?|我能接上音箱试一下这把电吉他吗？|amp 是 amplifier 的口语简称。
+musicshop|bass guitar|贝斯|My brother plays bass guitar in a band.|我哥哥在乐队里弹贝斯。
+musicshop|mandolin|曼陀林|Does the mandolin come with a case?|买这把曼陀林琴附带琴盒吗？
+musicshop|guitar pick|吉他拨片|Can I borrow a guitar pick?|能借我一枚吉他拨片吗？
+musicshop|capo|变调夹|Will this capo fit a classical guitar?|这个变调夹能用在古典吉他上吗？
+musicshop|violin bow|小提琴弓|Can you rehair a violin bow here?|你们这儿能给小提琴弓换弓毛吗？
+musicshop|tuning peg|弦钮|One of the tuning pegs keeps slipping.|有个弦轴老是打滑。
+musicshop|guitar strap|吉他背带|Can you shorten the guitar strap for me?|能帮我把吉他背带调短一点吗？
+#winds
+musicshop|flute|长笛|Do you have a flute I can try?|有可以让我试吹的长笛吗？
+musicshop|clarinet|单簧管|I need a new reed for my clarinet.|我的单簧管需要换个哨片。
+musicshop|oboe|双簧管|Who plays the oboe in your orchestra?|你们乐团里谁吹双簧管？
+musicshop|bassoon|巴松管|Can I rent a bassoon for the school year?|我能租一支巴松管用一学年吗？
+musicshop|saxophone|萨克斯管|Is that an alto saxophone or a tenor?|那是中音萨克斯还是次中音萨克斯？
+musicshop|recorder|竖笛|Does my child need a recorder for music class?|孩子上音乐课需要带竖笛吗？|在音乐课上 recorder 指竖笛，录音设备常叫 voice recorder。
+musicshop|harmonica|口琴|Do you sell harmonicas in different keys?|你们卖不同调的口琴吗？
+musicshop|bagpipes|风笛|I could hear the bagpipes from across the street.|我在街对面都能听到风笛声。
+musicshop|pan flute|排箫|What's this pan flute made of?|这支排箫是什么材料做的？
+musicshop|ocarina|陶笛|How many holes does this ocarina have?|这个陶笛有几个孔？
+musicshop|trumpet|小号|Does this trumpet come with a mouthpiece?|这把小号带吹嘴吗？
+musicshop|trombone|长号|The slide on my trombone is sticking.|我的长号伸缩管有点卡。
+musicshop|tuba|大号|Can I store my tuba in the band room?|我能把大号存在乐队排练室里吗？
+musicshop|French horn|圆号|Is there a spare French horn at school?|学校有备用的圆号吗？
+musicshop|cornet|短号|Can I use a cornet instead of a trumpet?|我能用短号代替小号吗？
+musicshop|cymbals|铜钹|Which pair of cymbals should I bring?|我该带哪一副铜钹？
+musicshop|snare drum|小军鼓|I need a new head for my snare drum.|我的小军鼓要换一张鼓皮。
+musicshop|bass drum|大鼓|Who's bringing the bass drum to rehearsal?|谁把大鼓带来排练？
+musicshop|tambourine|铃鼓|Can I borrow your tambourine for a minute?|我能借你的铃鼓用一下吗？
+musicshop|xylophone|木琴|Where are the mallets for the xylophone?|木琴的琴槌放在哪儿了？
+musicshop|gong|锣|Did you hear the gong at the start of the show?|你听到开场时的锣声了吗？
+musicshop|triangle|三角铁|Who's playing the triangle today?|今天谁敲三角铁？
+musicshop|maracas|沙锤|Do these maracas come as a pair?|这款沙锤是成对卖的吗？
+musicshop|castanets|响板|She brought her castanets to dance class.|她把响板带到了舞蹈课上。
+musicshop|drumsticks|鼓槌|I left my drumsticks in the practice room.|我的鼓槌落在练习室了。|排练时 drumsticks 指鼓槌，点餐时也可能指鸡腿。
+#treeline
+florist|oak|橡树|Let's meet under the big oak by the entrance.|咱们在入口那棵大橡树下见吧。
+florist|maple|枫树|The maple outside our window is turning red.|窗外的枫树开始变红了。
+florist|pine|松树|There's a pine tree right behind our tent.|帐篷后面就有棵松树。
+florist|spruce|云杉|Is the tree by the fence a spruce?|篱笆旁那棵是云杉吗？
+florist|fir|冷杉|We picked out a fir for Christmas.|我们挑了一棵冷杉当圣诞树。
+florist|cedar|雪松|Is that a cedar at the end of the path?|小路尽头那棵是雪松吗？
+florist|willow|柳树|There's a bench under the willow by the pond.|池塘边的柳树下有张长椅。
+florist|birch|桦树|Look at the white bark on that birch.|看看那棵桦树白色的树皮。
+florist|elm|榆树|The old elm shades most of the yard.|那棵老榆树给院子大半的地方遮了阳。
+florist|poplar|杨树|There's a row of poplars along the road.|路边有一排杨树。
+florist|palm tree|棕榈树|Our room overlooks a row of palm trees.|从我们房间望出去能看到一排棕榈树。
+florist|bamboo|竹子|Can you see the path through the bamboo?|你看得到穿过竹林的那条路吗？
+florist|ginkgo|银杏树|The ginkgo leaves turn yellow in the fall.|银杏叶到了秋天会变黄。
+florist|cherry tree|樱花树|Are the cherry trees in bloom yet?|樱花树开花了吗？|in bloom 表示正在开花。
+florist|magnolia|木兰树|The magnolia in our yard smells wonderful.|我们院里的木兰花真香。
+florist|sycamore|悬铃木（美）|Is that a sycamore with the patchy bark?|那棵树皮斑驳的是悬铃木吗？|这里按美国用法。英国说 sycamore 也可能指一种槭树。
+florist|cypress|柏树|They planted tall cypress trees along the driveway.|他们沿着车道种了高高的柏树。
+florist|redwood|红杉树|Which trail leads to the redwood grove?|哪条步道通往红杉林？
+florist|eucalyptus|桉树|I love the smell of eucalyptus leaves.|我喜欢桉树叶的味道。
+florist|olive tree|橄榄树|Can I grow an olive tree in a pot?|橄榄树能种在花盆里吗？
+florist|tree stump|树桩|We used a tree stump as a seat.|我们拿树桩当凳子坐。
+florist|branch|树枝|A branch fell across the path last night.|昨晚有根树枝掉下来横在小路上。|说树时 branch 是树枝，银行里的 branch 则是分行或网点。
+florist|tree trunk|树干|There's a trail marker on the tree trunk.|树干上有一个步道标记。
+florist|root|树根|I tripped over a tree root.|我被树根绊了一下。
+florist|leaf|树叶|What kind of tree is this leaf from?|这片叶子是哪种树的？
+#floristcase
+florist|rose|玫瑰|Could I get a dozen red roses?|能给我拿一打红玫瑰吗？
+florist|tulip|郁金香|Do you have any yellow tulips left?|还有黄郁金香吗？
+florist|lily|百合花|Could you leave the lilies out of the bouquet?|花束里能不放百合吗？
+florist|carnation|康乃馨|How much are the carnations per stem?|康乃馨一枝多少钱？|鲜花按枝卖可以说 per stem，按把卖说 per bunch。
+florist|peony|牡丹|Are peonies in season right now?|现在是牡丹的花季吗？
+florist|daffodil|水仙花|The daffodils by the gate are opening up.|大门旁的水仙花开了。
+florist|iris|鸢尾花|Do you have purple irises?|你们有紫色的鸢尾花吗？
+florist|chrysanthemum|菊花|Can I order a bunch of white chrysanthemums?|我能订一束白菊花吗？|美国花店也常把 chrysanthemums 简称为 mums。
+florist|poppy|罂粟花|The field is full of red poppies.|田野里开满了红罂粟花。
+florist|violet|堇菜|Are those little purple flowers violets?|那些紫色的小花是堇菜吗？
+florist|pansy|三色堇|Do you sell pansies in trays?|三色堇有整托卖的吗？
+florist|marigold|万寿菊|We planted marigolds around the vegetable garden.|我们在菜园四周种了万寿菊。
+florist|petunia|矮牵牛|How much is that hanging basket of petunias?|那盆吊挂的矮牵牛多少钱？
+florist|jasmine|茉莉花|Is that jasmine I can smell?|我闻到的是茉莉花香吗？
+florist|lotus|莲花|The lotus flowers are just starting to bloom.|荷花刚开始开。
+florist|water lily|睡莲|There are water lilies floating on the pond.|池塘水面上漂着睡莲。
+florist|camellia|山茶花|My camellia has lots of buds this year.|我的山茶花今年长了好多花苞。
+florist|hibiscus|扶桑花|Do you have a hibiscus with red flowers?|有开红花的扶桑吗？
+florist|lilac|丁香花|The lilac by the window is in bloom.|窗边的丁香开花了。
+florist|azalea|杜鹃花|Is that pink shrub an azalea?|那丛开粉花的灌木是杜鹃吗？
+florist|wisteria|紫藤|Where can we see the wisteria in the garden?|花园里哪儿可以看到紫藤？
+florist|morning glory|牵牛花|The morning glories have climbed up the fence.|牵牛花已经爬上篱笆了。
+florist|dahlia|大丽花|Could you put a few dahlias in the center?|能在中间加几枝大丽花吗？
+florist|snapdragon|金鱼草|I'd like some tall snapdragons for this vase.|我想买几枝高一点的金鱼草插这个花瓶。
+florist|flower basket|花篮|Can you deliver a flower basket to this address?|你们能把花篮送到这个地址吗？
+#botany
+florist|twig|细枝|A twig got caught in my hair.|一根细树枝挂在了我头发上。
+florist|hedge|树篱|The hedge needs a trim.|树篱该修剪一下了。
+florist|ivy|常春藤|Ivy is growing up the brick wall.|常春藤正顺着砖墙往上爬。
+florist|clover|三叶草|I found a four-leaf clover in the grass.|我在草地里找到了一株四叶草。
+florist|dandelion|蒲公英|The yard is full of dandelions.|院子里长满了蒲公英。
+florist|thistle|蓟|That thistle has little purple flowers.|那株蓟开着紫色的小花。
+florist|mistletoe|槲寄生|Where should we hang the mistletoe?|咱们把槲寄生挂在哪儿好？
+florist|spider plant|吊兰|My spider plant has little plants hanging off it.|我的吊兰垂下来好几棵小苗。
+florist|rubber plant|橡皮树|The rubber plant has a new leaf.|橡皮树长了片新叶子。
+florist|peace lily|白掌|Do you have a smaller peace lily for my desk?|有没有小一点的白掌放我桌上？
+florist|jade plant|玉树|I got this jade plant from a friend.|这盆玉树是朋友送的。
+florist|fiddle-leaf fig|琴叶榕|How tall is the fiddle-leaf fig in the window?|橱窗里那盆琴叶榕有多高？
+florist|petal|花瓣|The rose petals are starting to fall.|玫瑰花瓣开始往下掉了。
+florist|stem|茎|Could you cut the stems a little shorter?|花茎能再剪短一点吗？
+florist|bud|花苞|This bud is just about to open.|这个花苞马上就要开了。
+florist|thorn|刺|There's a thorn caught in my glove.|我手套上扎了一根刺。
+florist|pollen|花粉|Look at all the pollen on that bee.|看那只蜜蜂身上沾了多少花粉。
+florist|seed|种子|I saved the seeds from last year's tomatoes.|我留了去年种的番茄的种子。
+florist|pod|豆荚|How many peas are in that pod?|那个豆荚里有几颗豌豆？
+florist|bulb|鳞茎|Do you sell tulip bulbs in the fall?|你们秋天卖郁金香种球吗？|园艺里的 bulb 指鳞茎或种球。灯泡叫 light bulb。
+florist|stamen|雄蕊|Can you see the pollen on the stamen?|你看得到雄蕊上的花粉吗？
+florist|vine|藤蔓|The vine has grown over the fence.|这根藤已经爬过篱笆了。
+#specialty
+marketday|kumquat|金橘|Can I try a kumquat before I buy a bag?|买一袋之前能尝个金橘吗？
+marketday|plantain|大蕉|Are these plantains or bananas?|这些是大蕉还是香蕉？|在杂货店里，plantain 通常指常用来煎炸或烹煮的大蕉。
+marketday|quince|榅桲|Do you have any quince for making jelly?|有做果冻用的榅桲吗？
+marketday|radicchio|红菊苣|Is that radicchio or red cabbage?|那是红菊苣还是紫甘蓝？
+marketday|mustard greens|芥菜|How much is a bunch of mustard greens?|芥菜一把多少钱？
+marketday|luffa|丝瓜|Do you sell fresh luffa here?|这里卖新鲜丝瓜吗？|买菜时也可以问 sponge gourd。洗澡用的丝瓜络常写作 loofah。
+marketday|bottle gourd|葫芦|Can you cut this bottle gourd in half?|这个葫芦能切一半卖给我吗？
+marketday|chayote|佛手瓜|What's the price per pound for chayote?|佛手瓜一磅多少钱？
+marketday|cassava|木薯|Do you have frozen cassava as well as fresh?|除了新鲜木薯，你们还有冷冻的吗？|美国一些超市会标作 yuca。
+marketday|jicama|凉薯|I'd like a small jicama for a salad.|我想挑一个小点的凉薯做沙拉。
+marketday|yardlong beans|豇豆|Are these yardlong beans sold by the bunch?|这些豇豆是按把卖的吗？|在菜市场也常说 long beans。
+marketday|water spinach|空心菜|Did you get any water spinach in today?|你们今天进空心菜了吗？
+marketday|Chinese celery|细芹菜|I'm looking for Chinese celery with the thin stalks.|我想找那种茎细的中国芹菜。
+marketday|baby corn|玉米笋|Do you have fresh baby corn or just canned?|有新鲜玉米笋吗，还是只有罐装的？
+marketday|morel|羊肚菌|How much are the dried morels?|干羊肚菌怎么卖？
+marketday|chanterelle|鸡油菌|Are these chanterelles from a local farm?|这些鸡油菌是本地农场出的吗？
+marketday|shimeji mushroom|蟹味菇|I'll take two packs of shimeji mushrooms.|我要两包蟹味菇。
+marketday|lion's mane mushroom|猴头菇|Do you sell lion's mane mushrooms by weight?|猴头菇是按重量卖的吗？
+marketday|porcini|牛肝菌|Where can I find dried porcini?|干牛肝菌放在哪儿？
+marketday|truffle|松露|Is that fresh truffle on top of the pasta?|意面上刨的是新鲜松露吗？
+marketday|straw mushroom|草菇|Are the straw mushrooms in the canned food aisle?|草菇在罐头食品那一排吗？
+marketday|snow fungus|银耳|Do you carry dried snow fungus?|你们有干银耳吗？|包装上也可能写 white fungus。
+marketday|poblano pepper|波布拉诺椒|I'll take three large poblano peppers.|我要三个大一点的波布拉诺椒。
+marketday|habanero|哈瓦那辣椒|Does the salsa have habaneros in it?|这款莎莎酱里有哈瓦那辣椒吗？
+marketday|serrano pepper|塞拉诺椒|Are those serrano peppers in the green basket?|绿篮子里的是塞拉诺椒吗？
+marketday|pepperoncini|意式腌辣椒|Could I get some pepperoncini on the side?|能给我另放点意式腌辣椒吗？
+marketday|spaghetti squash|金丝瓜|Is this a spaghetti squash?|这是金丝瓜吗？|这种瓜的果肉熟后能分成细丝，名字就来自这种形状。
+marketday|acorn squash|橡果南瓜|That acorn squash is just the right size for two.|那个橡果南瓜正好够两个人吃。
+marketday|tamarind|罗望子|Do you have whole tamarind pods or just the paste?|有整荚的罗望子吗，还是只有罗望子酱？
+marketday|elderberry|接骨木莓|Is this jam made with elderberries?|这果酱是用接骨木莓做的吗？
+marketday|prickly pear|仙人掌果|How much is each prickly pear?|仙人掌果一个多少钱？
+marketday|celeriac|根芹|Is celeriac the same as celery root?|celeriac 就是根芹吗？|美国菜场也常写 celery root。
+marketday|rutabaga|芜菁甘蓝|Is this a turnip or a rutabaga?|这是芜菁还是芜菁甘蓝？|英国常把 rutabaga 叫作 swede。
+#handwork
+vanity|hair extension|接发片|How much do you charge for hair extensions?|你们接发怎么收费？
+vanity|wig|假发|Can I try this wig on in a lighter shade?|这顶假发能试试浅一点的颜色吗？
+vanity|barber cape|理发围布|Could you loosen the barber cape around my neck?|理发围布领口能松一点吗？
+vanity|shower mirror|浴室镜|Does this shower mirror fog up?|这面浴室镜子会起雾吗？|想找防雾镜，可以问有没有 fog-free shower mirror。
+sewing|ball of yarn|毛线球|How many balls of yarn will I need for a scarf?|织一条围巾需要几团毛线？
+sewing|knitting needle|毛衣针|What size knitting needles are you using?|你用的是几号毛衣针？
+sewing|crochet hook|钩针|Can I borrow a crochet hook?|能借我一根钩针吗？
+sewing|embroidery hoop|绣绷|Do you have a smaller embroidery hoop?|有没有小一点的绣绷？
+sewing|lace trim|蕾丝花边|Is this lace trim sold by the yard?|这种蕾丝花边是按码卖的吗？
+sewing|denim|牛仔布|Does this denim stretch?|这块牛仔布有弹性吗？
+sewing|velvet|天鹅绒|I'd like a yard of dark blue velvet.|我要一码深蓝色天鹅绒。
+sewing|felt|毛毡|Do you sell felt in individual sheets?|毛毡能单张买吗？|在手工店里 felt 是毛毡。它也可以是 feel 的过去式。
+sewing|magnifying lamp|放大镜灯|Can you move the magnifying lamp a little closer?|能把放大镜灯挪近一点吗？
+sewing|knitting loom|编织架|I made this hat on a knitting loom.|我用编织架做了这顶帽子。
+sewing|rotary cutter|滚轮裁刀|Do you have replacement blades for this rotary cutter?|这种滚轮裁刀有替换刀片吗？
+sewing|quilting ruler|拼布尺|Is this quilting ruler marked in inches?|这把拼布尺是英寸刻度的吗？
+#utilities
+repair|surge protector|浪涌保护器|Does this power strip have a built-in surge protector?|这个插线板有内置浪涌保护器吗？
+repair|outlet cover|插座保护盖|Do you sell outlet covers in packs of ten?|你们卖十个一包的插座保护盖吗？
+repair|light socket|灯座|What size bulb fits this light socket?|这个灯座配多大规格的灯泡？
+repair|pull chain|拉链式开关|The pull chain on the light broke off.|灯的拉链开关断了。
+repair|ceiling light|吸顶灯|The ceiling light in the hallway keeps flickering.|走廊里的吸顶灯一直闪。
+repair|wall sconce|壁灯|The wall sconce by the bed won't turn on.|床边的壁灯打不开了。
+repair|recessed light|嵌入式筒灯|One of the recessed lights has gone out.|有一盏嵌入式筒灯不亮了。
+repair|track light|轨道灯|Can you point the track light at the painting?|能把轨道灯对准那幅画吗？
+repair|boiler|锅炉|Who should I call about the boiler?|锅炉出了问题我该联系谁？
+repair|furnace|暖气炉|The furnace is running, but the house is still cold.|暖气炉在运转，可屋里还是很冷。
+repair|sump pump|集水坑排水泵|There's a loud noise coming from the sump pump.|集水坑排水泵发出的声音很大。
+repair|water softener|软水机|Does this house have a water softener?|这套房子有软水机吗？
+repair|septic tank|化粪池|Is the house connected to the city sewer, or does it have a septic tank?|房子接了市政下水道，还是用化粪池？
+repair|air duct|通风管道|There's a rattling sound coming from the air duct.|通风管道里有咔嗒咔嗒的响声。
+parlor|floor lamp|落地灯|Should I move the floor lamp?|需要我挪一下落地灯吗？
+laundry|iron|熨斗|Could I borrow an iron to press my shirt?|能借我个熨斗熨衬衫吗？
+laundry|washing machine|洗衣机|Is this washing machine free?|这台洗衣机现在空着吗？|这里的 free 指没人占用。问是否收费可以说 Is there a charge?
+stove|refrigerator|冰箱|Is the refrigerator included in the rent?|房租里包含冰箱吗？
+stove|oven|烤箱|Does the oven show Fahrenheit or Celsius?|烤箱显示的是华氏度还是摄氏度？
+stove|range hood|抽油烟机|The fan in the range hood is really loud.|抽油烟机的风扇声音特别大。
+#festivities
+holidayvisit|wedding veil|婚纱头纱|Does the wedding veil come with the dress?|婚纱配头纱吗？
+holidayvisit|Christmas tree|圣诞树|When are you putting up your Christmas tree?|你们打算什么时候把圣诞树摆起来？
+holidayvisit|ornament|圣诞挂饰|We buy a new ornament every year.|我们每年都会买个新的圣诞挂饰。
+holidayvisit|candy cane|拐杖糖|Would you like a candy cane?|要不要来根拐杖糖？
+holidayvisit|gingerbread house|姜饼屋|We decorated a gingerbread house together.|我们一起装饰了一座姜饼屋。
+holidayvisit|snow globe|水晶雪景球|I brought back a snow globe from my trip.|我旅行回来带了个水晶雪景球。
+holidayvisit|jack-o'-lantern|南瓜灯|We put a jack-o'-lantern on the front steps.|我们在门前台阶上放了盏南瓜灯。
+holidayvisit|Easter egg|复活节彩蛋|How many Easter eggs did you find?|你找到了几个复活节彩蛋？
+holidayvisit|sparkler|仙女棒|Are sparklers allowed at the venue?|这个场地可以用仙女棒吗？
 `.trim();
 
 // 新词按任务放入原课程，避免在长词表末尾单独生成只有一张卡的练习。
@@ -2046,6 +2255,15 @@ const dailyTopics={
 };
 
 const communityTopics={
+  "strings": "键盘、弦乐与配件",
+  "winds": "管乐与打击乐",
+  "treeline": "公园里的树",
+  "floristcase": "花店选花",
+  "botany": "绿植与花草细节",
+  "specialty": "菜场选购",
+  "handwork": "理发与手作",
+  "utilities": "灯具与家用设备",
+  "festivities": "节日与聚会",
   "courts": "球场与球具",
   "training": "健身房与田径",
   "winterplay": "冰雪与休闲运动",

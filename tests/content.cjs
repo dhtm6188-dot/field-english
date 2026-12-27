@@ -12,7 +12,7 @@ for(const l of lessons){
   ids.add(l.id);
   assert.ok(['生活','学习','出行','社交','数字生活','租房','医疗','银行','驾驶','职场','校园','学术研究','生活图解','居家英语'].includes(l.group),l.id);
   assert.ok([l.title,l.en,l.goal,l.tip,l.words,l.talk,challenges[l.id]].every(v=>v && !/[<>]/.test(v)),l.id);
-  assert.ok(Number.isInteger(l.art)&&l.art>=0&&(l.art<44||l.art>=48&&l.art<84),l.id);
+  assert.ok(Number.isInteger(l.art)&&l.art>=0&&(l.art<44||l.art>=48&&l.art<88),l.id);
   const keys=new Set();
   for(const row of l.words.split('\n')){
     const [en]=parts(row,l.path?2:4,5,l.id);
@@ -99,7 +99,8 @@ const fs=require('node:fs'),path=require('node:path');
 const root=path.join(__dirname,'..');
 assert.ok(fs.existsSync(path.join(root,'assets/atlas/fieldtrips.webp')));
 assert.ok(fs.existsSync(path.join(root,'assets/atlas/weekend.webp')));
-for(const [i,id] of ['babyshop','petshop','transfers','examvisit','gymvisit','campsite','diner','retail'].entries()){
+assert.ok(fs.existsSync(path.join(root,'assets/atlas/neighborhood.webp')));
+for(const [i,id] of ['babyshop','petshop','transfers','examvisit','gymvisit','campsite','diner','retail','musicshop','florist','marketday','holidayvisit'].entries()){
   assert.equal(lessons.find(l=>l.id===id).art,76+i,id);
   assert.equal(pictureWords[id].length,6,id);
 }
@@ -113,15 +114,18 @@ for(const line of (visualData+'\n'+houseData).split('\n').filter(Boolean)){
 }
 const tiles=words.filter(w=>w.tile);
 assert.equal(tiles.length,(tileData+'\n'+houseTiles+'\n'+dailyTiles).split('\n').filter(l=>l[0]!=='#').length);
-const sheets=new Set(tiles.map(w=>w.tile.sheet));
+const {houseCuts:cuts,spriteCell}=require('node:vm').runInNewContext(
+  fs.readFileSync(path.join(root,'data/crops.js'),'utf8')+'\n;({houseCuts,spriteCell})');
+assert.ok(tiles.every(w=>w.cn&&w.ex));
+const physical=Array.from(tiles,w=>spriteCell(w.tile));
+const sheets=new Set(physical.map(t=>t.sheet));
 for(const sheet of [...sheets,'plates']){
   const dir=path.join(root,'assets','atlas');
   assert.ok(fs.existsSync(path.join(dir,sheet+'.webp')),sheet);
   if(sheet==='plates')continue;
-  const cards=tiles.filter(w=>w.tile.sheet===sheet);
-  assert.equal(cards.length,sheet==='actions'?16:['moves','chores'].includes(sheet)?12:25,sheet);
-  assert.equal(new Set(cards.map(w=>w.tile.slot)).size,cards.length);
-  assert.ok(cards.every(w=>w.cn&&w.ex),sheet);
+  const slots=physical.filter(t=>t.sheet===sheet).map(t=>t.slot).sort((a,b)=>a-b);
+  const size=sheet==='actions'?16:['moves','chores'].includes(sheet)?12:25;
+  assert.deepEqual(slots,Array.from({length:size},(_,i)=>i),sheet);
 }
 for(const l of lessons){
   const points=pictureWords[l.id];
@@ -212,10 +216,9 @@ for(const doc of ['README.md','README.zh-CN.md']){
   assert.ok(text.includes(objectKeys.size.toLocaleString('en-US')),doc+' inventory count');
 }
 
-// Check that every everyday set has exactly one matching sheet and usable cell bounds.
-const cuts=require('node:vm').runInNewContext(fs.readFileSync(path.join(root,'data/crops.js'),'utf8')+'\n;houseCuts');
-for(const header of dailyTiles.split('\n').filter(row=>row.startsWith('#'))){
-  const id=header.slice(1);
+// Some logical decks span multiple sheets. Check all their physical cells.
+const everyday=new Set(dailyTiles.split('\n').filter(row=>row.startsWith('#')).map(h=>h.slice(1)));
+for(const id of new Set(tiles.filter(w=>everyday.has(w.tile.sheet)).map(w=>spriteCell(w.tile).sheet))){
   assert.ok(css.includes('assets/atlas/'+id+'.webp'),id);
   assert.equal(cuts[id].length,6,id);
   for(const edges of cuts[id]){
@@ -230,7 +233,27 @@ const plan=require('../pictures-plan.js');
 const planText=fs.readFileSync(path.join(root,'data/picture-plan.csv'),'utf8');
 const open=keys=>plan(planText,keys,objectKey).filter(o=>!o.done).map(o=>o.id);
 const before=open(objectKeys);
-const next=plan(planText,objectKeys,objectKey).find(o=>!o.done);
+const planned=plan(planText,objectKeys,objectKey);
+const directory=plan.pictureDirectory(planned,require('../tools/catalog.cjs')).filter(o=>o.done);
+assert.equal(directory.length,objectKeys.size);
+assert.equal(new Set(directory.map(row=>row.dest)).size,objectKeys.size);
+for(const {key,card,dest} of directory){
+  const [view,target,tab,index]=dest.split('/');
+  assert.equal(objectKey(card),key);
+  if(view==='deck'){
+    assert.equal(card.tile.sheet,target);
+    assert.equal(card.tile.slot+1,Number(tab));
+  }else{
+    assert.equal(view,'lesson');
+    assert.equal(tab,'picture');
+    assert.equal(pictureWords[target][Number(index)-1][0],card.en);
+  }
+}
+const completed=planned.find(o=>o.done);
+const withoutOne=new Set(objectKeys);
+withoutOne.delete(completed.key);
+assert.ok(open(withoutOne).includes(completed.id));
+const next=planned.find(o=>!o.done);
 if(next){
   const trial=new Set(objectKeys);
   trial.add(next.key);
@@ -261,7 +284,7 @@ for(const [key,sheet,other] of [
   assert.notEqual(book.get(other).tile?.sheet,sheet,other);
 }
 
-for(const id of ['gymvisit','campsite','diner','retail']){
+for(const id of ['gymvisit','campsite','diner','retail','musicshop','florist','marketday','holidayvisit']){
   for(const [en] of pictureWords[id]){
     const w=book.get(id+'-'+en.toLowerCase());
     assert.ok(w.ex&&w.cn,id+' '+en);
