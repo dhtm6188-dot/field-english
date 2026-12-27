@@ -1,4 +1,4 @@
-# <img src="assets/brand/chairs.webp" width="42" height="42" alt=""> How Do You Say It? · 这怎么说？
+# <img src="assets/brand/chairs.webp" width="42" height="42" align="top" alt=""> How Do You Say It? · 这怎么说？
 
 **English** · [简体中文](README.zh-CN.md) · [Try it online](https://dhtm6188-dot.github.io/field-english/?lang=en) · [Picture library](https://dhtm6188-dot.github.io/field-english/?lang=en#atlas) · [Compare languages](https://dhtm6188-dot.github.io/field-english/compare.html?ui=en) · [Suggest a scene](https://github.com/dhtm6188-dot/field-english/issues/new?template=scene-en.md)
 
