@@ -4,7 +4,7 @@ const path=require('node:path');
 const vm=require('node:vm');
 const files=['lessons.js','data/topics.js','data/conversations.js','data/paths.js','data/visual.js','data/tiles.js','data/daily.js','data/house.js','data/housecards.js','data/catalog.js','data/objects.js','data/card-examples.js','data/flashcards.js','data/dictionary.js'];
 const code=files.map(file=>fs.readFileSync(path.join(__dirname,'..',file),'utf8')).join('\n');
-const catalog=vm.runInNewContext(code+'\n;({lessons,byId,journey,challenges,pictureWords,words,book,movedKeys,topicText,exchanges,lexicon,norm,coursePaths,artForPicture,pathData,visualData,tileData,dailyTiles,houseData,houseTiles,rooms,objectKeys,objectKey,illustratedWords,cardChapters,cardLocations})');
+const catalog=vm.runInNewContext(code+'\n;({lessons,byId,journey,challenges,pictureWords,words,book,movedKeys,topicText,exchanges,lexicon,norm,coursePaths,artForPicture,pathData,visualData,tileData,dailyTiles,houseData,houseTiles,rooms,objectKeys,objectKey,illustratedWords,cardChapters,cardLocations,phraseMeanings})');
 module.exports=catalog;
 if(require.main===module){
   const {lessons,lexicon,norm}=catalog;

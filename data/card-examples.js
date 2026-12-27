@@ -301,3 +301,44 @@ for(const line of moreSentences.split('\n')){
   w.extra=[{ex,cn}];
   if(casual)w.extra.push({ex:casual,cn:translation,phrase,gloss});
 }
+
+// Explain the informal sense in English before the learner asks for a translation.
+const phraseMeanings=new Map(Object.entries({
+  'hang on':'Wait a moment.',
+  'grab':'Pick something up or get it quickly.',
+  'be out of':'Have none left.',
+  'wonky':"Wobbly or not working as it should.",
+  'pop in':'Make a quick visit.',
+  'a steal':'A very good deal.',
+  'stack coupons':'Use more than one coupon on the same purchase.',
+  'act up':'Stop working properly.',
+  'hang on to':'Keep something for later.',
+  'pass on':'Politely decline something.',
+  'ate my dollar':'Took my money without giving me anything.',
+  'Mind …?':'A short way to ask “Would you mind …?”',
+  'about to die':'Almost out of battery power.',
+  "crash on someone's couch":'Spend the night on a friend’s sofa.',
+  'make a check out to':'Write the name of the person or business receiving the money.',
+  'tap':'Hold a card or phone near the reader to pay.',
+  'stick with':'Keep your original choice.',
+  'hit the treadmill':'Go for a walk or run on the treadmill.',
+  'run small':'Fit more tightly than the size suggests.',
+  'give someone some space':'Step back so they feel comfortable.',
+  'hop on':'Start using a piece of gym equipment.',
+  'shoot some hoops':'Play basketball for fun.',
+  'still in it':'Still have a chance to win.',
+  'hit a few balls':'Play a little tennis for practice.',
+  'work in':'Take turns using the same equipment between sets.',
+  'pass the baton':'Hand a task or responsibility over to someone else.',
+  'hurdle':'A problem you have to overcome.',
+  'Fancy a …?':'An informal British way to ask “Would you like a …?”',
+  "What's good here?":'What would you recommend?',
+  'still on':'Still happening or available.',
+  'half off':'Half the usual price.',
+  'a bit rusty':'Out of practice.',
+  'have a kickabout':'Play a casual game of football.',
+  'play catch':'Throw a ball back and forth.',
+  'birdie':'An informal North American word for a shuttlecock.',
+  'Got a spare …?':'Do you have an extra one I could use?',
+  'scoot over':'Move a little to make room.'
+}));

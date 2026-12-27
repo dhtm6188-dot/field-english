@@ -33,7 +33,7 @@ def script(match):
 
 for src, target in [('index.html',out),('compare.html',out.with_name('compare.html'))]:
     html = (root / src).read_text(encoding='utf8')
-    html = html.replace('<html lang="zh-CN">','<html lang="zh-CN">\n<!--\n'+license_text+'\n-->')
+    html = html.replace('</head>', '<!--\n'+license_text+'\n-->\n</head>', 1)
     html = re.sub(r'(?:href|src)="(assets/[^"]+)"',lambda m: m[0].replace(m[1],data_uri(m[1])),html)
     html = re.sub(r'<link rel="stylesheet" href="([^"]+)">',styles,html)
     html = re.sub(r'<script src="([^"]+)"></script>',script,html)

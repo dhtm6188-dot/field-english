@@ -47,7 +47,7 @@ function flashLibrary(){
       <div class="topicFoot"><div><h2>${chapterName(c)}</h2><small>${c.cards.length} ${ui('张','cards')}${studied?' · '+ui('已记住 ','Known ')+studied:''}</small></div>${icon('next')}</div></a>`;
   }).join('');
   return `<section class="flashLibrary"><div class="line"><div><h1>${ui('单词卡','Flashcards')}<small>${cardLocations.size.toLocaleString('en-US')} ${ui('张','cards')} · ${cardChapters.size} ${ui('个主题','topics')}</small></h1>
-    <p class="muted">${ui('选一篇，逐张看图、听美音和英音，也可以先遮住答案。','Pick a topic. Listen in US or UK English, or hide the words and try the picture first.')}</p></div>
+    <p class="muted">${ui('选一篇，逐张看图、听美音和英音，也可以先遮住答案。','Read and listen in English. Choose Show Chinese when you want a translation.')}</p></div>
     <a class="btn" href="${flashHref(start,flashPosition(start))}">${resume} · ${chapterName(start)} ${icon('arrow',16)}</a></div>
     <div class="flashGrid">${topics}</div></section>`;
 }
@@ -62,14 +62,14 @@ function flashSentences(w){
       <span class="level">${label}</span>
       <div><button class="readSentence" data-say="${escapeHtml(ex)}" lang="en"><span>${escapeHtml(ex)}</span>${icon('sound',16)}</button>
       <div class="translation" lang="zh-CN">${escapeHtml(cn)}</div>
-      ${phrase?`<p class="flashGloss"><b lang="en">${escapeHtml(phrase)}</b> · ${escapeHtml(gloss)}</p>`:''}</div></div>`;
+      ${phrase?`<p class="flashGloss"><b lang="en">${escapeHtml(phrase)}</b> · ${english?escapeHtml(phraseMeanings.get(phrase)):''}<span lang="zh-CN" class="zhGloss">${escapeHtml(gloss)}</span></p>`:''}</div></div>`;
   }).join('');
 }
 function flashReader(c,pos,show=!state.cardRecall){
   const a=c.cards[pos],w=a.w,len=c.cards.length;
   const rate=state.progress[w.key];
   const word=escapeHtml(w.en);
-  const note=w.note&&(!a.uk||!w.note.includes(a.uk))?studyNote(w.note,w.lesson):'';
+  const note=w.note&&(!a.uk||!w.note.includes(a.uk))?`<div class="note" lang="zh-CN">${escapeHtml(w.note)}</div>`:'';
   const choices=c.cards.map(({w:item},i)=>`<option value="${i}" ${i===pos?'selected':''}>${i+1}${show?' · '+escapeHtml(item.en):''}</option>`).join('');
   return `<div class="flashReader" data-chapter="${c.id}" data-position="${pos}">
     <div class="line flashTop">${back('cards',ui('全部主题','All topics'))}
@@ -81,10 +81,11 @@ function flashReader(c,pos,show=!state.cardRecall){
     <div class="flashTrack"><div style="width:${100*(pos+1)/len}%"></div></div>
     <section class="studySheet ${show?'':'unseen'}">
       <div class="flashArt" aria-hidden="true">${cardImage(w)}</div>
-      <div class="flashBody" aria-live="polite">
+      <div class="flashBody" aria-live="polite" data-translated="${!english}">
       ${show?`<div class="line wordTop"><div><h2 lang="en">${word}</h2><p class="meaning" lang="zh-CN">${escapeHtml(w.zh)}</p></div>${bookmark(w)}</div>
         <div class="voiceRow">${wordVoice(w.en,'US','US')}${wordVoice(w.en,'GB','UK')}
-        ${a.uk?`<button class="regionalWord" data-region="GB" data-say="${escapeHtml(a.uk)}">${ui('英国也常说','Also in the UK')} <b lang="en">${escapeHtml(a.uk)}</b> ${icon('sound',15)}</button>`:''}</div>
+        ${english?`<button class="showChinese" data-translate aria-expanded="false">${icon('translate',16)} <span>Show Chinese</span></button>`:''}</div>
+        ${a.uk?`<button class="regionalWord" data-region="GB" data-say="${escapeHtml(a.uk)}">${ui('英国也常说','Also in the UK')} <b lang="en">${escapeHtml(a.uk)}</b> ${icon('sound',15)}</button>`:''}
         <div class="flashExamples">${flashSentences(w)}</div>${note}`:
         `<div class="flashPrompt"><h2>${ui('这怎么说？','How do you say it?')}</h2><p class="muted">${ui('看图试着说出这个词，再核对答案。','Name the picture, then check your answer.')}</p>
         <button class="btn" data-show-card>${ui('查看答案','Show answer')} ${icon('down',16)}</button></div>`}
@@ -121,6 +122,14 @@ function currentFlash(){
 document.addEventListener('click',event=>{
   const b=event.target.closest('.flashReader button');if(!b)return;
   const {el,c,pos}=currentFlash(),d=b.dataset;
+  if('translate' in d){
+    const body=el.querySelector('.flashBody');
+    const next=body.dataset.translated!=='true';
+    body.dataset.translated=String(next);
+    b.setAttribute('aria-expanded',String(next));
+    b.querySelector('span').textContent=next?'Hide Chinese':'Show Chinese';
+    return;
+  }
   if('cardStep' in d)return moveCard(c,pos+Number(d.cardStep));
   if('remember' in d){
     const ok=d.remember==='1';

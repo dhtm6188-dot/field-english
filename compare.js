@@ -59,8 +59,7 @@ try{data=JSON.parse(localStorage.getItem(key))||{}}catch{}
 const params=new URLSearchParams(location.search);
 const is=(obj,k)=>Object.hasOwn(obj,k);
 const read=(k,obj,d)=>[params.get(k),data[k]].find(v=>is(obj,v))||d;
-const browserLanguage=navigator.language.toLowerCase().split('-')[0];
-let ui=read('ui',interfaces,is(interfaces,browserLanguage)?browserLanguage:'en');
+let ui=read('ui',interfaces,'en');
 let from=read('from',locales,'en'),to=read('to',locales,'es');
 if(from===to)to=from==='en'?'es':'en';
 let page=Math.max(0,scenes.findIndex(s=>s.id===(params.get('scene')||data.scene)));

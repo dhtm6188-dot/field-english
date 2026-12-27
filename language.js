@@ -4,7 +4,7 @@ const requestedLanguage=new URLSearchParams(location.search).get('lang')?.toLowe
 let preferredLanguage;
 try{preferredLanguage=localStorage.getItem(languageKey)}catch{}
 const language=['zh','zh-cn','en'].includes(requestedLanguage)?requestedLanguage:
-  preferredLanguage||(/^zh/i.test(navigator.language)?'zh':'en');
+  ['zh','zh-cn'].includes(preferredLanguage)?preferredLanguage:'en';
 const english=language==='en';
 const ui=(zh,en)=>english?en:zh;
 const englishNames={
@@ -41,21 +41,24 @@ function configureLanguage(){
     try{localStorage.setItem(languageKey,next)}catch{}
     location.replace(url.href);
   };
-  if(!english)return;
-  document.title='How Do You Say It? · Everyday English for Chinese speakers';
-  const brand=document.querySelector('.brand');
-  brand.querySelector('span').textContent='How Do You Say It?';
-  brand.setAttribute('aria-label','How Do You Say It? home');
-  const search=document.querySelector('#q');
-  search.placeholder='Search words';
-  search.setAttribute('aria-label','Search English or Chinese words, examples and scenes');
-  document.querySelector('#accent').title='Switch between US and UK pronunciation';
-  document.querySelector('#viewer').setAttribute('aria-label','Picture card');
   const links=document.querySelectorAll('footer a');
-  links[0].textContent='How Do You Say It? · GitHub';
-  links[1].textContent='Noncommercial license';
-  links[2].textContent='Commercial licensing';
+  if(!english){
+    document.title='这怎么说？ · How Do You Say It?';
+    const brand=document.querySelector('.brand');
+    brand.querySelector('span').textContent='这怎么说？';
+    brand.setAttribute('aria-label','这怎么说？首页');
+    const search=document.querySelector('#q');
+    search.placeholder='搜单词、场景、例句';
+    search.setAttribute('aria-label','搜索单词、场景、例句');
+    document.querySelector('#accent').title='切换朗读口音';
+    document.querySelector('#viewer').setAttribute('aria-label','图卡详情');
+    links[0].textContent='这怎么说？ · GitHub';
+    links[1].textContent='非商业同条件共享';
+    links[2].textContent='商用授权';
+    document.querySelector('footer>span').textContent='学习记录仅保存在本浏览器';
+    return;
+  }
+  document.title='How Do You Say It? · Everyday English for Chinese speakers';
   links[3].href='mailto:dht6331@163.com?subject=How%20Do%20You%20Say%20It%3F%20%E2%80%94%20commercial%20license';
-  document.querySelector('footer>span').textContent='Progress stays in this browser.';
 }
 configureLanguage();

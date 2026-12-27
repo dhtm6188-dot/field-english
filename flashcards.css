@@ -114,5 +114,11 @@
 @media(prefers-reduced-motion:reduce){.flashStack>span,.recallSwitch i:before{transition:none}}
 .readSentence{width:100%;justify-content:space-between}
 html:lang(en) .flashLine{grid-template-columns:72px minmax(0,1fr)}
-.flashLine .level{justify-self:start}
-@media(max-width:480px){html:lang(en) .flashLine{grid-template-columns:58px minmax(0,1fr);gap:7px}html:lang(en) .level{font-size:11px;padding:3px 4px}}
+.flashLine .level{justify-self:start;white-space:nowrap}
+@media(max-width:480px){html:lang(en) .flashLine{grid-template-columns:64px minmax(0,1fr);gap:7px}html:lang(en) .level{font-size:11px;padding:3px 4px}}
+.flashBody[data-translated="false"] [lang="zh-CN"]{display:none}
+.showChinese{display:inline-flex;align-items:center;gap:7px;padding:8px 0;margin-left:auto;color:var(--rust);font-weight:650;font-size:14px}
+.showChinese:hover{text-decoration:underline}
+.flashBody>.regionalWord{padding:4px 0}
+html:lang(en) .zhGloss{display:block;margin-top:3px}
+@media(max-width:430px){.showChinese{font-size:13px;gap:4px}.wordVoice{padding:5px 10px}}

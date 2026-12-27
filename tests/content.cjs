@@ -303,7 +303,7 @@ for(const [key,sheet,other] of [
 
 // Every illustrated object has exactly one topic card with its own review key.
 // The picture index and flashcards must lead to the same sense of each word.
-const {cardChapters,cardLocations}=require('../tools/catalog.cjs');
+const {cardChapters,cardLocations,phraseMeanings}=require('../tools/catalog.cjs');
 assert.equal(cardLocations.size,objectKeys.size);
 const cardRoutes=new Set();
 for(const {key,card} of directory){
@@ -319,6 +319,7 @@ for(const {key,card} of directory){
   for(const row of extra){
     assert.ok(row.ex&&row.cn&&/[一-龥]/.test(row.cn),key);
     assert.equal(!!row.phrase,!!row.gloss,key);
+    if(row.phrase)assert.ok(phraseMeanings.get(row.phrase),key);
   }
   if(['sports','shopping'].includes(item.chapter.id))assert.ok(extra.length,key);
 }

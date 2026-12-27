@@ -23,7 +23,7 @@ The separate [multilingual preview](https://dhtm6188-dot.github.io/field-english
 
 Learn basketball in context with “Grab your basketball. Let’s shoot some hoops!” Each card pairs a picture with a Chinese meaning and one to three bilingual examples. All 77 sports cards and 31 shopping cards include a longer example. Selected cards explain informal phrases.
 
-Tap **US** or **UK** to hear the word, then tap a sentence to hear it in that accent. Voices depend on your device. Regional terms such as *shopping trolley* have their own playback. Turn on **Picture first** to hide answers. Swipe or use the arrow keys, then choose **Review** or **Got it** to schedule practice. This browser remembers your place and saved words.
+Cards open in English first. Choose **Show Chinese** for the meaning and sentence translations on the current card. Tap **US** or **UK** to hear the word, then tap a sentence to hear it in that accent. Voices depend on your device. Regional terms such as *shopping trolley* have their own playback. Turn on **Picture first** to hide answers. Swipe or use the arrow keys, then choose **Review** or **Got it** to schedule practice. This browser remembers your place and saved words.
 
 ![Shopping cart flashcard](docs/flashcard-en.png)
 
@@ -90,8 +90,8 @@ You can follow the eight stops of [a first trip to the US](https://dhtm6188-dot.
 
 ## Language and practice
 
-- Choose **English** or **中文** at the top of the page. You can share a link with `?lang=en` or `?lang=zh` before the scene fragment. Your manual choice is saved in this browser. A shared link takes precedence for that visit.
-- The English interface includes scene goals, topic names, tips, dialogue instructions and challenges. Chinese translations stay beside the English material. Some usage notes for Chinese readers are available under **Usage note in Chinese**.
+- The first visit opens in English. Choose **中文** or **English** at the top of the page. You can share a link with `?lang=en` or `?lang=zh` before the scene fragment. Your manual choice is saved in this browser. A shared link takes precedence for that visit.
+- The English interface includes scene goals, topic names, tips, dialogue instructions and challenges. On flashcards, translations are hidden until you request them. The Chinese interface shows both languages together. Some usage notes for Chinese readers are available under **Usage note in Chinese**.
 - Try **Match words**, **Match audio** or **Match sentences**. Select **Show text** if audio is unavailable. Speech playback uses voices on your device. US and UK voices depend on your browser and operating system.
 - Bookmark difficult cards with **Saved**. **Review** schedules practice based on your answers. The app does not grade your pronunciation or request microphone access.
 - Search in either language. The app shows curated scene cards before automatic dictionary matches. The latter may include uncommon meanings or miss everyday ones. See [sources and data notes](docs/SOURCES.md).
