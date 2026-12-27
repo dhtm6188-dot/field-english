@@ -364,6 +364,318 @@ checkin|wheelchair|轮椅|Could we borrow a wheelchair at the entrance?|我们�
 pharmacy|crutches|拐杖|I'm on crutches. Is there an elevator?|我拄着拐杖，这里有电梯吗？
 pharmacy|walker|助行架|Does this walker fold up?|这个助行架能折起来吗？
 pharmacy|cane|手杖|I think I left my cane in the waiting room.|我的手杖好像落在候诊室了。
+#bathline
+shower|shampoo|洗发水|Do you have a travel-size bottle of shampoo?|有旅行装的洗发水吗？|shampoo 洗头发，conditioner 护发丝，body wash 洗身体。买旅行装时可以问 Do you have this in a travel size?
+shower|conditioner|护发素|I grabbed the conditioner instead of the shampoo.|我本来要拿洗发水，结果拿成了护发素。
+shower|body wash|沐浴露|Does the hotel provide body wash?|酒店提供沐浴露吗？
+shower|hand soap|洗手液|We're out of hand soap by the sink.|洗手池旁的洗手液用完了。|洗手液用 hand soap，免洗消毒凝胶常说 hand sanitizer。
+vanity|hand cream|护手霜|Can I borrow a little hand cream?|能借我一点护手霜吗？
+vanity|face wash|洗面奶|I'm looking for a fragrance-free face wash.|我想找一款无香的洗面奶。
+vanity|makeup remover|卸妆液|Will this makeup remover take off waterproof mascara?|这款卸妆液能卸防水睫毛膏吗？
+shower|body lotion|润肤乳|I put on body lotion after I shower.|我洗完澡会抹身体乳。
+shower|bath salts|浴盐|Who left the bath salts on the edge of the tub?|谁把浴盐放在浴缸边上了？
+shower|bubble bath|泡泡浴液|Did you use up all the bubble bath?|你把泡泡浴液全用完了吗？
+vanity|razor blade|剃须刀片|Does this razor blade fit my razor?|这个刀片能装在我的剃须刀上吗？
+vanity|beard trimmer|胡须修剪器|Where's the charger for my beard trimmer?|我胡须修剪器的充电器在哪儿？
+vanity|aftershave|须后水|That aftershave smells like cedar.|那款须后水有股雪松味。
+vanity|hair gel|发胶|This hair gel makes my hair feel stiff.|这个发胶让我的头发摸起来硬邦邦的。|抹在头发上的凝胶叫 hair gel，喷雾定型产品叫 hairspray。
+vanity|hairspray|定型喷雾|Can you finish with a little hairspray?|最后能喷点定型喷雾吗？
+vanity|hair mousse|定型摩丝|I work a little hair mousse into my curls.|我会在卷发上抹一点定型摩丝。
+vanity|shaving brush|剃须刷|I use a shaving brush to work up a lather.|我用剃须刷打出泡沫。
+vanity|nose hair trimmer|鼻毛修剪器|Does this nose hair trimmer run on batteries?|这款鼻毛修剪器是装电池的吗？
+vanity|hair straightener|直发夹板|Did I unplug the hair straightener?|我拔掉直发夹板的插头了吗？
+vanity|curling iron|卷发棒|What size curling iron do you use for loose curls?|烫大卷你用多粗的卷发棒？
+shower|washcloth|洗澡小方巾|Could we get two clean washcloths, please?|能给我们两条干净的洗浴小方巾吗？|美国酒店常把洗脸或洗澡用的小方巾叫 washcloth，英国也叫 flannel。
+shower|back scrubber|搓背刷|I need a back scrubber with a longer handle.|我想要一把手柄长一点的搓背刷。
+shower|soap refill|洗手液补充袋|Can I fill the bottle twice with this soap refill?|这袋洗手液够把瓶子灌满两次吗？
+shower|shower sandals|浴室拖鞋|I wear shower sandals in the dorm showers.|我在宿舍浴室穿洗澡拖鞋。
+shower|bath pillow|浴缸枕|The bath pillow won't stick to the tub.|浴缸枕吸不住浴缸壁了。
+#washroom
+vanity|toilet lid|马桶盖|Could you put the toilet lid down?|能把马桶盖放下来吗？|toilet lid 是上盖，坐的那一圈叫 toilet seat。
+vanity|toilet tank|马桶水箱|The toilet tank takes forever to fill up.|马桶水箱半天才蓄满水。
+vanity|flush handle|冲水把手|The flush handle keeps getting stuck.|冲水把手老是卡住。
+vanity|towel ring|毛巾环|The towel ring is coming loose.|毛巾环有点松了。
+vanity|toilet paper holder|厕纸架|The toilet paper holder is too far from the toilet.|厕纸架离马桶太远了。
+vanity|toothbrush head|牙刷替换头|Do you sell replacement toothbrush heads for this model?|你们卖这款牙刷的替换刷头吗？|买替换装时可直接说 replacement heads。
+vanity|water flosser|冲牙器|Does this water flosser come with extra tips?|这台冲牙器配有备用喷头吗？
+vanity|mouth guard|护齿套|I left my mouth guard in my gym bag.|我的护齿套落在健身包里了。
+vanity|dentures|假牙|Where's the case for Grandpa's dentures?|爷爷装假牙的盒子在哪儿？
+vanity|tampon|卫生棉条|Do you have a spare tampon?|你有多余的卫生棉条吗？
+vanity|menstrual cup|月经杯|Does the menstrual cup come with a pouch?|这个月经杯配收纳袋吗？
+vanity|panty liner|护垫|Are these panty liners individually wrapped?|这些护垫是独立包装的吗？
+vanity|foot file|磨脚板|Is this foot file double-sided?|这把磨脚板是双面的吗？
+vanity|pumice stone|浮石|Where can I find a pumice stone?|请问磨脚用的浮石在哪儿？
+dorm|shower caddy|洗浴用品提篮|My shampoo keeps tipping over in the shower caddy.|我的洗发水在洗浴篮里老是倒。
+shower|soap pump|洗手液泵头|The soap pump is clogged again.|洗手液的泵头又堵了。
+shower|drain stopper|排水塞|The drain stopper won't hold the water in.|排水塞塞不严，水一直往下漏。
+shower|bathtub tray|浴缸置物板|Does this bathtub tray extend to fit a wider tub?|这块置物板能拉长到适合更宽的浴缸吗？
+shower|non-slip mat|防滑垫|Let's get a non-slip mat for the shower.|咱们给淋浴间买张防滑垫吧。
+shower|hair towel|干发帽|I wrap my hair in a hair towel while I get dressed.|我穿衣服时用干发帽把头发包起来。
+shower|bath bomb|泡澡球|The bath bomb turned the water purple.|泡澡球把水染成紫色了。
+shower|hair removal cream|脱毛膏|Do you carry hair removal cream?|你们卖脱毛膏吗？
+shower|wax strip|脱毛蜡纸|These wax strips come in two sizes.|这种脱毛蜡纸有两种尺寸。
+shower|shower curtain ring|浴帘环|One of the shower curtain rings broke.|浴帘有个挂环坏了。
+vanity|medicine cabinet|镜柜|The spare toothpaste is in the medicine cabinet.|备用牙膏在浴室镜柜里。
+#cosmetics
+vanity|foundation|粉底液|Could you help me find a foundation that matches my skin tone?|能帮我选一款适合我肤色的粉底吗？
+vanity|concealer|遮瑕膏|This concealer is a shade too light.|这款遮瑕膏浅了一个色号。
+vanity|face powder|散粉|The lid came off my face powder in my bag.|散粉盒的盖子在包里掉了。
+vanity|blush|腮红|Could you go a little lighter on the blush?|腮红能再淡一点吗？
+vanity|eyeshadow palette|眼影盘|Can I see that eyeshadow palette up close?|我能凑近看看那盘眼影吗？
+vanity|eyebrow pencil|眉笔|I need to sharpen my eyebrow pencil.|我的眉笔该削了。
+vanity|eyeliner|眼线笔|My eyeliner always smudges by lunchtime.|我的眼线到中午就会晕开。
+vanity|mascara|睫毛膏|Does this mascara come in brown?|这款睫毛膏有棕色的吗？
+vanity|lip gloss|唇彩|This lip gloss feels sticky.|这款唇彩涂起来黏黏的。
+vanity|lip liner|唇线笔|Which lip liner goes with this lipstick?|哪支唇线笔跟这支口红搭？
+vanity|eyelash curler|睫毛夹|Do you have replacement pads for this eyelash curler?|有这款睫毛夹的替换胶垫吗？
+vanity|makeup sponge|美妆蛋|My makeup sponge is still damp.|我的美妆蛋还没干。
+vanity|powder puff|粉扑|Does the compact come with a powder puff?|这个粉盒里有粉扑吗？
+vanity|false eyelashes|假睫毛|I'd like a more natural set of false eyelashes.|我想要一副更自然的假睫毛。
+vanity|makeup bag|化妆包|I left my makeup bag in the hotel bathroom.|我的化妆包落在酒店卫生间了。
+vanity|nail polish|指甲油|My nail polish is starting to chip.|我的指甲油开始掉了。
+vanity|nail polish remover|洗甲水|We're almost out of nail polish remover.|洗甲水快用完了。
+vanity|cuticle scissors|死皮剪|Where did you put the cuticle scissors?|你把死皮剪放哪儿了？
+vanity|hair clippers|理发推剪|These hair clippers come with four guards.|这把理发推剪配四个限位梳。|整把电推剪通常用复数 hair clippers，也可以说 a pair of hair clippers。
+vanity|hair dye|染发剂|What shade of hair dye did you use?|你用的是哪个色号的染发剂？
+vanity|shampoo brush|洗头刷|Is the shampoo brush made of silicone?|这把洗头刷是硅胶的吗？
+vanity|compact mirror|折叠化妆镜|Can I borrow your compact mirror for a second?|能借你的小镜子照一下吗？
+vanity|sheet mask|面膜贴|This sheet mask keeps slipping off my face.|这张面膜老是从我脸上往下滑。
+vanity|eyebrow razor|修眉刀|Does the eyebrow razor have a cap?|这把修眉刀带保护盖吗？
+vanity|magnifying mirror|放大镜面化妆镜|Could you tilt the magnifying mirror toward me?|能把放大化妆镜朝我这边倾一点吗？
+#laundryday
+laundry|fabric softener|衣物柔顺剂|Does this machine have a separate slot for fabric softener?|这台洗衣机有单独放柔顺剂的槽吗？|fabric softener 是柔顺剂，洗衣液则可以说 liquid laundry detergent。
+home|bleach|漂白剂|I got bleach on my black jeans.|我把漂白剂溅到黑牛仔裤上了。
+laundry|stain remover|去渍剂|Did the stain remover get the coffee out?|去渍剂把咖啡渍洗掉了吗？
+laundry|dryer sheet|烘干纸|I found a dryer sheet stuck to my sock.|我发现袜子上粘着一张烘干纸。|dryer sheet 是放进烘干机的薄片，不是擦拭机身的清洁湿巾。
+laundry|laundry powder|洗衣粉|Do you prefer laundry powder or liquid detergent?|你更喜欢用洗衣粉还是洗衣液？|在美国也常说 powdered laundry detergent。
+home|lint filter|绒毛滤网|Where's the lint filter on this dryer?|这台烘干机的绒毛滤网在哪儿？
+laundry|washboard|搓衣板|I scrubbed the cuffs on a washboard.|我用搓衣板搓了搓袖口。
+laundry|laundry cart|洗衣推车|Is anyone using this laundry cart?|这辆洗衣推车有人用吗？
+laundry|clothesline pole|晾衣竿|The clothesline pole is leaning to one side.|晾衣竿歪到一边了。
+laundry|garment rack|落地挂衣杆|Can we roll the garment rack over by the window?|咱们能把挂衣架推到窗边吗？
+laundry|coin slot|投币口|My quarter got stuck in the coin slot.|我的二十五美分硬币卡在投币口了。
+laundry|change machine|换零机|Does the change machine take ten-dollar bills?|换零钱的机器收十美元纸币吗？|自助洗衣店常用 change machine 把纸币换成硬币。这里的 change 指零钱。
+laundry|detergent dispenser|洗衣液投放盒|How do I pull out the detergent dispenser?|洗衣液投放盒怎么抽出来？
+laundry|washing machine drum|洗衣机内筒|A sock got left in the washing machine drum.|洗衣机内筒里落了一只袜子。
+laundry|laundry net|洗衣网兜|I put my delicates in a laundry net.|我把怕洗坏的衣物放进洗衣网袋里。|美式口语也常说 mesh laundry bag。
+laundry|color catcher|防串色片|Look how pink the color catcher turned!|快看，防串色片染得这么粉！
+laundry|clothesline reel|伸缩晾衣绳盒|The clothesline reel won't wind back in.|伸缩晾衣绳收不回去了。
+laundry|lint brush|除毛刷|Can I use your lint brush on my jacket?|能借你的除毛刷刷一下我的夹克吗？
+laundry|pressing cloth|熨衣垫布|Do you use a pressing cloth when you iron wool?|你熨羊毛衣物时会垫块布吗？
+laundry|ironing board cover|熨衣板套|This ironing board cover keeps slipping off.|这块熨衣板套老是滑下来。
+laundry|spray starch|熨衣喷浆|I use spray starch on my shirt collars.|我熨衬衫领子时会喷点熨衣浆。
+laundry|mothballs|樟脑丸|This sweater smells like mothballs.|这件毛衣有股樟脑丸味。
+laundry|cedar block|防蛀香杉木块|I found a cedar block in the sweater drawer.|我在放毛衣的抽屉里找到一块防蛀香杉木。
+laundry|laundry tag|洗涤标签|What does this symbol on the laundry tag mean?|洗涤标签上这个符号是什么意思？|衣服上的洗护标签也常叫 care label。
+laundry|dry cleaning ticket|干洗取件单|I've lost my dry cleaning ticket. Can you look me up by phone number?|我的干洗取件单丢了，能用手机号查一下吗？
+#scrub
+laundry|dishwasher tablet|洗碗块|Are there any dishwasher tablets left under the sink?|水槽下面还有洗碗块吗？
+laundry|dishwasher rack|洗碗机碗架|The top dishwasher rack won't slide out.|洗碗机上层碗架拉不出来了。
+laundry|rinse aid|漂洗剂|The dishwasher says we're low on rinse aid.|洗碗机提示漂洗剂快用完了。|包装上常写 rinse aid，指洗碗机用的漂洗剂。
+laundry|hand broom|小扫把|I'll get the hand broom for those crumbs.|我去拿小扫把扫掉那些碎屑。
+laundry|mop bucket|带绞干器拖把桶|Where should I empty the mop bucket?|拖把桶里的水该倒在哪儿？
+laundry|mop head|拖把头|Can you get a replacement mop head for this model?|能买到这种拖把的替换头吗？
+laundry|floor brush|地刷|I need a stiff floor brush for the tiles.|我得找把硬毛地刷刷瓷砖。
+laundry|floor cloth|擦地布|Can you wring out the floor cloth?|能把擦地布拧干吗？
+laundry|chamois|麂皮擦布|I use a chamois to dry the car.|我用麂皮布擦干车身。
+laundry|steel wool|钢丝棉|Do you sell steel wool in small packs?|有小包装的钢丝棉吗？
+laundry|drain snake|管道疏通条|The drain snake pulled out a big clump of hair.|疏通条从下水道里勾出了一大团头发。
+laundry|plunger holder|马桶吸底座|The plunger holder goes behind the toilet.|马桶吸的底座放在马桶后面。
+laundry|trash picker|垃圾夹|Can I borrow a trash picker for the cleanup?|打扫卫生时我能借个垃圾夹吗？
+laundry|dust mask|防尘口罩|Where did you put the box of dust masks?|你把那盒防尘口罩放哪儿了？
+laundry|cleaning wipes|清洁湿巾|We're down to our last few cleaning wipes.|清洁湿巾只剩最后几张了。|表示快用完了，可以用 be down to the last few。
+laundry|air freshener|空气清新剂|Could you unplug the air freshener? The smell's a bit strong.|能拔掉空气清新剂的插头吗？味道有点重。
+laundry|odor absorber|除味盒|I put an odor absorber in the shoe cabinet.|我在鞋柜里放了个除味盒。
+laundry|carpet cleaner|地毯清洗机|Can I rent a carpet cleaner for the weekend?|我能租一台地毯清洗机周末用吗？
+laundry|vacuum bag|吸尘器集尘袋|Which vacuum bags fit this model?|这款吸尘器用哪种集尘袋？
+laundry|vacuum hose|吸尘器软管|Something's stuck in the vacuum hose.|吸尘器的软管被东西堵住了。
+laundry|crevice tool|缝隙吸嘴|I use the crevice tool between the couch cushions.|我用缝隙吸嘴清理沙发坐垫之间的缝。
+laundry|steam mop|蒸汽拖把|The steam mop isn't producing any steam.|蒸汽拖把不出蒸汽了。
+laundry|carpet sweeper|地毯清扫器|This carpet sweeper doesn't need to be plugged in.|这台地毯清扫器不用插电。
+laundry|flat mop|平板拖把|The flat mop fits under the couch.|平板拖把能伸进沙发底下。
+laundry|dust mop|除尘拖把|I ran a dust mop over the floor before everyone arrived.|大家来之前，我用除尘拖把拖了一遍地。
+#carehome
+repair|toilet auger|马桶疏通器|Can I rent a toilet auger here?|这里能租到马桶疏通器吗？
+dining|compost bin|厨余堆肥桶|The coffee grounds go in the compost bin.|咖啡渣放进厨余堆肥桶。
+repair|garbage disposal|水槽垃圾处理器|The garbage disposal just hums when I switch it on.|水槽垃圾处理器一开就嗡嗡响，却不转。|美式英语里，家里谈到水槽时常把 garbage disposal 简称为 disposal。
+repair|garbage chute|垃圾滑槽|Is there a garbage chute on every floor?|每层楼都有垃圾投放口吗？
+repair|over-door hook|门背挂钩|The door won't close with this over-door hook on it.|装上这个门背挂钩后门就关不上了。
+shoes|leather conditioner|皮革护理油|Do you have leather conditioner for these boots?|有适合这双靴子的皮革护理油吗？
+shoes|shoe stretcher|扩鞋器|Can a shoe stretcher make these a little wider?|扩鞋器能把这双鞋撑宽一点吗？
+shoes|heel pad|后跟垫|The heel pad keeps sliding forward.|后跟垫一直往前滑。
+shoes|shoe cover|鞋套|Would you mind putting on shoe covers?|麻烦您套一下鞋套，好吗？
+shoes|boot shaper|靴撑|I use boot shapers to keep my tall boots upright.|我用靴撑让长筒靴立着。
+shoes|shoe deodorizer|鞋用除臭剂|Where can I find shoe deodorizer?|鞋用除臭剂在哪儿？
+shoes|waterproofing spray|防水喷雾|Does this waterproofing spray work on canvas shoes?|这种防水喷雾能用在帆布鞋上吗？
+shoes|suede brush|麂皮刷|Do you have a suede brush for these shoes?|有能刷这双鞋的麂皮刷吗？
+repair|clothes rail|挂衣杆|The clothes rail in my closet is sagging.|我衣柜里的挂衣杆往下弯了。
+wardrobe|shoe organizer|鞋子收纳架|How many pairs fit in this shoe organizer?|这个鞋子收纳袋能装几双鞋？
+repair|water heater|热水器|There's a puddle under the water heater.|热水器下面积了一摊水。
+repair|dehumidifier|除湿机|The tank on the dehumidifier is full.|除湿机的水箱满了。
+repair|exhaust fan|排气扇|The bathroom exhaust fan is making a rattling noise.|浴室的排风扇一直咔嗒响。
+repair|air filter|空气滤网|What size air filter does our furnace take?|家里的暖气炉用多大的空气滤网？
+repair|water valve|水阀|Where's the water valve for the washing machine?|洗衣机的水阀在哪儿？
+repair|pipe elbow|弯头管|The plumber replaced the pipe elbow under the sink.|水管工换了水槽下面的弯头。
+repair|drainpipe|排水管|There's a leak in the drainpipe.|排水管有个地方在漏水。
+repair|P-trap|水槽下存水弯|I think my ring is stuck in the P-trap.|我的戒指可能卡在水槽下的存水弯里了。|P-trap 指排水管下面那段能存水的弯管。
+repair|faucet aerator|龙头起泡器|Does this faucet aerator screw on from the outside?|这个龙头起泡器是从外面拧上去的吗？
+shower|shower drain|淋浴地漏|The shower drain is clogged again.|淋浴间的地漏又堵了。|报修时也可以说 The water isn’t draining.（水排不下去。）
+#hotcook
+utensils|pressure cooker|压力锅|Is the pressure cooker big enough for a whole chicken?|这个压力锅能放得下一整只鸡吗？
+utensils|bread maker|面包机|I set the bread maker to have a loaf ready by seven.|我把面包机设好了，七点就有面包吃。
+utensils|hand mixer|手持打蛋机|Where are the beaters for the hand mixer?|手持打蛋机的搅拌头放哪儿了？|hand mixer 有打蛋头，immersion blender 的刀头可以直接伸进锅里。
+utensils|immersion blender|手持搅拌棒|I blend the soup right in the pot with an immersion blender.|我用手持搅拌棒直接在锅里把汤打成浓汤。|也常叫 stick blender。
+utensils|waffle maker|华夫饼机|Can you take the plates out of the waffle maker to wash them?|华夫饼机的烤盘能拆下来洗吗？
+utensils|sandwich press|三明治机|The cheese leaked out onto the sandwich press.|奶酪流到三明治机的烤盘上了。
+utensils|toaster oven|小烤箱|I'll warm up the pizza in the toaster oven.|我用小烤箱把披萨热一下。|toaster oven 是小烤箱，toaster 通常指弹出式烤面包机。
+stove|induction cooktop|电磁炉|Will this pan work on an induction cooktop?|这口锅能在电磁炉上用吗？
+stove|gas stove|燃气灶|Does the apartment have a gas stove?|这套公寓用的是燃气灶吗？
+kitchen|burner|炉头|The front left burner won't light.|左前方的炉头打不着火。
+utensils|griddle|平底烤板|I can fit four pancakes on this griddle.|这块平底烤板一次能煎四张松饼。
+utensils|electric griddle|电煎盘|Can we put the electric griddle near an outlet?|咱们能把电煎盘放在插座附近吗？
+utensils|hot plate|电热炉|Are hot plates allowed in the dorm?|宿舍允许用电热炉吗？
+utensils|food dehydrator|食物烘干机|I made these apple chips in a food dehydrator.|这些苹果干是我用食物烘干机做的。
+utensils|ice cream maker|冰淇淋机|Do we have to freeze the bowl of this ice cream maker first?|这台冰淇淋机的内胆要先冷冻吗？
+utensils|dough hook|揉面钩|Can you swap the whisk for the dough hook?|能把打蛋头换成揉面钩吗？
+utensils|egg cooker|煮蛋器|How many eggs fit in the egg cooker?|这个煮蛋器一次能放几个蛋？
+utensils|electric steamer|电蒸锅|The electric steamer has three tiers.|这个电蒸锅有三层。
+utensils|sauté pan|直边煎锅|I need a sauté pan with straight sides and a lid.|我想要一口带盖的直边煎锅。
+utensils|wire skimmer|笊篱|Use the wire skimmer to lift the dumplings out.|用笊篱把饺子捞出来。|这种长柄网勺在美国厨具店也叫 spider。
+utensils|rice paddle|饭勺|I left the rice paddle next to the rice cooker.|我把饭勺放在电饭锅旁边了。
+utensils|soup ladle|汤勺|Could you pass me the soup ladle?|能把盛汤的大勺递给我吗？|ladle 的勺头深，适合舀汤。分菜的大勺通常叫 serving spoon。
+utensils|serving spoon|分菜勺|We need another serving spoon for the potatoes.|土豆还需要配一把公用分菜勺。
+utensils|wooden spatula|木锅铲|I use a wooden spatula to stir the vegetables.|我用木锅铲翻炒蔬菜。
+utensils|kitchen thermometer|厨房温度计|Can you check the oil temperature with the kitchen thermometer?|能用厨房温度计测一下油温吗？
+#knifeprep
+prep|salad spinner|蔬菜甩干篮|Give the lettuce a spin in the salad spinner.|用蔬菜甩干篮把生菜上的水甩掉。
+prep|paring knife|小削皮刀|I use a paring knife to peel apples.|我用小削皮刀削苹果。
+prep|bread knife|面包刀|The bread knife is the one with the serrated edge.|带锯齿的那把是面包刀。
+prep|knife block|刀座|Is there an empty slot in the knife block?|刀座上还有空位吗？
+prep|knife sharpener|磨刀器|Does this knife sharpener work on serrated knives?|这种磨刀器能磨锯齿刀吗？
+prep|pizza cutter|披萨滚刀|I can't find the pizza cutter. Let's use a knife.|我找不到披萨滚刀了，咱们用刀切吧。
+prep|melon baller|挖球器|I use a melon baller to scoop out little balls of watermelon.|我用挖球勺挖小西瓜球。
+prep|apple corer|去苹果核器|The apple core got stuck in the apple corer.|苹果核卡在去核器里了。
+prep|egg slicer|切蛋器|I use the egg slicer to get even slices.|我用切蛋器把鸡蛋切得一样厚。
+prep|mortar and pestle|研钵与杵|Could you crush the spices with a mortar and pestle?|能用研钵和杵把香料捣碎吗？
+prep|funnel|漏斗|We'll need a funnel to get the oil into this bottle.|往这个瓶里灌油得用漏斗。
+prep|oil dispenser|油壶|The spout on the oil dispenser drips.|油壶的壶嘴会滴油。
+prep|spice rack|调料架|The cumin is on the top shelf of the spice rack.|孜然在调料架最上层。
+prep|bread box|面包箱|I put the rest of the loaf in the bread box.|我把剩下的面包放进面包箱了。
+utensils|pot holder|隔热垫|Hand me a pot holder, please. The handle's hot.|请递给我一块防烫布垫，锅柄烫。|pot holder 用来隔热拿锅。放在桌面上垫热锅的垫子常叫 trivet。
+prep|mandoline|切片器|Can you adjust the thickness on this mandoline?|这个切片器能调厚薄吗？|厨房里的 mandoline 是切片器。拼作 mandolin 时通常指曼陀林琴。
+prep|nutcracker|坚果夹|Do we have a nutcracker for these walnuts?|咱们有能夹开这些核桃的坚果夹吗？
+prep|cherry pitter|樱桃去核器|This cherry pitter does six cherries at a time.|这个去核器一次能给六颗樱桃去核。
+prep|cheese slicer|奶酪切片器|Could you cut me a thin slice with the cheese slicer?|能用奶酪切片器给我切薄薄一片吗？
+prep|meat grinder|绞肉机|Does the meat grinder come apart for cleaning?|这台绞肉机能拆开洗吗？
+prep|meat thermometer|肉类温度计|Where did you put the meat thermometer after the barbecue?|上次烧烤后你把肉类温度计放哪儿了？
+prep|basting brush|刷油刷|I brushed on the sauce with a basting brush.|我用刷油刷把酱汁刷了上去。
+prep|skewer|烤签|How many mushrooms should I put on each skewer?|每根烤签上串几个蘑菇？
+prep|dumpling mold|饺子模具|These wrappers are too small for the dumpling mold.|这些饺子皮配这个模具太小了。
+prep|sushi mat|寿司帘|Can I borrow your sushi mat to make a few rolls?|我能借你的寿司帘做几个卷吗？
+#bakeware
+utensils|cake pan|蛋糕模具|What size cake pan does the recipe call for?|食谱上说要用多大的蛋糕模？
+utensils|pie dish|派盘|I baked the apple pie in a glass pie dish.|我用玻璃派盘烤了苹果派。
+utensils|springform pan|活底蛋糕模|The latch on my springform pan won't close.|我的活扣蛋糕模扣不上了。|springform pan 的侧面有活扣，可以拆掉外圈。
+utensils|piping bag|裱花袋|I filled the piping bag with frosting.|我把糖霜装进了裱花袋。|piping bag 是裱花袋，接在袋口的花嘴叫 piping tip。
+utensils|muffin liner|纸杯蛋糕托|We're out of muffin liners.|做麦芬用的纸托用完了。
+utensils|cookie cutter|饼干模具|Do you have a star-shaped cookie cutter?|你有星形饼干模具吗？
+utensils|trivet|锅垫|Put a trivet under the hot pan.|在热锅下面放个隔热锅垫。
+stove|oven rack|烤箱架|Can you move the oven rack up one level?|能把烤箱架往上挪一层吗？
+utensils|ramekin|烤盅|I made a little soufflé in each ramekin.|我在每个小烤盅里做了一个舒芙蕾。
+utensils|bundt pan|环形蛋糕模|How do I get the cake out of the Bundt pan in one piece?|怎么把蛋糕从环形模具里完整地取出来？
+utensils|tart pan|挞模|Does this tart pan have a removable bottom?|这个挞模的底能拆下来吗？
+utensils|piping tip|裱花嘴|Which piping tip did you use for those flowers?|那些花是用哪个裱花嘴挤的？
+utensils|pastry blender|酥皮切拌器|I cut the butter into the flour with a pastry blender.|我用酥皮切拌器把黄油切碎混进面粉里。
+dining|chopstick rest|筷架|Rest your chopsticks on the chopstick rest.|筷子搁在筷架上吧。
+utensils|chopstick holder|筷筒|There are clean chopsticks in the chopstick holder.|筷筒里有干净的筷子。
+kitchen|placemat|餐垫|Could you put a placemat at each seat?|每个座位前能铺一张餐垫吗？
+dining|tablecloth|桌布|This tablecloth is too short for the dining table.|这块桌布铺在餐桌上有点短。
+kitchen|steak knife|牛排刀|Could I have a steak knife, please?|能给我一把牛排刀吗？
+utensils|butter knife|黄油刀|There's a butter knife next to the bread.|面包旁边有把黄油刀。
+utensils|dessert fork|甜点叉|Can we get two dessert forks for the cake?|能给我们两把甜点叉分着吃蛋糕吗？
+utensils|serving dish|公用菜盘|Let's put the vegetables in a large serving dish.|咱们把蔬菜装进一个大菜盘里吧。
+utensils|bread basket|面包篮|Can we get a refill on the bread basket?|能给面包篮再添点面包吗？
+utensils|sauce dish|蘸碟|Could I get a little sauce dish for the soy sauce?|能给我个小蘸碟装酱油吗？
+utensils|gravy boat|酱汁壶|Pass the gravy boat this way, please.|麻烦把肉汁壶往这边传一下。
+utensils|napkin ring|餐巾环|Slide the rolled napkin through the napkin ring.|把卷好的餐巾穿过餐巾环。
+#brewcup
+coffee|tea infuser|泡茶球|Can I put loose tea in this tea infuser?|这个泡茶球能装散茶吗？
+coffee|ice bucket|冰桶|Could you bring up an ice bucket to our room?|能给我们房间送个冰桶吗？
+coffee|French press|法压壶|I make my coffee in a French press.|我用法压壶泡咖啡。
+coffee|moka pot|摩卡壶|Is this a three-cup or a six-cup moka pot?|这是三杯份还是六杯份的摩卡壶？
+coffee|milk frother|奶泡器|Where's the little milk frother I use for lattes?|我做拿铁用的小奶泡器在哪儿？
+coffee|coffee grinder|咖啡磨豆机|Can you set the coffee grinder to a coarser grind?|能把咖啡磨豆机调粗一点吗？|a coarser grind 是磨粗一点，磨细一点用 a finer grind。
+coffee|vacuum flask|保温瓶|I packed some hot tea in a vacuum flask.|我用保温瓶装了点热茶带着。|在美国日常也会说 a thermos。
+coffee|thermos lid|保温壶盖|My thermos lid doubles as a cup.|我的保温壶盖还能当杯子用。
+coffee|drink dispenser|饮料桶|Let's fill the drink dispenser with lemonade.|咱们给饮料桶装满柠檬水吧。
+coffee|water dispenser|饮水机|The water dispenser needs a new bottle.|饮水机该换桶水了。
+stove|ice maker|制冰机|The ice maker stopped making ice last night.|制冰机昨晚就不出冰了。
+coffee|water filter|滤芯|When did we last change the water filter?|我们上次换滤芯是什么时候？
+coffee|soda fountain|汽水机|Can I get a free refill at the soda fountain?|我能在汽水机那儿免费续杯吗？
+coffee|pour-over dripper|手冲滤杯|Does this pour-over dripper take cone-shaped filters?|这款手冲滤杯用锥形滤纸吗？
+coffee|tamper|咖啡压粉锤|Is this tamper the right size for my espresso machine?|这个压粉锤的尺寸适合我的咖啡机吗？
+coffee|portafilter|咖啡机手柄|The portafilter won't lock into place.|咖啡机的手柄拧不到位。
+coffee|tea cozy|茶壶保温套|Put the tea cozy over the pot to keep it warm.|给茶壶罩上保温套保温吧。
+coffee|tea tin|茶叶罐|I keep the loose tea in a tea tin.|我把散装茶叶放在茶叶罐里。
+coffee|champagne flute|香槟杯|Could we get two more champagne flutes?|能再给我们两个香槟杯吗？
+coffee|beer mug|啤酒杯|This beer mug is heavier than it looks.|这个啤酒杯比看上去沉。
+coffee|shot glass|小酒杯|Can I borrow a shot glass to measure the syrup?|我能借个小酒杯量糖浆吗？
+coffee|cocktail shaker|摇酒壶|The lid is stuck on the cocktail shaker.|摇酒壶的盖子卡住了。
+coffee|bottle stopper|酒瓶塞|Have you seen the bottle stopper for the wine?|你看到那个葡萄酒瓶塞了吗？
+coffee|espresso cup|浓缩咖啡杯|These espresso cups come with matching saucers.|这些浓缩咖啡杯配有同款杯碟。
+coffee|milk pitcher|奶缸|Could you rinse out the milk pitcher?|能把奶缸冲一下吗？
+#wraps
+produce|egg carton|鸡蛋盒|One of the eggs cracked in the egg carton.|鸡蛋盒里有个鸡蛋裂了。
+produce|milk carton|牛奶纸盒|There's a little milk left in the milk carton.|牛奶盒里还剩一点奶。
+produce|cereal box|麦片盒|Please close the cereal box when you're done.|倒完麦片记得把盒子盖好。
+produce|bread bag|面包袋|There's a hole in the bread bag.|装面包的袋子破了个洞。
+produce|bread clip|面包袋封口夹|Did you throw away the bread clip?|你把面包袋的封口夹扔了吗？
+produce|twist tie|扎口铁丝|I closed the bag with a twist tie.|我用扎口铁丝把袋口扎上了。
+coffee|takeout cup|外带饮料杯|Can I get that in a takeout cup?|能给我装在外带杯里吗？|点饮料时也常说 Can I get that to go?
+coffee|dome lid|圆顶杯盖|Could I get a dome lid so it won't squash the whipped cream?|能给我个圆顶杯盖吗？这样就不会把奶油压扁了。
+coffee|straw wrapper|吸管纸套|You left your straw wrapper on the table.|你的吸管包装纸落在桌上了。
+coffee|sauce packet|调料包|Could you throw in a couple of extra sauce packets?|能再给我放两包酱吗？|点餐时 throw in 可以表示顺手多给一点。
+produce|mason jar|密封玻璃罐|I make overnight oats in a mason jar.|我用密封玻璃罐做隔夜燕麦。
+produce|canister|储物罐|We keep the flour in the big canister.|面粉放在那个大储物罐里。
+produce|flip-top bottle|搭扣瓶|I like flip-top bottles for homemade lemonade.|我喜欢用搭扣瓶装自制柠檬水。
+produce|can lid|罐头盖|The can lid has a sharp edge.|罐头盖的边缘很锋利。
+produce|tamper seal|防拆封条|The tamper seal was already broken when I bought it.|我买的时候防拆封条就已经破了。
+produce|foil seal|铝箔封口|Peel back the foil seal on the yogurt.|把酸奶的铝箔封口揭开。
+produce|price sticker|价格贴|Could you take the price sticker off? It's a gift.|能把价格贴撕掉吗？这是送人的。
+produce|produce sticker|水果标签|There's still a produce sticker on this apple.|这个苹果上的标签还没撕。
+produce|nutrition label|营养成分标签|According to the nutrition label, how many servings are in this bag?|营养成分标签上写着这一袋有几份？|serving 是一份，一包食品可以含好几份。
+produce|desiccant packet|干燥剂包|I found a desiccant packet in the box.|我在盒子里发现了一包干燥剂。
+coffee|paper cup|纸杯|Are there any paper cups by the water cooler?|饮水机旁边还有纸杯吗？
+coffee|plastic cup|塑料杯|Could we get a plastic cup for the little one?|能给小朋友拿个塑料杯吗？|买一摞杯子可以说 a stack of cups。
+coffee|cup lid|杯盖|This cup lid doesn't fit. Is there a smaller one?|这个杯盖扣不上，有小一号的吗？
+coffee|stirrer|搅拌棒|Do you have a stirrer for my coffee?|有搅咖啡用的搅拌棒吗？
+coffee|paper straw|纸吸管|My paper straw went soggy.|我的纸吸管泡软了。
+#refills
+pharmacy|diaper|尿布|Do you have a spare diaper in your bag?|你包里有备用的纸尿裤吗？|英国常说 nappy。
+pharmacy|training pants|拉拉裤|Do these training pants pull up like underwear?|这种拉拉裤能像内裤一样直接提上去吗？
+pharmacy|baby wipes|婴儿湿巾|I'll grab a fresh pack of baby wipes.|我去拿一包新的婴儿湿巾。
+pharmacy|baby powder|爽身粉|Where's the baby powder in this store?|这家店的婴儿爽身粉放在哪儿？
+pharmacy|baby lotion|婴儿润肤露|Do you have unscented baby lotion?|有无香型的婴儿润肤露吗？
+pharmacy|alcohol pad|酒精棉片|Are the alcohol pads individually wrapped?|酒精棉片是独立包装的吗？
+pharmacy|cough drops|润喉糖|Can you pick up some cough drops on your way home?|回家路上能顺手买点润喉糖吗？
+pharmacy|ointment|软膏|Do you sell this ointment in a smaller tube?|这种药膏有小管装的吗？
+pharmacy|medicated patch|药贴|How many medicated patches come in a box?|这种药贴一盒有几片？
+pharmacy|contact solution|隐形眼镜护理液|I forgot to pack my contact solution.|我忘带隐形眼镜护理液了。
+tools|electrical tape|绝缘胶带|Have you seen the roll of electrical tape?|你看到那卷绝缘胶带了吗？
+tools|double-sided tape|双面胶|Is this double-sided tape easy to remove?|这种双面胶好撕下来吗？
+tools|plumber's tape|生料带|Which aisle is the plumber's tape in?|缠水管螺纹的生料带在第几排？
+tools|superglue|瞬间胶|The cap on the superglue is stuck.|瞬间胶的盖子粘住了。
+tools|button cell|纽扣电池|What size button cell does this watch take?|这块表用多大号的纽扣电池？
+produce|bottle cap|瓶盖|I dropped the bottle cap under the fridge.|瓶盖掉到冰箱底下了。
+produce|cork|软木塞|The cork broke in half.|软木塞断成了两截。
+produce|glass bottle|玻璃瓶|Can I return these glass bottles for a deposit refund?|我能退这些玻璃瓶拿回押金吗？
+produce|carton|纸盒|Fold the empty carton flat, please.|请把空纸盒压扁。
+produce|tin can|罐头盒|We use an old tin can to hold pencils.|我们拿旧罐头盒当笔筒。
+produce|six-pack|六联装饮料|Let's get a six-pack of sparkling water.|咱们买一组六罐装的气泡水吧。|a six-pack 常用来指六罐或六瓶装的饮料。
+produce|squeeze bottle|挤压瓶|I put the sauce in a squeeze bottle.|我把酱汁装进了挤压瓶。
+produce|carton of juice|盒装果汁|I packed a small carton of juice with your lunch.|我在你的午餐里放了一小盒果汁。
+produce|sugar packet|糖包|Can I have two sugar packets, please?|能给我两包糖吗？
+tools|packing peanuts|泡沫填充粒|The box was full of packing peanuts.|箱子里塞满了泡沫填充粒。|这里的 peanuts 指形状像花生的包装填充物。
 `.trim();
 
 // 新词按任务放入原课程，避免在长词表末尾单独生成只有一张卡的练习。
@@ -382,6 +694,18 @@ const dailyTopics={
 };
 
 const communityTopics={
+  "bathline": "洗澡与护发",
+  "washroom": "浴室与口腔护理",
+  "cosmetics": "化妆与修容",
+  "laundryday": "洗衣与烘干",
+  "scrub": "刷洗与清扫",
+  "carehome": "家务与鞋履护理",
+  "hotcook": "灶台与小家电",
+  "knifeprep": "切配与备菜",
+  "bakeware": "烘焙与摆桌",
+  "brewcup": "茶饮与咖啡器具",
+  "wraps": "食品包装与外带",
+  "refills": "家庭日用补给",
   "bakery": "面包与早餐",
   "quickmeal": "快餐与简餐",
   "homemeal": "中餐与亚洲家常菜",

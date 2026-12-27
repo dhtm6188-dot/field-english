@@ -77,6 +77,7 @@ function gallery(){
     <p class="muted">${ui('点图听发音，再试试看图选词、听词找图或听句找图。','Tap a picture to hear a word. Then match pictures with words or spoken sentences.')}</p></div>
     <details class="coverage"><summary>${ui('已收录','Illustrated')} <b>${objectKeys.size.toLocaleString('en-US')}</b> / 3,000 ${ui('种物品','objects')}</summary>
       <p>${english?`You’ve practiced ${attempted} objects. The count includes ingredients and parts, combines common aliases and excludes actions.`:`你已练过 ${attempted} 种。收录数合并相同物品和常见别名，含食材与部件，动作另算。`} <a href="https://dhtm6188-dot.github.io/field-english/pictures.html">${ui("查看待补清单，参与配图","Help illustrate the next objects")}</a></p></details></section>
+    ${collectionRow(householdCovers,ui('洗护、家务与厨房','Bath, home and kitchen'),'householdSets freshSets')}
     ${collectionRow(freshCovers,ui('吃穿出行与护理','Meals and daily life'),'freshSets')}
     ${collectionRow(dailyCovers,ui('每天都用得上','Everyday essentials'),'dailySets')}
     ${roomShelf()}
@@ -92,6 +93,7 @@ function collectionRow(covers,title,extra=''){
   return `<div class="line space"><h2>${title}<small>${total} ${ui('张','cards')}</small></h2></div>
     <div class="foodSets ${extra}">${sets.map(({sheet,slot,count})=>`<a href="#deck/${sheet}">${tileImage({sheet,slot})}<div><b>${deckTitles[sheet]}</b><small>${count} ${ui('张图卡','cards')}</small></div></a>`).join('')}</div>`;
 }
+const householdCovers={bathline:0,washroom:6,cosmetics:4,laundryday:7,scrub:4,carehome:1,wraps:0,refills:2,hotcook:0,knifeprep:3,bakeware:4,brewcup:3};
 const freshCovers={bakery:0,quickmeal:0,homemeal:1,market:20,snacks:20,commute:0,dress:6,carekit:4};
 const dailyCovers={groom:0,tidy:5,packed:4,digital:0,errands:0,supplies:3};
 const foodCovers={fruit:0,veg:3,groceries:21,cafe:13};

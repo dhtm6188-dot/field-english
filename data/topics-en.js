@@ -1,5 +1,17 @@
 // English names for the original topic labels. Progress keys stay language-independent.
 const topicNames = {
+  "洗澡与护发": "Shower and hair care",
+  "浴室与口腔护理": "Bath and dental care",
+  "化妆与修容": "Makeup and grooming",
+  "洗衣与烘干": "Laundry day",
+  "刷洗与清扫": "Cleaning up",
+  "家务与鞋履护理": "House and shoe care",
+  "灶台与小家电": "Stoves and appliances",
+  "切配与备菜": "Food prep tools",
+  "烘焙与摆桌": "Baking and tableware",
+  "茶饮与咖啡器具": "Tea and coffee gear",
+  "食品包装与外带": "Packaging and takeout",
+  "家庭日用补给": "Household essentials",
   "面包与早餐": "Breakfast and bakery",
   "快餐与简餐": "Quick meals",
   "中餐与亚洲家常菜": "Everyday Asian dishes",

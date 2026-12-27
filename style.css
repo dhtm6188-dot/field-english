@@ -490,3 +490,15 @@ html:lang(en) .tip b{margin-right:6px}
 .tile.carekit{background-image:url(assets/atlas/carekit.webp)}
 .freshSets a div{min-width:0;overflow-wrap:anywhere}
 .coverage a{color:#a8321c;text-decoration:underline}
+.tile.bathline{background-image:url(assets/atlas/bathline.webp)}
+.tile.washroom{background-image:url(assets/atlas/washroom.webp)}
+.tile.cosmetics{background-image:url(assets/atlas/cosmetics.webp)}
+.tile.laundryday{background-image:url(assets/atlas/laundryday.webp)}
+.tile.scrub{background-image:url(assets/atlas/scrub.webp)}
+.tile.carehome{background-image:url(assets/atlas/carehome.webp)}
+.tile.hotcook{background-image:url(assets/atlas/hotcook.webp)}
+.tile.knifeprep{background-image:url(assets/atlas/knifeprep.webp)}
+.tile.bakeware{background-image:url(assets/atlas/bakeware.webp)}
+.tile.brewcup{background-image:url(assets/atlas/brewcup.webp)}
+.tile.wraps{background-image:url(assets/atlas/wraps.webp)}
+.tile.refills{background-image:url(assets/atlas/refills.webp)}

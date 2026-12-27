@@ -3,7 +3,7 @@
 const nonObjects=new Set(`academic advisor|arrow|audience|banker|bar chart|barcode|barista|candidate|cardholder|cbp officer|check-in agent|classmate|clock tower|colleague|control tower|customer|doctor|figure|flight attendant|graduate student|hand|index finger|interviewer|lawn|line chart|main entrance|map pin|mentor|park|passenger|patient|pharmacist|plumber|ponytail|porch|presenter|receptionist|rental agent|renter|river|road|scatterplot|skyscraper|student|thumb|traveler|schedule|lease|booth`.split('|'));
 const sameThing = new Map();
 for(const line of [
-  'paper bag|lunch sack','parcel|package','clothespins|clothespin','slippers|slipper|house slippers','earrings|earring',
+  'hair clipper|hair clippers','paper bag|lunch sack','parcel|package','clothespins|clothespin','slippers|slipper|house slippers','earrings|earring',
   'bath towels|bath towel','suitcase|rolling suitcase','hinge|door hinge','tie|necktie','smartphone|phone',
   'houseplant|plant','throw pillow|cushion','rug|area rug|bedside rug','folding chair|folding chairs',
   'hand towel|towel|folded towels','computer monitor|monitor','pot lid|lid','dinner plate|plate',

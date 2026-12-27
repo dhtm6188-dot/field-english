@@ -1,10 +1,10 @@
 # 一起给生活用品补图 · Picture checklist
 
-**1,213 / 3,000 · 40.4%**　待补 **1,787** remaining · 本期已收录 **200** of 1,987 planned objects
+**1,513 / 3,000 · 50.4%**　待补 **1,487** remaining · 本期已收录 **500** of 1,987 planned objects
 
 [按词或编号搜索并认领 · Find a picture](https://dhtm6188-dot.github.io/field-english/pictures.html) · [待补 CSV · Open list](pictures-todo.csv) · [全部编号 · Full plan](../data/picture-plan.csv) · [已收录 · Completed](https://dhtm6188-dot.github.io/field-english/pictures.html?status=done)
 
-从 1,013 种起步，按日常需要拟定了这份选题表。优先补日常洗护、清洁、厨具和出门常用物品。可提议换题或合并同义词。只有进入课程并配了图的实物才计入进度。
+从 1,013 种起步，按日常需要拟定了这份选题表。优先补买菜做饭、居家收纳和出门时常用的物品。可提议换题或合并同义词。只有进入课程并配了图的实物才计入进度。
 
 选一个编号，先查有没有人认领。有帖子就在原帖补充，没有就[认领或交稿](https://github.com/dhtm6188-dot/field-english/issues/new?template=picture.md)。一张原创图、一句地道的例句或一个译名都欢迎。[投稿说明](../CONTRIBUTING.md#pictures)
 
@@ -20,24 +20,24 @@ Pick an ID and check open issues first. Join an existing thread or [open a pictu
 | [上下班与换乘 · Getting around](https://dhtm6188-dot.github.io/field-english/pictures.html?group=commute&status=done) | 25 / 25 | 0 |
 | [衣橱里的常穿款 · Everyday clothing](https://dhtm6188-dot.github.io/field-english/pictures.html?group=dress&status=done) | 25 / 25 | 0 |
 | [家用护理与药房 · Home care and pharmacy](https://dhtm6188-dot.github.io/field-english/pictures.html?group=carekit&status=done) | 25 / 25 | 0 |
-| [洗手间与贴身护理 · Personal care](https://dhtm6188-dot.github.io/field-english/pictures.html?group=personal) | 0 / 40 | 40 |
-| [梳妆与美发 · Beauty and hair](https://dhtm6188-dot.github.io/field-english/pictures.html?group=beauty) | 0 / 30 | 30 |
-| [洗衣与清洁补给 · Cleaning supplies](https://dhtm6188-dot.github.io/field-english/pictures.html?group=clean) | 0 / 38 | 38 |
-| [家具与收纳 · Furniture and storage](https://dhtm6188-dot.github.io/field-english/pictures.html?group=homeware) | 0 / 49 | 49 |
-| [门窗与水电 · Home fixtures](https://dhtm6188-dot.github.io/field-english/pictures.html?group=fixtures) | 0 / 49 | 49 |
-| [厨房工具与容器 · Kitchen equipment](https://dhtm6188-dot.github.io/field-english/pictures.html?group=kitchengear) | 0 / 46 | 46 |
-| [饮料与日常包装 · Drinks and packaging](https://dhtm6188-dot.github.io/field-english/pictures.html?group=drinks) | 0 / 36 | 36 |
+| [洗手间与贴身护理 · Personal care](https://dhtm6188-dot.github.io/field-english/pictures.html?group=personal&status=done) | 40 / 40 | 0 |
+| [梳妆与美发 · Beauty and hair](https://dhtm6188-dot.github.io/field-english/pictures.html?group=beauty) | 25 / 30 | 5 |
+| [洗衣与清洁补给 · Cleaning supplies](https://dhtm6188-dot.github.io/field-english/pictures.html?group=clean&status=done) | 38 / 38 | 0 |
+| [家具与收纳 · Furniture and storage](https://dhtm6188-dot.github.io/field-english/pictures.html?group=homeware) | 5 / 49 | 44 |
+| [门窗与水电 · Home fixtures](https://dhtm6188-dot.github.io/field-english/pictures.html?group=fixtures) | 10 / 49 | 39 |
+| [厨房工具与容器 · Kitchen equipment](https://dhtm6188-dot.github.io/field-english/pictures.html?group=kitchengear&status=done) | 46 / 46 | 0 |
+| [饮料与日常包装 · Drinks and packaging](https://dhtm6188-dot.github.io/field-english/pictures.html?group=drinks) | 24 / 36 | 12 |
 | [调味品与烘焙原料 · Pantry ingredients](https://dhtm6188-dot.github.io/field-english/pictures.html?group=sauces) | 0 / 39 | 39 |
 | [五谷与生鲜 · Grains and fresh food](https://dhtm6188-dot.github.io/field-english/pictures.html?group=staples) | 0 / 58 | 58 |
 | [鱼肉蛋奶 · Meat and dairy](https://dhtm6188-dot.github.io/field-english/pictures.html?group=protein) | 0 / 60 | 60 |
 | [常用衣物与配饰 · Clothes and accessories](https://dhtm6188-dot.github.io/field-english/pictures.html?group=clothing) | 0 / 47 | 47 |
 | [衣物部件与纺织 · Garment details](https://dhtm6188-dot.github.io/field-english/pictures.html?group=seams) | 0 / 34 | 34 |
-| [婴幼儿用品 · Baby essentials](https://dhtm6188-dot.github.io/field-english/pictures.html?group=baby) | 0 / 39 | 39 |
+| [婴幼儿用品 · Baby essentials](https://dhtm6188-dot.github.io/field-english/pictures.html?group=baby) | 5 / 39 | 34 |
 | [玩具与亲子游戏 · Toys and games](https://dhtm6188-dot.github.io/field-english/pictures.html?group=toys) | 0 / 42 | 42 |
 | [养宠物 · Pet care](https://dhtm6188-dot.github.io/field-english/pictures.html?group=pets) | 0 / 37 | 37 |
-| [诊室与居家康复 · Clinic and recovery](https://dhtm6188-dot.github.io/field-english/pictures.html?group=clinic) | 0 / 45 | 45 |
-| [眼耳与牙科用品 · Vision and hearing and dental care](https://dhtm6188-dot.github.io/field-english/pictures.html?group=optical) | 0 / 13 | 13 |
-| [五金与常见耗材 · Hardware](https://dhtm6188-dot.github.io/field-english/pictures.html?group=hardware) | 0 / 34 | 34 |
+| [诊室与居家康复 · Clinic and recovery](https://dhtm6188-dot.github.io/field-english/pictures.html?group=clinic) | 4 / 45 | 41 |
+| [眼耳与牙科用品 · Vision and hearing and dental care](https://dhtm6188-dot.github.io/field-english/pictures.html?group=optical) | 1 / 13 | 12 |
+| [五金与常见耗材 · Hardware](https://dhtm6188-dot.github.io/field-english/pictures.html?group=hardware) | 4 / 34 | 30 |
 | [家居维修与装修 · Home repairs](https://dhtm6188-dot.github.io/field-english/pictures.html?group=repair) | 0 / 39 | 39 |
 | [院子与园艺材料 · Gardening supplies](https://dhtm6188-dot.github.io/field-english/pictures.html?group=plants) | 0 / 20 | 20 |
 | [书写与文具 · Stationery](https://dhtm6188-dot.github.io/field-english/pictures.html?group=stationery) | 0 / 28 | 28 |
@@ -47,8 +47,8 @@ Pick an ID and check open issues first. Join an existing thread or [open a pictu
 | [手机与电脑配件 · Phones and computers](https://dhtm6188-dot.github.io/field-english/pictures.html?group=device) | 0 / 29 | 29 |
 | [摄影与影音 · Photography and audio](https://dhtm6188-dot.github.io/field-english/pictures.html?group=mediawork) | 0 / 27 | 27 |
 | [商店与付款 · Retail and payments](https://dhtm6188-dot.github.io/field-english/pictures.html?group=checkout) | 0 / 29 | 29 |
-| [邮寄与搬家 · Mail and moving](https://dhtm6188-dot.github.io/field-english/pictures.html?group=delivery) | 0 / 14 | 14 |
-| [餐厅与外卖 · Eating out](https://dhtm6188-dot.github.io/field-english/pictures.html?group=eatout) | 0 / 29 | 29 |
+| [邮寄与搬家 · Mail and moving](https://dhtm6188-dot.github.io/field-english/pictures.html?group=delivery) | 1 / 14 | 13 |
+| [餐厅与外卖 · Eating out](https://dhtm6188-dot.github.io/field-english/pictures.html?group=eatout) | 16 / 29 | 13 |
 | [点餐常见菜品 · Menu favorites](https://dhtm6188-dot.github.io/field-english/pictures.html?group=menu) | 0 / 34 | 34 |
 | [点心与街边小吃 · Dim sum and street food](https://dhtm6188-dot.github.io/field-english/pictures.html?group=asianfood) | 0 / 30 | 30 |
 | [甜食与烘焙 · Sweet treats](https://dhtm6188-dot.github.io/field-english/pictures.html?group=treats) | 0 / 27 | 27 |
@@ -66,62 +66,15 @@ Pick an ID and check open issues first. Join an existing thread or [open a pictu
 | [花店与阳台植物 · Flowers and houseplants](https://dhtm6188-dot.github.io/field-english/pictures.html?group=flowers) | 0 / 39 | 39 |
 | [水果与香草 · More fruit and herbs](https://dhtm6188-dot.github.io/field-english/pictures.html?group=produceplus) | 0 / 11 | 11 |
 | [菜场里的蔬菜 · More vegetables](https://dhtm6188-dot.github.io/field-english/pictures.html?group=vegplus) | 0 / 27 | 27 |
-| [煮咖啡与备餐 · Coffee and meal prep](https://dhtm6188-dot.github.io/field-english/pictures.html?group=restaurant) | 0 / 20 | 20 |
-| [浴室与收纳配件 · Bathroom accessories](https://dhtm6188-dot.github.io/field-english/pictures.html?group=bathgear) | 0 / 9 | 9 |
+| [煮咖啡与备餐 · Coffee and meal prep](https://dhtm6188-dot.github.io/field-english/pictures.html?group=restaurant&status=done) | 20 / 20 | 0 |
+| [浴室与收纳配件 · Bathroom accessories](https://dhtm6188-dot.github.io/field-english/pictures.html?group=bathgear&status=done) | 9 / 9 | 0 |
 | [超市配料区 · Pantry extras](https://dhtm6188-dot.github.io/field-english/pictures.html?group=pantryplus) | 0 / 26 | 26 |
 | [休闲和修补 · Hobbies and repairs](https://dhtm6188-dot.github.io/field-english/pictures.html?group=hobbytools) | 0 / 15 | 15 |
-| [洗衣店与衣物保养 · Laundromat and clothing care](https://dhtm6188-dot.github.io/field-english/pictures.html?group=laundromat) | 0 / 23 | 23 |
-| [照明与家庭设备 · Home power and lighting](https://dhtm6188-dot.github.io/field-english/pictures.html?group=power) | 0 / 18 | 18 |
+| [洗衣店与衣物保养 · Laundromat and clothing care](https://dhtm6188-dot.github.io/field-english/pictures.html?group=laundromat&status=done) | 23 / 23 | 0 |
+| [照明与家庭设备 · Home power and lighting](https://dhtm6188-dot.github.io/field-english/pictures.html?group=power) | 1 / 18 | 17 |
 | [自行车修理 · Bike repairs](https://dhtm6188-dot.github.io/field-english/pictures.html?group=bikeparts) | 0 / 27 | 27 |
-| [商超与厨房包装 · Grocery packaging](https://dhtm6188-dot.github.io/field-english/pictures.html?group=packaging) | 0 / 20 | 20 |
-| [厨房电器与餐具 · Cookware and small appliances](https://dhtm6188-dot.github.io/field-english/pictures.html?group=kitchenmore) | 0 / 8 | 8 |
-
-### 洗手间与贴身护理 · Personal care
-
-[查认领与投稿 · Check issues and contribute](https://dhtm6188-dot.github.io/field-english/pictures.html?group=personal)
-
-| ID | English | 中文 |
-| --- | --- | --- |
-| P0201 | shampoo | 洗发水 |
-| P0202 | conditioner | 护发素 |
-| P0203 | body wash | 沐浴露 |
-| P0204 | hand soap | 洗手液 |
-| P0205 | hand cream | 护手霜 |
-| P0206 | face wash | 洗面奶 |
-| P0207 | makeup remover | 卸妆液 |
-| P0208 | body lotion | 身体乳 |
-| P0209 | bath salts | 浴盐 |
-| P0210 | bubble bath | 泡泡浴液 |
-| P0211 | razor blade | 剃须刀片 |
-| P0212 | beard trimmer | 胡须修剪器 |
-| P0213 | aftershave | 须后水 |
-| P0214 | hair gel | 发胶 |
-| P0215 | hairspray | 定型喷雾 |
-| P0216 | hair mousse | 定型摩丝 |
-| P0217 | shaving brush | 剃须刷 |
-| P0218 | nose hair trimmer | 鼻毛修剪器 |
-| P0219 | hair straightener | 直发夹板 |
-| P0220 | curling iron | 卷发棒 |
-| P0221 | washcloth | 洗脸巾 |
-| P0222 | back scrubber | 长柄搓背刷 |
-| P0223 | soap refill | 洗手液补充袋 |
-| P0224 | shower sandals | 浴室拖鞋 |
-| P0225 | bath pillow | 浴缸枕 |
-| P0226 | toilet lid | 马桶盖 |
-| P0227 | toilet tank | 马桶水箱 |
-| P0228 | flush handle | 冲水手柄 |
-| P0229 | towel ring | 毛巾环 |
-| P0230 | toilet paper holder | 厕纸架 |
-| P0231 | toothbrush head | 牙刷替换头 |
-| P0232 | water flosser | 冲牙器 |
-| P0233 | mouth guard | 护齿套 |
-| P0234 | dentures | 假牙 |
-| P0235 | tampon | 卫生棉条 |
-| P0236 | menstrual cup | 月经杯 |
-| P0237 | panty liner | 护垫 |
-| P0238 | foot file | 磨脚板 |
-| P0239 | pumice stone | 浮石 |
-| P0240 | shower caddy | 浴室提篮 |
+| [商超与厨房包装 · Grocery packaging](https://dhtm6188-dot.github.io/field-english/pictures.html?group=packaging&status=done) | 20 / 20 | 0 |
+| [厨房电器与餐具 · Cookware and small appliances](https://dhtm6188-dot.github.io/field-english/pictures.html?group=kitchenmore&status=done) | 8 / 8 | 0 |
 
 ### 梳妆与美发 · Beauty and hair
 
@@ -129,81 +82,11 @@ Pick an ID and check open issues first. Join an existing thread or [open a pictu
 
 | ID | English | 中文 |
 | --- | --- | --- |
-| P0241 | foundation | 粉底液 |
-| P0242 | concealer | 遮瑕膏 |
-| P0243 | face powder | 散粉 |
-| P0244 | blush | 腮红 |
-| P0245 | eyeshadow palette | 眼影盘 |
-| P0246 | eyebrow pencil | 眉笔 |
-| P0247 | eyeliner | 眼线笔 |
-| P0248 | mascara | 睫毛膏 |
-| P0249 | lip gloss | 唇彩 |
-| P0250 | lip liner | 唇线笔 |
-| P0251 | eyelash curler | 睫毛夹 |
-| P0252 | makeup sponge | 美妆蛋 |
-| P0253 | powder puff | 粉扑 |
-| P0254 | false eyelashes | 假睫毛 |
-| P0255 | makeup bag | 化妆包 |
-| P0256 | nail polish | 指甲油 |
-| P0257 | nail polish remover | 洗甲水 |
-| P0258 | cuticle scissors | 死皮剪 |
 | P0259 | hair extension | 接发片 |
 | P0260 | wig | 假发 |
-| P0261 | hair clipper | 理发推剪 |
 | P0262 | barber cape | 理发围布 |
-| P0263 | hair dye | 染发剂 |
-| P0264 | shampoo brush | 洗头刷 |
 | P0265 | hair stick | 发簪 |
 | P0266 | shower mirror | 防雾镜 |
-| P0267 | compact mirror | 折叠化妆镜 |
-| P0268 | sheet mask | 面膜贴 |
-| P0269 | eyebrow razor | 修眉刀 |
-| P0270 | magnifying mirror | 放大镜面化妆镜 |
-
-### 洗衣与清洁补给 · Cleaning supplies
-
-[查认领与投稿 · Check issues and contribute](https://dhtm6188-dot.github.io/field-english/pictures.html?group=clean)
-
-| ID | English | 中文 |
-| --- | --- | --- |
-| P0271 | fabric softener | 衣物柔顺剂 |
-| P0272 | bleach | 漂白剂 |
-| P0273 | stain remover | 去渍剂 |
-| P0274 | dryer sheet | 烘干纸 |
-| P0275 | laundry powder | 洗衣粉 |
-| P0276 | lint filter | 绒毛过滤网 |
-| P0277 | washboard | 搓衣板 |
-| P0278 | laundry cart | 洗衣推车 |
-| P0279 | clothesline pole | 晾衣竿 |
-| P0280 | dishwasher tablet | 洗碗块 |
-| P0281 | dishwasher rack | 洗碗机碗架 |
-| P0282 | rinse aid | 漂洗剂 |
-| P0283 | hand broom | 小扫把 |
-| P0284 | mop bucket | 带绞干器拖把桶 |
-| P0285 | mop head | 拖把头 |
-| P0286 | floor brush | 地刷 |
-| P0287 | floor cloth | 擦地布 |
-| P0288 | chamois | 麂皮擦布 |
-| P0289 | steel wool | 钢丝棉 |
-| P0290 | toilet auger | 马桶疏通器 |
-| P0291 | drain snake | 管道疏通条 |
-| P0292 | plunger holder | 马桶吸底座 |
-| P0293 | trash picker | 垃圾夹 |
-| P0294 | dust mask | 防尘口罩 |
-| P0295 | cleaning wipes | 清洁湿巾 |
-| P0296 | air freshener | 空气清新剂 |
-| P0297 | odor absorber | 除味盒 |
-| P0298 | carpet cleaner | 地毯清洗机 |
-| P0299 | vacuum bag | 吸尘器集尘袋 |
-| P0300 | vacuum hose | 吸尘器软管 |
-| P0301 | crevice tool | 缝隙吸嘴 |
-| P0302 | steam mop | 蒸汽拖把 |
-| P0303 | carpet sweeper | 地毯清扫器 |
-| P0304 | flat mop | 平板拖把 |
-| P0305 | dust mop | 除尘拖把 |
-| P0306 | compost bin | 厨余堆肥桶 |
-| P0307 | garbage disposal | 厨余粉碎机 |
-| P0308 | garbage chute | 垃圾滑槽 |
 
 ### 家具与收纳 · Furniture and storage
 
@@ -243,22 +126,17 @@ Pick an ID and check open issues first. Join an existing thread or [open a pictu
 | P0338 | coat closet | 大衣橱 |
 | P0339 | shoe cabinet | 鞋柜 |
 | P0340 | key cabinet | 钥匙柜 |
-| P0341 | medicine cabinet | 镜柜 |
 | P0342 | wall shelf | 壁挂架 |
 | P0343 | corner shelf | 转角架 |
 | P0344 | floating shelf | 悬浮搁板 |
-| P0345 | clothes rail | 挂衣杆 |
-| P0346 | garment rack | 落地挂衣杆 |
 | P0347 | belt hanger | 皮带架 |
 | P0348 | drawer pull | 抽屉拉手 |
-| P0349 | shoe organizer | 分格鞋袋 |
 | P0350 | umbrella cover | 伞套 |
 | P0351 | blanket chest | 被褥箱 |
 | P0352 | jewelry stand | 首饰架 |
 | P0353 | hat box | 帽盒 |
 | P0354 | suitcase cover | 行李箱套 |
 | P0355 | cable organizer | 理线盒 |
-| P0356 | over-door hook | 门背挂钩 |
 | P0357 | felt furniture pad | 家具脚垫 |
 
 ### 门窗与水电 · Home fixtures
@@ -289,10 +167,6 @@ Pick an ID and check open issues first. Join an existing thread or [open a pictu
 | P0377 | thermostat | 温控器 |
 | P0378 | radiator | 散热暖气片 |
 | P0379 | space heater | 便携取暖器 |
-| P0380 | water heater | 热水器 |
-| P0381 | dehumidifier | 除湿机 |
-| P0382 | exhaust fan | 排风扇 |
-| P0383 | air filter | 空气滤网 |
 | P0384 | vent cover | 风口盖板 |
 | P0385 | circuit breaker | 断路器 |
 | P0386 | electrical panel | 配电箱 |
@@ -300,12 +174,6 @@ Pick an ID and check open issues first. Join an existing thread or [open a pictu
 | P0388 | electric meter | 电表 |
 | P0389 | water meter | 水表 |
 | P0390 | gas meter | 燃气表 |
-| P0391 | water valve | 水阀 |
-| P0392 | pipe elbow | 弯头管 |
-| P0393 | drainpipe | 排水管 |
-| P0394 | P-trap | 水槽下存水弯 |
-| P0395 | faucet aerator | 龙头起泡器 |
-| P0396 | shower drain | 地漏 |
 | P0397 | light fixture | 灯具底座 |
 | P0398 | dimmer switch | 调光开关 |
 | P0399 | motion sensor | 感应器 |
@@ -317,66 +185,12 @@ Pick an ID and check open issues first. Join an existing thread or [open a pictu
 | P0405 | ceiling light | 吸顶灯 |
 | P0406 | wall sconce | 壁灯 |
 
-### 厨房工具与容器 · Kitchen equipment
-
-[查认领与投稿 · Check issues and contribute](https://dhtm6188-dot.github.io/field-english/pictures.html?group=kitchengear)
-
-| ID | English | 中文 |
-| --- | --- | --- |
-| P0407 | pressure cooker | 压力锅 |
-| P0408 | bread maker | 面包机 |
-| P0409 | hand mixer | 手持打蛋机 |
-| P0410 | immersion blender | 手持搅拌棒 |
-| P0411 | waffle maker | 华夫饼机 |
-| P0412 | sandwich press | 三明治机 |
-| P0413 | toaster oven | 小烤箱 |
-| P0414 | induction cooktop | 电磁炉 |
-| P0415 | gas stove | 燃气灶 |
-| P0416 | burner | 炉头 |
-| P0417 | griddle | 平底烤板 |
-| P0418 | cake pan | 蛋糕模具 |
-| P0419 | pie dish | 派盘 |
-| P0420 | springform pan | 活底蛋糕模 |
-| P0421 | wire skimmer | 笊篱 |
-| P0422 | salad spinner | 蔬菜甩干篮 |
-| P0423 | paring knife | 水果小刀 |
-| P0424 | bread knife | 面包刀 |
-| P0425 | knife block | 刀座 |
-| P0426 | knife sharpener | 磨刀器 |
-| P0427 | rice paddle | 饭勺 |
-| P0428 | soup ladle | 汤勺 |
-| P0429 | serving spoon | 公用分菜勺 |
-| P0430 | wooden spatula | 木锅铲 |
-| P0431 | tea infuser | 泡茶球 |
-| P0432 | pizza cutter | 披萨滚刀 |
-| P0433 | melon baller | 挖球器 |
-| P0434 | apple corer | 去苹果核器 |
-| P0435 | egg slicer | 切蛋器 |
-| P0436 | mortar and pestle | 研钵与杵 |
-| P0437 | kitchen thermometer | 厨房温度计 |
-| P0438 | piping bag | 裱花袋 |
-| P0439 | muffin liner | 纸杯蛋糕托 |
-| P0440 | cookie cutter | 饼干模具 |
-| P0441 | pot holder | 防烫布垫 |
-| P0442 | trivet | 隔热锅垫 |
-| P0443 | oven rack | 烤箱架 |
-| P0444 | funnel | 漏斗 |
-| P0445 | oil dispenser | 油壶 |
-| P0446 | spice rack | 调料架 |
-| P0447 | bread box | 面包箱 |
-| P0448 | ice bucket | 冰桶 |
-| P0449 | chopstick rest | 筷架 |
-| P0450 | chopstick holder | 筷筒 |
-| P0451 | placemat | 餐垫 |
-| P0452 | tablecloth | 桌布 |
-
 ### 饮料与日常包装 · Drinks and packaging
 
 [查认领与投稿 · Check issues and contribute](https://dhtm6188-dot.github.io/field-english/pictures.html?group=drinks)
 
 | ID | English | 中文 |
 | --- | --- | --- |
-| P0453 | carton of juice | 盒装果汁 |
 | P0454 | sparkling water | 气泡水 |
 | P0455 | mineral water | 矿泉水 |
 | P0456 | soy milk | 豆浆 |
@@ -389,29 +203,6 @@ Pick an ID and check open issues first. Join an existing thread or [open a pictu
 | P0463 | tea leaves | 茶叶 |
 | P0464 | coffee grounds | 咖啡粉 |
 | P0465 | coffee pod | 咖啡胶囊 |
-| P0466 | French press | 法压壶 |
-| P0467 | moka pot | 摩卡壶 |
-| P0468 | milk frother | 奶泡器 |
-| P0469 | coffee grinder | 咖啡磨豆机 |
-| P0470 | paper cup | 纸杯 |
-| P0471 | plastic cup | 塑料杯 |
-| P0472 | cup lid | 杯盖 |
-| P0473 | bottle cap | 瓶盖 |
-| P0474 | cork | 软木塞 |
-| P0475 | stirrer | 搅拌棒 |
-| P0476 | glass bottle | 玻璃瓶 |
-| P0477 | carton | 纸盒包装 |
-| P0478 | tin can | 食品罐头 |
-| P0479 | six-pack | 六联装饮料 |
-| P0480 | squeeze bottle | 挤压瓶 |
-| P0481 | vacuum flask | 保温瓶 |
-| P0482 | thermos lid | 保温壶盖 |
-| P0483 | drink dispenser | 饮料桶 |
-| P0484 | water dispenser | 饮水机 |
-| P0485 | ice maker | 制冰机 |
-| P0486 | water filter | 滤芯 |
-| P0487 | soda fountain | 汽水机 |
-| P0488 | paper straw | 纸吸管 |
 
 ### 调味品与烘焙原料 · Pantry ingredients
 
@@ -692,14 +483,9 @@ Pick an ID and check open issues first. Join an existing thread or [open a pictu
 
 | ID | English | 中文 |
 | --- | --- | --- |
-| P0727 | diaper | 尿布 |
-| P0728 | training pants | 拉拉裤 |
 | P0729 | changing pad | 换尿布垫 |
 | P0730 | diaper pail | 尿布桶 |
 | P0731 | diaper bag | 妈咪包 |
-| P0732 | baby wipes | 婴儿湿巾 |
-| P0733 | baby powder | 爽身粉 |
-| P0734 | baby lotion | 婴儿润肤露 |
 | P0735 | baby bathtub | 婴儿浴盆 |
 | P0736 | bath thermometer | 水温计 |
 | P0737 | crib | 婴儿床 |
@@ -848,7 +634,6 @@ Pick an ID and check open issues first. Join an existing thread or [open a pictu
 | P0859 | tourniquet | 止血带 |
 | P0860 | specimen cup | 标本杯 |
 | P0861 | swab | 采样拭子 |
-| P0862 | alcohol pad | 酒精棉片 |
 | P0863 | pulse oximeter | 指夹血氧仪 |
 | P0864 | glucose meter | 血糖仪 |
 | P0865 | test strip | 试纸 |
@@ -868,11 +653,8 @@ Pick an ID and check open issues first. Join an existing thread or [open a pictu
 | P0879 | compression socks | 压力袜 |
 | P0880 | shower chair | 洗澡椅 |
 | P0881 | grab bar | 安全扶手 |
-| P0882 | cough drops | 润喉糖 |
 | P0883 | cough syrup | 止咳糖浆 |
-| P0884 | ointment | 药膏 |
 | P0885 | gel cap | 软胶囊 |
-| P0886 | medicated patch | 药贴 |
 | P0887 | saline solution | 生理盐水 |
 | P0888 | pregnancy test | 验孕棒 |
 | P0889 | condom | 避孕套 |
@@ -885,7 +667,6 @@ Pick an ID and check open issues first. Join an existing thread or [open a pictu
 | --- | --- | --- |
 | P0890 | reading glasses | 老花镜 |
 | P0891 | contact lens | 隐形眼镜 |
-| P0892 | contact solution | 隐形眼镜护理液 |
 | P0893 | lens cloth | 眼镜布 |
 | P0894 | eyeglass frame | 眼镜框 |
 | P0895 | nose pad | 眼镜鼻托 |
@@ -921,10 +702,6 @@ Pick an ID and check open issues first. Join an existing thread or [open a pictu
 | P0918 | rubber foot | 橡胶脚垫 |
 | P0919 | shackle | 卸扣 |
 | P0920 | S-hook | 双头弯钩 |
-| P0921 | electrical tape | 绝缘胶带 |
-| P0922 | double-sided tape | 双面胶 |
-| P0923 | plumber's tape | 生料带 |
-| P0924 | superglue | 瞬间胶 |
 | P0925 | epoxy | 环氧胶 |
 | P0926 | caulk | 填缝胶 |
 | P0927 | lumber | 木料 |
@@ -1281,7 +1058,6 @@ Pick an ID and check open issues first. Join an existing thread or [open a pictu
 | ID | English | 中文 |
 | --- | --- | --- |
 | P1210 | postcard | 明信片 |
-| P1211 | packing peanuts | 泡沫填充粒 |
 | P1212 | packing slip | 装箱单 |
 | P1213 | shipping label | 快递面单 |
 | P1214 | mailing tube | 邮寄纸筒 |
@@ -1308,28 +1084,12 @@ Pick an ID and check open issues first. Join an existing thread or [open a pictu
 | P1228 | restaurant pager | 取餐呼叫器 |
 | P1229 | check holder | 账单夹 |
 | P1230 | pizza box | 披萨盒 |
-| P1231 | steak knife | 牛排刀 |
-| P1232 | butter knife | 黄油刀 |
-| P1233 | dessert fork | 甜点叉 |
-| P1234 | serving dish | 公用菜盘 |
-| P1235 | bread basket | 面包篮 |
-| P1236 | sauce dish | 蘸碟 |
-| P1237 | gravy boat | 酱汁壶 |
-| P1238 | napkin ring | 餐巾环 |
 | P1239 | wine list | 酒单 |
-| P1240 | champagne flute | 香槟杯 |
-| P1241 | beer mug | 啤酒杯 |
-| P1242 | shot glass | 小酒杯 |
-| P1243 | cocktail shaker | 摇酒壶 |
-| P1244 | bottle stopper | 酒瓶塞 |
 | P1245 | chafing dish | 自助餐保温炉 |
 | P1246 | salad bar | 沙拉台 |
 | P1247 | sneeze guard | 食物防护罩 |
 | P1248 | soup kettle | 保温汤桶 |
 | P1249 | coffee urn | 大容量咖啡桶 |
-| P1250 | espresso cup | 浓缩咖啡杯 |
-| P1251 | milk pitcher | 奶缸 |
-| P1252 | sugar packet | 糖包 |
 
 ### 点餐常见菜品 · Menu favorites
 
@@ -2019,49 +1779,6 @@ Pick an ID and check open issues first. Join an existing thread or [open a pictu
 | P1820 | celeriac | 根芹 |
 | P1821 | rutabaga | 芜菁甘蓝 |
 
-### 煮咖啡与备餐 · Coffee and meal prep
-
-[查认领与投稿 · Check issues and contribute](https://dhtm6188-dot.github.io/field-english/pictures.html?group=restaurant)
-
-| ID | English | 中文 |
-| --- | --- | --- |
-| P1822 | pour-over dripper | 手冲滤杯 |
-| P1823 | tamper | 咖啡压粉锤 |
-| P1824 | portafilter | 咖啡机手柄 |
-| P1825 | tea cozy | 茶壶保温套 |
-| P1826 | tea tin | 茶叶罐 |
-| P1827 | mandoline | 切片器 |
-| P1828 | nutcracker | 坚果夹 |
-| P1829 | cherry pitter | 樱桃去核器 |
-| P1830 | cheese slicer | 奶酪切片器 |
-| P1831 | meat grinder | 绞肉机 |
-| P1832 | meat thermometer | 肉类温度计 |
-| P1833 | basting brush | 刷油刷 |
-| P1834 | skewer | 烤签 |
-| P1835 | dumpling mold | 饺子模具 |
-| P1836 | sushi mat | 寿司帘 |
-| P1837 | ramekin | 烤盅 |
-| P1838 | bundt pan | 环形蛋糕模 |
-| P1839 | tart pan | 挞模 |
-| P1840 | piping tip | 裱花嘴 |
-| P1841 | pastry blender | 酥皮切拌器 |
-
-### 浴室与收纳配件 · Bathroom accessories
-
-[查认领与投稿 · Check issues and contribute](https://dhtm6188-dot.github.io/field-english/pictures.html?group=bathgear)
-
-| ID | English | 中文 |
-| --- | --- | --- |
-| P1842 | soap pump | 洗手液泵头 |
-| P1843 | drain stopper | 排水塞 |
-| P1844 | bathtub tray | 浴缸置物板 |
-| P1845 | non-slip mat | 防滑垫 |
-| P1846 | hair towel | 干发帽 |
-| P1847 | bath bomb | 泡澡球 |
-| P1848 | hair removal cream | 脱毛膏 |
-| P1849 | wax strip | 脱毛蜡纸 |
-| P1850 | shower curtain ring | 浴帘环 |
-
 ### 超市配料区 · Pantry extras
 
 [查认领与投稿 · Check issues and contribute](https://dhtm6188-dot.github.io/field-english/pictures.html?group=pantryplus)
@@ -2117,36 +1834,6 @@ Pick an ID and check open issues first. Join an existing thread or [open a pictu
 | P1890 | fabric scissors | 裁布剪 |
 | P1891 | iron-on patch | 熨烫布贴 |
 
-### 洗衣店与衣物保养 · Laundromat and clothing care
-
-[查认领与投稿 · Check issues and contribute](https://dhtm6188-dot.github.io/field-english/pictures.html?group=laundromat)
-
-| ID | English | 中文 |
-| --- | --- | --- |
-| P1892 | coin slot | 投币口 |
-| P1893 | change machine | 换币机 |
-| P1894 | detergent dispenser | 洗衣液投放盒 |
-| P1895 | washing machine drum | 洗衣机内筒 |
-| P1896 | laundry net | 洗衣网兜 |
-| P1897 | color catcher | 防串色片 |
-| P1898 | clothesline reel | 伸缩晾衣绳盒 |
-| P1899 | lint brush | 除毛刷 |
-| P1900 | pressing cloth | 熨衣垫布 |
-| P1901 | ironing board cover | 熨衣板套 |
-| P1902 | spray starch | 熨衣喷浆 |
-| P1903 | mothballs | 樟脑丸 |
-| P1904 | cedar block | 防蛀香杉木块 |
-| P1905 | laundry tag | 洗涤标签 |
-| P1906 | dry cleaning ticket | 干洗取件单 |
-| P1907 | leather conditioner | 皮革护理油 |
-| P1908 | shoe stretcher | 扩鞋器 |
-| P1909 | heel pad | 后跟垫 |
-| P1910 | shoe cover | 鞋套 |
-| P1911 | boot shaper | 靴撑 |
-| P1912 | shoe deodorizer | 鞋用除臭剂 |
-| P1913 | waterproofing spray | 防水喷雾 |
-| P1914 | suede brush | 麂皮刷 |
-
 ### 照明与家庭设备 · Home power and lighting
 
 [查认领与投稿 · Check issues and contribute](https://dhtm6188-dot.github.io/field-english/pictures.html?group=power)
@@ -2159,7 +1846,6 @@ Pick an ID and check open issues first. Join an existing thread or [open a pictu
 | P1918 | halogen bulb | 卤素灯泡 |
 | P1919 | LED strip | 灯带 |
 | P1920 | lantern battery | 方形手提灯电池 |
-| P1921 | button cell | 纽扣电池 |
 | P1922 | battery holder | 电池座 |
 | P1923 | battery charger | 电池充电器 |
 | P1924 | smart plug | 智能插座 |
@@ -2205,45 +1891,3 @@ Pick an ID and check open issues first. Join an existing thread or [open a pictu
 | P1957 | training wheels | 辅助轮 |
 | P1958 | bike stand | 自行车维修架 |
 | P1959 | bike computer | 自行车码表 |
-
-### 商超与厨房包装 · Grocery packaging
-
-[查认领与投稿 · Check issues and contribute](https://dhtm6188-dot.github.io/field-english/pictures.html?group=packaging)
-
-| ID | English | 中文 |
-| --- | --- | --- |
-| P1960 | egg carton | 鸡蛋盒 |
-| P1961 | milk carton | 牛奶纸盒 |
-| P1962 | cereal box | 麦片盒 |
-| P1963 | bread bag | 面包袋 |
-| P1964 | bread clip | 面包袋卡扣 |
-| P1965 | twist tie | 扎口铁丝 |
-| P1966 | takeout cup | 外带饮料杯 |
-| P1967 | dome lid | 圆顶杯盖 |
-| P1968 | straw wrapper | 吸管纸套 |
-| P1969 | sauce packet | 调料包 |
-| P1970 | mason jar | 密封玻璃罐 |
-| P1971 | canister | 储物罐 |
-| P1972 | flip-top bottle | 搭扣瓶 |
-| P1973 | can lid | 罐头盖 |
-| P1974 | tamper seal | 防拆封条 |
-| P1975 | foil seal | 铝箔封口 |
-| P1976 | price sticker | 价格贴 |
-| P1977 | produce sticker | 水果标签 |
-| P1978 | nutrition label | 营养成分标签 |
-| P1979 | desiccant packet | 干燥剂包 |
-
-### 厨房电器与餐具 · Cookware and small appliances
-
-[查认领与投稿 · Check issues and contribute](https://dhtm6188-dot.github.io/field-english/pictures.html?group=kitchenmore)
-
-| ID | English | 中文 |
-| --- | --- | --- |
-| P1980 | electric griddle | 电煎盘 |
-| P1981 | hot plate | 电热炉 |
-| P1982 | food dehydrator | 食物烘干机 |
-| P1983 | ice cream maker | 冰淇淋机 |
-| P1984 | dough hook | 揉面钩 |
-| P1985 | egg cooker | 煮蛋器 |
-| P1986 | electric steamer | 电蒸锅 |
-| P1987 | sauté pan | 直边煎锅 |
