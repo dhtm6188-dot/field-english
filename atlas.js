@@ -228,5 +228,20 @@ document.addEventListener('keydown',e=>{
   if(['ArrowRight','ArrowLeft'].includes(e.key)){e.preventDefault();openTile(null,e.key==='ArrowRight'?1:-1)}
 });
 document.addEventListener('DOMContentLoaded',()=>{
-  $('#viewer').addEventListener('close',()=>{stopSpeech();viewer?.origin?.focus({preventScroll:true})});
+  const dialog=$('#viewer');
+  dialog.addEventListener('close',()=>{stopSpeech();viewer?.origin?.focus({preventScroll:true})});
+  if('closedBy' in dialog)return;
+  // The dialog is the target for both backdrop clicks and clicks on its inner padding.
+  const onBackdrop=e=>{
+    if(e.target!==dialog)return false;
+    const r=dialog.getBoundingClientRect();
+    return e.clientX<r.left||e.clientX>=r.right||e.clientY<r.top||e.clientY>=r.bottom;
+  };
+  let startedOutside=false;
+  dialog.addEventListener('pointerdown',e=>{startedOutside=onBackdrop(e)});
+  dialog.addEventListener('pointercancel',()=>{startedOutside=false});
+  dialog.addEventListener('click',e=>{
+    if(startedOutside&&onBackdrop(e))dialog.close();
+    startedOutside=false;
+  });
 });
