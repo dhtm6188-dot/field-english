@@ -119,9 +119,10 @@ for(const line of (tileData+'\n'+houseTiles+'\n'+dailyTiles).split('\n')){
   const l=byId[id];
   let item=l.packs.flatMap(p=>p.items).find(w=>norm(w.en)===norm(en));
   if(!item){
-    const category=dailySets.has(sheetName)&&dailyTopics[id];
-    const title=category?(category[en]||category.default):
-      ['actions','moves','chores'].includes(sheetName)?'看动作学短语':l.group==='居家英语'?roomDecks[sheetName]:'看图认物';
+    const topic=communityTopics[sheetName];
+    const category=!topic&&dailySets.has(sheetName)&&dailyTopics[id];
+    const title=topic || (category?(category[en]||category.default):
+      ['actions','moves','chores'].includes(sheetName)?'看动作学短语':l.group==='居家英语'?roomDecks[sheetName]:'看图认物');
     let pack=l.packs.find(p=>p.title===title);
     if(!pack&&category)throw Error(id+' · 未找到词组 '+title);
     if(!pack){pack={title,items:[]};l.packs.push(pack)}

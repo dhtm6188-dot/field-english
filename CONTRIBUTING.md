@@ -1,5 +1,19 @@
 # Contributing to How Do You Say It? · 贡献指南
 
+## Pictures
+
+[Find an object · 搜索选题](https://dhtm6188-dot.github.io/field-english/pictures.html) · [GitHub list · 仓库清单](docs/PICTURES-TODO.md)
+
+1. Pick one ID. Check open issues for that ID before using **Help**. If someone has started, join the existing issue. 先查认领，已有帖子就在原帖补充。
+2. Keep the ID in the title. Offer an original image, a local name or an example. No code required. 保留标题里的编号。可以先认领，也可以直接提供图片、译名或例句。
+3. Show one recognizable object on a plain background. Leave space around it and avoid words, logos and personal information. Describe your source, including any generation tool, and confirm permission under the [project license](LICENSE). 一张图画清一种物品，四周留白，去掉文字、商标和个人信息。说明来源和所用工具，确认有权按项目许可分享。仅认领不涉及授权。
+
+### Maintaining the list · 维护清单
+
+The live page matches the plan to the illustrated course. After adding pictures, run `node tools/pictures.cjs --write` and `node tests/content.cjs`. Commit regenerated documents and CSV with the lesson. CI checks for stale exports.
+
+固定编号在 `data/picture-plan.csv`，共 1,987 项。不要删掉已收录的行或重排编号。补图后运行上述命令，和图卡一起提交。网页按课程实时计算，GitHub 文档和下载表由脚本生成。只有实际配图的词条计数，认领或纯文字投稿不会扣减。撤回图片后对应选题会重新出现。同义词先在 `data/objects.js` 归并。调整选题前先查相关 Issue，说明理由并保留原编号的变更记录。暂不支持字段内的英文逗号或换行。
+
 ## Add a language · 贡献当地说法
 
 The main course pairs Chinese and English. We welcome a single natural expression or an entire set in another language. Choose [日本語](https://github.com/dhtm6188-dot/field-english/issues/new?template=language-ja.md), [français](https://github.com/dhtm6188-dot/field-english/issues/new?template=language-fr.md), [español](https://github.com/dhtm6188-dot/field-english/issues/new?template=language-es.md) or [any other language](https://github.com/dhtm6188-dot/field-english/issues/new?template=language.md). No coding or translation into English is required.

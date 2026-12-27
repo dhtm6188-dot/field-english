@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>一起补图 · Picture checklist | How Do You Say It?</title>
+<link rel="icon" href="assets/brand/favicon.svg">
+<link rel="stylesheet" href="pictures.css">
+</head>
+<body>
+<header><nav><a href="index.html"><img width="38" height="38" src="assets/brand/chairs.webp" alt="">How Do You Say It?</a><a href="index.html#atlas">看图认词 · Pictures ↗</a></nav></header>
+<main>
+<section>
+<p class="tag">3,000 OBJECTS &nbsp; / &nbsp; 图卡共建</p>
+<h1>一起补图 <span>Picture checklist</span></h1>
+<p id="meter">正在核对课程… Checking the course…</p>
+<progress max="3000" aria-label="已配图 · Illustrated"></progress>
+<p>先查编号是否有人认领。已有帖子就去接着聊，也可以只贡献一句日常说法。图卡收录后自动移出待补清单。</p>
+<p lang="en">Check for an open issue before claiming an ID. Join that thread or offer an original picture or phrase. Items leave the list once illustrated in the course.</p>
+<div class="links"><a href="https://github.com/dhtm6188-dot/field-english/blob/main/CONTRIBUTING.md#pictures">投稿指南 · Guide ↗</a><a href="docs/pictures-todo.csv" download>待补 CSV ↓</a><a href="data/picture-plan.csv" download>全部编号 · All IDs ↓</a></div>
+</section>
+<form role="search">
+<input aria-label="搜索 Search" type="search" placeholder="中文、English、P0201" id="query" maxlength="100">
+<select id="group" aria-label="分类 Topic"><option value="">全部分类 · All topics</option></select>
+<select id="status" aria-label="状态 Status"><option value="open">待补 · Open</option><option value="done">已收录 · Added</option><option value="all">全部 · All</option></select>
+<button type="reset">重置 · Reset</button>
+</form>
+<p id="count" role="status"></p>
+<div id="results"></div>
+<footer><button id="prev">← 上页 · Previous</button><span id="page"></span><button id="next">下页 · Next →</button></footer>
+<noscript><a href="https://github.com/dhtm6188-dot/field-english/blob/main/docs/PICTURES-TODO.md">GitHub 清单 · Full list</a></noscript>
+</main>
+<script src="lessons.js"></script>
+<script src="data/topics.js"></script>
+<script src="data/conversations.js"></script>
+<script src="data/paths.js"></script>
+<script src="data/visual.js"></script>
+<script src="data/tiles.js"></script>
+<script src="data/daily.js"></script>
+<script src="data/house.js"></script>
+<script src="data/housecards.js"></script>
+<script src="data/catalog.js"></script>
+<script src="data/objects.js"></script>
+<script src="pictures-plan.js"></script>
+<script src="pictures.js"></script>
+</body>
+</html>

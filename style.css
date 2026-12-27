@@ -480,3 +480,13 @@ html:lang(en) .tip b{margin-right:6px}
 .tile.errands{background-image:url(assets/atlas/errands.webp)}
 .tile.supplies{background-image:url(assets/atlas/supplies.webp)}
 @media(min-width:901px){.dailySets{grid-template-columns:repeat(3,minmax(0,1fr))}.dailySets .tile{width:30%}}
+.tile.bakery{background-image:url(assets/atlas/bakery.webp)}
+.tile.quickmeal{background-image:url(assets/atlas/quickmeal.webp)}
+.tile.homemeal{background-image:url(assets/atlas/homemeal.webp)}
+.tile.market{background-image:url(assets/atlas/market.webp)}
+.tile.snacks{background-image:url(assets/atlas/snacks.webp)}
+.tile.commute{background-image:url(assets/atlas/commute.webp)}
+.tile.dress{background-image:url(assets/atlas/dress.webp)}
+.tile.carekit{background-image:url(assets/atlas/carekit.webp)}
+.freshSets a div{min-width:0;overflow-wrap:anywhere}
+.coverage a{color:#a8321c;text-decoration:underline}

@@ -217,3 +217,27 @@ for(const header of dailyTiles.split('\n').filter(row=>row.startsWith('#'))){
     assert.ok(edges[0]===0&&edges[5]===1254&&edges.slice(1).every((e,i)=>e>edges[i]),id);
   }
 }
+
+// The community page, both READMEs and the downloadable queue use the live inventory.
+require('../tools/pictures.cjs');
+const plan=require('../pictures-plan.js');
+const planText=fs.readFileSync(path.join(root,'data/picture-plan.csv'),'utf8');
+const open=keys=>plan(planText,keys,objectKey).filter(o=>!o.done).map(o=>o.id);
+const before=open(objectKeys);
+const next=plan(planText,objectKeys,objectKey).find(o=>!o.done);
+if(next){
+  const trial=new Set(objectKeys);
+  trial.add(next.key);
+  assert.deepEqual(open(trial),before.filter(id=>id!==next.id));
+  trial.delete(next.key);
+  assert.deepEqual(open(trial),before);
+}
+const header='ID,English,中文,Topic,分类,Group\n';
+const item='P0001,parcel,包裹,Mail,邮寄,mail';
+assert.ok(plan(header+item,objectKeys,objectKey)[0].done);
+assert.throws(()=>plan(header+item+'\nP0002,package,快递,Mail,邮寄,mail',objectKeys,objectKey));
+assert.throws(()=>plan(header+item+'\nP0001,stamp,邮票,Mail,邮寄,mail',objectKeys,objectKey));
+assert.ok(fs.existsSync(path.join(root,'.github/ISSUE_TEMPLATE/picture.md')));
+const boardHtml=fs.readFileSync(path.join(root,'pictures.html'),'utf8');
+const boardScripts=[...boardHtml.matchAll(/<script src="([^"]+)"/g)].map(m=>fs.readFileSync(path.join(root,m[1]),'utf8'));
+new (require('node:vm').Script)(boardScripts.join('\n'));

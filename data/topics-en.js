@@ -1,5 +1,13 @@
 // English names for the original topic labels. Progress keys stay language-independent.
 const topicNames = {
+  "面包与早餐": "Breakfast and bakery",
+  "快餐与简餐": "Quick meals",
+  "中餐与亚洲家常菜": "Everyday Asian dishes",
+  "菜场与果摊": "Fresh market",
+  "零食与甜点": "Snacks and desserts",
+  "上下班与换乘": "Getting around",
+  "衣橱里的常穿款": "Everyday clothing",
+  "家用护理与药房": "Home care and pharmacy",
   "先学这些": "Start here",
   "看图认物": "Picture cards",
   "图中细节": "In the picture",
