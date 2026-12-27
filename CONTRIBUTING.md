@@ -18,6 +18,8 @@ The live page matches the plan to the illustrated course. After adding pictures,
 
 Each illustrated object belongs to one topic in `data/flashcards.js`. Select a whole picture set or a range of zero-based slots. Use an existing lesson key for extra sentences in `data/card-examples.js`. Provide both translations and explain any informal phrase. Run `node tests/content.cjs` to check coverage and `node tools/flashcards.cjs > flashcards.csv` to export the cards.
 
+Include both accents and word meanings for new multiword cards. See the [pronunciation guide](docs/PRONUNCIATION.md) for the CMUdict attribution, file format and tests. 新增图卡请核对美音、英音及分词释义，注意词形和语境。
+
 在 `data/flashcards.js` 中安排主题，独立图卡按图组或从零开始的格子编号段分配。场景标记可按场景或具体词条归类。基础例句沿用课程内容，补充例句放在 `data/card-examples.js`，用原有词卡编号匹配语义。进阶句和口语句都需附中文，口语句另附表达与释义。每个物品最多三句。
 
 ## Add a language · 贡献当地说法

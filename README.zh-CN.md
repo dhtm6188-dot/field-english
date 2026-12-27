@@ -23,9 +23,11 @@
 
 看见篮球，先试着说 basketball，再听 “Grab your basketball. Let’s shoot some hoops!”（拿上篮球，咱们去投会儿篮吧！）。每张卡有图片、中文释义和 1 至 3 句双语例句。运动篇 77 张和购物篇 31 张都附有进阶句，部分卡片还解释口语表达。
 
+3,000 张图解单词卡都有美式、英式参考音标。相同读法只列一次，不同的音用粗体标出。1,851 张多词卡支持 **分词听**。打开 [yoga mat（瑜伽垫）](https://dhtm6188-dot.github.io/field-english/?lang=zh#cards/sports/7)，可以分别听 yoga 和 mat，查看各自的音标和词义。[音标来源与重音说明](docs/PRONUNCIATION.md)
+
 点 **US** 或 **UK** 听单词，点例句听整句。实际口音取决于设备上的英语语音。部分词还列出另一种常用说法，例如英国超市里的 shopping trolley。打开「看图自测」可以先遮住答案。手机左右滑动、电脑按方向键翻卡，点「再练」或「记住了」更新今日复习。浏览位置和收藏都存在当前浏览器。
 
-![运动篇的篮球单词卡](docs/flashcard.png)
+![瑜伽垫单词卡的美音、英音和分词试听](docs/flashcard.png)
 
 ## 场景预览
 

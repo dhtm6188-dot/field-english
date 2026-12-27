@@ -67,7 +67,7 @@ function stopSpeech(){
 function speak(el){
   stopSpeech();
   if(!('speechSynthesis' in window))return message(ui('当前浏览器不支持朗读','Speech playback is unavailable in this browser.'));
-  const u=new SpeechSynthesisUtterance(el.dataset.say);
+  const u=new SpeechSynthesisUtterance(el.dataset.spoken||el.dataset.say);
   u.lang='en-'+state.accent;
   const voices=speechSynthesis.getVoices().filter(v=>v.lang.replace('_','-').toLowerCase()===u.lang.toLowerCase());
   u.voice=voices.find(v=>v.localService)||voices[0]||null;
@@ -84,6 +84,7 @@ function speak(el){
 }
 const speakBtn = text=>`<button class="icon sound" aria-label="${ui('朗读','Play')} ${escapeHtml(text)}" data-say="${escapeHtml(text)}">${icon('sound',17)}</button>`;
 function accent(){
+  updatePartAccent(state.accent);
   document.querySelectorAll('.wordVoice').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.region===state.accent)));
   $('#accent').innerHTML=icon('sound',19)+(state.accent==='US'?ui('美音','US'):ui('英音','UK'))+icon('down',14);
 }

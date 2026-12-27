@@ -2,6 +2,8 @@
 
 2026-12-27 核对。词条、例句和对话为项目编写的练习材料。航班号、门号、价格、地址和人物行程仅供练习。以下资料用于核对特定语境和名称，并非对全部内容的母语审校。
 
+- 图解单词卡的美音以 CMUdict 为基础，结合规则和人工补充形成英美音标。[来源、许可与校对说明](PRONUNCIATION.md)
+
 - 机场场景采用旧金山国际机场作为一个地区示例。参阅 [国际到达](https://www.flysfo.com/passengers/travel-tips/international-travel/arrivals)、[国际转机](https://www.flysfo.com/passengers/travel-tips/international-travel/connections) 和 [网约车上下客区](https://www.flysfo.com/passengers/ground-transportation/lyft-uber-rides)。航站楼、运营商和预先清关情况会影响实际路线。
 - 应用场景只介绍名称和用途。参阅 [Google 产品目录](https://about.google/products/) 和 [Meta 公司及旗下应用介绍](https://about.fb.com/news/2021/10/facebook-company-is-now-meta/)。产品名归各自权利人所有。
 - 英式俚语 knackered 的非正式语气和语义参见 [Collins English Dictionary](https://www.collinsdictionary.com/dictionary/english/knackered)。本项目的地域说明表示常见用法，也可能在其他地区听到。

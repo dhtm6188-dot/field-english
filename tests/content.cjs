@@ -330,3 +330,56 @@ assert.equal(cardChapters.get('sports').cards[0].w.en,'basketball');
 assert.equal(cardChapters.get('shopping').cards[0].uk,'shopping trolley');
 assert.equal(cardLocations.get('zucchini').uk,'courgette');
 console.log('Flashcards:',cardLocations.size,'cards in',cardChapters.size,'topics');
+
+const {pronunciationFor,ipaLexicon,partGlosses,focusOverrides,spokenForm}=require('../tools/catalog.cjs');
+const spellings=new Set();
+let splitCards=0, sharedCards=0;
+function checkIPA(value,term){
+  assert.match(value,/^[abdefhijklmnoprstuvwzæðŋɑɒɔəɚɜɝɡɪʃʊʌʒˈˌː̃θ. ]+$/u,term);
+  assert.doesNotMatch(value,/^ | $|  |[.ˌˈ]{2}|[.ˌˈ]( |$)|undefined/,term);
+}
+for(const {w,uk} of cardLocations.values()){
+  const main=pronunciationFor(w.en);
+  if(main.words.length>1)splitCards++;
+  if(main.US===main.GB)sharedCards++;
+  for(const term of [w.en,uk].filter(Boolean)){
+    const spelling=term.replaceAll('’',"'");
+    spellings.add(spelling);
+    const p=pronunciationFor(term);
+    assert.equal(p.words.map(w=>w.term).join(' '),spelling);
+    for(const region of ['US','GB']){
+      checkIPA(p[region],term);
+      assert.equal(p[region].split(' ').length,p.words.length,term);
+      if(p.words.length>1)assert.equal(p[region].split('ˈ').length,2,term);
+      for(const part of p.words){
+        checkIPA(part[region],term);
+        if(p.words.length>1)assert.match(part.zh,/[一-龥]/,term);
+      }
+    }
+  }
+}
+for(const [term,gloss] of partGlosses){
+  assert.ok(spellings.has(term),term);
+  assert.equal(gloss.split('|').length,term.split(' ').length,term);
+}
+for(const [term,focus] of focusOverrides){
+  assert.ok(spellings.has(term)&&Number.isInteger(focus)&&focus>=0&&focus<term.split(' ').length,term);
+}
+for(const [term,us,gb=us] of [
+  ['yoga mat','ˈjoʊ.ɡə mæt','ˈjəʊ.ɡə mæt'],
+  ['dumbbells','ˈdʌm.belz'],
+  ['basketball','ˈbæs.kət.bɑːl','ˈbɑː.skɪt.bɔːl'],
+  ['ice cream scoop','ˈaɪs kriːm skuːp'],
+  ['pencil lead','ˈpen.səl led'],
+  ['bow tie','ˈboʊ taɪ','ˈbəʊ taɪ']
+]){
+  assert.equal(pronunciationFor(term).US,us,term);
+  assert.equal(pronunciationFor(term).GB,gb,term);
+}
+assert.equal(pronunciationFor('bass guitar').words[0].US,'beɪs');
+assert.equal(pronunciationFor('hot water bottle cover').words.length,4);
+assert.equal(pronunciationFor('nail file').words[1].zh,'锉刀');
+assert.equal(pronunciationFor('file cabinet').words[0].zh,'文件');
+assert.equal(pronunciationFor('chest of drawers').words[0].zh,'柜子');
+assert.equal(spokenForm('USB flash drive'),'U S B flash drive');
+console.log('IPA:',ipaLexicon.size,'word forms,',splitCards,'multiword cards,',sharedCards,'shared US/UK forms');

@@ -23,6 +23,8 @@ The separate [multilingual preview](https://dhtm6188-dot.github.io/field-english
 
 Learn basketball in context with “Grab your basketball. Let’s shoot some hoops!” Each card pairs a picture with a Chinese meaning and one to three bilingual examples. All 77 sports cards and 31 shopping cards include a longer example. Selected cards explain informal phrases.
 
+All 3,000 picture cards show US and UK IPA. Matching transcriptions appear once. When they differ, the changed sounds are bold. Try [yoga mat](https://dhtm6188-dot.github.io/field-english/?lang=en#cards/sports/7) and select **Hear each word** to hear *yoga* and *mat* separately. This works on 1,851 multiword cards. [IPA sources, stress and limitations](docs/PRONUNCIATION.md)
+
 Cards open in English first. Choose **Show Chinese** for the meaning and sentence translations on the current card. Tap **US** or **UK** to hear the word, then tap a sentence to hear it in that accent. Voices depend on your device. Regional terms such as *shopping trolley* have their own playback. Turn on **Picture first** to hide answers. Swipe or use the arrow keys, then choose **Review** or **Got it** to schedule practice. This browser remembers your place and saved words.
 
 ![Shopping cart flashcard](docs/flashcard-en.png)

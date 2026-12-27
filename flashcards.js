@@ -51,9 +51,62 @@ function flashLibrary(){
     <a class="btn" href="${flashHref(start,flashPosition(start))}">${resume} · ${chapterName(start)} ${icon('arrow',16)}</a></div>
     <div class="flashGrid">${topics}</div></section>`;
 }
-function wordVoice(text,region,caption){
-  const selected=region===state.accent;
-  return `<button type="button" class="wordVoice" data-say="${escapeHtml(text)}" data-region="${region}" aria-pressed="${selected}" aria-label="${region==='GB'?ui('英式发音','UK pronunciation'):ui('美式发音','US pronunciation')} ${escapeHtml(text)}">${icon('sound',17)} ${caption}</button>`;
+// Compare phonemes within each word. Highlight vowel pairs as a unit, not
+// just one character of a diphthong such as /oʊ/ versus /əʊ/.
+function accentDifference(first,second){
+  const units=s=>s.match(/tʃ|dʒ|oʊ|əʊ|eɪ|aɪ|ɔɪ|aʊ|eə|ɪə|ʊə|.ː|./gu);
+  const a=units(first),b=units(second);
+  const cost=Array.from({length:a.length+1},()=>new Uint16Array(b.length+1));
+  for(let i=a.length-1;i>=0;i--)for(let j=b.length-1;j>=0;j--){
+    cost[i][j]=a[i]===b[j]?1+cost[i+1][j+1]:Math.max(cost[i+1][j],cost[i][j+1]);
+  }
+  let html='',diff='',i=0,j=0;
+  function flush(){if(diff)html+='<b>'+escapeHtml(diff)+'</b>';diff=''}
+  while(i<a.length){
+    if(a[i]===b[j]){flush();html+=escapeHtml(a[i++]);j++}
+    else if(j===b.length||cost[i+1][j]>=cost[i][j+1])diff+=a[i++];
+    else j++;
+  }
+  flush();return html;
+}
+function ipaLabel(value,other=value){
+  const alt=other.split(' ');
+  const text=value.split(' ').map((word,i)=>word===alt[i]?escapeHtml(word):accentDifference(word,alt[i])).join(' ');
+  return `<span class="ipa" lang="en-fonipa">/${text}/</span>`;
+}
+function wordVoice(text,region,phonetic=''){
+  const label=region==='GB'?ui('英式发音','UK pronunciation'):ui('美式发音','US pronunciation');
+  return `<button type="button" class="wordVoice" data-say="${escapeHtml(text)}" data-spoken="${escapeHtml(spokenForm(text))}" data-region="${region}" aria-pressed="${region===state.accent}" aria-label="${label} ${escapeHtml(text)}"><span class="regionalCaption">${icon('sound',17)} ${region==='GB'?'UK':'US'}</span>${phonetic}</button>`;
+}
+function flashPronunciation(item){
+  const {en,zh}=item.w;
+  const {US,GB,words}=pronunciationFor(en);
+  const same=US===GB;
+  const length=Math.max(US.length,GB.length);
+  const voices=same?ipaLabel(US)+wordVoice(en,'US')+wordVoice(en,'GB'):
+    wordVoice(en,'US',ipaLabel(US,GB))+wordVoice(en,'GB',ipaLabel(GB,US));
+  return `<div class="phonetics ${same?'shared':'different'}${length>13?' longIpa':''}">${voices}</div>
+    <div class="phoneticTools">
+      <p class="meaning" lang="zh-CN">${escapeHtml(zh)}</p>
+      <div class="ipaActions">
+        ${words.length>1?`<button type="button" class="breakToggle" data-split aria-controls="wordParts" aria-expanded="false">${ui('分词听','Hear each word')} ${icon('down',16)}</button>`:''}
+        ${english?`<button class="showChinese" data-translate aria-expanded="false">${icon('translate',16)} <span>Show Chinese</span></button>`:''}
+      </div>
+    </div>
+    ${words.length>1?`<div class="wordParts" id="wordParts" hidden>${words.map(part=>{
+      const text=escapeHtml(part.term);
+      return `<button type="button" class="piece" data-say="${text}" data-spoken="${escapeHtml(spokenForm(part.term))}">
+        <strong lang="en">${text}</strong>${icon('sound',17)}
+        <span class="partDetails"><span class="partIpa" data-us="${escapeHtml(part.US)}" data-gb="${escapeHtml(part.GB)}">${ipaLabel(part[state.accent])}</span>
+        <span lang="zh-CN" class="zhPart">${escapeHtml(part.zh)}</span></span>
+      </button>`;
+    }).join('')}</div>`:''}
+    ${item.uk?`<button class="regionalWord" data-region="GB" data-say="${escapeHtml(item.uk)}">${ui('英国也常说','Also in the UK')} <b lang="en">${escapeHtml(item.uk)}</b> ${ipaLabel(pronunciationFor(item.uk).GB)} ${icon('sound',15)}</button>`:''}`;
+}
+function updatePartAccent(region){
+  for(const part of document.querySelectorAll('.wordParts .partIpa')){
+    part.querySelector('.ipa').textContent='/'+(region==='GB'?part.dataset.gb:part.dataset.us)+'/';
+  }
 }
 function flashSentences(w){
   return [{ex:w.ex,cn:w.cn},...w.extra||[]].map(({ex,cn,phrase,gloss},i)=>{
@@ -82,10 +135,8 @@ function flashReader(c,pos,show=!state.cardRecall){
     <section class="studySheet ${show?'':'unseen'}">
       <div class="flashArt" aria-hidden="true">${cardImage(w)}</div>
       <div class="flashBody" aria-live="polite" data-translated="${!english}">
-      ${show?`<div class="line wordTop"><div><h2 lang="en">${word}</h2><p class="meaning" lang="zh-CN">${escapeHtml(w.zh)}</p></div>${bookmark(w)}</div>
-        <div class="voiceRow">${wordVoice(w.en,'US','US')}${wordVoice(w.en,'GB','UK')}
-        ${english?`<button class="showChinese" data-translate aria-expanded="false">${icon('translate',16)} <span>Show Chinese</span></button>`:''}</div>
-        ${a.uk?`<button class="regionalWord" data-region="GB" data-say="${escapeHtml(a.uk)}">${ui('英国也常说','Also in the UK')} <b lang="en">${escapeHtml(a.uk)}</b> ${icon('sound',15)}</button>`:''}
+      ${show?`<div class="line wordTop"><div><h2 lang="en">${word}</h2></div>${bookmark(w)}</div>
+        ${flashPronunciation(a)}
         <div class="flashExamples">${flashSentences(w)}</div>${note}`:
         `<div class="flashPrompt"><h2>${ui('这怎么说？','How do you say it?')}</h2><p class="muted">${ui('看图试着说出这个词，再核对答案。','Name the picture, then check your answer.')}</p>
         <button class="btn" data-show-card>${ui('查看答案','Show answer')} ${icon('down',16)}</button></div>`}
@@ -122,6 +173,12 @@ function currentFlash(){
 document.addEventListener('click',event=>{
   const b=event.target.closest('.flashReader button');if(!b)return;
   const {el,c,pos}=currentFlash(),d=b.dataset;
+  if('split' in d){
+    const parts=el.querySelector('#wordParts');
+    parts.hidden=!parts.hidden;
+    b.setAttribute('aria-expanded',String(!parts.hidden));
+    return;
+  }
   if('translate' in d){
     const body=el.querySelector('.flashBody');
     const next=body.dataset.translated!=='true';
