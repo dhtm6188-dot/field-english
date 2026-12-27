@@ -502,3 +502,17 @@ html:lang(en) .tip b{margin-right:6px}
 .tile.brewcup{background-image:url(assets/atlas/brewcup.webp)}
 .tile.wraps{background-image:url(assets/atlas/wraps.webp)}
 .tile.refills{background-image:url(assets/atlas/refills.webp)}
+.tile.condiments{background-image:url(assets/atlas/condiments.webp)}
+.tile.bakepantry{background-image:url(assets/atlas/bakepantry.webp)}
+.tile.grains{background-image:url(assets/atlas/grains.webp)}
+.tile.produceaisle{background-image:url(assets/atlas/produceaisle.webp)}
+.tile.fruitstand{background-image:url(assets/atlas/fruitstand.webp)}
+.tile.meatcuts{background-image:url(assets/atlas/meatcuts.webp)}
+.tile.seafood{background-image:url(assets/atlas/seafood.webp)}
+.tile.dairycase{background-image:url(assets/atlas/dairycase.webp)}
+.tile.outfit{background-image:url(assets/atlas/outfit.webp)}
+.tile.accessories{background-image:url(assets/atlas/accessories.webp)}
+.tile.fasteners{background-image:url(assets/atlas/fasteners.webp)}
+.tile.bedlinen{background-image:url(assets/atlas/bedlinen.webp)}
+.tile.stow{background-image:url(assets/atlas/stow.webp)}
+.tile.organize{background-image:url(assets/atlas/organize.webp)}

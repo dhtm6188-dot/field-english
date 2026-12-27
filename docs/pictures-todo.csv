@@ -2,52 +2,7 @@
 P0259,hair extension,接发片,Beauty and hair,梳妆与美发,beauty
 P0260,wig,假发,Beauty and hair,梳妆与美发,beauty
 P0262,barber cape,理发围布,Beauty and hair,梳妆与美发,beauty
-P0265,hair stick,发簪,Beauty and hair,梳妆与美发,beauty
 P0266,shower mirror,防雾镜,Beauty and hair,梳妆与美发,beauty
-P0309,dining table,餐桌,Furniture and storage,家具与收纳,homeware
-P0310,side table,边桌,Furniture and storage,家具与收纳,homeware
-P0311,bedside shelf,床头搁板,Furniture and storage,家具与收纳,homeware
-P0312,sofa bed,沙发床,Furniture and storage,家具与收纳,homeware
-P0313,futon,日式铺垫床,Furniture and storage,家具与收纳,homeware
-P0314,daybed,坐卧两用床,Furniture and storage,家具与收纳,homeware
-P0315,loft bed,高架床,Furniture and storage,家具与收纳,homeware
-P0316,mattress protector,床垫保护罩,Furniture and storage,家具与收纳,homeware
-P0317,mattress topper,床垫加厚层,Furniture and storage,家具与收纳,homeware
-P0318,bed skirt,床裙,Furniture and storage,家具与收纳,homeware
-P0319,duvet,羽绒被芯,Furniture and storage,家具与收纳,homeware
-P0320,duvet cover,被套,Furniture and storage,家具与收纳,homeware
-P0321,flat sheet,平床单,Furniture and storage,家具与收纳,homeware
-P0322,bedspread,床罩,Furniture and storage,家具与收纳,homeware
-P0323,bolster,圆柱靠枕,Furniture and storage,家具与收纳,homeware
-P0324,weighted blanket,重力毯,Furniture and storage,家具与收纳,homeware
-P0325,pillow protector,枕芯保护套,Furniture and storage,家具与收纳,homeware
-P0326,bed canopy,床幔,Furniture and storage,家具与收纳,homeware
-P0327,mosquito net,蚊帐,Furniture and storage,家具与收纳,homeware
-P0328,bedside rail,床边护栏,Furniture and storage,家具与收纳,homeware
-P0329,sectional sofa,组合转角沙发,Furniture and storage,家具与收纳,homeware
-P0330,chaise longue,贵妃椅,Furniture and storage,家具与收纳,homeware
-P0331,bar stool,高脚吧凳,Furniture and storage,家具与收纳,homeware
-P0332,folding table,折叠桌,Furniture and storage,家具与收纳,homeware
-P0333,dining bench,餐桌长凳,Furniture and storage,家具与收纳,homeware
-P0334,writing desk,写字台,Furniture and storage,家具与收纳,homeware
-P0335,standing desk,升降桌,Furniture and storage,家具与收纳,homeware
-P0336,sideboard,餐边柜,Furniture and storage,家具与收纳,homeware
-P0337,china cabinet,餐具柜,Furniture and storage,家具与收纳,homeware
-P0338,coat closet,大衣橱,Furniture and storage,家具与收纳,homeware
-P0339,shoe cabinet,鞋柜,Furniture and storage,家具与收纳,homeware
-P0340,key cabinet,钥匙柜,Furniture and storage,家具与收纳,homeware
-P0342,wall shelf,壁挂架,Furniture and storage,家具与收纳,homeware
-P0343,corner shelf,转角架,Furniture and storage,家具与收纳,homeware
-P0344,floating shelf,悬浮搁板,Furniture and storage,家具与收纳,homeware
-P0347,belt hanger,皮带架,Furniture and storage,家具与收纳,homeware
-P0348,drawer pull,抽屉拉手,Furniture and storage,家具与收纳,homeware
-P0350,umbrella cover,伞套,Furniture and storage,家具与收纳,homeware
-P0351,blanket chest,被褥箱,Furniture and storage,家具与收纳,homeware
-P0352,jewelry stand,首饰架,Furniture and storage,家具与收纳,homeware
-P0353,hat box,帽盒,Furniture and storage,家具与收纳,homeware
-P0354,suitcase cover,行李箱套,Furniture and storage,家具与收纳,homeware
-P0355,cable organizer,理线盒,Furniture and storage,家具与收纳,homeware
-P0357,felt furniture pad,家具脚垫,Furniture and storage,家具与收纳,homeware
 P0358,sliding door,推拉门,Home fixtures,门窗与水电,fixtures
 P0359,screen door,纱门,Home fixtures,门窗与水电,fixtures
 P0360,storm door,外层防风门,Home fixtures,门窗与水电,fixtures
@@ -87,248 +42,6 @@ P0403,light socket,灯座,Home fixtures,门窗与水电,fixtures
 P0404,pull chain,拉链开关,Home fixtures,门窗与水电,fixtures
 P0405,ceiling light,吸顶灯,Home fixtures,门窗与水电,fixtures
 P0406,wall sconce,壁灯,Home fixtures,门窗与水电,fixtures
-P0454,sparkling water,气泡水,Drinks and packaging,饮料与日常包装,drinks
-P0455,mineral water,矿泉水,Drinks and packaging,饮料与日常包装,drinks
-P0456,soy milk,豆浆,Drinks and packaging,饮料与日常包装,drinks
-P0457,oat milk,燕麦奶,Drinks and packaging,饮料与日常包装,drinks
-P0458,coconut water,椰子水,Drinks and packaging,饮料与日常包装,drinks
-P0459,black tea,红茶,Drinks and packaging,饮料与日常包装,drinks
-P0460,green tea,绿茶,Drinks and packaging,饮料与日常包装,drinks
-P0461,flower tea,花草茶,Drinks and packaging,饮料与日常包装,drinks
-P0462,iced coffee,冰咖啡,Drinks and packaging,饮料与日常包装,drinks
-P0463,tea leaves,茶叶,Drinks and packaging,饮料与日常包装,drinks
-P0464,coffee grounds,咖啡粉,Drinks and packaging,饮料与日常包装,drinks
-P0465,coffee pod,咖啡胶囊,Drinks and packaging,饮料与日常包装,drinks
-P0489,soy sauce,酱油,Pantry ingredients,调味品与烘焙原料,sauces
-P0490,oyster sauce,蚝油,Pantry ingredients,调味品与烘焙原料,sauces
-P0491,fish sauce,鱼露,Pantry ingredients,调味品与烘焙原料,sauces
-P0492,rice vinegar,米醋,Pantry ingredients,调味品与烘焙原料,sauces
-P0493,sesame oil,香油,Pantry ingredients,调味品与烘焙原料,sauces
-P0494,chili oil,辣椒油,Pantry ingredients,调味品与烘焙原料,sauces
-P0495,chili crisp,油辣椒,Pantry ingredients,调味品与烘焙原料,sauces
-P0496,hoisin sauce,海鲜酱,Pantry ingredients,调味品与烘焙原料,sauces
-P0497,bean paste,豆酱,Pantry ingredients,调味品与烘焙原料,sauces
-P0498,mayonnaise,蛋黄酱,Pantry ingredients,调味品与烘焙原料,sauces
-P0499,hot sauce,辣椒酱,Pantry ingredients,调味品与烘焙原料,sauces
-P0500,barbecue sauce,烧烤酱,Pantry ingredients,调味品与烘焙原料,sauces
-P0501,tomato paste,浓缩番茄膏,Pantry ingredients,调味品与烘焙原料,sauces
-P0502,salad dressing,沙拉酱,Pantry ingredients,调味品与烘焙原料,sauces
-P0503,pickles,腌黄瓜,Pantry ingredients,调味品与烘焙原料,sauces
-P0504,olives,橄榄,Pantry ingredients,调味品与烘焙原料,sauces
-P0505,capers,刺山柑,Pantry ingredients,调味品与烘焙原料,sauces
-P0506,pesto,青酱,Pantry ingredients,调味品与烘焙原料,sauces
-P0507,hummus,鹰嘴豆泥,Pantry ingredients,调味品与烘焙原料,sauces
-P0508,tahini,芝麻酱,Pantry ingredients,调味品与烘焙原料,sauces
-P0509,sugar,白糖,Pantry ingredients,调味品与烘焙原料,sauces
-P0510,brown sugar,棕糖,Pantry ingredients,调味品与烘焙原料,sauces
-P0511,powdered sugar,糖粉,Pantry ingredients,调味品与烘焙原料,sauces
-P0512,sugar cubes,方糖,Pantry ingredients,调味品与烘焙原料,sauces
-P0513,yeast,酵母,Pantry ingredients,调味品与烘焙原料,sauces
-P0514,baking powder,泡打粉,Pantry ingredients,调味品与烘焙原料,sauces
-P0515,baking soda,小苏打,Pantry ingredients,调味品与烘焙原料,sauces
-P0516,cornstarch,玉米淀粉,Pantry ingredients,调味品与烘焙原料,sauces
-P0517,cocoa powder,可可粉,Pantry ingredients,调味品与烘焙原料,sauces
-P0518,chocolate chips,巧克力豆,Pantry ingredients,调味品与烘焙原料,sauces
-P0519,vanilla extract,香草精,Pantry ingredients,调味品与烘焙原料,sauces
-P0520,vanilla bean,香草荚,Pantry ingredients,调味品与烘焙原料,sauces
-P0521,white pepper,白胡椒,Pantry ingredients,调味品与烘焙原料,sauces
-P0522,curry powder,咖喱粉,Pantry ingredients,调味品与烘焙原料,sauces
-P0523,turmeric,姜黄粉,Pantry ingredients,调味品与烘焙原料,sauces
-P0524,Sichuan peppercorns,花椒,Pantry ingredients,调味品与烘焙原料,sauces
-P0525,paprika,红椒粉,Pantry ingredients,调味品与烘焙原料,sauces
-P0526,coriander seeds,芫荽籽,Pantry ingredients,调味品与烘焙原料,sauces
-P0527,bouillon cube,浓汤块,Pantry ingredients,调味品与烘焙原料,sauces
-P0528,brown rice,糙米,Grains and fresh food,五谷与生鲜,staples
-P0529,glutinous rice,糯米,Grains and fresh food,五谷与生鲜,staples
-P0530,black rice,黑米,Grains and fresh food,五谷与生鲜,staples
-P0531,millet,小米,Grains and fresh food,五谷与生鲜,staples
-P0532,barley,大麦,Grains and fresh food,五谷与生鲜,staples
-P0533,buckwheat,荞麦,Grains and fresh food,五谷与生鲜,staples
-P0534,quinoa,藜麦,Grains and fresh food,五谷与生鲜,staples
-P0535,wheat,小麦,Grains and fresh food,五谷与生鲜,staples
-P0536,cornmeal,玉米粉,Grains and fresh food,五谷与生鲜,staples
-P0537,sago,西米,Grains and fresh food,五谷与生鲜,staples
-P0538,kidney beans,红腰豆,Grains and fresh food,五谷与生鲜,staples
-P0539,mung beans,绿豆,Grains and fresh food,五谷与生鲜,staples
-P0540,adzuki beans,红豆,Grains and fresh food,五谷与生鲜,staples
-P0541,broad beans,蚕豆,Grains and fresh food,五谷与生鲜,staples
-P0542,soybeans,大豆,Grains and fresh food,五谷与生鲜,staples
-P0543,black-eyed peas,黑眼豆,Grains and fresh food,五谷与生鲜,staples
-P0544,pumpkin seeds,南瓜籽,Grains and fresh food,五谷与生鲜,staples
-P0545,pine nuts,松子,Grains and fresh food,五谷与生鲜,staples
-P0546,pecan,碧根果,Grains and fresh food,五谷与生鲜,staples
-P0547,Chinese yam,山药,Grains and fresh food,五谷与生鲜,staples
-P0548,water chestnut,荸荠,Grains and fresh food,五谷与生鲜,staples
-P0549,garlic scapes,蒜薹,Grains and fresh food,五谷与生鲜,staples
-P0550,chives,细香葱,Grains and fresh food,五谷与生鲜,staples
-P0551,Chinese chives,韭菜,Grains and fresh food,五谷与生鲜,staples
-P0552,pea shoots,豌豆苗,Grains and fresh food,五谷与生鲜,staples
-P0553,snap peas,甜脆豌豆,Grains and fresh food,五谷与生鲜,staples
-P0554,green bell pepper,青椒,Grains and fresh food,五谷与生鲜,staples
-P0555,jalapeño,墨西哥辣椒,Grains and fresh food,五谷与生鲜,staples
-P0556,artichoke,洋蓟,Grains and fresh food,五谷与生鲜,staples
-P0557,fennel,茴香头,Grains and fresh food,五谷与生鲜,staples
-P0558,kohlrabi,球茎甘蓝,Grains and fresh food,五谷与生鲜,staples
-P0559,endive,苦苣,Grains and fresh food,五谷与生鲜,staples
-P0560,rhubarb,食用大黄,Grains and fresh food,五谷与生鲜,staples
-P0561,beet greens,甜菜叶,Grains and fresh food,五谷与生鲜,staples
-P0562,lemongrass,香茅,Grains and fresh food,五谷与生鲜,staples
-P0563,king oyster mushroom,杏鲍菇,Grains and fresh food,五谷与生鲜,staples
-P0564,portobello mushroom,大褐菇,Grains and fresh food,五谷与生鲜,staples
-P0565,pumpkin blossom,南瓜花,Grains and fresh food,五谷与生鲜,staples
-P0566,apricot,杏,Grains and fresh food,五谷与生鲜,staples
-P0567,nectarine,油桃,Grains and fresh food,五谷与生鲜,staples
-P0568,guava,番石榴,Grains and fresh food,五谷与生鲜,staples
-P0569,passion fruit,百香果,Grains and fresh food,五谷与生鲜,staples
-P0570,pomelo,柚子,Grains and fresh food,五谷与生鲜,staples
-P0571,longan,龙眼,Grains and fresh food,五谷与生鲜,staples
-P0572,durian,榴莲,Grains and fresh food,五谷与生鲜,staples
-P0573,mangosteen,山竹,Grains and fresh food,五谷与生鲜,staples
-P0574,star fruit,杨桃,Grains and fresh food,五谷与生鲜,staples
-P0575,jackfruit,菠萝蜜,Grains and fresh food,五谷与生鲜,staples
-P0576,cranberries,蔓越莓,Grains and fresh food,五谷与生鲜,staples
-P0577,gooseberries,醋栗,Grains and fresh food,五谷与生鲜,staples
-P0578,blackcurrants,黑加仑,Grains and fresh food,五谷与生鲜,staples
-P0579,mulberries,桑葚,Grains and fresh food,五谷与生鲜,staples
-P0580,custard apple,番荔枝,Grains and fresh food,五谷与生鲜,staples
-P0581,loquat,枇杷,Grains and fresh food,五谷与生鲜,staples
-P0582,jujube,鲜枣,Grains and fresh food,五谷与生鲜,staples
-P0583,rambutan,红毛丹,Grains and fresh food,五谷与生鲜,staples
-P0584,dried mango,芒果干,Grains and fresh food,五谷与生鲜,staples
-P0585,prunes,西梅干,Grains and fresh food,五谷与生鲜,staples
-P0586,lamb chop,羊排,Meat and dairy,鱼肉蛋奶,protein
-P0587,rack of lamb,整架羊排,Meat and dairy,鱼肉蛋奶,protein
-P0588,lamb shank,羊小腿,Meat and dairy,鱼肉蛋奶,protein
-P0589,veal,小牛肉,Meat and dairy,鱼肉蛋奶,protein
-P0590,duck breast,鸭胸,Meat and dairy,鱼肉蛋奶,protein
-P0591,whole duck,整鸭,Meat and dairy,鱼肉蛋奶,protein
-P0592,turkey,火鸡,Meat and dairy,鱼肉蛋奶,protein
-P0593,duck eggs,鸭蛋,Meat and dairy,鱼肉蛋奶,protein
-P0594,quail eggs,鹌鹑蛋,Meat and dairy,鱼肉蛋奶,protein
-P0595,salted egg,咸蛋,Meat and dairy,鱼肉蛋奶,protein
-P0596,brisket,牛胸肉,Meat and dairy,鱼肉蛋奶,protein
-P0597,sirloin,西冷牛排,Meat and dairy,鱼肉蛋奶,protein
-P0598,ribeye,肋眼牛排,Meat and dairy,鱼肉蛋奶,protein
-P0599,short ribs,牛小排,Meat and dairy,鱼肉蛋奶,protein
-P0600,oxtail,牛尾,Meat and dairy,鱼肉蛋奶,protein
-P0601,beef tongue,牛舌,Meat and dairy,鱼肉蛋奶,protein
-P0602,tripe,牛肚,Meat and dairy,鱼肉蛋奶,protein
-P0603,beef shank,牛腱,Meat and dairy,鱼肉蛋奶,protein
-P0604,pork shoulder,猪肩肉,Meat and dairy,鱼肉蛋奶,protein
-P0605,pork tenderloin,猪里脊,Meat and dairy,鱼肉蛋奶,protein
-P0606,pork hock,猪肘,Meat and dairy,鱼肉蛋奶,protein
-P0607,pig's feet,猪蹄,Meat and dairy,鱼肉蛋奶,protein
-P0608,ham,火腿,Meat and dairy,鱼肉蛋奶,protein
-P0609,salami,萨拉米香肠,Meat and dairy,鱼肉蛋奶,protein
-P0610,prosciutto,意式生火腿,Meat and dairy,鱼肉蛋奶,protein
-P0611,liver,肝,Meat and dairy,鱼肉蛋奶,protein
-P0612,gizzard,禽胗,Meat and dairy,鱼肉蛋奶,protein
-P0613,chicken feet,鸡爪,Meat and dairy,鱼肉蛋奶,protein
-P0614,duck leg,鸭腿,Meat and dairy,鱼肉蛋奶,protein
-P0615,pepperoni,意式辣香肠,Meat and dairy,鱼肉蛋奶,protein
-P0616,crab,螃蟹,Meat and dairy,鱼肉蛋奶,protein
-P0617,lobster,龙虾,Meat and dairy,鱼肉蛋奶,protein
-P0618,mussel,贻贝,Meat and dairy,鱼肉蛋奶,protein
-P0619,oyster,生蚝,Meat and dairy,鱼肉蛋奶,protein
-P0620,scallop,扇贝,Meat and dairy,鱼肉蛋奶,protein
-P0621,octopus,章鱼,Meat and dairy,鱼肉蛋奶,protein
-P0622,tuna,金枪鱼,Meat and dairy,鱼肉蛋奶,protein
-P0623,cod,鳕鱼,Meat and dairy,鱼肉蛋奶,protein
-P0624,eel,鳗鱼,Meat and dairy,鱼肉蛋奶,protein
-P0625,sardines,沙丁鱼,Meat and dairy,鱼肉蛋奶,protein
-P0626,fish roe,鱼籽,Meat and dairy,鱼肉蛋奶,protein
-P0627,anchovies,鳀鱼,Meat and dairy,鱼肉蛋奶,protein
-P0628,dried shrimp,虾米,Meat and dairy,鱼肉蛋奶,protein
-P0629,fish balls,鱼丸,Meat and dairy,鱼肉蛋奶,protein
-P0630,sea cucumber,海参,Meat and dairy,鱼肉蛋奶,protein
-P0631,abalone,鲍鱼,Meat and dairy,鱼肉蛋奶,protein
-P0632,crayfish,小龙虾,Meat and dairy,鱼肉蛋奶,protein
-P0633,tilapia,罗非鱼,Meat and dairy,鱼肉蛋奶,protein
-P0634,mackerel,鲭鱼,Meat and dairy,鱼肉蛋奶,protein
-P0635,trout,鳟鱼,Meat and dairy,鱼肉蛋奶,protein
-P0636,mozzarella,马苏里拉奶酪,Meat and dairy,鱼肉蛋奶,protein
-P0637,feta,菲达奶酪,Meat and dairy,鱼肉蛋奶,protein
-P0638,brie,布里奶酪,Meat and dairy,鱼肉蛋奶,protein
-P0639,cottage cheese,茅屋奶酪,Meat and dairy,鱼肉蛋奶,protein
-P0640,sour cream,酸奶油,Meat and dairy,鱼肉蛋奶,protein
-P0641,heavy cream,浓奶油,Meat and dairy,鱼肉蛋奶,protein
-P0642,condensed milk,炼乳,Meat and dairy,鱼肉蛋奶,protein
-P0643,milk powder,奶粉,Meat and dairy,鱼肉蛋奶,protein
-P0644,egg yolk,蛋黄,Meat and dairy,鱼肉蛋奶,protein
-P0645,egg white,蛋清,Meat and dairy,鱼肉蛋奶,protein
-P0646,dress shirt,正装衬衫,Clothes and accessories,常用衣物与配饰,clothing
-P0647,undershirt,汗衫,Clothes and accessories,常用衣物与配饰,clothing
-P0648,knit vest,针织背心,Clothes and accessories,常用衣物与配饰,clothing
-P0649,windbreaker,防风衣,Clothes and accessories,常用衣物与配饰,clothing
-P0650,parka,派克大衣,Clothes and accessories,常用衣物与配饰,clothing
-P0651,fleece jacket,抓绒外套,Clothes and accessories,常用衣物与配饰,clothing
-P0652,bomber jacket,飞行夹克,Clothes and accessories,常用衣物与配饰,clothing
-P0653,suit,西装套装,Clothes and accessories,常用衣物与配饰,clothing
-P0654,tuxedo,男士晚礼服,Clothes and accessories,常用衣物与配饰,clothing
-P0655,jumpsuit,连体裤,Clothes and accessories,常用衣物与配饰,clothing
-P0656,wedding dress,婚纱,Clothes and accessories,常用衣物与配饰,clothing
-P0657,evening gown,晚礼服,Clothes and accessories,常用衣物与配饰,clothing
-P0658,cheongsam,旗袍,Clothes and accessories,常用衣物与配饰,clothing
-P0659,kimono,和服,Clothes and accessories,常用衣物与配饰,clothing
-P0660,lounge pants,家居裤,Clothes and accessories,常用衣物与配饰,clothing
-P0661,pencil skirt,铅笔裙,Clothes and accessories,常用衣物与配饰,clothing
-P0662,denim skirt,牛仔裙,Clothes and accessories,常用衣物与配饰,clothing
-P0663,sarong,沙滩围裙,Clothes and accessories,常用衣物与配饰,clothing
-P0664,bikini,比基尼,Clothes and accessories,常用衣物与配饰,clothing
-P0665,swim trunks,泳裤,Clothes and accessories,常用衣物与配饰,clothing
-P0666,tracksuit,运动套装,Clothes and accessories,常用衣物与配饰,clothing
-P0667,cycling shorts,骑行短裤,Clothes and accessories,常用衣物与配饰,clothing
-P0668,leg warmers,腿套,Clothes and accessories,常用衣物与配饰,clothing
-P0669,stockings,长筒袜,Clothes and accessories,常用衣物与配饰,clothing
-P0670,knee-high socks,及膝袜,Clothes and accessories,常用衣物与配饰,clothing
-P0671,thermal underwear,保暖内衣,Clothes and accessories,常用衣物与配饰,clothing
-P0672,nightgown,睡裙,Clothes and accessories,常用衣物与配饰,clothing
-P0673,slip,衬裙,Clothes and accessories,常用衣物与配饰,clothing
-P0674,corset,紧身胸衣,Clothes and accessories,常用衣物与配饰,clothing
-P0675,earmuffs,耳罩,Clothes and accessories,常用衣物与配饰,clothing
-P0676,beret,贝雷帽,Clothes and accessories,常用衣物与配饰,clothing
-P0677,bucket hat,渔夫帽,Clothes and accessories,常用衣物与配饰,clothing
-P0678,visor,遮阳帽檐,Clothes and accessories,常用衣物与配饰,clothing
-P0679,headscarf,头巾,Clothes and accessories,常用衣物与配饰,clothing
-P0680,shawl,披肩,Clothes and accessories,常用衣物与配饰,clothing
-P0681,bow tie,领结,Clothes and accessories,常用衣物与配饰,clothing
-P0682,cufflinks,袖扣,Clothes and accessories,常用衣物与配饰,clothing
-P0683,brooch,胸针,Clothes and accessories,常用衣物与配饰,clothing
-P0684,ring,戒指,Clothes and accessories,常用衣物与配饰,clothing
-P0685,pendant,吊坠,Clothes and accessories,常用衣物与配饰,clothing
-P0686,anklet,脚链,Clothes and accessories,常用衣物与配饰,clothing
-P0687,hair bow,发蝴蝶结,Clothes and accessories,常用衣物与配饰,clothing
-P0688,dress shoes,正装皮鞋,Clothes and accessories,常用衣物与配饰,clothing
-P0689,hiking boots,登山靴,Clothes and accessories,常用衣物与配饰,clothing
-P0690,snow boots,雪地靴,Clothes and accessories,常用衣物与配饰,clothing
-P0691,clogs,木底鞋,Clothes and accessories,常用衣物与配饰,clothing
-P0692,ballet shoes,芭蕾舞鞋,Clothes and accessories,常用衣物与配饰,clothing
-P0693,buttonhole,扣眼,Garment details,衣物部件与纺织,seams
-P0694,lapel,驳领,Garment details,衣物部件与纺织,seams
-P0695,neckline,领口,Garment details,衣物部件与纺织,seams
-P0696,armhole,袖窿,Garment details,衣物部件与纺织,seams
-P0697,epaulet,肩章,Garment details,衣物部件与纺织,seams
-P0698,seam,接缝,Garment details,衣物部件与纺织,seams
-P0699,pleat,褶裥,Garment details,衣物部件与纺织,seams
-P0700,side slit,侧开衩,Garment details,衣物部件与纺织,seams
-P0701,rivet,铆钉,Garment details,衣物部件与纺织,seams
-P0702,kneepad,护膝,Garment details,衣物部件与纺织,seams
-P0703,elastic,松紧带,Garment details,衣物部件与纺织,seams
-P0704,ribbon,丝带,Garment details,衣物部件与纺织,seams
-P0705,snap,按扣,Garment details,衣物部件与纺织,seams
-P0706,hook and eye,钩扣,Garment details,衣物部件与纺织,seams
-P0707,buckle,搭扣,Garment details,衣物部件与纺织,seams
-P0708,velcro strip,粘扣带,Garment details,衣物部件与纺织,seams
-P0709,thimble,顶针,Garment details,衣物部件与纺织,seams
-P0710,safety pin,安全别针,Garment details,衣物部件与纺织,seams
-P0711,pincushion,针插,Garment details,衣物部件与纺织,seams
-P0712,needle threader,穿针器,Garment details,衣物部件与纺织,seams
-P0713,seam ripper,拆线器,Garment details,衣物部件与纺织,seams
-P0714,bobbin,梭芯,Garment details,衣物部件与纺织,seams
-P0715,sewing machine,缝纫机,Garment details,衣物部件与纺织,seams
-P0716,fabric patch,布补丁,Garment details,衣物部件与纺织,seams
-P0717,zipper teeth,拉链齿,Garment details,衣物部件与纺织,seams
-P0718,tailor's chalk,裁缝粉笔,Garment details,衣物部件与纺织,seams
 P0719,ball of yarn,毛线球,Garment details,衣物部件与纺织,seams
 P0720,knitting needle,毛衣针,Garment details,衣物部件与纺织,seams
 P0721,crochet hook,钩针,Garment details,衣物部件与纺织,seams
@@ -339,7 +52,6 @@ P0725,velvet,天鹅绒,Garment details,衣物部件与纺织,seams
 P0726,felt,毛毡,Garment details,衣物部件与纺织,seams
 P0729,changing pad,换尿布垫,Baby essentials,婴幼儿用品,baby
 P0730,diaper pail,尿布桶,Baby essentials,婴幼儿用品,baby
-P0731,diaper bag,妈咪包,Baby essentials,婴幼儿用品,baby
 P0735,baby bathtub,婴儿浴盆,Baby essentials,婴幼儿用品,baby
 P0736,bath thermometer,水温计,Baby essentials,婴幼儿用品,baby
 P0737,crib,婴儿床,Baby essentials,婴幼儿用品,baby
@@ -359,7 +71,6 @@ P0750,booster seat,增高坐垫,Baby essentials,婴幼儿用品,baby
 P0751,high chair,儿童餐椅,Baby essentials,婴幼儿用品,baby
 P0752,potty,儿童便盆,Baby essentials,婴幼儿用品,baby
 P0753,corner protector,防撞角,Baby essentials,婴幼儿用品,baby
-P0754,cabinet lock,橱柜安全锁,Baby essentials,婴幼儿用品,baby
 P0755,play mat,爬行垫,Baby essentials,婴幼儿用品,baby
 P0756,pacifier,安抚奶嘴,Baby essentials,婴幼儿用品,baby
 P0757,baby bottle,奶瓶,Baby essentials,婴幼儿用品,baby
@@ -423,7 +134,6 @@ P0814,guinea pig,豚鼠,Pet care,养宠物,pets
 P0815,parakeet,长尾小鹦鹉,Pet care,养宠物,pets
 P0816,goldfish,金鱼,Pet care,养宠物,pets
 P0817,turtle,龟,Pet care,养宠物,pets
-P0818,pet carrier,宠物外出箱,Pet care,养宠物,pets
 P0819,dog crate,狗笼,Pet care,养宠物,pets
 P0820,kennel,狗屋,Pet care,养宠物,pets
 P0821,dog bed,狗窝,Pet care,养宠物,pets
@@ -516,11 +226,9 @@ P0912,hose clamp,喉箍,Hardware,五金与常见耗材,hardware
 P0913,spring,弹簧,Hardware,五金与常见耗材,hardware
 P0914,chain,链条,Hardware,五金与常见耗材,hardware
 P0915,pulley,滑轮,Hardware,五金与常见耗材,hardware
-P0916,carabiner,快挂扣,Hardware,五金与常见耗材,hardware
 P0917,caster,万向轮,Hardware,五金与常见耗材,hardware
 P0918,rubber foot,橡胶脚垫,Hardware,五金与常见耗材,hardware
 P0919,shackle,卸扣,Hardware,五金与常见耗材,hardware
-P0920,S-hook,双头弯钩,Hardware,五金与常见耗材,hardware
 P0925,epoxy,环氧胶,Hardware,五金与常见耗材,hardware
 P0926,caulk,填缝胶,Hardware,五金与常见耗材,hardware
 P0927,lumber,木料,Hardware,五金与常见耗材,hardware
@@ -613,16 +321,11 @@ P1013,protractor,量角器,Stationery,书写与文具,stationery
 P1014,set square,三角尺,Stationery,书写与文具,stationery
 P1015,stencil,镂空模板,Stationery,书写与文具,stationery
 P1016,index tab,索引贴,Stationery,书写与文具,stationery
-P1017,sheet protector,文件保护套,Stationery,书写与文具,stationery
 P1018,file divider,分隔页,Stationery,书写与文具,stationery
-P1019,accordion folder,风琴包,Stationery,书写与文具,stationery
-P1020,file box,档案盒,Stationery,书写与文具,stationery
 P1021,bookmark,书签,Stationery,书写与文具,stationery
-P1022,desk organizer,桌面收纳架,Stationery,书写与文具,stationery
 P1023,chalk,粉笔,Stationery,书写与文具,stationery
 P1024,school bus,校车,School and office,校园与办公,campus
 P1025,school uniform,校服,School and office,校园与办公,campus
-P1026,locker,储物柜,School and office,校园与办公,campus
 P1027,combination lock,密码锁,School and office,校园与办公,campus
 P1028,diploma,毕业证书,School and office,校园与办公,campus
 P1029,graduation gown,毕业礼服,School and office,校园与办公,campus
@@ -734,8 +437,6 @@ P1134,trackpad,触控板,Phones and computers,手机与电脑配件,device
 P1135,space bar,空格键,Phones and computers,手机与电脑配件,device
 P1136,mouse wheel,鼠标滚轮,Phones and computers,手机与电脑配件,device
 P1137,wrist rest,腕托,Phones and computers,手机与电脑配件,device
-P1138,laptop stand,笔记本支架,Phones and computers,手机与电脑配件,device
-P1139,keyboard cover,键盘膜,Phones and computers,手机与电脑配件,device
 P1140,docking station,扩展坞,Phones and computers,手机与电脑配件,device
 P1141,charging dock,充电底座,Phones and computers,手机与电脑配件,device
 P1142,SIM ejector tool,取卡针,Phones and computers,手机与电脑配件,device
@@ -759,7 +460,6 @@ P1159,tripod,三脚架,Photography and audio,摄影与影音,mediawork
 P1160,camera lens,相机镜头,Photography and audio,摄影与影音,mediawork
 P1161,lens cap,镜头盖,Photography and audio,摄影与影音,mediawork
 P1162,camera strap,相机背带,Photography and audio,摄影与影音,mediawork
-P1163,camera bag,相机包,Photography and audio,摄影与影音,mediawork
 P1164,film roll,胶卷,Photography and audio,摄影与影音,mediawork
 P1165,photo booth strip,大头贴照片条,Photography and audio,摄影与影音,mediawork
 P1166,flash unit,外置闪光灯,Photography and audio,摄影与影音,mediawork
@@ -778,7 +478,6 @@ P1178,cassette tape,盒式磁带,Photography and audio,摄影与影音,mediawork
 P1179,CD player,光盘播放器,Photography and audio,摄影与影音,mediawork
 P1180,portable radio,便携收音机,Photography and audio,摄影与影音,mediawork
 P1181,checkout counter,收银台,Retail and payments,商店与付款,checkout
-P1182,cash drawer,钱箱,Retail and payments,商店与付款,checkout
 P1183,receipt printer,小票打印机,Retail and payments,商店与付款,checkout
 P1184,checkout divider,结账分隔棒,Retail and payments,商店与付款,checkout
 P1185,self-checkout kiosk,自助结账机,Retail and payments,商店与付款,checkout
@@ -795,29 +494,23 @@ P1195,check,支票,Retail and payments,商店与付款,checkout
 P1196,deposit slip,存款单,Retail and payments,商店与付款,checkout
 P1197,debit card,借记卡,Retail and payments,商店与付款,checkout
 P1198,piggy bank,存钱罐,Retail and payments,商店与付款,checkout
-P1199,money clip,钱夹,Retail and payments,商店与付款,checkout
 P1200,penny,一美分硬币,Retail and payments,商店与付款,checkout
 P1201,nickel,五美分硬币,Retail and payments,商店与付款,checkout
 P1202,dime,十美分硬币,Retail and payments,商店与付款,checkout
 P1203,quarter,二十五美分硬币,Retail and payments,商店与付款,checkout
 P1204,coin roll,硬币卷,Retail and payments,商店与付款,checkout
-P1205,cash box,现金盒,Retail and payments,商店与付款,checkout
 P1206,money order,汇票,Retail and payments,商店与付款,checkout
 P1207,bank statement,银行对账单,Retail and payments,商店与付款,checkout
-P1208,safe,保险柜,Retail and payments,商店与付款,checkout
 P1209,safe deposit box,银行保管箱,Retail and payments,商店与付款,checkout
 P1210,postcard,明信片,Mail and moving,邮寄与搬家,delivery
 P1212,packing slip,装箱单,Mail and moving,邮寄与搬家,delivery
 P1213,shipping label,快递面单,Mail and moving,邮寄与搬家,delivery
-P1214,mailing tube,邮寄纸筒,Mail and moving,邮寄与搬家,delivery
 P1215,dolly,平板搬运车,Mail and moving,邮寄与搬家,delivery
 P1216,moving blanket,搬家保护毯,Mail and moving,邮寄与搬家,delivery
 P1217,pallet,货运托盘,Mail and moving,邮寄与搬家,delivery
 P1218,forklift,叉车,Mail and moving,邮寄与搬家,delivery
 P1219,pallet jack,手动液压搬运车,Mail and moving,邮寄与搬家,delivery
-P1220,crate,板条箱,Mail and moving,邮寄与搬家,delivery
 P1221,shrink wrap,热缩膜,Mail and moving,邮寄与搬家,delivery
-P1222,packing strap,打包带,Mail and moving,邮寄与搬家,delivery
 P1223,shipping container,集装箱,Mail and moving,邮寄与搬家,delivery
 P1224,menu,菜单,Eating out,餐厅与外卖,eatout
 P1225,menu board,点餐牌,Eating out,餐厅与外卖,eatout
@@ -1010,14 +703,8 @@ P1427,reading light,阅读灯,Travel and lodging,旅行与住店,travel
 P1428,safety card,安全须知卡,Travel and lodging,旅行与住店,travel
 P1429,boarding stairs,登机梯,Travel and lodging,旅行与住店,travel
 P1430,luggage scale,行李秤,Travel and lodging,旅行与住店,travel
-P1431,luggage strap,行李带,Travel and lodging,旅行与住店,travel
-P1432,passport holder,护照夹,Travel and lodging,旅行与住店,travel
-P1433,travel bottle,分装瓶,Travel and lodging,旅行与住店,travel
-P1434,luggage lock,行李锁,Travel and lodging,旅行与住店,travel
-P1435,money belt,贴身腰包,Travel and lodging,旅行与住店,travel
 P1436,room key card,酒店房卡,Travel and lodging,旅行与住店,travel
 P1437,do not disturb sign,请勿打扰挂牌,Travel and lodging,旅行与住店,travel
-P1438,luggage stand,行李架,Travel and lodging,旅行与住店,travel
 P1439,service bell,服务铃,Travel and lodging,旅行与住店,travel
 P1440,minibar,迷你吧,Travel and lodging,旅行与住店,travel
 P1441,valet ticket,代客泊车凭条,Travel and lodging,旅行与住店,travel
@@ -1170,7 +857,6 @@ P1587,fishing line,鱼线,Beach and camping,沙滩与露营,outside
 P1588,fishing hook,鱼钩,Beach and camping,沙滩与露营,outside
 P1589,lure,拟饵,Beach and camping,沙滩与露营,outside
 P1590,bobber,鱼漂,Beach and camping,沙滩与露营,outside
-P1591,tackle box,渔具盒,Beach and camping,沙滩与露营,outside
 P1592,landing net,抄网,Beach and camping,沙滩与露营,outside
 P1593,waders,涉水裤,Beach and camping,沙滩与露营,outside
 P1594,bait,鱼饵,Beach and camping,沙滩与露营,outside
@@ -1260,7 +946,6 @@ P1677,fountain,喷泉,Neighborhood fixtures,社区与公共设施,street
 P1678,picnic table,野餐桌,Neighborhood fixtures,社区与公共设施,street
 P1679,invitation,请柬,Celebrations,节日与聚会,celebrate
 P1680,greeting card,贺卡,Celebrations,节日与聚会,celebrate
-P1681,gift box,礼盒,Celebrations,节日与聚会,celebrate
 P1682,wrapping paper,礼品包装纸,Celebrations,节日与聚会,celebrate
 P1683,gift bow,礼物蝴蝶结,Celebrations,节日与聚会,celebrate
 P1684,gift tag,礼物标签,Celebrations,节日与聚会,celebrate
@@ -1273,7 +958,6 @@ P1690,wedding veil,婚纱头纱,Celebrations,节日与聚会,celebrate
 P1691,wedding ring,婚戒,Celebrations,节日与聚会,celebrate
 P1692,engagement ring,订婚戒指,Celebrations,节日与聚会,celebrate
 P1693,guest book,宾客签到簿,Celebrations,节日与聚会,celebrate
-P1694,ring box,戒指盒,Celebrations,节日与聚会,celebrate
 P1695,flower basket,花篮,Celebrations,节日与聚会,celebrate
 P1696,Christmas tree,圣诞树,Celebrations,节日与聚会,celebrate
 P1697,ornament,圣诞挂饰,Celebrations,节日与聚会,celebrate
@@ -1369,11 +1053,6 @@ P1786,quince,榅桲,More fruit and herbs,水果与香草,produceplus
 P1787,tamarind,罗望子,More fruit and herbs,水果与香草,produceplus
 P1788,elderberry,接骨木莓,More fruit and herbs,水果与香草,produceplus
 P1789,prickly pear,仙人掌果,More fruit and herbs,水果与香草,produceplus
-P1790,sage,鼠尾草,More fruit and herbs,水果与香草,produceplus
-P1791,tarragon,龙蒿,More fruit and herbs,水果与香草,produceplus
-P1792,oregano,牛至,More fruit and herbs,水果与香草,produceplus
-P1793,shiso,紫苏,More fruit and herbs,水果与香草,produceplus
-P1794,horseradish,辣根,More fruit and herbs,水果与香草,produceplus
 P1795,radicchio,红菊苣,More vegetables,菜场里的蔬菜,vegplus
 P1796,mustard greens,芥菜,More vegetables,菜场里的蔬菜,vegplus
 P1797,luffa,丝瓜,More vegetables,菜场里的蔬菜,vegplus
@@ -1401,40 +1080,12 @@ P1818,spaghetti squash,金丝瓜,More vegetables,菜场里的蔬菜,vegplus
 P1819,acorn squash,橡果南瓜,More vegetables,菜场里的蔬菜,vegplus
 P1820,celeriac,根芹,More vegetables,菜场里的蔬菜,vegplus
 P1821,rutabaga,芜菁甘蓝,More vegetables,菜场里的蔬菜,vegplus
-P1851,coconut milk,椰浆,Pantry extras,超市配料区,pantryplus
-P1852,coconut flakes,椰片,Pantry extras,超市配料区,pantryplus
-P1853,shredded coconut,椰蓉,Pantry extras,超市配料区,pantryplus
-P1854,evaporated milk,淡奶,Pantry extras,超市配料区,pantryplus
-P1855,buttermilk,酪乳,Pantry extras,超市配料区,pantryplus
-P1856,half-and-half,牛奶奶油混合液,Pantry extras,超市配料区,pantryplus
-P1857,cheddar,切达奶酪,Pantry extras,超市配料区,pantryplus
-P1858,Parmesan,帕玛森奶酪,Pantry extras,超市配料区,pantryplus
-P1859,blue cheese,蓝纹奶酪,Pantry extras,超市配料区,pantryplus
-P1860,ricotta,乳清奶酪,Pantry extras,超市配料区,pantryplus
-P1861,Swiss cheese,瑞士多孔奶酪,Pantry extras,超市配料区,pantryplus
-P1862,string cheese,奶酪条,Pantry extras,超市配料区,pantryplus
-P1863,almond butter,杏仁酱,Pantry extras,超市配料区,pantryplus
-P1864,hazelnut spread,榛子酱,Pantry extras,超市配料区,pantryplus
-P1865,apple butter,苹果酱泥,Pantry extras,超市配料区,pantryplus
-P1866,orange marmalade,橙皮果酱,Pantry extras,超市配料区,pantryplus
-P1867,fruit preserves,果肉果酱,Pantry extras,超市配料区,pantryplus
-P1868,lemon curd,柠檬凝乳酱,Pantry extras,超市配料区,pantryplus
-P1869,molasses,糖蜜,Pantry extras,超市配料区,pantryplus
-P1870,agave syrup,龙舌兰糖浆,Pantry extras,超市配料区,pantryplus
-P1871,corn syrup,玉米糖浆,Pantry extras,超市配料区,pantryplus
-P1872,panko,日式面包糠,Pantry extras,超市配料区,pantryplus
-P1873,baking chocolate,烘焙巧克力,Pantry extras,超市配料区,pantryplus
-P1874,almond flour,杏仁粉,Pantry extras,超市配料区,pantryplus
-P1875,gelatin sheets,吉利丁片,Pantry extras,超市配料区,pantryplus
-P1876,food coloring,食用色素,Pantry extras,超市配料区,pantryplus
 P1877,magnifying lamp,放大镜灯,Hobbies and repairs,休闲和修补,hobbytools
 P1878,model airplane,飞机模型,Hobbies and repairs,休闲和修补,hobbytools
 P1879,scrapbook,剪贴簿,Hobbies and repairs,休闲和修补,hobbytools
 P1880,photo corner,照片角贴,Hobbies and repairs,休闲和修补,hobbytools
 P1881,book light,阅读夹灯,Hobbies and repairs,休闲和修补,hobbytools
-P1882,book sleeve,书套,Hobbies and repairs,休闲和修补,hobbytools
 P1883,stamp album,集邮册,Hobbies and repairs,休闲和修补,hobbytools
-P1884,watch box,手表盒,Hobbies and repairs,休闲和修补,hobbytools
 P1885,beading wire,串珠线,Hobbies and repairs,休闲和修补,hobbytools
 P1886,embroidery floss,绣线,Hobbies and repairs,休闲和修补,hobbytools
 P1887,knitting loom,编织架,Hobbies and repairs,休闲和修补,hobbytools
@@ -1452,7 +1103,6 @@ P1922,battery holder,电池座,Home power and lighting,照明与家庭设备,pow
 P1923,battery charger,电池充电器,Home power and lighting,照明与家庭设备,power
 P1924,smart plug,智能插座,Home power and lighting,照明与家庭设备,power
 P1925,outlet timer,定时插座,Home power and lighting,照明与家庭设备,power
-P1926,cable reel,电缆卷盘,Home power and lighting,照明与家庭设备,power
 P1927,boiler,锅炉,Home power and lighting,照明与家庭设备,power
 P1928,furnace,暖气炉,Home power and lighting,照明与家庭设备,power
 P1929,sump pump,集水坑排水泵,Home power and lighting,照明与家庭设备,power

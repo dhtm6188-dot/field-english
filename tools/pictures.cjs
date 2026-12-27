@@ -33,7 +33,7 @@ const md=[
   '# 一起给生活用品补图 · Picture checklist','',
   `**${summary}**　待补 **${fmt(todo.length)}** remaining · 本期已收录 **${fmt(done.length)}** of ${fmt(all.length)} planned objects`,'',
   `[按词或编号搜索并认领 · Find a picture](${board}) · [待补 CSV · Open list](pictures-todo.csv) · [全部编号 · Full plan](../data/picture-plan.csv) · [已收录 · Completed](${board}?status=done)`,'',
-  '从 1,013 种起步，按日常需要拟定了这份选题表。优先补买菜做饭、居家收纳和出门时常用的物品。可提议换题或合并同义词。只有进入课程并配了图的实物才计入进度。','',
+  '从 1,013 种起步，按日常需要拟定了这份选题表。优先补在家里常用、出门要找或买东西时会问到的物品。可提议换题或合并同义词。只有进入课程并配了图的实物才计入进度。','',
   '选一个编号，先查有没有人认领。有帖子就在原帖补充，没有就[认领或交稿](https://github.com/dhtm6188-dot/field-english/issues/new?template=picture.md)。一张原创图、一句地道的例句或一个译名都欢迎。[投稿说明](../CONTRIBUTING.md#pictures)','',
   'Pick an ID and check open issues first. Join an existing thread or [open a picture issue](https://github.com/dhtm6188-dot/field-english/issues/new?template=picture.md). An original image, an everyday sentence or a local name helps. Only illustrated objects in the course count. Claims and text alone stay on the list.','',
   '| 分类 · Topic | 已收录 · Added | 待补 · Left |','| --- | ---: | ---: |'

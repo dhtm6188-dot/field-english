@@ -676,6 +676,370 @@ produce|squeeze bottle|挤压瓶|I put the sauce in a squeeze bottle.|我把酱�
 produce|carton of juice|盒装果汁|I packed a small carton of juice with your lunch.|我在你的午餐里放了一小盒果汁。
 produce|sugar packet|糖包|Can I have two sugar packets, please?|能给我两包糖吗？
 tools|packing peanuts|泡沫填充粒|The box was full of packing peanuts.|箱子里塞满了泡沫填充粒。|这里的 peanuts 指形状像花生的包装填充物。
+#condiments
+spice|soy sauce|酱油|Could I get some low-sodium soy sauce?|能给我点低钠酱油吗？
+spice|oyster sauce|蚝油|Do you use oyster sauce in the stir-fried greens?|这道炒青菜里放蚝油吗？
+spice|fish sauce|鱼露|Could you leave out the fish sauce?|可以不放鱼露吗？
+spice|rice vinegar|米醋|Is this rice vinegar seasoned or plain?|这瓶米醋是调过味的还是原味的？
+spice|sesame oil|香油|I finish the noodles with a few drops of sesame oil.|面条出锅后我会滴几滴香油。
+spice|chili oil|辣椒油|Could I have the chili oil on the side?|辣椒油能单独放吗？
+spice|chili crisp|油辣椒|I like the crunchy bits in chili crisp.|我喜欢油辣椒里那些脆脆的小颗粒。|chili oil 侧重辣油，chili crisp 强调里面有香脆的配料。
+spice|hoisin sauce|海鲜酱|Can we get more hoisin sauce for the duck?|能再给点蘸烤鸭的海鲜酱吗？
+spice|bean paste|豆酱|Is this bean paste sweet or salty?|这种豆酱是甜口还是咸口？
+spice|mayonnaise|蛋黄酱|No mayonnaise on my sandwich, please.|我的三明治请别放蛋黄酱。|点餐时常把 mayonnaise 简称为 mayo。
+spice|hot sauce|辣椒酱|Do you have a milder hot sauce?|有没有辣味淡一点的辣椒酱？
+spice|barbecue sauce|烧烤酱|Could you brush on some extra barbecue sauce?|能再多刷点烧烤酱吗？
+spice|tomato paste|浓缩番茄膏|I only need a tablespoon of tomato paste.|我只需要一汤匙浓缩番茄膏。|tomato paste 很浓稠，蘸薯条的番茄酱一般叫 ketchup。
+spice|salad dressing|沙拉酱|What kinds of salad dressing do you have?|你们的沙拉酱有哪些口味？
+spice|pickles|腌黄瓜|Could you add extra pickles to my burger?|我的汉堡能多加点腌黄瓜吗？
+spice|olives|橄榄|Are these olives pitted?|这些橄榄去核了吗？
+spice|capers|刺山柑|Are the capers near the pickles?|刺山柑在腌黄瓜旁边吗？
+spice|pesto|青酱|Does your pesto have pine nuts in it?|你们的青酱里有松子吗？
+spice|hummus|鹰嘴豆泥|Let's get some hummus to go with the pita.|买点鹰嘴豆泥配皮塔饼吧。
+spice|tahini|芝麻酱|The oil in my tahini has separated.|我的芝麻酱上面浮了一层油。
+spice|sage|鼠尾草|Do you sell fresh sage by the bunch?|新鲜鼠尾草是按把卖的吗？
+spice|tarragon|龙蒿|The chicken comes with a tarragon sauce.|鸡肉配的是龙蒿酱汁。
+spice|oregano|牛至|Do you want any dried oregano on your pizza?|披萨上要撒点干牛至吗？
+spice|shiso|紫苏|Can I get a few extra shiso leaves with the sashimi?|刺身可以多配几片紫苏叶吗？
+spice|horseradish|辣根|Is that grated horseradish next to the roast beef?|烤牛肉旁边那是磨碎的辣根吗？
+#bakepantry
+kitchen|sugar|糖|Just a little sugar in my coffee, please.|咖啡里请只放一点糖。
+kitchen|brown sugar|棕糖|We've run out of brown sugar for the cookies.|做饼干用的棕糖没了。
+kitchen|powdered sugar|糖粉|Dust the top with powdered sugar.|在上面筛一层糖粉。|英国常写 icing sugar，美国也常见 confectioners’ sugar。
+kitchen|sugar cubes|方糖|How many sugar cubes do you take in your tea?|你喝茶放几块方糖？
+kitchen|yeast|酵母|Is this instant yeast or active dry yeast?|这是即发酵母还是活性干酵母？
+kitchen|baking powder|泡打粉|How much baking powder goes into the batter?|面糊里要加多少泡打粉？
+kitchen|baking soda|小苏打|The recipe calls for baking soda, not baking powder.|食谱上写的是小苏打，不是泡打粉。|baking soda 是小苏打，baking powder 是泡打粉。买的时候看清第二个词。
+produce|cornstarch|玉米淀粉|Do we have any cornstarch to thicken the sauce?|家里有玉米淀粉勾芡吗？|英国包装上常写 cornflour。
+kitchen|cocoa powder|可可粉|I'm looking for unsweetened cocoa powder.|我在找无糖可可粉。
+kitchen|chocolate chips|巧克力豆|Can we add chocolate chips to half the batch?|这批面糊能分一半出来加巧克力豆吗？
+kitchen|vanilla extract|香草精|Was that a teaspoon of vanilla extract or a tablespoon?|香草精是放一茶匙还是一汤匙来着？
+kitchen|vanilla bean|香草荚|Do you sell vanilla beans individually?|香草荚可以单根买吗？
+spice|white pepper|白胡椒|I like a pinch of white pepper in my soup.|我喜欢在汤里加一小撮白胡椒。
+spice|curry powder|咖喱粉|Is this curry powder spicy?|这种咖喱粉辣吗？
+spice|turmeric|姜黄粉|The turmeric stained my cutting board yellow.|姜黄把我的砧板染黄了。
+spice|Sichuan peppercorns|花椒|Are those whole Sichuan peppercorns in the dish?|菜里那些是整粒花椒吗？|说花椒的麻可以用 numbing，例如 a numbing sensation。
+spice|paprika|甜椒粉|Do you want sweet or smoked paprika?|你要甜椒粉还是烟熏红椒粉？
+spice|coriander seeds|芫荽籽|I need whole coriander seeds for this recipe.|这道菜要用整粒的芫荽籽。
+spice|bouillon cube|浓汤块|I used half a bouillon cube for the rice.|我煮饭用了半块浓汤块。
+kitchen|corn syrup|玉米糖浆|Does this syrup contain corn syrup?|这瓶糖浆里含玉米糖浆吗？
+kitchen|panko|日式面包糠|I coated the chicken in panko for extra crunch.|我给鸡肉裹了层日式面包糠，吃起来更脆。
+kitchen|baking chocolate|烘焙巧克力|Where do you keep the baking chocolate?|烘焙巧克力放在哪儿？
+kitchen|almond flour|杏仁粉|Is that almond flour in the crust?|饼底里用的是杏仁粉吗？
+kitchen|gelatin sheets|吉利丁片|How many gelatin sheets are in a pack?|一包有几片吉利丁片？
+kitchen|food coloring|食用色素|A drop of food coloring turned the icing pink.|加了一滴食用色素，糖霜就变粉了。
+#grains
+produce|brown rice|糙米|Can I get brown rice instead of white rice?|能把白米饭换成糙米饭吗？
+produce|glutinous rice|糯米|Is glutinous rice the same as sticky rice?|糯米也叫 sticky rice 吗？|两种叫法都指糯米，菜单上常见 sticky rice。
+produce|black rice|黑米|Do you have black rice in smaller bags?|黑米有小袋装的吗？
+produce|millet|小米|We have millet porridge for breakfast.|我们早餐喝小米粥。
+produce|barley|大麦|Does the beef soup have barley in it?|牛肉汤里有大麦吗？
+produce|buckwheat|荞麦|Are these noodles made with buckwheat?|这种面是用荞麦做的吗？
+produce|quinoa|藜麦|Can I swap the rice for quinoa?|我能把米饭换成藜麦吗？
+produce|wheat|小麦|Does this bread contain wheat?|这个面包含小麦吗？
+produce|cornmeal|玉米粉|Do you have finely ground cornmeal?|有磨得细一点的玉米粉吗？|cornmeal 是磨碎的玉米粒，勾芡用的玉米淀粉叫 cornstarch。
+produce|sago|西米|I'd like a bowl of mango sago.|我要一碗芒果西米露。
+produce|kidney beans|红腰豆|Can you pick up a can of kidney beans?|能顺手买一罐红腰豆吗？
+produce|mung beans|绿豆|I'm soaking the mung beans for tomorrow.|我在泡绿豆，明天要用。
+produce|adzuki beans|红豆|Is the filling made from adzuki beans?|这个馅儿是红豆做的吗？
+produce|broad beans|蚕豆|Do you sell frozen broad beans?|有冷冻蚕豆吗？|美国也常叫 fava beans。
+produce|soybeans|大豆|These soybeans are for making soy milk.|这些黄豆是拿来打豆浆的。
+produce|black-eyed peas|黑眼豆|Where can I find dried black-eyed peas?|干黑眼豆在哪儿？
+produce|pumpkin seeds|南瓜籽|Are these pumpkin seeds already shelled?|这些南瓜籽已经去壳了吗？
+produce|pine nuts|松子|Could you leave the pine nuts off my salad?|我的沙拉可以不撒松子吗？
+produce|pecan|碧根果|How much are the pecans per pound?|碧根果一磅多少钱？
+produce|almond butter|杏仁酱|I spread almond butter on my toast.|我在吐司上抹了杏仁酱。
+produce|hazelnut spread|榛子酱|Do you want hazelnut spread in your crepe?|你的可丽饼要抹榛子酱吗？
+produce|apple butter|苹果浓酱|We got this apple butter at the farmers market.|这个苹果浓酱是在农夫市集买的。|apple butter 是把苹果慢慢熬浓制成的抹酱。
+produce|orange marmalade|橙皮果酱|Does the orange marmalade have bits of peel in it?|这个橙子果酱里有橙皮丝吗？
+produce|fruit preserves|果肉果酱|What kinds of fruit preserves come with the biscuits?|美式松饼配哪几种果肉果酱？
+produce|lemon curd|柠檬凝乳酱|Can I have a little more lemon curd for my scone?|能再给我一点柠檬凝乳酱配司康吗？
+#produceaisle
+produce|Chinese yam|山药|Could you cut this Chinese yam in half for me?|能帮我把这根山药对半切吗？
+produce|water chestnut|荸荠|Are these water chestnuts fresh or canned?|这些荸荠是新鲜的还是罐装的？
+produce|garlic scapes|蒜薹|Do you still have garlic scapes this week?|这周还有蒜薹卖吗？
+spice|chives|细香葱|Could you sprinkle some chives on my baked potato?|能在我的烤土豆上撒一点细香葱吗？
+produce|Chinese chives|韭菜|I use Chinese chives and eggs for the dumpling filling.|我用韭菜和鸡蛋做饺子馅。|也常说 garlic chives。叶片扁平，普通 chives 的叶子细而中空。
+produce|pea shoots|豌豆苗|How much are the pea shoots per pound?|豌豆苗一磅多少钱？
+produce|snap peas|甜脆豌豆|I packed some snap peas for a snack.|我带了点甜脆豌豆当零食。|snap peas 的豆荚饱满，snow peas 的豆荚扁平。
+produce|green bell pepper|青椒|I only need one green bell pepper.|我只要一个青椒。
+produce|jalapeño|墨西哥辣椒|Could I get the jalapeños on the side?|墨西哥辣椒可以另放吗？
+produce|artichoke|洋蓟|Are these artichokes sold by weight or by the piece?|这些洋蓟是称重卖还是按个卖？
+produce|fennel|茴香头|Does the recipe call for fennel seeds or a fennel bulb?|食谱要的是茴香籽还是茴香头？
+produce|kohlrabi|球茎甘蓝|How do you usually cook kohlrabi?|你平时怎么做球茎甘蓝？|中文也叫苤蓝。
+produce|endive|苦苣|Do you have any Belgian endive for the salad?|有做沙拉用的比利时苦苣吗？
+produce|rhubarb|食用大黄|Is rhubarb in season yet?|现在到吃大黄的季节了吗？
+produce|beet greens|甜菜叶|Can you leave the beet greens on?|甜菜叶能帮我留着吗？
+produce|lemongrass|香茅|Do you have fresh lemongrass or just the paste?|有新鲜香茅吗，还是只有香茅酱？
+produce|king oyster mushroom|杏鲍菇|I cut the king oyster mushrooms into thick slices.|我把杏鲍菇切成厚片。
+produce|portobello mushroom|大褐菇|Let's grill some portobello mushrooms for the sandwiches.|咱们烤几个大褐菇做三明治吧。
+produce|pumpkin blossom|南瓜花|Do you ever sell pumpkin blossoms here?|你们这里有时候卖南瓜花吗？
+produce|coconut milk|椰浆|I need a can of coconut milk for the curry.|我需要一罐椰浆做咖喱。|做咖喱常用 coconut milk，椰子里清甜的汁水叫 coconut water。
+produce|coconut flakes|椰片|I like toasted coconut flakes on my oatmeal.|我喜欢在燕麦粥上撒烤椰片。
+produce|shredded coconut|椰蓉|Is this shredded coconut sweetened?|这种椰蓉加糖了吗？
+produce|evaporated milk|淡奶|I meant to buy evaporated milk, not condensed milk.|我要买的是淡奶，结果买成了炼乳。|罐头上写 sweetened condensed milk 指加糖炼乳。
+produce|molasses|糖蜜|I need a tablespoon of molasses for the gingerbread.|做姜饼要一汤匙糖蜜。
+produce|agave syrup|龙舌兰糖浆|Could you sweeten it with agave syrup instead?|能改用龙舌兰糖浆调甜吗？
+#fruitstand
+produce|apricot|杏|Are the apricots ripe enough to eat today?|这些杏今天就能吃了吗？
+produce|nectarine|油桃|I'd like a couple of firm nectarines.|我想要两个硬一点的油桃。
+produce|guava|番石榴|Is this guava pink inside?|这种番石榴是红心的吗？
+produce|passion fruit|百香果|How do you know when a passion fruit is ripe?|怎么看百香果熟没熟？
+produce|pomelo|柚子|Can we split this pomelo? It's huge.|咱们分一个柚子吧？这个好大。
+produce|longan|龙眼|Are these longans sold by the bunch?|这些龙眼是按串卖吗？
+produce|durian|榴莲|Can I buy just one piece of durian?|榴莲我能只买一块吗？
+produce|mangosteen|山竹|How much is a box of mangosteens?|一盒山竹多少钱？
+produce|star fruit|杨桃|Look at the shape of the star fruit when you slice it.|你看杨桃切开后是什么形状。
+produce|jackfruit|菠萝蜜|Do you sell jackfruit that's already peeled?|有剥好的菠萝蜜吗？
+produce|cranberries|蔓越莓|I need fresh cranberries for the sauce.|我需要新鲜蔓越莓做酱。
+produce|gooseberries|醋栗|Are the gooseberries sweet or tart?|这些醋栗是甜的还是偏酸的？
+produce|blackcurrants|黑加仑|Have you ever made jam with blackcurrants?|你用黑加仑做过果酱吗？
+produce|mulberries|桑葚|These mulberries stain your fingers.|这些桑葚会把手指染上颜色。
+produce|custard apple|番荔枝|Should I wait until this custard apple feels soft?|这个番荔枝要等摸起来软了再吃吗？
+produce|loquat|枇杷|When do you usually get fresh loquats?|你们一般什么时候有新鲜枇杷到货？
+produce|jujube|鲜枣|I'm looking for fresh jujubes, not the dried ones.|我在找鲜枣，不是干枣。
+produce|rambutan|红毛丹|Can I try a rambutan before I buy a bag?|我买一袋之前能尝个红毛丹吗？
+produce|dried mango|芒果干|Does the dried mango have any added sugar?|这个芒果干额外加糖了吗？
+produce|prunes|西梅干|Do you have pitted prunes?|有去核西梅干吗？
+flight|sparkling water|气泡水|Could I have sparkling water with a slice of lemon?|能给我一杯加柠檬片的气泡水吗？|问 Still or sparkling? 是问要不带气的水还是气泡水。
+produce|mineral water|矿泉水|Is this mineral water still or sparkling?|这种矿泉水带气吗？
+coffee|soy milk|豆奶|Could you make that latte with soy milk?|这杯拿铁可以用豆奶做吗？
+coffee|oat milk|燕麦奶|Could I get that with oat milk?|可以换成燕麦奶吗？
+produce|coconut water|椰子水|Is that plain coconut water or is it flavored?|这是原味椰子水还是调味的？
+#meatcuts
+meat|lamb chop|羊排|Could I get four lamb chops, please?|麻烦给我四块羊排。
+meat|rack of lamb|法式羊排整架|Could you cut this rack of lamb into individual chops?|能帮我把这整架羊排切成单块吗？|连着多根肋骨的一整架叫 rack of lamb，切开的一块叫 a lamb chop。
+meat|lamb shank|羊小腿|I'll take one lamb shank per person.|羊小腿给我按每人一只拿。
+meat|veal|小牛肉|Is this cutlet made with veal or pork?|这块肉排是小牛肉还是猪肉做的？
+meat|duck breast|鸭胸|Do you sell duck breast with the skin on?|有带皮鸭胸卖吗？
+meat|whole duck|整鸭|Do I need to order a whole duck in advance?|整只鸭子需要提前订吗？
+produce|turkey|火鸡|How much does that turkey weigh?|那只火鸡有多重？
+meat|brisket|牛胸肉|Could you trim some of the fat off this brisket?|能帮我把牛胸肉上的肥油修掉一些吗？
+meat|sirloin|西冷部位|Can I get two sirloin steaks about an inch thick?|请给我切两块一英寸左右厚的西冷牛排。
+meat|ribeye|肋眼牛排|Do you have a boneless ribeye?|有无骨肋眼牛排吗？
+meat|short ribs|牛小排|Can you cut the short ribs across the bone for Korean barbecue?|这些牛小排能横着骨头切成韩式烤肉用的薄片吗？
+meat|oxtail|牛尾|Could you cut the oxtail into smaller pieces?|能把牛尾切成小段吗？
+meat|beef tongue|牛舌|Is the beef tongue already sliced?|牛舌已经切好片了吗？
+meat|tripe|牛肚|Do you have honeycomb tripe for hot pot?|有涮火锅用的金钱肚吗？|tripe 泛指食用的胃，蜂窝状的牛肚常叫 honeycomb tripe。
+meat|beef shank|牛腱|I'm looking for bone-in beef shank for soup.|我在找带骨牛腱煲汤。
+meat|pork shoulder|猪肩肉|I'd like three pounds of pork shoulder.|我要三磅猪肩肉。
+meat|pork tenderloin|猪里脊|Is that pork tenderloin or pork loin?|那是猪小里脊还是大里脊？|tenderloin 是细长的小里脊，loin 通常更宽厚。
+meat|pork hock|猪肘|Do you sell fresh pork hocks or only smoked ones?|有鲜猪肘吗，还是只有熏过的？
+meat|pig’s feet|猪蹄|Can you split the pig's feet lengthwise?|猪蹄能从中间纵向劈开吗？|菜单上也可能写 pig’s trotters。
+meat|ham|火腿|Could you slice the ham a little thinner?|火腿能再切薄一点吗？
+meat|salami|萨拉米香肠|I'll take a quarter pound of salami.|我要四分之一磅萨拉米香肠。
+meat|prosciutto|意式生火腿|Could you put paper between the slices of prosciutto?|能在每片意式生火腿之间垫张纸吗？
+meat|liver|肝|Is that chicken liver or beef liver?|那是鸡肝还是牛肝？
+meat|gizzard|鸡胗|Can I get a pound of chicken gizzards?|能给我一磅鸡胗吗？
+meat|chicken feet|鸡爪|Do you have chicken feet on the dim sum menu?|你们的点心菜单上有凤爪吗？
+#seafood
+meat|crab|螃蟹|Could you crack the crab claws for us?|能帮我们把蟹钳敲开吗？
+meat|lobster|龙虾|How much is the lobster per pound today?|今天龙虾一磅多少钱？
+produce|mussel|贻贝|Do the mussels come with bread for the broth?|贻贝这道菜会配面包蘸汤吗？
+meat|oyster|生蚝|Can we order half a dozen oysters?|我们能点半打生蚝吗？
+meat|scallop|扇贝|Are these scallops fresh or frozen?|这些扇贝是新鲜的还是冷冻的？
+meat|octopus|章鱼|Is the octopus grilled or fried?|章鱼是烤的还是炸的？
+produce|tuna|金枪鱼|Could you cut me two tuna steaks?|能帮我切两块金枪鱼排吗？
+produce|cod|鳕鱼|Does this cod fillet still have the skin on?|这块鳕鱼柳还带皮吗？
+meat|eel|鳗鱼|I'd like the grilled eel over rice.|我要一份烤鳗鱼盖饭。
+meat|sardines|沙丁鱼|Are the sardines packed in oil or water?|这罐沙丁鱼是油浸的还是水浸的？
+meat|fish roe|鱼籽|Can you leave the fish roe off my sushi?|我的寿司可以不放鱼籽吗？
+meat|anchovies|鳀鱼|Does the Caesar dressing contain anchovies?|凯撒沙拉酱里有鳀鱼吗？
+meat|dried shrimp|虾米|Where do you keep the dried shrimp?|虾米摆在哪儿？
+meat|fish balls|鱼丸|Can I add fish balls to my noodle soup?|我的汤面能加鱼丸吗？
+meat|sea cucumber|海参|Is this sea cucumber already soaked?|这海参已经泡发了吗？
+meat|abalone|鲍鱼|How many pieces of abalone come in one order?|一份有几只鲍鱼？
+meat|crayfish|小龙虾|Do you sell crayfish by the pound?|小龙虾是按磅卖吗？|美国南部也常说 crawfish。
+meat|tilapia|罗非鱼|Can I get the tilapia cleaned and scaled?|这条罗非鱼能帮我去内脏、刮鱼鳞吗？
+meat|mackerel|鲭鱼|Is this mackerel already salted?|这条鲭鱼已经腌过了吗？
+meat|trout|鳟鱼|Can you take the bones out of this trout?|能帮我把这条鳟鱼的骨头去掉吗？
+meat|duck eggs|鸭蛋|Do you carry duck eggs?|你们卖鸭蛋吗？
+meat|quail eggs|鹌鹑蛋|How many quail eggs are in this tray?|这一托有多少个鹌鹑蛋？
+meat|salted egg|咸蛋|Can I get a salted egg with my congee?|我的粥能配个咸蛋吗？
+meat|duck leg|鸭腿|Can I order just a duck leg instead of half a duck?|我能只点一只鸭腿，不点半只鸭吗？
+meat|pepperoni|意式辣香肠|Could you put pepperoni on just half the pizza?|能只在半边披萨上放意式辣香肠吗？|美国菜单上的 pepperoni 指辣香肠片。
+#dairycase
+produce|mozzarella|马苏里拉奶酪|Could you add fresh mozzarella to the sandwich?|三明治里能加点新鲜马苏里拉奶酪吗？
+produce|feta|菲达奶酪|Can I get the feta on the side?|菲达奶酪可以单独放吗？
+produce|brie|布里奶酪|I'd like a small wedge of brie.|我要一小块楔形的布里奶酪。
+produce|cottage cheese|茅屋奶酪|I eat cottage cheese with fruit for breakfast.|我早餐吃茅屋奶酪配水果。
+produce|sour cream|酸奶油|Can I get a little extra sour cream for my tacos?|能多给我点酸奶油配塔可吗？
+produce|heavy cream|高脂淡奶油|Do you have a small carton of heavy cream?|有小盒装的淡奶油吗？|美国超市里也会看到 heavy whipping cream。
+produce|condensed milk|炼乳|Is this condensed milk sweetened?|这个炼乳加糖了吗？
+produce|milk powder|奶粉|We keep milk powder in the pantry.|我们把奶粉放在食品储藏柜里。
+kitchen|egg yolk|蛋黄|The egg yolk broke when I cracked the egg.|我打鸡蛋的时候把蛋黄弄破了。
+kitchen|egg white|蛋白|Could I get an egg white omelet?|我可以要一份只用蛋白做的煎蛋卷吗？
+produce|buttermilk|酪乳|Do you use buttermilk in your pancakes?|你们做松饼会加酪乳吗？
+coffee|half-and-half|牛奶与稀奶油混合物|Can I get a splash of half-and-half in my coffee?|能给我的咖啡加点牛奶和奶油的混合物吗？|美国咖啡店常见 half-and-half，指牛奶和奶油的混合物。
+produce|cheddar|切达奶酪|Would you like mild or sharp cheddar?|切达奶酪您想要味道温和的还是浓郁的？
+produce|Parmesan|帕玛森奶酪|Could I get some grated Parmesan on top?|可以在上面撒点帕玛森奶酪碎吗？
+produce|blue cheese|蓝纹奶酪|Does the salad come with blue cheese?|这份沙拉里有蓝纹奶酪吗？
+produce|ricotta|乳清奶酪|We need a tub of ricotta for the lasagna.|做千层面要买一盒乳清奶酪。
+produce|Swiss cheese|瑞士多孔奶酪|I'd like Swiss cheese on my sandwich.|我的三明治要配瑞士奶酪。
+produce|string cheese|奶酪条|I packed some string cheese for the kids.|我给孩子们带了几根可以撕着吃的奶酪条。
+coffee|black tea|红茶|Could I get a pot of black tea with milk on the side?|请给我一壶红茶，牛奶另放。|英语里红茶通常叫 black tea。
+coffee|green tea|绿茶|Is the green tea sweetened?|这款绿茶加糖了吗？
+coffee|flower tea|花草茶|What kinds of flower tea do you have?|你们有哪些花茶？
+coffee|iced coffee|冰咖啡|Can I get an iced coffee with less ice?|能给我一杯少冰的冰咖啡吗？
+coffee|tea leaves|茶叶|Do you sell loose tea leaves by weight?|你们的散茶是按重量卖的吗？
+coffee|coffee grounds|咖啡渣|Where should I put the used coffee grounds?|用过的咖啡渣应该倒在哪儿？|冲泡前的咖啡粉常说 ground coffee，冲泡后剩下的渣常说 coffee grounds。
+coffee|coffee pod|咖啡胶囊|Which coffee pods fit this machine?|这台机器适合用哪种咖啡胶囊？
+#outfit
+shirt|dress shirt|正装衬衫|Do you have this dress shirt in a longer sleeve length?|这款正装衬衫有袖子长一点的吗？
+shirt|undershirt|汗衫|I usually wear an undershirt under a white shirt.|我穿白衬衫时里面一般会加件汗衫。
+shirt|knit vest|针织背心|Would this knit vest look good over a button-down?|这件针织背心配扣领衬衫好看吗？
+jacket|windbreaker|防风外套|Pack a windbreaker for the boat ride.|坐船记得带件防风衣。
+jacket|parka|派克大衣|Does the hood come off this parka?|这件派克大衣的帽子能拆下来吗？
+jacket|fleece jacket|抓绒外套|Can I try this fleece jacket in a medium?|我能试试这件抓绒外套的中码吗？
+jacket|bomber jacket|飞行员夹克|This bomber jacket feels tight across the shoulders.|这件飞行夹克肩膀有点紧。
+shirt|suit|西装套装|Can I buy the suit jacket and pants in different sizes?|这套西装的上衣和裤子能买不同尺码吗？
+shirt|tuxedo|男士晚礼服|Do you rent tuxedos for weddings?|你们出租婚礼穿的男士晚礼服吗？|口语常简称 tux，例如 rent a tux。
+shirt|jumpsuit|连体裤|How do you undo the zipper on this jumpsuit?|这件连体裤的拉链怎么拉开？
+shirt|wedding dress|婚纱|How far in advance should I order my wedding dress?|我应该提前多久订婚纱？
+shirt|evening gown|晚礼服|Can you shorten this evening gown a little?|这件晚礼服能改短一点吗？
+shirt|cheongsam|旗袍|I'd like a cheongsam with a lower collar.|我想要一件领子低一点的旗袍。|英语中也常直接用 qipao。
+shirt|kimono|和服|Where can I rent a kimono for the day?|哪儿能租一天和服？
+jeans|lounge pants|家居裤|I'm going to change into my lounge pants.|我准备换上家居裤。
+jeans|pencil skirt|铅笔裙|Can I sit down comfortably in this pencil skirt?|穿这条铅笔裙坐下会不会太紧？
+jeans|denim skirt|牛仔裙|Does this denim skirt have any stretch?|这条牛仔裙有弹性吗？
+jeans|sarong|沙滩裹裙|How do you tie this sarong around your waist?|这条沙滩裹裙怎么系在腰上？
+jeans|bikini|比基尼|Can I buy the bikini top separately?|比基尼上装能单买吗？
+jeans|swim trunks|泳裤|I forgot to pack my swim trunks.|我忘记带泳裤了。
+jeans|tracksuit|运动套装|Does the tracksuit come as a set?|这身运动服是成套卖的吗？
+jeans|cycling shorts|骑行短裤|Do these cycling shorts have padding?|这条骑行短裤带骑行垫吗？
+jeans|leg warmers|腿套|I wear leg warmers to dance class.|我上舞蹈课时会戴腿套。
+jeans|stockings|长筒袜|Are these stockings sold in pairs?|这些长筒袜是成双卖的吗？|stockings 左右分开，tights 通常是连裤袜。
+jeans|knee-high socks|及膝袜|These knee-high socks keep sliding down.|这双及膝袜老往下滑。
+#accessories
+jacket|thermal underwear|保暖内衣|I'm wearing thermal underwear under my jeans.|我在牛仔裤里面穿了保暖内衣。
+jacket|nightgown|睡裙|Do you have a cotton nightgown with short sleeves?|有短袖的纯棉睡裙吗？
+jacket|slip|衬裙|This dress is a bit see-through. I'll wear a slip under it.|这件裙子有点透，我会在里面加件衬裙。
+jacket|corset|紧身胸衣|Does this corset lace up in the back?|这件束身衣是从背后系带的吗？
+jacket|earmuffs|耳罩|I left my earmuffs on the bus.|我把耳罩落在公交车上了。
+jacket|beret|贝雷帽|How do you get your beret to stay in place?|你是怎么让贝雷帽戴稳的？
+jacket|bucket hat|渔夫帽|Can I fold this bucket hat and put it in my bag?|这顶渔夫帽可以折起来放包里吗？
+jacket|visor|空顶遮阳帽|I wear a visor when I play tennis.|我打网球时戴空顶遮阳帽。
+jacket|headscarf|头巾|Could you show me how to tie this headscarf?|能教我怎么系这条头巾吗？
+jacket|shawl|披肩|I'll bring a shawl in case it gets chilly.|我带条披肩，免得一会儿冷。
+jacket|bow tie|领结|Is this bow tie pre-tied?|这个领结是已经打好的吗？
+shirt|cufflinks|袖扣|Do I need cufflinks for this shirt?|穿这件衬衫需要袖扣吗？
+jacket|brooch|胸针|The pin on my brooch is bent.|我胸针背面的针弯了。
+jacket|ring|戒指|Could you resize this ring for me?|能帮我改一下这枚戒指的尺寸吗？
+jacket|pendant|吊坠|Does the pendant come with a chain?|这个吊坠配链子吗？
+jacket|anklet|脚链|Is the length of this anklet adjustable?|这条脚链能调长度吗？
+jacket|hair bow|发蝴蝶结|Would you like a hair bow to match your dress?|你想配个和裙子搭的蝴蝶结发饰吗？
+shoes|dress shoes|正装鞋|Do I need dress shoes for the interview?|面试要穿正装皮鞋吗？
+shoes|hiking boots|登山靴|I'm still breaking in my hiking boots.|我的登山靴还没穿惯。|break in a pair of shoes 指把新鞋穿到合脚。
+shoes|snow boots|雪地靴|Are these snow boots waterproof?|这双雪地靴防水吗？
+shoes|clogs|木底鞋|Do these clogs come with a heel strap?|这双木底鞋带后跟带吗？|clogs 也可以指前面包脚、后面敞开的拖鞋。
+shoes|ballet shoes|芭蕾舞鞋|Can I try the ballet shoes on with tights?|我能穿着连裤袜试芭蕾舞鞋吗？
+jacket|hair stick|发簪|She put her hair up with a hair stick.|她用一支发簪把头发盘了起来。
+jacket|money belt|贴身腰包|My passport fits in this money belt.|我的护照装得进这个贴身腰包。
+jacket|kneepad|护膝|I need a pair of kneepads for volleyball.|我需要一副打排球用的护膝。
+#fasteners
+sewing|buttonhole|扣眼|This buttonhole is too small for the button.|这个扣眼太小，纽扣穿不过去。
+jacket|lapel|驳领|Can you pin this flower to my lapel?|能帮我把这朵花别在西装驳领上吗？
+shirt|neckline|领口|I'd like a slightly higher neckline.|我想要领口稍高一点的。
+shirt|armhole|袖窿|The armhole feels tight when I lift my arm.|我抬胳膊时觉得袖窿有点紧。
+sewing|epaulet|肩章|A button came off the epaulet on my coat.|我外套肩章上的一颗扣子掉了。
+wardrobe|seam|接缝|The seam on my sleeve is coming apart.|我袖子的接缝开线了。|也可以说 My sleeve is coming apart at the seam.
+jeans|pleat|褶裥|Can you press the pleats back into this skirt?|能把这条裙子的褶子重新熨出来吗？
+shirt|side slit|侧开衩|Could you sew up the side slit a little?|能把侧开衩往下缝一点吗？
+jeans|rivet|铆钉|A rivet fell off my jeans.|我牛仔裤上掉了颗铆钉。
+sewing|elastic|松紧带|The elastic in the waistband is stretched out.|裤腰的松紧带已经松掉了。
+sewing|ribbon|丝带|Can you tie the ribbon in a bow?|能把丝带系成蝴蝶结吗？
+sewing|snap|按扣|The snap on my jacket won't stay closed.|我夹克上的按扣老是弹开。
+sewing|hook and eye|钩扣|Can you add a hook and eye above the zipper?|能在拉链上方加一副钩扣吗？
+sewing|buckle|搭扣|The buckle on my belt broke.|我的皮带扣坏了。
+sewing|Velcro strip|粘扣带|The Velcro strip no longer sticks.|这条粘扣带已经粘不住了。|通用名称是 hook-and-loop fastener。
+sewing|thimble|顶针|I need a thimble to push the needle through this denim.|我要用顶针才能把针顶过这层牛仔布。
+sewing|safety pin|安全别针|Do you have a safety pin? My button just popped off.|你有安全别针吗？我的纽扣刚崩掉了。
+sewing|pincushion|针插|Put the pins back in the pincushion.|把大头针插回针插里吧。
+sewing|needle threader|穿针器|Can you show me how to use this needle threader?|能教我怎么用这个穿针器吗？
+sewing|seam ripper|拆线器|I used a seam ripper to take the pocket off.|我用拆线器把口袋拆了下来。
+sewing|bobbin|梭芯|The bobbin is out of thread.|梭芯上的底线用完了。
+sewing|sewing machine|缝纫机|Can I borrow your sewing machine to hem some pants?|能借你的缝纫机改几条裤脚吗？
+sewing|fabric patch|布补丁|I sewed a fabric patch over the hole.|我在破洞上缝了块布补丁。
+sewing|zipper teeth|拉链齿|A few zipper teeth are missing.|拉链少了几颗齿。
+sewing|tailor’s chalk|划粉|Mark the new hemline with tailor's chalk.|用裁缝粉笔标出新的下摆线。
+#bedlinen
+dining|dining table|餐桌|Can we fit six people around this dining table?|这张餐桌能坐下六个人吗？
+parlor|side table|边几|I left your keys on the side table by the couch.|我把你的钥匙放在沙发旁的边桌上了。
+bedtime|bedside shelf|床头搁板|Can I clip this bedside shelf onto a bunk bed?|这个床头搁板能夹在上下铺的床沿上吗？
+parlor|sofa bed|沙发床|How do you pull out the sofa bed?|这张沙发床怎么拉开？
+bedtime|futon|日式铺垫床|We roll up the futon during the day.|我们白天把日式床垫卷起来。|美国商店里 futon 也常指能展开当床的沙发。
+parlor|daybed|坐卧两用床|The daybed doubles as a couch.|这张坐卧两用床也可以当沙发。
+dorm|loft bed|高架床|Is there room for a desk under the loft bed?|高架床下面放得下一张书桌吗？
+bedtime|mattress protector|床垫保护罩|Is this mattress protector waterproof?|这款床垫保护罩防水吗？
+bedtime|mattress topper|加铺软垫|I got a mattress topper to make the bed softer.|我加了一层软垫，让床睡起来软一些。|mattress topper 是加铺的舒适垫，mattress protector 主要保护床垫。
+bedtime|bed skirt|床裙|The bed skirt hides the boxes under the bed.|床裙把床下的箱子挡住了。
+bedtime|duvet|被芯|Does the duvet come with a cover?|买被芯带被套吗？
+bedtime|duvet cover|被套|Can you help me put the duvet cover on?|能帮我套一下被套吗？
+bedtime|flat sheet|平床单|Does this sheet set include a flat sheet?|这套床品里有平床单吗？|flat sheet 是平床单，四角有松紧带、能套住床垫的是 fitted sheet。
+bedtime|bedspread|床罩|The bedspread barely covers the sides of the bed.|这床罩勉强能盖住床的两侧。
+bedtime|bolster|长圆枕|I put a bolster behind my back when I read in bed.|我在床上看书时会在背后垫个长圆枕。
+bedtime|weighted blanket|重力毯|How much does this weighted blanket weigh?|这条重力毯有多重？
+bedtime|pillow protector|枕芯保护套|The pillow protector goes under the pillowcase.|枕芯保护套套在枕套里面。
+bedtime|bed canopy|床幔|Does the bed canopy hang from the ceiling?|这个床幔是从天花板上垂下来的吗？
+bedtime|mosquito net|蚊帐|There's a small hole in the mosquito net.|蚊帐上有个小洞。
+bedtime|bedside rail|床边护栏|Can you fold the bedside rail down?|这个床边护栏能往下折吗？
+parlor|sectional sofa|组合转角沙发|Can we get this sectional sofa with the chaise on the other side?|这款组合沙发有贵妃位在另一侧的吗？|美国家具店常把这种组合沙发简称为 a sectional。
+parlor|chaise longue|贵妃椅|I'd like to put a chaise longue by the window.|我想在窗边放一张贵妃椅。|美国也常写 chaise lounge，口语里常简称 chaise。
+parlor|bar stool|高脚吧凳|Is this bar stool too tall for our counter?|这把吧凳配咱们的台面是不是太高了？
+hobby|folding table|折叠桌|Can we borrow a folding table for the party?|聚会能借张折叠桌吗？
+parlor|dining bench|餐桌长凳|The dining bench slides under the table.|这张餐桌长凳能推到桌子下面。
+#stow
+parlor|writing desk|写字台|Does this writing desk have a drawer for pens?|这张写字台有放笔的抽屉吗？
+parlor|standing desk|升降桌|Can I lower the standing desk enough to sit at it?|这张升降桌能降到适合坐着用的高度吗？
+parlor|sideboard|餐边柜|The extra napkins are in the sideboard.|备用餐巾在餐边柜里。
+parlor|china cabinet|餐具柜|We keep the good dishes in the china cabinet.|我们把待客用的好餐具放在餐具柜里。|这里的 china 指瓷器，china cabinet 常有玻璃柜门。
+wardrobe|coat closet|大衣橱|Can I hang my jacket in the coat closet?|我能把夹克挂在门口的衣帽柜里吗？
+wardrobe|shoe cabinet|鞋柜|Will my boots fit in the shoe cabinet?|我的靴子能放进鞋柜吗？
+wardrobe|key cabinet|钥匙柜|The spare keys are in the key cabinet.|备用钥匙在钥匙柜里。
+parlor|wall shelf|壁挂架|Can we put up a wall shelf above the desk?|能在书桌上方装一块壁挂搁板吗？
+parlor|corner shelf|转角架|This corner shelf makes good use of the space.|这个转角架把角落的空间利用得很好。
+parlor|floating shelf|悬浮搁板|How much weight can this floating shelf hold?|这块悬浮搁板能承重多少？|floating shelf 的支架藏在搁板里面，从正面看不到。
+wardrobe|belt hanger|皮带架|I hang my belts on a belt hanger behind the door.|我把皮带挂在门后的皮带架上。
+wardrobe|drawer pull|抽屉拉手|One of the drawer pulls came loose.|有个抽屉拉手松了。
+wardrobe|umbrella cover|伞套|I lost the cover for my umbrella. Do you sell umbrella covers separately?|我的伞套丢了，你们单卖伞套吗？
+wardrobe|blanket chest|被褥箱|The spare quilts are in the blanket chest.|备用被子放在被褥箱里。
+wardrobe|jewelry stand|首饰架|This jewelry stand keeps my necklaces from getting tangled.|这个首饰架能让我的项链不缠在一起。
+wardrobe|hat box|帽盒|Do you have a hat box big enough for a wide brim?|有没有装得下宽檐帽的帽盒？
+wardrobe|suitcase cover|行李箱套|Which suitcase cover fits a 26-inch suitcase?|哪款行李箱套适合二十六英寸的箱子？
+parlor|cable organizer|理线盒|The power strip fits inside this cable organizer.|这个理线盒放得下插线板。
+parlor|felt furniture pad|家具脚垫|I stuck felt furniture pads under the chair legs.|我在椅子腿底下贴了毛毡脚垫。
+wardrobe|cabinet lock|橱柜安全锁|How do you release this cabinet lock?|这个橱柜安全锁怎么打开？
+wardrobe|S-hook|双头弯钩|I use S-hooks to hang mugs under the shelf.|我用双头弯钩把杯子挂在搁板下面。
+wardrobe|watch box|手表盒|How many watches does this watch box hold?|这个手表盒能放几块表？
+wardrobe|ring box|戒指盒|Could I get a ring box with that?|能配个戒指盒吗？
+wardrobe|safe|保险柜|Does the safe have room for a laptop?|保险柜里放得下笔记本电脑吗？
+wardrobe|crate|板条箱|Let's use a wooden crate to store the records.|咱们用木板箱收纳唱片吧。
+#organize
+class|sheet protector|文件保护套|Slide the receipt into a sheet protector.|把收据装进透明文件保护套里。
+class|accordion folder|风琴包|I sort my bills by month in an accordion folder.|我把账单按月份收在风琴包里。
+class|file box|档案盒|Put last year's paperwork in the file box.|把去年的文件放进档案盒吧。
+class|desk organizer|桌面收纳架|I keep paper clips in the desk organizer.|我把回形针放在桌面收纳架里。
+library|locker|储物柜|Do I need my own lock for the locker?|用储物柜要自带锁吗？
+class|laptop stand|笔记本支架|Can you adjust the angle of this laptop stand?|这款笔记本支架能调角度吗？
+class|keyboard cover|键盘膜|Does this keyboard cover fit my laptop model?|这款键盘膜适配我这款笔记本电脑吗？
+home|camera bag|相机包|Can I fit a second lens in this camera bag?|这个相机包能再装一个镜头吗？
+home|cash drawer|钱箱|The cash drawer won't open.|收银机的钱箱打不开了。
+home|money clip|钱夹|He uses a money clip instead of a wallet.|他用钱夹夹钞票，不用钱包。
+home|cash box|现金盒|Where's the key to the cash box?|现金盒的钥匙在哪儿？
+home|mailing tube|邮寄纸筒|Do you have a mailing tube for this poster?|有没有能寄这张海报的纸筒？
+home|packing strap|打包带|Can you put another packing strap around this box?|能给这个箱子再加一道打包带吗？
+bags|luggage strap|行李带|My luggage strap makes my suitcase easy to spot.|这条行李带让我一眼就能认出自己的箱子。
+bags|passport holder|护照夹|Can I keep my boarding pass in this passport holder?|我能把登机牌放进这个护照夹吗？
+bags|travel bottle|分装瓶|Do these travel bottles leak?|这些旅行分装瓶会漏吗？
+bags|luggage lock|行李锁|I forgot the combination to my luggage lock.|我忘了行李锁的密码。
+bags|luggage stand|行李架|Could we get a second luggage stand in our room?|能给我们房间再送一个行李架吗？
+home|gift box|礼盒|Can you put it in a gift box?|能帮我装进礼盒吗？
+home|book sleeve|书套|I use a book sleeve to protect my paperbacks.|我用书套保护平装书。
+home|tackle box|渔具盒|The fishing line is in the top tray of the tackle box.|鱼线放在渔具盒最上层。
+home|diaper bag|妈咪包|Did you put the wipes in the diaper bag?|你把湿巾装进妈咪包了吗？
+checkin|pet carrier|宠物航空箱|Will this pet carrier fit under the seat in front of me?|这个宠物航空箱能放进前排座位下面吗？
+home|carabiner|快挂扣|I clip my keys to my backpack with a carabiner.|我用快挂扣把钥匙挂在背包上。
+home|cable reel|电缆卷盘|Wind the extension cord back onto the cable reel.|把延长线重新绕回卷线盘上。
 `.trim();
 
 // 新词按任务放入原课程，避免在长词表末尾单独生成只有一张卡的练习。
@@ -694,6 +1058,20 @@ const dailyTopics={
 };
 
 const communityTopics={
+  "condiments": "酱料与香草",
+  "bakepantry": "调味粉与烘焙原料",
+  "grains": "杂粮豆类与抹酱",
+  "produceaisle": "蔬菜菌菇与配料",
+  "fruitstand": "水果与饮品",
+  "meatcuts": "肉铺选购与切块",
+  "seafood": "海鲜与蛋肉",
+  "dairycase": "乳品与茶咖",
+  "outfit": "通勤与日常穿搭",
+  "accessories": "鞋帽与配饰",
+  "fasteners": "衣物细节与缝补",
+  "bedlinen": "家具与床品",
+  "stow": "衣柜与家中收纳",
+  "organize": "桌面与随身收纳",
   "bathline": "洗澡与护发",
   "washroom": "浴室与口腔护理",
   "cosmetics": "化妆与修容",

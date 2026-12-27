@@ -31,7 +31,7 @@ jeans|裤子与腰围|Jeans and alterations|量腰围和裤长，请裁缝收腰
 
 shoes|鞋子与鞋带|Shoes and laces|找对鞋型，说出哪里磨脚，分清鞋底、鞋垫和鞋舌。|美式日常说 sneakers，英国常说 trainers。heel 既能指脚后跟，也能指鞋跟。
 !tongue鞋舌:39,28/shoelaces鞋带:55,40/toe box鞋头容纳脚趾的部分:85,61/heel鞋跟部:13,57/sole鞋底:53,79/pull tab后跟提环:10,33/eyelet鞋带孔:64,48
-@挑一双鞋|sneakers运动鞋/trainers运动鞋（英）/loafers乐福鞋/flats平底鞋/heels高跟鞋/pumps浅口高跟鞋/flip-flops人字拖/slides一字拖/rain boots雨靴/hiking boots登山靴/work boots工装靴/dress shoes正装鞋/slip-ons一脚蹬鞋/high-tops高帮鞋/low-tops低帮鞋/clogs包头拖鞋
+@挑一双鞋|sneakers运动鞋/trainers运动鞋（英）/loafers乐福鞋/flats平底鞋/heels高跟鞋/pumps浅口高跟鞋/flip-flops人字拖/slides一字拖/rain boots雨靴/hiking boots登山靴/work boots工装靴/dress shoes正装鞋/slip-ons一脚蹬鞋/high-tops高帮鞋/low-tops低帮鞋/clogs木底鞋或包头拖鞋
 @鞋子结构|insole鞋垫/heel cap鞋跟底盖/midfoot脚掌中部/ankle collar鞋口/tongue pad鞋舌衬垫/lace hole鞋带孔/outsole外底/midsole中底/upper鞋面/lining内衬/arch support足弓支撑/cushioning缓冲垫层/tread鞋底花纹/heel counter后跟支撑片/ankle strap踝带/buckle搭扣/hook-and-loop fastener粘扣带/zipper拉链/lace tip鞋带头/shoehorn鞋拔/shoe tree鞋撑
 @买鞋试码|shoe size鞋码/half size半码/size seven七码/narrow fit窄版/wide fit宽版/extra wide加宽版/pair一双/left shoe左脚的鞋/right shoe右脚的鞋/foot length脚长/foot width脚宽/room for my toes脚趾活动空间/true to size尺码正常/go up half a size选大半码/try both on两只都试试/walk around走几步
 @穿脱与松紧|slip on套上/kick off蹬掉/lace up系好鞋带/unlace松开鞋带/tighten拉紧/loosen放松/tie a knot打结/tie a bow打蝴蝶结/double knot双结/come undone自己散开/tuck in the ends把带子末端塞进去/fasten扣紧/undo解开/pull on boots把靴子拉上来/take off your shoes脱鞋/put on socks穿袜子
@@ -48,7 +48,7 @@ jacket|外套与配饰|Outerwear and accessories|试外套，拉上拉链，描�
 @分清外套|coat大衣/jacket夹克/windbreaker防风外套/parka派克大衣/down jacket羽绒服/fleece jacket抓绒外套/denim jacket牛仔夹克/bomber jacket飞行员夹克/overcoat长大衣/poncho斗篷式雨披/rain jacket防雨夹克/vest背心/suit jacket西装上衣/track jacket运动外套/shell外层冲锋衣/zip-up拉链式上衣
 @看吊牌|outer fabric面料/filling填充物/down羽绒/synthetic fill合成填料/insulated有保温夹层的/waterproof防水的/water-resistant有一定防水性的/windproof防风的/breathable透气的/lightweight轻便的/packable可折叠收纳的/reversible双面可穿的/detachable可拆卸的/adjustable可调节的/machine washable可机洗的/dry clean only只能干洗
 @外套细节|lapel驳领/snap按扣/toggle牛角扣/storm flap挡风片/inside pocket内袋/zippered pocket拉链袋/elastic cuff松紧袖口/ribbed hem罗纹下摆/seam缝线/shoulder pad垫肩/vent开衩/belted带腰带的/double-breasted双排扣的/padding衬垫/faux fur仿毛皮/reflective strip反光条
-@帽子围巾和手套|brim帽檐/visor遮阳帽檐/bucket hat渔夫帽/sun hat遮阳帽/earmuffs耳罩/gloves分指手套/mittens连指手套/shawl披肩/wrap围巾披巾/bandana方巾/neck warmer脖套/sunglasses太阳镜/crossbody bag斜挎包/tote bag托特包/umbrella雨伞/rain boots雨靴
+@帽子围巾和手套|brim帽檐/visor空顶遮阳帽或帽檐/bucket hat渔夫帽/sun hat遮阳帽/earmuffs耳罩/gloves分指手套/mittens连指手套/shawl披肩/wrap围巾披巾/bandana方巾/neck warmer脖套/sunglasses太阳镜/crossbody bag斜挎包/tote bag托特包/umbrella雨伞/rain boots雨靴
 @穿脱动作|try it on试穿/unzip拉开拉链/button up系扣/pull the hood up戴上连衣帽/take the hood off拆下帽子/put your hood down放下连衣帽/wrap around围在周围/pull tight拉紧/tighten the cuffs收紧袖口/fasten the snaps扣上按扣/leave it open敞开穿/layer up多穿几层/take a layer off脱掉一层/hang it up挂好/turn inside out把里面翻出来/roll it up卷起来
 >What kind of jacket do you need?|想要什么样的外套？|Something lightweight with a hood.|想要轻一点、带帽子的。
 >Do you need pockets on the inside?|要内袋吗？|Yes, does this pocket have a zipper?|要，这个口袋有拉链吗？
