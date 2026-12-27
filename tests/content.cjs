@@ -300,3 +300,32 @@ for(const [key,sheet,other] of [
   assert.equal(book.get(key).tile.sheet,sheet,key);
   assert.notEqual(book.get(other).tile?.sheet,sheet,other);
 }
+
+// Every illustrated object has exactly one topic card with its own review key.
+// The picture index and flashcards must lead to the same sense of each word.
+const {cardChapters,cardLocations}=require('../tools/catalog.cjs');
+assert.equal(cardLocations.size,objectKeys.size);
+const cardRoutes=new Set();
+for(const {key,card} of directory){
+  const item=cardLocations.get(key);
+  assert.equal(item.w,card,key);
+  assert.equal(item.chapter.cards[item.index],item,key);
+  assert.equal(book.get(item.w.key),item.w,key);
+  assert.ok(!cardRoutes.has(item.url),item.url);
+  cardRoutes.add(item.url);
+  assert.ok(card.cn&&card.ex&&card.zh&&card.en,key);
+  const extra=card.extra||[];
+  assert.ok(extra.length<=2,key);
+  for(const row of extra){
+    assert.ok(row.ex&&row.cn&&/[一-龥]/.test(row.cn),key);
+    assert.equal(!!row.phrase,!!row.gloss,key);
+  }
+  if(['sports','shopping'].includes(item.chapter.id))assert.ok(extra.length,key);
+}
+for(const chapter of cardChapters.values()){
+  assert.ok(chapter.cards.length&&chapter.zh&&chapter.en,chapter.id);
+}
+assert.equal(cardChapters.get('sports').cards[0].w.en,'basketball');
+assert.equal(cardChapters.get('shopping').cards[0].uk,'shopping trolley');
+assert.equal(cardLocations.get('zucchini').uk,'courgette');
+console.log('Flashcards:',cardLocations.size,'cards in',cardChapters.size,'topics');

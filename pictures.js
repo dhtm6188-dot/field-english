@@ -81,6 +81,8 @@
       actions.className='actions';
       if(o.done){
         row.append(preview(o));
+        const card=cardLocations.get(o.key);
+        if(card)link(actions,'单词卡 · Card','index.html#'+card.url);
         link(actions,'学习 · Study →','index.html#'+o.dest);
       }else{
         link(actions,'查认领 · Issues',endpoint+'?q='+encodeURIComponent('is:issue is:open '+o.id));

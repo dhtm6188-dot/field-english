@@ -20,7 +20,7 @@ const englishNames={
  '肉类与切法':'Cuts of meat','香料调味':'Seasonings','汽车零件':'Car parts',
  '出门、起居与睡前':'Coming home and getting ready for bed','下厨、晾晒与整理':'Cooking, laundry and chores',
  '场景词汇':'Words','看图认词':'Pictures','情景对话':'Dialogue','现场挑战':'Challenge',
- '探索场景':'Explore','我的词本':'Saved','今日复习':'Review','场景库':'All scenes',
+ '单词卡':'Flashcards','探索场景':'Explore','我的词本':'Saved','今日复习':'Review','场景库':'All scenes',
  '场景词卡':'Scene cards','查词结果':'Dictionary matches'
 };
 const labelFor=s=>english?(englishNames[s]||topicNames[s]||s):s;

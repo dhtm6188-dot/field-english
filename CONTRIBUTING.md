@@ -14,6 +14,12 @@ The live page matches the plan to the illustrated course. After adding pictures,
 
 固定编号在 `data/picture-plan.csv`，共 1,987 项。不要删掉已收录的行或重排编号。补图后运行上述命令，和图卡一起提交。网页按课程实时计算，GitHub 文档和下载表由脚本生成。只有实际配图的词条计数，认领或纯文字投稿不会扣减。撤回图片后对应选题会重新出现。同义词先在 `data/objects.js` 归并。调整选题前先查相关 Issue，说明理由并保留原编号的变更记录。暂不支持字段内的英文逗号或换行。
 
+## Flashcards · 主题单词卡
+
+Each illustrated object belongs to one topic in `data/flashcards.js`. Select a whole picture set or a range of zero-based slots. Use an existing lesson key for extra sentences in `data/card-examples.js`. Provide both translations and explain any informal phrase. Run `node tests/content.cjs` to check coverage and `node tools/flashcards.cjs > flashcards.csv` to export the cards.
+
+在 `data/flashcards.js` 中安排主题，独立图卡按图组或从零开始的格子编号段分配。场景标记可按场景或具体词条归类。基础例句沿用课程内容，补充例句放在 `data/card-examples.js`，用原有词卡编号匹配语义。进阶句和口语句都需附中文，口语句另附表达与释义。每个物品最多三句。
+
 ## Add a language · 贡献当地说法
 
 The main course pairs Chinese and English. We welcome a single natural expression or an entire set in another language. Choose [日本語](https://github.com/dhtm6188-dot/field-english/issues/new?template=language-ja.md), [français](https://github.com/dhtm6188-dot/field-english/issues/new?template=language-fr.md), [español](https://github.com/dhtm6188-dot/field-english/issues/new?template=language-es.md) or [any other language](https://github.com/dhtm6188-dot/field-english/issues/new?template=language.md). No coding or translation into English is required.

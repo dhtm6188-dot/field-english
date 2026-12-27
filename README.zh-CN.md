@@ -1,6 +1,6 @@
 # <img src="assets/brand/chairs.webp" width="42" height="42" align="top" alt=""> 这怎么说？ · How Do You Say It?
 
-[English](README.md) · **简体中文** · [在线学习](https://dhtm6188-dot.github.io/field-english/?lang=zh) · [看图认词](https://dhtm6188-dot.github.io/field-english/?lang=zh#atlas) · [多语试用版](https://dhtm6188-dot.github.io/field-english/compare.html?ui=zh) · [提交场景](https://github.com/dhtm6188-dot/field-english/issues/new?template=scene.md) · [商用授权说明](COMMERCIAL.md)
+[English](README.md) · **简体中文** · [在线学习](https://dhtm6188-dot.github.io/field-english/?lang=zh) · [主题单词卡](https://dhtm6188-dot.github.io/field-english/?lang=zh#cards) · [看图认词](https://dhtm6188-dot.github.io/field-english/?lang=zh#atlas) · [多语试用版](https://dhtm6188-dot.github.io/field-english/compare.html?ui=zh) · [提交场景](https://github.com/dhtm6188-dot/field-english/issues/new?template=scene.md) · [商用授权说明](COMMERCIAL.md)
 
 **完整课程目前支持中文（简体）与英语对照，界面可切换中英文。** 从厨房里的一只碗到机场柜台的一句问话，你可以在 84 个生活场景里点图认物、听例句、练习接话。
 
@@ -16,6 +16,18 @@
 - [用其他语言投稿](https://github.com/dhtm6188-dot/field-english/issues/new?template=language.md) · 附上场景链接或图片编号，方便我们找到你说的物品。
 
 日语、法语、西班牙语目前仅在[多语对照试用版](https://dhtm6188-dot.github.io/field-english/compare.html?ui=zh)中提供，共 8 个场景、32 句对话。
+
+## 一图一词，练到能开口
+
+[27 个主题，3,000 张单词卡](https://dhtm6188-dot.github.io/field-english/?lang=zh#cards) · [运动篇](https://dhtm6188-dot.github.io/field-english/?lang=zh#cards/sports/1) · [购物篇](https://dhtm6188-dot.github.io/field-english/?lang=zh#cards/shopping/1) · [厨房篇](https://dhtm6188-dot.github.io/field-english/?lang=zh#cards/kitchen/1) · [果蔬篇](https://dhtm6188-dot.github.io/field-english/?lang=zh#cards/produce/160)
+
+看见篮球，先试着说 basketball，再听 “Grab your basketball. Let’s shoot some hoops!”（拿上篮球，咱们去投会儿篮吧！）。每张卡有图片、中文释义和 1 至 3 句双语例句。运动篇 77 张和购物篇 31 张都附有进阶句，部分卡片还解释口语表达。
+
+点 **US** 或 **UK** 听单词，点例句听整句。实际口音取决于设备上的英语语音。部分词还列出另一种常用说法，例如英国超市里的 shopping trolley。打开「看图自测」可以先遮住答案。手机左右滑动、电脑按方向键翻卡，点「再练」或「记住了」更新今日复习。浏览位置和收藏都存在当前浏览器。
+
+![运动篇的篮球单词卡](docs/flashcard.png)
+
+## 场景预览
 
 ![琴房、花店、农夫市集和节日聚会](docs/atlas.png)
 
@@ -111,7 +123,7 @@
 | 数字生活 | 220 | 查路线、发定位、邮件抄送、开文档权限、线上开会 |
 | 社交 | 146 | 约时间、改期、带菜聚会、告辞、约下一次 |
 
-- 「先学这些」保留短练习。扩展词卡按物品和任务分组。3,485 张卡另配双语例句，其余卡以英汉对照为主。每张都可以朗读、收藏和自评。
+- 「先学这些」保留短练习。扩展词卡按物品和任务分组。3,631 张卡另配双语例句，其余卡以英汉对照为主。每张都可以朗读、收藏和自评。
 - 搜 **cabbage** 先看到超市的「卷心菜」，再展开开放词网看其他词义。搜 **zebra** 可直接查看词网补充的结果。开放词网按编号自动对齐 50,960 个英文词头，词性和中文释义可能有偏差或缺漏。查词结果按词义独立收藏。
 - 两套数据有重叠，不能把两列数字直接相加。口径、来源和再分发声明见[数据说明](docs/SOURCES.md)。
 

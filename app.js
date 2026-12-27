@@ -2,6 +2,7 @@
 const $ = s => document.querySelector(s);
 const main = $('#main'), input = $('#q');
 const paths = {
+  cards:'M7 6h14v15H7z M3 16V2h14 M11 11h6 M11 15h4',
   translate:'M3 7h17l-4-4M21 17H4l4 4',
   image:'M3 4h18v16H3z M3 16l5-5 4 4 3-3 6 6 M15 8h.01',
   grid:'M3 3h7v7H3z M14 3h7v7h-7z M3 14h7v7H3z M14 14h7v7h-7z',
@@ -68,7 +69,7 @@ function speak(el){
   if(!('speechSynthesis' in window))return message(ui('当前浏览器不支持朗读','Speech playback is unavailable in this browser.'));
   const u=new SpeechSynthesisUtterance(el.dataset.say);
   u.lang='en-'+state.accent;
-  const voices=speechSynthesis.getVoices().filter(v=>v.lang.replace('_','-')===u.lang);
+  const voices=speechSynthesis.getVoices().filter(v=>v.lang.replace('_','-').toLowerCase()===u.lang.toLowerCase());
   u.voice=voices.find(v=>v.localService)||voices[0]||null;
   u.rate=.89;
   activeVoice=el;
@@ -83,6 +84,7 @@ function speak(el){
 }
 const speakBtn = text=>`<button class="icon sound" aria-label="${ui('朗读','Play')} ${escapeHtml(text)}" data-say="${escapeHtml(text)}">${icon('sound',17)}</button>`;
 function accent(){
+  document.querySelectorAll('.wordVoice').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.region===state.accent)));
   $('#accent').innerHTML=icon('sound',19)+(state.accent==='US'?ui('美音','US'):ui('英音','UK'))+icon('down',14);
 }
 $('#accent').onclick=()=>{
@@ -92,7 +94,7 @@ $('#accent').onclick=()=>{
 accent();
 $('#find').insertAdjacentHTML('afterbegin',icon('search',17));
 function topNav(active){
-  $('#nav').innerHTML=[['explore','grid','探索场景'],['atlas','image','看图认词'],['saved','book','我的词本'],['review','review','今日复习']].map(([page,i,title])=>
+  $('#nav').innerHTML=[['explore','grid','探索场景'],['atlas','image','看图认词'],['cards','cards','单词卡'],['saved','book','我的词本'],['review','review','今日复习']].map(([page,i,title])=>
   `<a href="#${page}" ${active===page?'class="active" aria-current="page"':''}>${icon(i)}${labelFor(title)}</a>`).join('')+
     `<a class="compareLink" href="compare.html?ui=${english?'en':'zh'}">${icon('translate')}${ui('多语对照','Compare')}</a>`;
 }
@@ -144,6 +146,7 @@ function wordRow(w,source=false,expanded=false){
     ${w.context?'<p class="small">'+contextFor(w)+'</p>':''}
     ${w.ex?`<p><button class="example" data-say="${escapeHtml(w.ex)}" lang="en">${w.ex} ${icon('sound',15)}</button></p>
     <div class="small">${w.cn}</div>`:''}${studyNote(w.note,w.lesson)}
+    ${flashSectionLink(w)}
     ${source&&l?`<a class="link" href="#${lessonUrl(l.id,w.part)}">${lessonTitle(l)} · ${packTitle(l.packs[w.part])}${icon('next',14)}</a>`:''}</article>`;
 }
 function rows(list,source=false){return '<div class="panel">'+list.map(w=>wordRow(w,source)).join('')+'</div>'}
@@ -231,14 +234,16 @@ function practice(id,part=0){
     ${studyNote(w.note,w.lesson)}<div class="flex"><button class="btn light" data-rate="0">${ui('没想起来','Try again')}</button><button class="btn" data-rate="1">${ui('记住了 ','Got it ')}${icon('check')}</button></div>`:
     `<div class="flex"><button class="btn" data-flip>${ui('查看答案','Check answer')}</button></div>`}</section>`);
 }
+function scheduleReview(w,ok,retryDelay=0){
+  const level=ok?Math.min(5,(state.progress[w.key]?.level||0)+1):0;
+  const delay=ok?[1,3,7,14,30][level-1]*86400000:retryDelay;
+  state.progress[w.key]={level,due:Date.now()+delay};
+}
 function rate(ok){
   if(!quiz?.revealed)return;
   const w=quiz.list[quiz.idx];
-  let level=state.progress[w.key]?.level||0;
   if(!ok&&!quiz.missed.has(w.key)){quiz.list.push(w);quiz.missed.add(w.key)}
-  level=ok?Math.min(5,level+1):0;
-  const delay=ok?[1,3,7,14,30][level-1]*86400000:(quiz.idx<quiz.initial?0:600000);
-  state.progress[w.key]={level,due:Date.now()+delay};
+  scheduleReview(w,ok,quiz.idx<quiz.initial?0:600000);
   quiz.idx++;
   quiz.revealed=false;
   if(quiz.idx===quiz.list.length&&byId[quiz.id]&&!quiz.part&&!state.done.includes(quiz.id))state.done.push(quiz.id);
@@ -251,7 +256,7 @@ function repaintQuiz(){
 }
 const clean=s=>norm(s).replace(/['?!？。！.]/g,'').replace(/[\s-]+/g,'');
 const lookup=[...lexicon].map(([en,senses])=>[en,clean(en),senses]);
-const fields=words.map(w=>[w,[w.en,w.zh,w.ex,w.cn,w.note,w.context,byId[w.lesson].packs[w.part].title,topicNames[byId[w.lesson].packs[w.part].title]].filter(Boolean).map(clean)]);
+const fields=words.map(w=>[w,[w.en,w.zh,w.ex,w.cn,w.note,w.context,...(w.extra||[]).flatMap(x=>[x.ex,x.cn,x.phrase,x.gloss]),byId[w.lesson].packs[w.part].title,topicNames[byId[w.lesson].packs[w.part].title]].filter(Boolean).map(clean)]);
 function dictionarySearch(term){
   const exact=[],other=[];
   const cn=/[一-龥]/.test(term);
@@ -334,8 +339,13 @@ function render(reset=true){
   if(reset){input.value='';window.scrollTo(0,0)}
   const special=['saved','review'];
   const album=['atlas','deck','visual','room'].includes(page)||tab==='picture';
-  topNav(album?'atlas':special.includes(page)?page:page==='practice'&&special.includes(id)?id:'explore');
-  if(page==='atlas')main.innerHTML=gallery();
+  topNav(page==='cards'?'cards':album?'atlas':special.includes(page)?page:page==='practice'&&special.includes(id)?id:'explore');
+  if(page==='cards'){
+    const c=cardChapters.get(id);
+    const pos=Number(tab)-1;
+    main.innerHTML=c?visitFlashCard(c,Number.isInteger(pos)&&pos>=0&&pos<c.cards.length?pos:0):flashLibrary();
+  }
+  else if(page==='atlas')main.innerHTML=gallery();
   else if(page==='room'&&Object.hasOwn(rooms,id))main.innerHTML=roomPage(id);
   else if(page==='deck'&&Object.hasOwn(deckTitles,id)){
     main.innerHTML=deck(id);
@@ -401,7 +411,12 @@ document.addEventListener('click',e=>{
     $('.result').hidden=false;
     $('.result').scrollIntoView({block:'nearest'});
   }
-  if(d.say)speak(b);
+  if(d.say){
+    if(d.region&&d.region!==state.accent&&['US','GB'].includes(d.region)){
+      state.accent=d.region;accent();save();
+    }
+    speak(b);
+  }
   if(d.group){
     group=d.group;
     history.replaceState(null,'','#group/'+encodeURIComponent(group));

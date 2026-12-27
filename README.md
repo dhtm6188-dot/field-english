@@ -1,6 +1,6 @@
 # <img src="assets/brand/chairs.webp" width="42" height="42" align="top" alt=""> How Do You Say It? · 这怎么说？
 
-**English** · [简体中文](README.zh-CN.md) · [Try it online](https://dhtm6188-dot.github.io/field-english/?lang=en) · [Picture library](https://dhtm6188-dot.github.io/field-english/?lang=en#atlas) · [Multilingual preview](https://dhtm6188-dot.github.io/field-english/compare.html?ui=en) · [Suggest a scene](https://github.com/dhtm6188-dot/field-english/issues/new?template=scene-en.md)
+**English** · [简体中文](README.zh-CN.md) · [Try it online](https://dhtm6188-dot.github.io/field-english/?lang=en) · [Flashcards](https://dhtm6188-dot.github.io/field-english/?lang=en#cards) · [Picture library](https://dhtm6188-dot.github.io/field-english/?lang=en#atlas) · [Multilingual preview](https://dhtm6188-dot.github.io/field-english/compare.html?ui=en) · [Suggest a scene](https://github.com/dhtm6188-dot/field-english/issues/new?template=scene-en.md)
 
 **The full course currently pairs English with Simplified Chinese.** Learn everyday English in 84 illustrated situations. Tap an object to hear its name, listen to a conversation, then try your own reply. You can switch the interface between English and Chinese.
 
@@ -16,6 +16,18 @@
 - [Contribute in another language](https://github.com/dhtm6188-dot/field-english/issues/new?template=language.md) · Include the scene or picture number and, if helpful, the region where you use the expression.
 
 The separate [multilingual preview](https://dhtm6188-dot.github.io/field-english/compare.html?ui=en) has **8 scenes and 32 lines** in five languages. Japanese, French and Spanish are available in this preview only.
+
+## One picture, one word
+
+[3,000 flashcards in 27 topics](https://dhtm6188-dot.github.io/field-english/?lang=en#cards) · [Sports](https://dhtm6188-dot.github.io/field-english/?lang=en#cards/sports/1) · [Shopping](https://dhtm6188-dot.github.io/field-english/?lang=en#cards/shopping/1) · [Kitchen](https://dhtm6188-dot.github.io/field-english/?lang=en#cards/kitchen/1) · [Fruit and vegetables](https://dhtm6188-dot.github.io/field-english/?lang=en#cards/produce/160)
+
+Learn basketball in context with “Grab your basketball. Let’s shoot some hoops!” Each card pairs a picture with a Chinese meaning and one to three bilingual examples. All 77 sports cards and 31 shopping cards include a longer example. Selected cards explain informal phrases.
+
+Tap **US** or **UK** to hear the word, then tap a sentence to hear it in that accent. Voices depend on your device. Regional terms such as *shopping trolley* have their own playback. Turn on **Picture first** to hide answers. Swipe or use the arrow keys, then choose **Review** or **Got it** to schedule practice. This browser remembers your place and saved words.
+
+![Shopping cart flashcard](docs/flashcard-en.png)
+
+## Scene preview
 
 ![Practice room, flower shop, farmers market and holiday gathering](docs/atlas-en.png)
 
