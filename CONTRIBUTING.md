@@ -1,4 +1,12 @@
-# 贡献一段你真的遇到过的英语
+# Contributing to Field English · 贡献指南
+
+You can [suggest a scene or correction in English](https://github.com/dhtm6188-dot/field-english/issues/new?template=scene-en.md) without writing code. Tell us who is speaking, what they want to do and how you would phrase it locally. Keep personal information out of public issues.
+
+If you submit material for inclusion, make sure you can share it under the [project license](LICENSE). Identify any third-party terms. You keep the rights to your contributions. A merge alone does not grant separate commercial rights.
+
+For interface changes, edit `language.js`, `app.js` and `atlas.js`. Each lesson ID has an English goal, challenge, explanation, two dialogue settings and a language tip in `data/scenes-en.js`. Topic names are keyed by their original labels in `data/topics-en.js`. Check both `?lang=en` and `?lang=zh`, run `node tests/content.cjs` and test the standalone file built by `python3 tools/bundle.py`.
+
+## 贡献一段你真的遇到过的英语
 
 ## 贡献与许可
 

@@ -49,55 +49,55 @@ const tileSets=Object.fromEntries(lessons.map(l=>[l.id,l.items.filter(w=>w.tile)
 const visualSet=id=>[...maps[id],...tileSets[id]];
 const visualCount=Object.keys(maps).reduce((sum,id)=>sum+visualSet(id).length,0);
 const atlasUrl=id=>'lesson/'+id+'/picture';
-const roomLinks=active=>Object.entries(rooms).map(([id,{title}])=>`<a href="#room/${id}" class="${id===active?'here':''}">${title}</a>`).join('');
+const roomLinks=active=>Object.entries(rooms).map(([id,{title}])=>`<a href="#room/${id}" class="${id===active?'here':''}">${labelFor(title)}</a>`).join('');
 const roomForDeck=id=>Object.keys(rooms).find(k=>rooms[k].sets.includes(id));
 const roomSample={wayout:6,doorstep:8,carry:1,lounge:0,media:2,cosy:17,sleep:11,storage:0,night:6,cook:4,tableware:13,pantry:1,garden:0,outdoors:3,plants:7,workbench:1,gear:0,shed:4};
 function roomShelf(){
-  return `<div class="line space"><h2>走进家里的六个空间</h2><small class="muted">12 张场景图 · 450 张物品卡</small></div>
-    <div class="houseShelf">${Object.entries(rooms).map(([key,r])=>`<a href="#room/${key}" class="card">${art(byId[r.scenes[0]])}<div class="info"><div class="line"><h3>${r.title}</h3>${icon('next',15)}</div><div class="meta">75 张物品卡</div></div></a>`).join('')}</div>
-    <div class="homeActions">${['moves','chores'].map((sheet,i)=>`<a href="#deck/${sheet}">${tileImage({sheet,slot:i?6:4})}<span><small>看动作学短语 · 12 张</small><b>${roomDecks[sheet]}</b></span>${icon('arrow')}</a>`).join('')}</div>`;
+  return `<div class="line space"><h2>${ui('走进家里的六个空间','Six rooms at home')}</h2><small class="muted">${ui('12 张场景图 · 450 张物品卡','12 scenes · 450 picture cards')}</small></div>
+    <div class="houseShelf">${Object.entries(rooms).map(([key,r])=>`<a href="#room/${key}" class="card">${art(byId[r.scenes[0]])}<div class="info"><div class="line"><h3>${labelFor(r.title)}</h3>${icon('next',15)}</div><div class="meta">${ui('75 张物品卡','75 picture cards')}</div></div></a>`).join('')}</div>
+    <div class="homeActions">${['moves','chores'].map((sheet,i)=>`<a href="#deck/${sheet}">${tileImage({sheet,slot:i?6:4})}<span><small>${ui('看动作学短语 · 12 张','12 action cards')}</small><b>${labelFor(roomDecks[sheet])}</b></span>${icon('arrow')}</a>`).join('')}</div>`;
 }
 function roomPage(id){
   const r=rooms[id];
   const list=r.scenes.map(s=>byId[s]);
 
   return narrow(back('atlas','看图认词')+`<div class="roomTabs">${roomLinks(id)}</div>
-    <div class="line space"><h1>${r.title}</h1><span class="small">2 个场景 · 75 张物品卡</span></div>
-    <div class="roomPair">${list.map(l=>`<a class="card" href="#${atlasUrl(l.id)}">${art(l)}<div class="info"><h3>${l.title}</h3><div class="meta">点图认词 · ${maps[l.id].length} 处标记</div></div></a>`).join('')}</div>
-    <h3 class="roomHeading">挑一组物品练习</h3>
-    <div class="roomSets">${r.sets.map(k=>`<a href="#deck/${k}">${tileImage({sheet:k,slot:roomSample[k]})}<div><b>${roomDecks[k]}</b><small>25 张图卡</small></div></a>`).join('')}</div>
-    <div class="line roomHeading"><h3>看动作学短语</h3><a class="link" href="#visual/${id}/sentence">听句找图 ${icon('arrow')}</a></div>
+    <div class="line space"><h1>${labelFor(r.title)}</h1><span class="small">${ui('2 个场景 · 75 张物品卡','2 scenes · 75 picture cards')}</span></div>
+    <div class="roomPair">${list.map(l=>`<a class="card" href="#${atlasUrl(l.id)}">${art(l)}<div class="info"><h3>${lessonTitle(l)}</h3><div class="meta">${maps[l.id].length} ${ui('处标记','picture labels')}</div></div></a>`).join('')}</div>
+    <h3 class="roomHeading">${ui('挑一组物品练习','Choose a set')}</h3>
+    <div class="roomSets">${r.sets.map(k=>`<a href="#deck/${k}">${tileImage({sheet:k,slot:roomSample[k]})}<div><b>${labelFor(roomDecks[k])}</b><small>${ui('25 张图卡','25 cards')}</small></div></a>`).join('')}</div>
+    <div class="line roomHeading"><h3>${ui('看动作学短语','Everyday actions')}</h3><a class="link" href="#visual/${id}/sentence">${ui('听句找图','Listen to sentences')} ${icon('arrow')}</a></div>
     ${thumbnails(getSet(id))}
-    <p class="small">先说说图里的人在做什么，再点图片听例句。</p>`);
+    <p class="small">${ui('先说说图里的人在做什么，再点图片听例句。','Describe the action, then tap a picture to hear a sentence.')}</p>`);
 }
 function gallery(){
   const attempted=new Set(illustratedWords.filter(w=>state.progress[w.key]).map(objectKey).filter(Boolean)).size;
   const tileSections=[['今天的动作','actions'],['五金工具','hardware'],['洗漱用品','bathroom'],['衣物鞋帽','closet'],['肉类与切法','butcher'],['香料调味','spices'],['汽车零件','automotive']];
-  return `<section class="albumHead"><div><div class="eyebrow">图解生活</div><h1>看图认词</h1>
-    <p class="muted">点图听发音，再试试看图选词、听词找图或听句找图。</p></div>
-    <details class="coverage"><summary>已收录 <b>${objectKeys.size}</b> / 3,000 种物品</summary>
-      <p>你已练过 ${attempted} 种。收录数合并相同物品和常见别名，含食材与部件，动作另算。</p></details></section>
+  return `<section class="albumHead"><div><div class="eyebrow">${ui('图解生活','VISUAL PRACTICE')}</div><h1>${ui('看图认词','Picture library')}</h1>
+    <p class="muted">${ui('点图听发音，再试试看图选词、听词找图或听句找图。','Tap a picture to hear a word. Then match pictures with words or spoken sentences.')}</p></div>
+    <details class="coverage"><summary>${ui('已收录','Illustrated')} <b>${objectKeys.size}</b> / 3,000 ${ui('种物品','objects')}</summary>
+      <p>${english?`You’ve practiced ${attempted} objects. The count includes ingredients and parts, combines common aliases and excludes actions.`:`你已练过 ${attempted} 种。收录数合并相同物品和常见别名，含食材与部件，动作另算。`}</p></details></section>
     ${roomShelf()}
-    <div class="line space"><h2>更多单图卡<small>166 张</small></h2>${btn('visual/actions/find','听动作找图 '+icon('arrow'))}</div>
-    <div class="tileSets">${tileSections.map(([name,sheet])=>`<a href="#deck/${sheet}"><div>${tileImage({sheet,slot:({actions:13,hardware:0,bathroom:6,closet:3,butcher:8,spices:11,automotive:0})[sheet]})}</div><b>${name}</b><small>${getSet(sheet).length} 张</small></a>`).join('')}</div>
-    ${visualThemes.map(([label,ids])=>`<div class="line section"><h2>${label}</h2></div>
-    <div class="grid">${ids.split(' ').map(id=>`<a class="card" href="#${atlasUrl(id)}">${art(byId[id],true)}<div class="info"><h3>${byId[id].title}</h3><div class="meta">${maps[id].length} 处可点${tileSets[id].length?' · '+tileSets[id].length+' 张单图':''}</div></div></a>`).join('')}</div>`).join('')}`;
+    <div class="line space"><h2>${ui('更多单图卡','More picture sets')}<small>${ui('166 张','166 cards')}</small></h2>${btn('visual/actions/find',ui('听动作找图 ','Try a listening quiz ')+icon('arrow'))}</div>
+    <div class="tileSets">${tileSections.map(([name,sheet])=>`<a href="#deck/${sheet}"><div>${tileImage({sheet,slot:({actions:13,hardware:0,bathroom:6,closet:3,butcher:8,spices:11,automotive:0})[sheet]})}</div><b>${labelFor(name)}</b><small>${getSet(sheet).length} ${ui('张','cards')}</small></a>`).join('')}</div>
+    ${visualThemes.map(([label,ids])=>`<div class="line section"><h2>${labelFor(label)}</h2></div>
+    <div class="grid">${ids.split(' ').map(id=>`<a class="card" href="#${atlasUrl(id)}">${art(byId[id],true)}<div class="info"><h3>${lessonTitle(byId[id])}</h3><div class="meta">${maps[id].length} ${ui('处可点','labels')}${tileSets[id].length?' · '+tileSets[id].length+ui(' 张单图',' cards'):''}</div></div></a>`).join('')}</div>`).join('')}`;
 }
 const deckTitles={...roomDecks,actions:'今天的动作',hardware:'五金工具',bathroom:'洗漱用品',closet:'衣物鞋帽',butcher:'肉类与切法',spices:'香料调味',automotive:'汽车零件'};
 function getSet(id){
   if(Object.hasOwn(rooms,id))return rooms[id].scenes.flatMap(s=>tileSets[s].filter(p=>isMotion(p.tile)));
   return Object.hasOwn(deckTitles,id)?words.filter(w=>w.tile?.sheet===id).sort((a,b)=>a.tile.slot-b.tile.slot).map(w=>({w,tile:w.tile})):visualSet(id);
 }
-const setTitle=id=>rooms[id]?.title||deckTitles[id]||byId[id].title;
+const setTitle=id=>labelFor(rooms[id]?.title||deckTitles[id]||lessonTitle(byId[id]));
 const setUrl=id=>Object.hasOwn(rooms,id)?'room/'+id:Object.hasOwn(deckTitles,id)?'deck/'+id:atlasUrl(id);
-const trainButtons=id=>`<div class="flex atlasBtns">${btn('visual/'+id+'/name','看图选词 '+icon('arrow',16))}${btn('visual/'+id+'/find',icon('sound',16)+' 听词找图',true)}${Object.hasOwn(deckTitles,id)?btn('visual/'+id+'/sentence','听句找图',true):''}</div>`;
+const trainButtons=id=>`<div class="flex atlasBtns">${btn('visual/'+id+'/name',ui('看图选词 ','Match words ')+icon('arrow',16))}${btn('visual/'+id+'/find',icon('sound',16)+ui(' 听词找图','Match audio'),true)}${Object.hasOwn(deckTitles,id)?btn('visual/'+id+'/sentence',ui('听句找图','Match sentences'),true):''}</div>`;
 function deck(id){
   const list=getSet(id);
   const room=roomForDeck(id);
-  return narrow((room?back('room/'+room,rooms[room].title):back('atlas','看图认词'))+`<div class="line"><h1>${deckTitles[id]}</h1>${trainButtons(id)}</div><p class="muted subline">先试着说英文，再点图听答案。点开后可以切换上一张、下一张。</p>${thumbnails(list)}`);
+  return narrow((room?back('room/'+room,rooms[room].title):back('atlas','看图认词'))+`<div class="line"><h1>${labelFor(deckTitles[id])}</h1>${trainButtons(id)}</div><p class="muted subline">${ui('先试着说英文，再点图听答案。点开后可以切换上一张、下一张。','Name each item aloud, then tap it to hear the answer. Use Previous and Next to browse.')}</p>${thumbnails(list)}`);
 }
 function thumbnails(list){
-  return `<div class="thumbs ${['actions','moves','chores'].includes(list[0].tile.sheet)?'motion':''}">${list.map(({w,tile},i)=>`<button class="thumb" data-thumb="${escapeHtml(w.key)}" aria-label="查看第 ${i+1} 张图"><span class="num">${i+1}</span>${tileImage(tile)}</button>`).join('')}</div>`;
+  return `<div class="thumbs ${['actions','moves','chores'].includes(list[0].tile.sheet)?'motion':''}">${list.map(({w,tile},i)=>`<button class="thumb" data-thumb="${escapeHtml(w.key)}" aria-label="${ui('查看第 ','Picture ')}${i+1}${ui(' 张图','')}" ><span class="num">${i+1}</span>${tileImage(tile)}</button>`).join('')}</div>`;
 }
 let viewer;
 function openTile(button,shift=0){
@@ -108,10 +108,10 @@ function openTile(button,shift=0){
   const list=viewer.list,dialog=$('#viewer');
   viewer.index=(viewer.index+shift+list.length)%list.length;
   const w=book.get(list[viewer.index].dataset.thumb);
-  dialog.innerHTML=`<div class="line modalHead"><b>${sourceTitle(w)} · ${viewer.index+1} / ${list.length}</b><button class="icon" data-close aria-label="关闭">×</button></div>
+  dialog.innerHTML=`<div class="line modalHead"><b>${sourceTitle(w)} · ${viewer.index+1} / ${list.length}</b><button class="icon" data-close aria-label="${ui('关闭','Close')}" >×</button></div>
     <div class="bigTile">${tileImage(w.tile)}</div>${wordRow(w,false,true)}
-    <div class="line modalFoot"><button class="btn light" data-shift="-1">${icon('back',16)}上一张</button>
-    <button class="btn" data-shift="1">下一张${icon('arrow',16)}</button></div>`;
+    <div class="line modalFoot"><button class="btn light" data-shift="-1">${icon('back',16)}${ui('上一张','Previous')}</button>
+    <button class="btn" data-shift="1">${ui('下一张','Next')}${icon('arrow',16)}</button></div>`;
   if(!dialog.open)dialog.showModal();
   dialog.scrollTop=0;
   dialog.querySelector('[data-close]').focus({preventScroll:true});
@@ -122,15 +122,15 @@ function renderMap(l,mode='learn',point){
     const pos=`style="left:${x}%;top:${y}%"`;
     if(mode==='name')return point.index===index?`<span class="spot pointer" ${pos}>?</span>`:'';
     const data=mode==='learn'?'data-spot':'data-pick';
-    return `<button class="spot" ${pos} ${data}="${escapeHtml(w.key)}" aria-label="图中第 ${index+1} 个位置">${index+1}</button>`;
+    return `<button class="spot" ${pos} ${data}="${escapeHtml(w.key)}" aria-label="${ui('图中第 ','Spot ')}${index+1}${ui(' 个位置','')}" >${index+1}</button>`;
   }).join('')}</div>`;
 }
 function picture(l){
   const list=tileSets[l.id];
-  return `<div class="line pictureBar"><button class="link" data-marks aria-pressed="false">隐藏标记，看原图</button>${trainButtons(l.id)}</div>
-    <div class="panel picture">${renderMap(l)}<div id="identified" aria-live="polite"><div class="word">试着说英文，点图上 ${maps[l.id].length} 个数字核对。</div></div></div>
-    ${[true,false].map(motion=>{const part=list.filter(p=>isMotion(p.tile)===motion);return part.length?`<h3 class="sub">${motion?'看动作学短语':'看图认物'} · ${part.length}</h3>${thumbnails(part)}`:''}).join('')}
-    <div class="line section">${btn('atlas','更多图解',true)}${btn('lesson/'+l.id+'/talk','练习对话 '+icon('arrow'))}</div>`;
+  return `<div class="line pictureBar"><button class="link" data-marks aria-pressed="false">${ui('隐藏标记，看原图','Hide markers')}</button>${trainButtons(l.id)}</div>
+    <div class="panel picture">${renderMap(l)}<div id="identified" aria-live="polite"><div class="word">${english?`Name an item, then tap one of the ${maps[l.id].length} numbers to check.`:`试着说英文，点图上 ${maps[l.id].length} 个数字核对。`}</div></div></div>
+    ${[true,false].map(motion=>{const part=list.filter(p=>isMotion(p.tile)===motion);return part.length?`<h3 class="sub">${motion?ui('看动作学短语','Actions'):ui('看图认物','Objects')} · ${part.length}</h3>${thumbnails(part)}`:''}).join('')}
+    <div class="line section">${btn('atlas',ui('更多图解','More pictures'),true)}${btn('lesson/'+l.id+'/talk',ui('练习对话 ','Try the dialogue ')+icon('arrow'))}</div>`;
 }
 const isMotion=tile=>['actions','moves','chores'].includes(tile.sheet);
 function mixed(list){
@@ -152,9 +152,9 @@ function visualRound(id,mode){
   const head=back(setUrl(id),setTitle(id));
   if(n===list.length){
     const missed=[...drill.missed];
-    return narrow(head+`<div class="panel empty"><h2>答对 ${n-missed.length} / ${n}</h2>
-      <p>${missed.length?'答错的词已加入今日复习。':'这轮全部答对了！'}</p>
-      <div class="flex">${missed.length?'<button class="btn" data-retry>重练错题</button>':''}<button class="btn light" data-morepics>再来一轮</button>${btn('atlas','回到图解',true)}</div>
+    return narrow(head+`<div class="panel empty"><h2>${ui('答对','Correct')} ${n-missed.length} / ${n}</h2>
+      <p>${missed.length?ui('答错的词已加入今日复习。','Missed cards are ready in Review.'):ui('这轮全部答对了！','You got every one right!')}</p>
+      <div class="flex">${missed.length?`<button class="btn" data-retry>${ui('重练错题','Retry missed cards')}</button>`:''}<button class="btn light" data-morepics>${ui('再来一轮','Another round')}</button>${btn('atlas',ui('回到图解','Back to pictures'),true)}</div>
       </div>${missed.length?rows(missed.map(p=>p.w),true):''}`);
   }
   const item=list[n],w=item.w;
@@ -166,10 +166,10 @@ function visualRound(id,mode){
   if(sentence)candidates.sort((a,b)=>Number(norm(w.ex).includes(norm(a.w.en)))-Number(norm(w.ex).includes(norm(b.w.en))));
   const options=mixed([item,...candidates.slice(0,3)]);
   const tiles=find&&item.tile;
-  const choices=options.map((p,i)=>`<button data-pick="${escapeHtml(p.w.key)}" class="${tiles?'thumb':'option'}" ${tiles?'aria-label="选择图片 '+(i+1)+'"':''}>${tiles?tileImage(p.tile):escapeHtml(p.w.en)}</button>`).join('');
-  const question=find?`<div class="audioTask">${speakBtn(sentence?w.ex:w.en)} <button class="link" data-hint>显示英文</button><b hidden>${escapeHtml(sentence?w.ex:w.en)}</b></div>`:'';
+  const choices=options.map((p,i)=>`<button data-pick="${escapeHtml(p.w.key)}" class="${tiles?'thumb':'option'}" ${tiles?'aria-label="'+ui('选择图片 ','Choose picture ')+(i+1)+'"':''}>${tiles?tileImage(p.tile):escapeHtml(p.w.en)}</button>`).join('');
+  const question=find?`<div class="audioTask">${speakBtn(sentence?w.ex:w.en)} <button class="link" data-hint>${ui('显示英文','Show text')}</button><b hidden>${escapeHtml(sentence?w.ex:w.en)}</b></div>`:'';
   const content=find&&!item.tile?renderMap(byId[id],'find'):(find?'':item.tile?`<div class="bigTile">${tileImage(item.tile)}</div>`:renderMap(byId[id],'name',item))+`<div class="${tiles?'chooseTiles':'chooseNames'}">${choices}</div>`;
-  return narrow(head+`<div class="line"><h2>${sentence?'听句找图':find?'听词找图':'看图选词'}</h2><b>${n+1} / ${list.length}</b></div>
+  return narrow(head+`<div class="line"><h2>${sentence?ui('听句找图','Match sentences'):find?ui('听词找图','Match audio'):ui('看图选词','Match words')}</h2><b>${n+1} / ${list.length}</b></div>
     <progress max="${list.length}" value="${n}"></progress>
     <div class="visualTask">${question}${content}<div id="vResult" aria-live="polite"></div></div>`);
 }
@@ -191,8 +191,8 @@ function checkPicture(b){
   }
   state.visualSeen=[...new Set([...(state.visualSeen||[]),w.key])];
   save();
-  $('#vResult').innerHTML=`<div class="line"><b class="${ok?'yes':'no'}">${ok?'答对了！':'你选的是 '+escapeHtml(book.get(b.dataset.pick).en)}</b>
-    <button class="btn" data-vnext>${drill.n+1===drill.list.length?'看看成绩':'下一题'} ${icon('arrow')}</button></div>${wordRow(w)}`;
+  $('#vResult').innerHTML=`<div class="line"><b class="${ok?'yes':'no'}">${ok?ui('答对了！','Correct!'):ui('你选的是 ','You chose ')+escapeHtml(book.get(b.dataset.pick).en)}</b>
+    <button class="btn" data-vnext>${drill.n+1===drill.list.length?ui('看看成绩','See results'):ui('下一题','Next')} ${icon('arrow')}</button></div>${wordRow(w)}`;
   speak($('#vResult .sound'));
   $('#vResult .line').scrollIntoView({block:'nearest'});
 }
@@ -212,7 +212,7 @@ document.addEventListener('click',e=>{
   const d=b.dataset;
   if('marks'in d){
     const hidden=$('.picture .map').classList.toggle('cleanPhoto');
-    b.textContent=hidden?'显示标记，点图学词':'隐藏标记，看原图';
+    b.textContent=hidden?ui('显示标记，点图学词','Show markers'):ui('隐藏标记，看原图','Hide markers');
     b.setAttribute('aria-pressed',String(hidden));
   }
   if(d.thumb)openTile(b);

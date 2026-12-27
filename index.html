@@ -4,14 +4,15 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#fcfaf5">
+<meta name="description" content="Practice everyday English with pictures, bilingual conversations and listening quizzes for Chinese speakers. 给中文使用者的场景英语练习册。">
 <title>在场英语 · Field English</title>
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <header><div class="wrap bar">
-  <a href="#explore" class="brand" aria-label="在场英语首页"><svg width="39" height="39" viewBox="0 0 40 40" aria-hidden="true"><path d="M19 2C8 2 1 9 1 19c0 5 2 9 6 12l-2 7 10-3c14 3 24-5 24-16C39 9 31 2 19 2Z" fill="#f35a2c"/><path d="m8 18 23-9-9 20-4-8 9-9-11 7Z" fill="white"/></svg>在场英语</a>
+  <a href="#explore" class="brand" aria-label="在场英语首页"><svg width="39" height="39" viewBox="0 0 40 40" aria-hidden="true"><path d="M19 2C8 2 1 9 1 19c0 5 2 9 6 12l-2 7 10-3c14 3 24-5 24-16C39 9 31 2 19 2Z" fill="#f35a2c"/><path d="m8 18 23-9-9 20-4-8 9-9-11 7Z" fill="white"/></svg><span>在场英语</span></a>
   <nav id="nav"></nav>
-  <div class="tools"><label id="find"><input type="search" id="q" autocomplete="off" placeholder="搜单词、场景、例句" aria-label="搜索单词、场景、例句"><kbd>/</kbd></label><button id="accent" title="切换朗读口音"></button></div>
+  <div class="tools"><label id="find"><input type="search" id="q" autocomplete="off" placeholder="搜单词、场景、例句" aria-label="搜索单词、场景、例句"><kbd>/</kbd></label><button id="accent" title="切换朗读口音"></button><button type="button" id="language">English</button></div>
 </div></header>
 <main id="main" class="wrap" tabindex="-1"></main>
 <footer class="wrap">
@@ -21,7 +22,7 @@
 </footer>
 <div role="status" id="toast"></div>
 <dialog id="viewer" aria-label="图卡详情"></dialog>
-<noscript>请启用 JavaScript 以开始练习。</noscript>
+<noscript>请启用 JavaScript 以开始练习。 Enable JavaScript to practice.</noscript>
 <script src="lessons.js"></script>
 <script src="data/topics.js"></script>
 <script src="data/conversations.js"></script>
@@ -34,6 +35,9 @@
 <script src="data/dictionary.js"></script>
 <script src="data/objects.js"></script>
 <script src="data/crops.js"></script>
+<script src="data/topics-en.js"></script>
+<script src="data/scenes-en.js"></script>
+<script src="language.js"></script>
 <script src="atlas.js"></script>
 <script src="app.js"></script>
 </body></html>

@@ -146,3 +146,16 @@ console.log('配图物品去重后',objectKeys.size,'动作单图',actions.lengt
 // sprite offsets in Chromium. Keep these declarations independent.
 const css=fs.readFileSync(path.join(root,'style.css'),'utf8');
 assert.doesNotMatch(css,/background\s*:[^;{}]*url\([^)]+\)[^;{}]*var\(/);
+
+// The English UI and the original Chinese interface share the same lesson IDs.
+const enSources=['data/topics-en.js','data/scenes-en.js'].map(f=>fs.readFileSync(path.join(root,f),'utf8')).join('\n');
+const {topicNames,sceneEnglish,englishTips}=require('node:vm').runInNewContext(enSources+'\n;({topicNames,sceneEnglish,englishTips})');
+for(const l of lessons){
+  const en=sceneEnglish[l.id];
+  assert.ok(en,l.id);
+  assert.equal(en.contexts.length,l.lines.slice(3).length,l.id);
+  for(const value of [en.goal,en.task,en.why,...en.contexts,englishTips[l.id],...l.packs.map(p=>topicNames[p.title])]){
+    assert.ok(typeof value==='string' && /[a-z]/i.test(value)&&!/[<>一-龥]/.test(value),l.id+' · '+String(value));
+  }
+}
+console.log('English UI coverage:',lessons.length,'scenes,',packs,'sets');

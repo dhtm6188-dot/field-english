@@ -1,87 +1,49 @@
-# 在场英语 · Field English
+# Field English · 在场英语
 
-[在线学习](https://dhtm6188-dot.github.io/field-english/) · [看图认词](https://dhtm6188-dot.github.io/field-english/#atlas) · [提交场景](https://github.com/dhtm6188-dot/field-english/issues/new?template=scene.md) · [商用授权说明](COMMERCIAL.md)
+**English** · [简体中文](README.zh-CN.md) · [Try it online](https://dhtm6188-dot.github.io/field-english/?lang=en) · [Picture library](https://dhtm6188-dot.github.io/field-english/?lang=en#atlas) · [Suggest a scene](https://github.com/dhtm6188-dot/field-english/issues/new?template=scene-en.md)
 
-**个人学习免费。** 非商业复用后向他人分发或提供在线服务，须注明来源、保留许可、说明修改，并公开对应版本的完整源码和可编辑材料，沿用[同一许可](LICENSE)。商用即使公开源码，也须事先另获书面授权。
+**Field English helps Chinese speakers practice English for everyday situations.** At an airport, “Any bags to check?” is a simple question once you know what *check* means at that counter. How would you answer if you were taking your backpack on board and checking just one suitcase?
 
-**第一次在美国买菜，看见一张写着 $2.49/lb 的价签。你知道是哪种菜，也听得出店员说的是一磅、一颗，还是一袋吗？**
+[Try the airport conversation](https://dhtm6188-dot.github.io/field-english/?lang=en#lesson/checkin/talk). Listen to the agent, say your answer aloud, then reveal a sample reply. A different answer can work just as well.
 
-给中文使用者的实用英语练习册。每课从一个具体任务出发，把眼前的物品、对方可能说的话、你能怎么回答放在一起。美式英语为主，在打车、做饭、和同学约饭等对话里学口语和俚语，并了解谁在说、什么时候可以用。
+![Field English with a guided trip to the US and illustrated scenes for travel, shopping and class](docs/preview-en.png)
 
-A source-available collection of everyday English situations for Chinese speakers. Learn the words, listen to the other person, and try your own reply before revealing an example.
+## Try a scene in a minute
 
-![在场英语首页](docs/preview.png)
-
-## 试一试
-
-下载后双击 `index.html`。无需登录或安装依赖。也可以在项目目录运行 `python3 -m http.server 8080 --bind 127.0.0.1`，然后打开 [本地网页](http://127.0.0.1:8080/)。
-
-- **第一次去美国**。从订票、值机、安检、找登机口到机舱、入境、取行李、打车，沿着 8 站路线走。完成「先学这些」的词卡后记录这一站，其余小组可以自由选练。
-- **临时想查一个词**。按 `/` 输入中文或英文，试试「一个碗怎么说」「西葫芦」「司机找不到我」「courgette」。搜索匹配本地内容，不会自动生成新翻译。
-- **想练听说**。进「超市买菜」点「看图认词」，再到「情景对话」听店员说话。遮着英文，试着用自己的话接一句。用「现场挑战」检查自己是否听懂了问题。
-- **想记得久一点**。收藏进词本或按小任务练习词卡。第一次没想起来的词在本轮末尾再出现一次，仍没想起来的 10 分钟后可复习。自评记得的词间隔 1、3、7、14、30 天复习。自评不会给口语打分。
-
-## 看图认词
-
-![图解生活](docs/atlas.png)
-
-从顶部「看图认词」进入，也可以直接在页面地址末尾加 `#atlas`。72 张场景图有 462 个可点标记。另有 600 张物品图卡和 40 张动作图卡，全部配有双语例句。部分词同时出现在场景图和单图里，合计对应 1,025 张课程词卡。
-
-- 从「走进家里的六个空间」进入玄关、客厅、卧室、厨房、阳台或车库。每个房间有两张可点的场景图和三组物品单图。点「听句找图」听一整句话，选择对应动作。物品图集也能听句选图。设备无法发声时可显示英文。
-- 「已收录」是配图实物、食材和部件的估计种数。当前合计 764 种。展开可查看自己练过的种数，单纯点开图片不计入已练。规则和去重示例见[物品统计](docs/INVENTORY.md)。
-- 选「衬衫与领口」，先隐藏标记，试着说出衣领、袖口和门襟，再点数字查看释义。选「肉类与切法」，比较薄片、牛肉条、牛肉块和牛肉馅。
-- 选单图卡看大图，听单词或例句。电脑上可用左右方向键换图，按 Esc 退出。
-- 在「看图选词」里辨认物品或问号所在的位置。在「听词找图」里听发音点图，也可以点「显示英文」。每轮至多 10 题，优先抽取尚未练过的词。
-- 答错时会标出正确答案，词卡进入「今日复习」。完成一轮后可以只重练错题。看图练习和原有词本使用同一套复习记录。
-
-## 词库怎么用
-
-72 个场景共 618 组、8,460 条场景词卡，按英文写法去重后是 7,038 个词、短语或整句。另有 360 轮对话、72 道现场挑战。每课前 3 轮是连续对话，后 2 轮是另外两个小情境。打开参考回答就能看到口语提示。
-
-| 板块 | 词卡 | 可以从这里开始 |
-| --- | ---: | --- |
-| 居家英语 | 1,419 | 玄关、客厅、卧室、厨房、阳台、车库，每个空间两课 |
-| 生活图解 | 1,658 | 工具、卫浴、穿搭与缝补、肉柜与刀工、调料、汽车部件 |
-| 租房 | 435 | 预约看房、申请与签约、公寓报修、退租与押金 |
-| 医疗 | 440 | 打电话约诊、描述症状、药房取药、核对医保账单 |
-| 银行 | 423 | 到银行开户、取现与存支票、转账与缴费、丢卡与陌生扣款 |
-| 驾驶 | 424 | 租车与取车、听导航、加油充电与停车、车辆故障与求助 |
-| 职场 | 430 | 投简历与面试、入职与办公设备、汇报进度、交接与请假 |
-| 校园 | 421 | 新生报到、宿舍入住、选课候补、社团与食堂 |
-| 学术研究 | 444 | 联系导师、数据与实证、学术报告、投稿与返修 |
-| 出行 | 983 | 听清 B15 和 B50、描述破损的箱子、告诉司机你在哪一侧 |
-| 生活 | 682 | 按磅买菜、切丁和焯水、点牛排、跟室友分工、报修 |
-| 学习 | 345 | 课程候补、问助教、找文献、看回归表、投论文 |
-| 数字生活 | 210 | 查路线、发定位、邮件抄送、开文档权限、线上开会 |
-| 社交 | 146 | 约时间、改期、带菜聚会、告辞、约下一次 |
-
-- 「先学这些」保留短练习。扩展词卡按物品和任务分组。1,184 张卡另配双语例句，其余卡以英汉对照为主。每张都可以朗读、收藏和自评。
-- 搜 **cabbage** 先看到超市的「卷心菜」，再展开开放词网看其他词义。搜 **zebra** 可直接查看词网补充的结果。开放词网按编号自动对齐 50,960 个英文词头，词性和中文释义可能有偏差或缺漏。查词结果按词义独立收藏。
-- 两套数据有重叠，不能把两列数字直接相加。口径、来源和再分发声明见[数据说明](docs/SOURCES.md)。
-
-## 使用边界
-
-页面不需要后端，查词和练习数据都在本地。进度使用浏览器 localStorage，换浏览器、移动本地文件、清理站点数据或使用无痕窗口可能丢失。设备语音合成服务可能使用网络，实际口音和可用性取决于系统语音包。网页不请求麦克风权限。
-
-可直接搜「挂号」「银行卡丢了」「室友太吵」「回复审稿意见」进入对应任务。
-
-参考回答是虚构示例，可以有其他自然说法。路线用于练语言，实际的入境、安检、转机和行李规定请核对本人行程及相关机构要求。医疗、银行、租赁和道路场景仅练英语。问诊请依医护人员解释，收费与合同请核对实际书面条款，驾驶以当地标识和规则为准。见[资料与核对说明](docs/SOURCES.md)。
-
-## 一起完善
-
-欢迎提交一个自己遇到的英语难题，或者帮忙纠正一句不够自然的英文。看[贡献指南](CONTRIBUTING.md)和[选题地图](docs/ROADMAP.md)。七条新路线在 `data/paths.js`。基础课在 `lessons.js`，扩展词组在 `data/topics.js`，带情境的口语在 `data/conversations.js`，样式在 `style.css`，交互在 `app.js`。用 Node.js 18 或更新版本运行 `node tests/content.cjs` 检查数据。图解场景在 `data/visual.js`，单图及例句在 `data/tiles.js`，家庭场景和物品在 `data/house.js`、`data/housecards.js`，图解交互在 `atlas.js`。提示词见[插画记录](docs/ART.md)、[生活图解插画记录](docs/PICTURES.md)和[家庭图集](docs/HOME-ART.md)。
-
-## 使用与授权
-
-商用前请发邮件至 **[dht6331@163.com](mailto:dht6331@163.com?subject=%E5%9C%A8%E5%9C%BA%E8%8B%B1%E8%AF%AD%E5%95%86%E7%94%A8%E6%8E%88%E6%9D%83%E5%92%A8%E8%AF%A2)**，建议主题为「在场英语商用授权咨询」。[查看申请说明](COMMERCIAL.md)。请勿在公开 Issue 中提交商务信息。发送邮件本身不代表获得授权。
-
-| 你的用途 | 如何使用 |
+| Where you are | What to try |
 | --- | --- |
-| 自己学英语、离线练习、私下试改 | 免费使用，私人修改无需公开 |
-| 免费发布非商业改编、提供非商业在线版本 | 保留署名和许可、标注修改、提供可公开访问的完整对应源码和可编辑材料，沿用同一许可 |
-| 收费课程、付费应用、广告变现、商业产品集成 | [发邮件申请书面授权](mailto:dht6331@163.com?subject=%E5%9C%A8%E5%9C%BA%E8%8B%B1%E8%AF%AD%E5%95%86%E7%94%A8%E6%8E%88%E6%9D%83%E5%92%A8%E8%AF%A2)，公开源码也适用 |
-| 独立开发类似学习方法，未复制受保护的材料 | 本许可不限制通用想法、事实或普通词汇的使用 |
+| [In the kitchen](https://dhtm6188-dot.github.io/field-english/?lang=en#lesson/stove/picture) | Tap the pot on the stove. Listen to the word and hear how someone would ask which pot to use. |
+| [At the grocery store](https://dhtm6188-dot.github.io/field-english/?lang=en#lesson/produce/test) | The label says $2.49/lb. Pick the question that checks whether the price is per pound. |
+| [Meeting a driver](https://dhtm6188-dot.github.io/field-english/?lang=en#lesson/taxi/talk) | Tell the driver where you’re standing before giving your destination. |
+| [At a conference](https://dhtm6188-dot.github.io/field-english/?lang=en#lesson/conference/talk) | Ask a speaker to repeat the last part of a question. |
+| [Doing chores](https://dhtm6188-dot.github.io/field-english/?lang=en#visual/chores/sentence) | Listen to a sentence and choose the picture that shows the action. |
 
-本项目使用自定义[在场英语非商业同条件共享许可 1.0](LICENSE)，属于源码公开项目。第三方词网保留[原许可](data/NOTICES.txt)。本项目只能就有权许可的材料提供授权。
+You can follow the eight stops of [a first trip to the US](https://dhtm6188-dot.github.io/field-english/?lang=en#route) or browse **72 scenes**. Together they contain 8,460 cards, including repeated words in different contexts, and 360 conversational exchanges. Vocabulary focuses on American English, with British alternatives and informal phrases in context.
 
-Commercial use requires prior written permission, even if the source is public. Noncommercial redistribution and hosted adaptations require attribution, complete public source and the same license. For [commercial licensing](COMMERCIAL.md), email **[dht6331@163.com](mailto:dht6331@163.com)**. See [LICENSE](LICENSE).
+![The picture library includes six rooms, illustrated actions and everyday objects](docs/atlas-en.png)
+
+## Language and practice
+
+- Choose **English** or **中文** at the top of the page. You can share a link with `?lang=en` or `?lang=zh` before the scene fragment. Your manual choice is saved in this browser. A shared link takes precedence for that visit.
+- The English interface includes scene goals, topic names, tips, dialogue instructions and challenges. Chinese translations stay beside the English material. Some usage notes for Chinese readers are available under **Usage note in Chinese**.
+- Try **Match words**, **Match audio** or **Match sentences**. Select **Show text** if audio is unavailable. Speech playback uses voices on your device. US and UK voices depend on your browser and operating system.
+- Bookmark difficult cards with **Saved**. **Review** schedules practice based on your answers. The app does not grade your pronunciation or request microphone access.
+- Search in either language. The app shows curated scene cards before automatic dictionary matches. The latter may include uncommon meanings or miss everyday ones. See [sources and data notes](docs/SOURCES.md).
+
+## Run locally
+
+Download the repository and open `index.html` in a browser. No sign-up, server or build step is required. Your saved cards and progress stay in browser storage. Clearing that storage, switching browsers or moving a local file can affect your records. Your speech service may need a network connection.
+
+For a local web server, run `python3 -m http.server 8080 --bind 127.0.0.1` in the project folder. Visit [the English interface](http://127.0.0.1:8080/?lang=en) or [the Chinese interface](http://127.0.0.1:8080/?lang=zh). Run `node tests/content.cjs` to check lesson data and localization. Run `python3 tools/bundle.py` for a standalone HTML file.
+
+## Help improve the English
+
+Did a reply sound unnatural where you live? [Suggest a correction or a new scene](https://github.com/dhtm6188-dot/field-english/issues/new?template=scene-en.md) in English. Mention the setting, the relationship between speakers and the expression you would use. Please leave out names, addresses and other private details. No Chinese or coding knowledge is needed.
+
+See [the contribution guide](CONTRIBUTING.md) for editing and testing. The examples are for language practice. Check real travel requirements, contracts, bills and health instructions with the relevant provider.
+
+## License and commercial use
+
+Field English is source-available under a [custom noncommercial share-alike license](LICENSE). Personal study is free. Noncommercial redistribution and hosted adaptations require credit, the same license, disclosure of changes and public access to complete corresponding source and editable materials.
+
+**Commercial use requires prior written permission**, even if you publish your source. See [commercial licensing](COMMERCIAL.md) and email [dht6331@163.com](mailto:dht6331@163.com?subject=Field%20English%20commercial%20license). An inquiry alone grants no permission. [Third-party dictionary data](data/NOTICES.txt) retains its own terms.

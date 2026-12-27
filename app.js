@@ -19,10 +19,10 @@ function icon(name,n=18,fill=false){
   return `<svg width="${n}" height="${n}" viewBox="0 0 24 24" fill="${fill?'currentColor':'none'}" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="${paths[name]}"/></svg>`;
 }
 const escapeHtml = s => String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
-const senseLabel={n:'名词',v:'动词',a:'形容词',r:'副词'};
+const senseLabel=english?{n:'noun',v:'verb',a:'adjective',r:'adverb'}:{n:'名词',v:'动词',a:'形容词',r:'副词'};
 function dictCard(en,sid,zh){
   const key='dict:'+sid+':'+en;
-  if(!book.has(key))book.set(key,{key,en,zh,lesson:'dict',note:senseLabel[sid.slice(-1)]+' · 开放词网自动对齐，仅供查词参考'});
+  if(!book.has(key))book.set(key,{key,en,zh,lesson:'dict',note:senseLabel[sid.slice(-1)]+ui(' · 开放词网自动对齐，仅供查词参考',' · Automatic WordNet match. Check the context.')});
   return book.get(key);
 }
 function hydrateDictionary(key){
@@ -31,7 +31,7 @@ function hydrateDictionary(key){
   const row=lexicon.get(en)?.find(([id])=>id===sid);
   if(row)dictCard(en,...row);
 }
-const sourceTitle=w=>w.lesson==='dict'?'开放词网':byId[w.lesson].title;
+const sourceTitle=w=>w.lesson==='dict'?ui('开放词网','WordNet'):lessonTitle(byId[w.lesson]);
 const lessonUrl=(id,i=0)=>'lesson/'+id+(i?'/p'+i:'');
 const drillUrl=(id,i=0)=>'practice/'+id+(i?'/'+i:'');
 const storageKey='field-english.v1';
@@ -54,7 +54,7 @@ state.saved=[...new Set(state.saved)];
 [...state.saved,...Object.keys(state.progress)].forEach(hydrateDictionary);
 function save(){
   try{localStorage.setItem(storageKey,JSON.stringify(state))}catch{localOnly=true}
-  if(localOnly) message('无法写入浏览器存储，记录只在本次打开时有效');
+  if(localOnly) message(ui('无法写入浏览器存储，记录只在本次打开时有效','Your browser can only keep progress for this session.'));
 }
 function stopSpeech(){
   if('speechSynthesis' in window) speechSynthesis.cancel();
@@ -63,7 +63,7 @@ function stopSpeech(){
 }
 function speak(el){
   stopSpeech();
-  if(!('speechSynthesis' in window))return message('当前浏览器不支持朗读');
+  if(!('speechSynthesis' in window))return message(ui('当前浏览器不支持朗读','Speech playback is unavailable in this browser.'));
   const u=new SpeechSynthesisUtterance(el.dataset.say);
   u.lang='en-'+state.accent;
   const voices=speechSynthesis.getVoices().filter(v=>v.lang.replace('_','-')===u.lang);
@@ -75,23 +75,23 @@ function speak(el){
     if(activeVoice!==el)return;
     el.classList.remove('playing');
     activeVoice=null;
-    if(e.error&&!['canceled','interrupted'].includes(e.error))message('朗读失败，请检查设备英文语音包');
+    if(e.error&&!['canceled','interrupted'].includes(e.error))message(ui('朗读失败，请检查设备英文语音包','Could not play audio. Check your device’s English voices.'));
   };
   speechSynthesis.speak(u);
 }
-const speakBtn = text=>`<button class="icon sound" aria-label="朗读 ${escapeHtml(text)}" data-say="${escapeHtml(text)}">${icon('sound',17)}</button>`;
+const speakBtn = text=>`<button class="icon sound" aria-label="${ui('朗读','Play')} ${escapeHtml(text)}" data-say="${escapeHtml(text)}">${icon('sound',17)}</button>`;
 function accent(){
-  $('#accent').innerHTML=icon('sound',19)+(state.accent==='US'?'美音':'英音')+icon('down',14);
+  $('#accent').innerHTML=icon('sound',19)+(state.accent==='US'?ui('美音','US'):ui('英音','UK'))+icon('down',14);
 }
 $('#accent').onclick=()=>{
   stopSpeech();state.accent=state.accent==='US'?'GB':'US';accent();save();
-  message('已请求使用'+(state.accent==='US'?'美式':'英式')+'英语，实际口音取决于设备');
+  message(english?'Requested '+state.accent+' English. Available voices depend on your device.':'已请求使用'+(state.accent==='US'?'美式':'英式')+'英语，实际口音取决于设备');
 };
 accent();
 $('#find').insertAdjacentHTML('afterbegin',icon('search',17));
 function topNav(active){
   $('#nav').innerHTML=[['explore','grid','探索场景'],['atlas','image','看图认词'],['saved','book','我的词本'],['review','review','今日复习']].map(([page,i,title])=>
-  `<a href="#${page}" ${active===page?'class="active" aria-current="page"':''}>${icon(i)}${title}</a>`).join('');
+  `<a href="#${page}" ${active===page?'class="active" aria-current="page"':''}>${icon(i)}${labelFor(title)}</a>`).join('');
 }
 function art(l,map=false){
   const number=map?(artForPicture[l.id]??l.art):l.art;
@@ -110,48 +110,48 @@ function adjacent(l){
   return idx<0?null:byId[route[idx+1]];
 }
 const btn=(href,title,light=false)=>`<a class="btn${light?' light':''}" href="#${href}">${title}</a>`;
-const back=(href='explore',title='场景库')=>`<a class="back" href="#${href}">${icon('back')} ${title}</a>`;
+const back=(href='explore',title='场景库')=>`<a class="back" href="#${href}">${icon('back')} ${labelFor(title)}</a>`;
 const narrow=s=>'<div class="narrow">'+s+'</div>';
 const done=l=>state.done.includes(l.id);
 function cards(list){
   return '<div class="grid">'+list.map(l=>`<a class="card" href="#${l.group==='生活图解'||l.room?atlasUrl(l.id):lessonUrl(l.id)}">${art(l)}
-    <div class="info"><div class="line"><h3>${l.title}</h3>${icon('next',16)}</div>
-    <div class="meta">${l.items.length} 条词卡<i></i>${l.lines.length} 轮对话<span class="category"><i></i>${l.group}</span></div></div>
-    ${done(l)?'<span class="tag">已练习</span>':''}</a>`).join('')+'</div>';
+    <div class="info"><div class="line"><h3>${lessonTitle(l)}</h3>${icon('next',16)}</div>
+    <div class="meta">${l.items.length} ${ui('条词卡','cards')}<i></i>${l.lines.length} ${ui('轮对话','exchanges')}<span class="category"><i></i>${labelFor(l.group)}</span></div></div>
+    ${done(l)?`<span class="tag">${ui('已练习','Practiced')}</span>`:''}</a>`).join('')+'</div>';
 }
 function home(){
   const stage=journey.find(id=>!state.done.includes(id));
   const count=journey.filter(id=>state.done.includes(id)).length;
   return `<section class="hero">
-    <div class="eyebrow">${icon('plane',19,true)} 主题路线 · ${journey.length} 站</div>
-    <h1>第一次去美国</h1><p>${stage&&count?'下一站 · '+byId[stage].title+'　已练习 '+count+' / '+journey.length+' 站':'从订机票到打车去住处，一路练习怎么说。'}</p>
-    <div class="flex">${btn('lesson/'+(stage||journey[0]),(stage?(count?'继续旅程':'开始旅程'):'再练一次')+icon('arrow'))}
-    <a class="link" href="#route">${icon('route',20)} 查看路线</a></div>
+    <div class="eyebrow">${icon('plane',19,true)} ${english?'GUIDED TRIP · '+journey.length+' STOPS':'主题路线 · '+journey.length+' 站'}</div>
+    <h1>${ui('第一次去美国','First trip to the US')}</h1><p>${stage&&count?ui('下一站 · ','Next stop · ')+lessonTitle(byId[stage])+ui('　已练习 ',' · Completed ')+count+' / '+journey.length+ui(' 站',''):ui('从订机票到打车去住处，一路练习怎么说。','Practice everyday English with pictures, audio and Chinese translations. Follow the trip or pick a scene below.')}</p>
+    <div class="flex">${btn('lesson/'+(stage||journey[0]),(stage?(count?ui('继续旅程','Continue'):ui('开始旅程','Start the trip')):ui('再练一次','Start again'))+icon('arrow'))}
+    <a class="link" href="#route">${icon('route',20)} ${ui('查看路线','View stops')}</a></div>
   </section>
-  <div class="roomRibbon"><a href="#atlas" class="link">${icon('image')} 家庭看图认词</a><div>${roomLinks()}</div></div>
-  <div class="section filtersWrap"><div class="line shelfTop"><h2>场景库<small>${lessons.filter(l=>group==='全部'||l.group===group).reduce((n,l)=>n+l.items.length,0).toLocaleString('en-US')} 条词卡</small></h2><a class="link openAtlas" href="#atlas">${icon('image')}看图认词 ${icon('arrow',16)}</a></div>
-  <div class="flex filters">${courseGroups.map(g=>`<button data-group="${g}" class="chip ${group===g?'active':''}" aria-pressed="${g===group}">${g}</button>`).join('')}</div></div>
+  <div class="roomRibbon"><a href="#atlas" class="link">${icon('image')} ${ui('家庭看图认词','Explore a home')}</a><div>${roomLinks()}</div></div>
+  <div class="section filtersWrap"><div class="line shelfTop"><h2>${ui('场景库','Explore scenes')}<small>${lessons.filter(l=>group==='全部'||l.group===group).reduce((n,l)=>n+l.items.length,0).toLocaleString('en-US')} ${ui('条词卡','cards')}</small></h2><a class="link openAtlas" href="#atlas">${icon('image')}${ui('看图认词','Picture library')} ${icon('arrow',16)}</a></div>
+  <div class="flex filters">${courseGroups.map(g=>`<button data-group="${g}" class="chip ${group===g?'active':''}" aria-pressed="${g===group}">${labelFor(g)}</button>`).join('')}</div></div>
   ${cards(lessons.filter(l=>group==='全部'||l.group===group))}`;
 }
 function route(){
-  return narrow(back()+`<h1>第一次去美国</h1><p class="muted">按行程选一站。完成该站的「先学这些」练习，就会在这里打勾。</p>
-    <div class="tip">这是一条语言练习路线。出发前请核对自己的航班、证件和行李规定，机场流程以实际指示为准。</div>
+  return narrow(back()+`<h1>${ui('第一次去美国','First trip to the US')}</h1><p class="muted">${ui('按行程选一站。完成该站的「先学这些」练习，就会在这里打勾。','Choose any stop. Finish its “Start here” cards to mark it complete.')}</p>
+    <div class="tip">${ui('这是一条语言练习路线。出发前请核对自己的航班、证件和行李规定，机场流程以实际指示为准。','These are language exercises. Check your travel documents, flight and baggage rules before departure, and follow airport instructions.')}</div>
     <div class="panel">${journey.map((id,i)=>{
-      const l=byId[id];return `<a class="step" href="#lesson/${id}"><span class="number">0${i+1}</span>${art(l)}<div>${l.title}<small>${l.en}</small></div>${done(l)?'<span class="tag">已练习</span>':''}${icon(done(l)?'check':'next')}</a>`;
+      const l=byId[id];return `<a class="step" href="#lesson/${id}"><span class="number">0${i+1}</span>${art(l)}<div>${lessonTitle(l)}<small>${ui(l.en,l.title)}</small></div>${done(l)?`<span class="tag">${ui('已练习','Practiced')}</span>`:''}${icon(done(l)?'check':'next')}</a>`;
     }).join('')}</div>`);
 }
 function bookmark(w){
   const saved=state.saved.includes(w.key);
-  return `<button class="icon ${saved?'saved':''}" aria-label="${saved?'取消收藏':'收藏'} ${escapeHtml(w.en)}" aria-pressed="${saved}" data-key="${escapeHtml(w.key)}">${icon('pin',20,saved)}</button>`;
+  return `<button class="icon ${saved?'saved':''}" aria-label="${saved?ui('取消收藏','Unsave'):ui('收藏','Save')} ${escapeHtml(w.en)}" aria-pressed="${saved}" data-key="${escapeHtml(w.key)}">${icon('pin',20,saved)}</button>`;
 }
 function wordRow(w,source=false,expanded=false){
   const l=byId[w.lesson];
   return `<article class="word">
     <div class="line"><div class="flex">${w.tile&&!expanded?`<span class="smallTile">${tileImage(w.tile)}</span>`:''}<strong lang="en">${w.en}</strong>${speakBtn(w.en)}<span class="zh">${w.zh}</span></div>${bookmark(w)}</div>
-    ${w.context?'<p class="small">'+w.context+'</p>':''}
+    ${w.context?'<p class="small">'+contextFor(w)+'</p>':''}
     ${w.ex?`<p><button class="example" data-say="${escapeHtml(w.ex)}" lang="en">${w.ex} ${icon('sound',15)}</button></p>
-    <div class="small">${w.cn}</div>`:''}${w.note?`<div class="note">${w.note}</div>`:''}
-    ${source&&l?`<a class="link" href="#${lessonUrl(l.id,w.part)}">${l.title} · ${l.packs[w.part].title}${icon('next',14)}</a>`:''}</article>`;
+    <div class="small">${w.cn}</div>`:''}${studyNote(w.note,w.lesson)}
+    ${source&&l?`<a class="link" href="#${lessonUrl(l.id,w.part)}">${lessonTitle(l)} · ${packTitle(l.packs[w.part])}${icon('next',14)}</a>`:''}</article>`;
 }
 function rows(list,source=false){return '<div class="panel">'+list.map(w=>wordRow(w,source)).join('')+'</div>'}
 function challenge(l){
@@ -160,19 +160,19 @@ function challenge(l){
   const start=Math.floor(Math.random()*3);
   const order=[...options.slice(start),...options.slice(0,start)];
   return `<div class="panel word">
-    <h3>这时候，你会怎么说？</h3><p>${task}</p>
+    <h3>${ui('这时候，你会怎么说？','What would you say?')}</h3><p>${ui(task,sceneEnglish[l.id].task)}</p>
     <div class="prompt"><strong lang="en">${line}</strong> ${speakBtn(line)}
-      <details><summary class="small">查看中文</summary>${zh}</details></div>
+      <details><summary class="small">${ui('查看中文','Show Chinese')}</summary>${zh}</details></div>
     ${order.map((o,i)=>`<button class="option" data-choice="${o===right}"><b>${'ABC'[i]}</b> ${o}</button>`).join('')}
-    <div hidden role="status" class="tip result"><b></b>${why}<p>${right} ${speakBtn(right)}</p></div></div>
-    <div class="flex section">${btn('practice/'+l.id,'练习词卡 '+icon('arrow'))}</div>`;
+    <div hidden role="status" class="tip result"><b></b>${ui(why,sceneEnglish[l.id].why)}<p>${right} ${speakBtn(right)}</p></div></div>
+    <div class="flex section">${btn('practice/'+l.id,ui('练习词卡 ','Practice cards ')+icon('arrow'))}</div>`;
 }
 function packMenu(l,part){
   const items=l.packs[part].items;
-  return `<div class="packMenu" aria-label="选择本课主题">${l.packs.map((p,i)=>
-    `<a href="#${lessonUrl(l.id,i)}" class="topic${i===part?' chosen':''}" ${i===part?'aria-current="page"':''}>${p.title} <small>${p.items.length}</small></a>`).join('')}</div>
-    <div class="line packHead"><h3>${l.packs[part].title}</h3>
-    ${btn(drillUrl(l.id,part),'练这组 · '+items.length+' 词 '+icon('arrow',16))}</div>
+  return `<div class="packMenu" aria-label="${ui('选择本课主题','Choose a topic')}">${l.packs.map((p,i)=>
+    `<a href="#${lessonUrl(l.id,i)}" class="topic${i===part?' chosen':''}" ${i===part?'aria-current="page"':''}>${packTitle(p)} <small>${p.items.length}</small></a>`).join('')}</div>
+    <div class="line packHead"><h3>${packTitle(l.packs[part])}</h3>
+    ${btn(drillUrl(l.id,part),ui('练这组 · ','Practice · ')+items.length+ui(' 词 ',' cards ')+icon('arrow',16))}</div>
     ${rows(items)}`;
 }
 function lesson(l,tab){
@@ -181,23 +181,23 @@ function lesson(l,tab){
   const hasPicture=!!pictureWords[l.id];
   const tabs=[['','场景词汇'],...(hasPicture?[['picture','看图认词']]:[]),['talk','情景对话'],['test','现场挑战']];
   const talk=tab==='talk', index=journey.indexOf(l.id);
-  const mode=talk?`<div class="line"><p class="muted">先听对方说，再根据中文试着回答。</p><button class="link" data-reveal>展开全部回答</button></div>
+  const mode=talk?`<div class="line"><p class="muted">${ui('先听对方说，再根据中文试着回答。','Listen to the first speaker. Try a reply, then compare it with the example.')}</p><button class="link" data-reveal>${ui('展开全部回答','Show all replies')}</button></div>
     ${l.lines.map(([them,zh,me,cn,context,w])=>`<div class="dialogue">
-    ${context?'<h3 class="sub">'+context+'</h3>':''}
+    ${context?'<h3 class="sub">'+contextFor(w)+'</h3>':''}
     <div class="bubble"><strong lang="en">${them}</strong> ${speakBtn(them)}<div class="small">${zh}</div></div>
-    <div class="bubble mine"><div class="small">你 · ${cn}</div><button class="link" data-answer>查看参考回答 ${icon('down',15)}</button><div hidden><strong lang="en">${me}</strong> ${speakBtn(me)}</div></div>
-    ${w?`<div class="dialogNote" hidden><b>${w.en}</b> · ${w.zh} ${speakBtn(w.en)} ${bookmark(w)}<div>${w.note}</div></div>`:''}
+    <div class="bubble mine"><div class="small">${ui('你 · ','You · ')}${cn}</div><button class="link" data-answer>${ui('查看参考回答','Sample reply')} ${icon('down',15)}</button><div hidden><strong lang="en">${me}</strong> ${speakBtn(me)}</div></div>
+    ${w?`<div class="dialogNote" hidden><b>${w.en}</b> · ${w.zh} ${speakBtn(w.en)} ${bookmark(w)}${studyNote(w.note,w.lesson)}</div>`:''}
     </div>`).join('')}`:packMenu(l,part);
   const next=adjacent(l);
   const album=tab==='picture';
-  return narrow(`<div class="line">${album?(l.room?back('room/'+l.room,rooms[l.room].title):back('atlas','看图认词')):l.path?back('group/'+encodeURIComponent(l.group),l.group+' · 全部场景'):back()}${index>=0?back('route','赴美路线 · 第 '+(index+1)+' 站'):''}</div>
-  ${album?`<section class="pictureTitle"><span class="small">${l.en}</span><h1>${l.title}</h1></section>`:`<section class="intro">${art(l)}<div><span class="small">${l.en}</span><h1>${l.title}</h1><p>${l.goal}</p>
-    <div class="flex"><span class="small">${l.items.length} 条词卡 · ${l.packs.length} 组 · ${l.lines.length} 轮对话</span></div></div></section>`}
+  return narrow(`<div class="line">${album?(l.room?back('room/'+l.room,rooms[l.room].title):back('atlas','看图认词')):l.path?back('group/'+encodeURIComponent(l.group),labelFor(l.group)+ui(' · 全部场景',' · All scenes')):back()}${index>=0?back('route',ui('赴美路线 · 第 ','US trip · Stop ')+(index+1)+ui(' 站','')):''}</div>
+  ${album?`<section class="pictureTitle"><span class="small">${ui(l.en,l.title)}</span><h1>${lessonTitle(l)}</h1></section>`:`<section class="intro">${art(l)}<div><span class="small">${ui(l.en,l.title)}</span><h1>${lessonTitle(l)}</h1><p>${ui(l.goal,sceneEnglish[l.id].goal)}</p>
+    <div class="flex"><span class="small">${l.items.length} ${ui('条词卡','cards')} · ${l.packs.length} ${ui('组','sets')} · ${l.lines.length} ${ui('轮对话','exchanges')}</span></div></div></section>`}
   <div class="tabs">${tabs.map(([name,title])=>
-    `<a class="tab${(tab||'')===name?' active':''}" href="#lesson/${l.id}${name?'/'+name:''}">${title}</a>`).join('')}</div>
-  ${tab==='picture'&&hasPicture?picture(l):tab==='test'?challenge(l):`${talk||!part?`<details class="tip" ${talk?'open':''}><summary><b>现场提示</b>${talk?'':'点开看本课用法'}</summary>${l.tip}</details>`:''}${mode}
-  <div class="flex section">${talk?btn('lesson/'+l.id+'/test','现场挑战 '+icon('arrow')):part<l.packs.length-1?btn(lessonUrl(l.id,part+1),'下一组 · '+l.packs[part+1].title):btn('lesson/'+l.id+'/talk','练习对话 '+icon('arrow'))}
-    ${next?btn('lesson/'+next.id,(l.path?'下一课 · ':'下一站 · ')+next.title,true):''}</div>`}`);
+    `<a class="tab${(tab||'')===name?' active':''}" href="#lesson/${l.id}${name?'/'+name:''}">${labelFor(title)}</a>`).join('')}</div>
+  ${tab==='picture'&&hasPicture?picture(l):tab==='test'?challenge(l):`${talk||!part?`<details class="tip" ${talk?'open':''}><summary><b>${ui('现场提示',talk?'Language tip':'Show a language tip')}</b>${!talk?ui('点开看本课用法',''):''}</summary>${ui(l.tip,englishTips[l.id])}</details>`:''}${mode}
+  <div class="flex section">${talk?btn('lesson/'+l.id+'/test',ui('现场挑战 ','Try the challenge ')+icon('arrow')):part<l.packs.length-1?btn(lessonUrl(l.id,part+1),ui('下一组 · ','Next set · ')+packTitle(l.packs[part+1])):btn('lesson/'+l.id+'/talk',ui('练习对话 ','Try the dialogue ')+icon('arrow'))}
+    ${next?btn('lesson/'+next.id,(l.path?ui('下一课 · ','Next lesson · '):ui('下一站 · ','Next stop · '))+lessonTitle(next),true):''}</div>`}`);
 }
 const savedWords=()=>state.saved.map(k=>book.get(k)).filter(Boolean);
 function due(){
@@ -206,35 +206,35 @@ function due(){
 function collection(saved){
   const list=saved?savedWords():due(), n=Object.keys(state.progress).length;
   const title=saved?'我的词本':'今日复习';
-  return narrow(`<div class="line space"><h1>${title} · ${list.length}</h1>${list.length?btn('practice/'+(saved?'saved':'review'),'开始练习 '+icon('arrow')):''}</div>
-  ${saved?'':'<p class="space muted">已练过 '+n+' 个词。答对后按 1、3、7、14、30 天间隔复习，没想起来的词会在本轮再出现一次。</p>'}
-  ${list.length?rows(list,true):`<div class="panel empty"><h2>${saved?'把想记的词放在一起':n?'暂时没有到期的词':'从第一个场景开始'}</h2>
-  <p class="muted">${saved?'点词条旁的书签图标，随时回来练习。':'练过的词会按复习时间出现在这里。'}</p>${btn('explore','探索场景')}</div>`}`);
+  return narrow(`<div class="line space"><h1>${labelFor(title)} · ${list.length}</h1>${list.length?btn('practice/'+(saved?'saved':'review'),ui('开始练习 ','Start practice ')+icon('arrow')):''}</div>
+  ${saved?'':english?`<p class="space muted">Cards practiced: ${n}. Review intervals grow from 1 to 3, 7, 14 and 30 days. Missed cards come back once at the end of this round.</p>`:'<p class="space muted">已练过 '+n+' 个词。答对后按 1、3、7、14、30 天间隔复习，没想起来的词会在本轮再出现一次。</p>'}
+  ${list.length?rows(list,true):`<div class="panel empty"><h2>${saved?ui('把想记的词放在一起','Save words for later'):n?ui('暂时没有到期的词','You’re all caught up'):ui('从第一个场景开始','Try your first scene')}</h2>
+  <p class="muted">${saved?ui('点词条旁的书签图标，随时回来练习。','Use the bookmark beside any word to add it here.'):ui('练过的词会按复习时间出现在这里。','Cards will appear here when they are due for review.')}</p>${btn('explore',ui('探索场景','Explore'))}</div>`}`);
 }
 function startQuiz(id,part=0){
   const list=id==='saved'?savedWords():id==='review'?due():byId[id].packs[part].items.slice();
   for(let i=list.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[list[i],list[j]]=[list[j],list[i]]}
-  quiz={id,part,list,initial:list.length,idx:0,revealed:false,missed:new Set(),listen:false};
+  quiz={id,part,list,initial:list.length,idx:0,revealed:false,missed:new Set(),listen:english};
 }
 function practice(id,part=0){
   if(!quiz||quiz.id!==id||quiz.part!==part)startQuiz(id,part);
   const {list,initial,idx,revealed,listen}=quiz;
-  const l=byId[id], origin=l?lessonUrl(id,part):id, label=l?l.title+' · '+l.packs[part].title:id==='saved'?'我的词本':'今日复习';
+  const l=byId[id], origin=l?lessonUrl(id,part):id, label=l?lessonTitle(l)+' · '+packTitle(l.packs[part]):id==='saved'?'我的词本':'今日复习';
   const head=back(origin,label);
-  if(!initial)return narrow(head+'<p>暂无可练习的词。</p>');
+  if(!initial)return narrow(head+`<p>${ui('暂无可练习的词。','No cards to practice yet.')}</p>`);
   if(idx===list.length){
     const next=l&&adjacent(l)?.id;
-    return narrow(head+`<section class="panel empty"><h2>这一轮练完了</h2><p>共练习 ${initial} 个词，第一次就想起了 ${initial-quiz.missed.size} 个。</p>
-    <div class="flex">${l&&part&&l.packs[part+1]?btn(lessonUrl(id,part+1),'下一组 · '+l.packs[part+1].title):next?btn('lesson/'+next,'下一站 · '+byId[next].title):btn('explore','回到场景库')}<button class="btn light" data-again>${id==='review'?'回到今日复习':'再练一轮'}</button></div></section>`);
+    return narrow(head+`<section class="panel empty"><h2>${ui('这一轮练完了','Round complete')}</h2><p>${english?`You recalled ${initial-quiz.missed.size} of ${initial} cards on your first try.`:`共练习 ${initial} 个词，第一次就想起了 ${initial-quiz.missed.size} 个。`}</p>
+    <div class="flex">${l&&part&&l.packs[part+1]?btn(lessonUrl(id,part+1),ui('下一组 · ','Next set · ')+packTitle(l.packs[part+1])):next?btn('lesson/'+next,ui('下一站 · ','Next stop · ')+lessonTitle(byId[next])):btn('explore',ui('回到场景库','Explore more scenes'))}<button class="btn light" data-again>${id==='review'?ui('回到今日复习','Back to review'):ui('再练一轮','Practice again')}</button></div></section>`);
   }
   const w=list[idx];
-  return narrow(head+`<div class="line"><b>${idx+1} / ${list.length} · ${sourceTitle(w)}</b><button class="link" data-mode>切换到${listen?'看中文说英文':'听音辨义'}</button></div>
+  return narrow(head+`<div class="line"><b>${idx+1} / ${list.length} · ${sourceTitle(w)}</b><button class="link" data-mode>${ui('切换到','')}${listen?ui('看中文说英文','Use Chinese clues'):ui('听音辨义','Listen first')}</button></div>
     <progress value="${idx}" max="${list.length}"></progress><section class="panel quiz">
-    <p class="muted">${listen?'听一听，这个词是什么意思？':'先说出来，再核对答案'}</p>
+    <p class="muted">${listen?ui('听一听，这个词是什么意思？','Listen and repeat. Can you recognize the word or phrase?'):ui('先说出来，再核对答案','Say it in English before checking your answer.')}</p>
     <h2>${listen?speakBtn(w.en):w.zh}</h2>
     ${revealed&&w.tile?`<div class="answerTile">${tileImage(w.tile)}</div>`:''}${revealed?`<h3>${w.en} ${listen?w.zh:''} ${speakBtn(w.en)} ${bookmark(w)}</h3>${w.ex?`<p>${w.ex} ${speakBtn(w.ex)}</p><p class="small">${w.cn}</p>`:''}
-    ${w.note?'<p class="note">'+w.note+'</p>':''}<div class="flex"><button class="btn light" data-rate="0">没想起来</button><button class="btn" data-rate="1">记住了 ${icon('check')}</button></div>`:
-    '<div class="flex"><button class="btn" data-flip>查看答案</button></div>'}</section>`);
+    ${studyNote(w.note,w.lesson)}<div class="flex"><button class="btn light" data-rate="0">${ui('没想起来','Try again')}</button><button class="btn" data-rate="1">${ui('记住了 ','Got it ')}${icon('check')}</button></div>`:
+    `<div class="flex"><button class="btn" data-flip>${ui('查看答案','Check answer')}</button></div>`}</section>`);
 }
 function rate(ok){
   if(!quiz?.revealed)return;
@@ -256,7 +256,7 @@ function repaintQuiz(){
 }
 const clean=s=>norm(s).replace(/['?!？。！.]/g,'').replace(/[\s-]+/g,'');
 const lookup=[...lexicon].map(([en,senses])=>[en,clean(en),senses]);
-const fields=words.map(w=>[w,[w.en,w.zh,w.ex,w.cn,w.note,w.context,byId[w.lesson].packs[w.part].title].filter(Boolean).map(clean)]);
+const fields=words.map(w=>[w,[w.en,w.zh,w.ex,w.cn,w.note,w.context,byId[w.lesson].packs[w.part].title,topicNames[byId[w.lesson].packs[w.part].title]].filter(Boolean).map(clean)]);
 function dictionarySearch(term){
   const exact=[],other=[];
   const cn=/[一-龥]/.test(term);
@@ -279,9 +279,9 @@ function results(kind,title){
   const section=matches[kind];
   const slice=section.data.slice(0,section.limit);
   const shown=kind==='dictionary'?slice.map(hit=>dictCard(...hit)):slice;
-  return `<section id="${kind}"><h3 class="sub">${title} · ${section.data.length}</h3>
-    ${kind==='dictionary'?'<p class="small space">由两个开放词网按词义自动匹配，可能缺少常用义或收录生僻义。请优先看上方场景用法。</p>':''}
-    ${rows(shown,true)}${section.data.length>slice.length?`<button class="btn light more" data-more="${kind}">显示更多</button>`:''}</section>`;
+  return `<section id="${kind}"><h3 class="sub">${labelFor(title)} · ${section.data.length}</h3>
+    ${kind==='dictionary'?`<p class="small space">${ui('由两个开放词网按词义自动匹配，可能缺少常用义或收录生僻义。请优先看上方场景用法。','Automatic matches between two wordnets can miss common meanings. Check the scene cards for everyday usage.')}</p>`:''}
+    ${rows(shown,true)}${section.data.length>slice.length?`<button class="btn light more" data-more="${kind}">${ui('显示更多','Show more')}</button>`:''}</section>`;
 }
 const searchPhrases={
   foyer:'玄关 门厅 鞋柜 脱鞋 出门前找东西',porch:'玄关 门口 收件 快递',parlor:'客厅 起居室 打扫客厅',
@@ -317,16 +317,16 @@ function search(){
   const hits=fields.filter(([,f])=>f.some(v=>v.includes(term))).map(([w])=>w);
   const rank=w=>[w.en,w.zh].some(v=>clean(v)===term)?0:clean(w.en+w.zh).includes(term)?1:2;
   hits.sort((a,b)=>rank(a)-rank(b));
-  const found=lessons.filter(l=>[searchPhrases[l.id]||'',l.title,l.en,l.goal,l.lines.flat().filter(v=>typeof v==='string').join(' '),l.tip,l.group,challenges[l.id].split('|')[0]].some(v=>clean(v).includes(term))||hits.some(w=>w.lesson===l.id));
-  const direct=found.filter(l=>searchPhrases[l.id]?.split(' ').some(phrase=>clean(phrase)===term)||clean(l.group)===term||clean(l.title)===term);
+  const found=lessons.filter(l=>[searchPhrases[l.id]||'',l.title,l.en,l.goal,l.lines.flat().filter(v=>typeof v==='string').join(' '),l.tip,l.group,labelFor(l.group),sceneEnglish[l.id].goal,challenges[l.id].split('|')[0]].some(v=>clean(v).includes(term))||hits.some(w=>w.lesson===l.id));
+  const direct=found.filter(l=>searchPhrases[l.id]?.split(' ').some(phrase=>clean(phrase)===term)||clean(labelFor(l.group))===term||clean(l.en)===term||clean(l.group)===term||clean(l.title)===term);
   const related=found.filter(l=>!direct.includes(l));
   const dictionary=dictionarySearch(term);
   matches={scene:{data:hits,limit:10},dictionary:{data:dictionary,limit:12}};
-  main.innerHTML=`<div class="line space"><h2>搜索结果</h2><button class="link" data-exit>退出搜索</button></div>
+  main.innerHTML=`<div class="line space"><h2>${ui('搜索结果','Search results')}</h2><button class="link" data-exit>${ui('退出搜索','Close search')}</button></div>
     ${direct.length?cards(direct):''}
-    ${!found.length&&!dictionary.length?'<div class="panel empty">没有找到结果。试试“托运”“碗”或 pickup。</div>':''}
-    ${narrow((hits.length?results('scene','场景词卡'):'')+(dictionary.length?`<details class="lex" ${hits.length?'':'open'}><summary>开放词网 · ${dictionary.length} 条补充释义</summary>${results('dictionary','查词结果')}</details>`:''))}
-    ${related.length?'<h3 class="sub">相关场景</h3>'+cards(related):''}`;
+    ${!found.length&&!dictionary.length?`<div class="panel empty">${ui('没有找到结果。试试“托运”“碗”或 pickup。','No matches. Try “bowl”, “pickup” or “check a bag”.')}</div>`:''}
+    ${narrow((hits.length?results('scene','场景词卡'):'')+(dictionary.length?`<details class="lex" ${hits.length?'':'open'}><summary>${english?'WordNet · '+dictionary.length+' matches':'开放词网 · '+dictionary.length+' 条补充释义'}</summary>${results('dictionary','查词结果')}</details>`:''))}
+    ${related.length?`<h3 class="sub">${ui('相关场景','Related scenes')}</h3>`+cards(related):''}`;
   window.scrollTo(0,0);
 }
 function render(reset=true){
@@ -386,7 +386,7 @@ document.addEventListener('click',e=>{
       if(el.dataset.choice==='true')el.classList.add('correct');
     });
     if(!right)b.classList.add('wrong');
-    $('.result b').textContent=right?'答对了！':'再看一下语境';
+    $('.result b').textContent=right?ui('答对了！','Correct! '):ui('再看一下语境','Check the situation. ');
     $('.result').hidden=false;
     $('.result').scrollIntoView({block:'nearest'});
   }
@@ -399,7 +399,7 @@ document.addEventListener('click',e=>{
   if(d.key){
     const remove=state.saved.includes(d.key);
     state.saved=remove?state.saved.filter(k=>k!==d.key):[d.key,...state.saved];
-    message(remove?'已移出词本':'已加入词本');save();
+    message(remove?ui('已移出词本','Removed from Saved'):ui('已加入词本','Added to Saved'));save();
     if(location.hash==='#saved'&&!input.value)render(false);
     else document.querySelectorAll('[data-key]').forEach(el=>{
       if(el.dataset.key===d.key)el.outerHTML=bookmark(book.get(d.key));
