@@ -42,20 +42,20 @@ function configureLanguage(){
     location.replace(url.href);
   };
   if(!english)return;
-  document.title='Field English · Everyday English for Chinese speakers';
+  document.title='How Do You Say It? · Everyday English for Chinese speakers';
   const brand=document.querySelector('.brand');
-  brand.querySelector('span').textContent='Field English';
-  brand.setAttribute('aria-label','Field English home');
+  brand.querySelector('span').textContent='How Do You Say It?';
+  brand.setAttribute('aria-label','How Do You Say It? home');
   const search=document.querySelector('#q');
   search.placeholder='Search words';
   search.setAttribute('aria-label','Search English or Chinese words, examples and scenes');
   document.querySelector('#accent').title='Switch between US and UK pronunciation';
   document.querySelector('#viewer').setAttribute('aria-label','Picture card');
   const links=document.querySelectorAll('footer a');
-  links[0].textContent='Field English · GitHub';
+  links[0].textContent='How Do You Say It? · GitHub';
   links[1].textContent='Noncommercial license';
   links[2].textContent='Commercial licensing';
-  links[3].href='mailto:dht6331@163.com?subject=Field%20English%20commercial%20license';
+  links[3].href='mailto:dht6331@163.com?subject=How%20Do%20You%20Say%20It%3F%20%E2%80%94%20commercial%20license';
   document.querySelector('footer>span').textContent='Progress stays in this browser.';
 }
 configureLanguage();

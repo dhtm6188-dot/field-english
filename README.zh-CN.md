@@ -1,6 +1,6 @@
-# 在场英语 · Field English
+# <img src="assets/brand/chairs.webp" width="42" height="42" alt=""> 这怎么说？ · How Do You Say It?
 
-[English](README.md) · **简体中文** · [在线学习](https://dhtm6188-dot.github.io/field-english/?lang=zh) · [看图认词](https://dhtm6188-dot.github.io/field-english/?lang=zh#atlas) · [提交场景](https://github.com/dhtm6188-dot/field-english/issues/new?template=scene.md) · [商用授权说明](COMMERCIAL.md)
+[English](README.md) · **简体中文** · [在线学习](https://dhtm6188-dot.github.io/field-english/?lang=zh) · [看图认词](https://dhtm6188-dot.github.io/field-english/?lang=zh#atlas) · [多语对照](https://dhtm6188-dot.github.io/field-english/compare.html?ui=zh) · [提交场景](https://github.com/dhtm6188-dot/field-english/issues/new?template=scene.md) · [商用授权说明](COMMERCIAL.md)
 
 **个人学习免费。** 非商业复用后向他人分发或提供在线服务，须注明来源、保留许可、说明修改，并公开对应版本的完整源码和可编辑材料，沿用[同一许可](LICENSE)。商用即使公开源码，也须事先另获书面授权。
 
@@ -10,7 +10,15 @@
 
 A source-available collection of everyday English situations for Chinese speakers. Learn the words, listen to the other person, and try your own reply before revealing an example.
 
-![在场英语首页](docs/preview.png)
+![这怎么说？首页](docs/preview.png)
+
+## 多语对照 · 试用版
+
+[请司机打开后备箱](https://dhtm6188-dot.github.io/field-english/compare.html?ui=zh&from=en&to=es&scene=taxi&card=trunk)。选择西班牙或墨西哥，对照 maletero 和 cajuela。点中间的交换按钮，可以用西班牙语看英语请求句的讲解。
+
+界面语言、熟悉的语言、想学的语言可以分开选择。试用版有 8 个场景、32 句对话，支持中文、英语、西班牙语、日语和法语。英语和西语各有两个地区选项。主课程仍保留原有的中英双语词卡。查看[试用说明和参考资料](docs/COMPARE.md)。
+
+![用英语和西班牙语向司机说明需求](docs/pair.png)
 
 ## 切换语言
 
@@ -20,7 +28,7 @@ A source-available collection of everyday English situations for Chinese speaker
 
 ## 试一试
 
-下载后双击 `index.html`。无需登录或安装依赖。也可以在项目目录运行 `python3 -m http.server 8080 --bind 127.0.0.1`，然后打开 [本地网页](http://127.0.0.1:8080/)。
+下载后双击 `index.html`。运行 `python3 tools/bundle.py` 可生成离线版，把 `dist/index.html` 和 `dist/compare.html` 放在同一目录即可互相切换。无需登录或安装依赖。也可以在项目目录运行 `python3 -m http.server 8080 --bind 127.0.0.1`，然后打开 [本地网页](http://127.0.0.1:8080/)。
 
 - **第一次去美国**。从订票、值机、安检、找登机口到机舱、入境、取行李、打车，沿着 8 站路线走。完成「先学这些」的词卡后记录这一站，其余小组可以自由选练。
 - **临时想查一个词**。按 `/` 输入中文或英文，试试「一个碗怎么说」「西葫芦」「司机找不到我」「courgette」。搜索匹配本地内容，不会自动生成新翻译。
@@ -79,15 +87,15 @@ A source-available collection of everyday English situations for Chinese speaker
 
 ## 使用与授权
 
-商用前请发邮件至 **[dht6331@163.com](mailto:dht6331@163.com?subject=%E5%9C%A8%E5%9C%BA%E8%8B%B1%E8%AF%AD%E5%95%86%E7%94%A8%E6%8E%88%E6%9D%83%E5%92%A8%E8%AF%A2)**，建议主题为「在场英语商用授权咨询」。[查看申请说明](COMMERCIAL.md)。请勿在公开 Issue 中提交商务信息。发送邮件本身不代表获得授权。
+商用前请发邮件至 **[dht6331@163.com](mailto:dht6331@163.com?subject=%E3%80%8A%E8%BF%99%E6%80%8E%E4%B9%88%E8%AF%B4%EF%BC%9F%E3%80%8B%E5%95%86%E7%94%A8%E6%8E%88%E6%9D%83%E5%92%A8%E8%AF%A2)**，建议主题为「《这怎么说？》商用授权咨询」。[查看申请说明](COMMERCIAL.md)。请勿在公开 Issue 中提交商务信息。发送邮件本身不代表获得授权。
 
 | 你的用途 | 如何使用 |
 | --- | --- |
 | 自己学英语、离线练习、私下试改 | 免费使用，私人修改无需公开 |
 | 免费发布非商业改编、提供非商业在线版本 | 保留署名和许可、标注修改、提供可公开访问的完整对应源码和可编辑材料，沿用同一许可 |
-| 收费课程、付费应用、广告变现、商业产品集成 | [发邮件申请书面授权](mailto:dht6331@163.com?subject=%E5%9C%A8%E5%9C%BA%E8%8B%B1%E8%AF%AD%E5%95%86%E7%94%A8%E6%8E%88%E6%9D%83%E5%92%A8%E8%AF%A2)，公开源码也适用 |
+| 收费课程、付费应用、广告变现、商业产品集成 | [发邮件申请书面授权](mailto:dht6331@163.com?subject=%E3%80%8A%E8%BF%99%E6%80%8E%E4%B9%88%E8%AF%B4%EF%BC%9F%E3%80%8B%E5%95%86%E7%94%A8%E6%8E%88%E6%9D%83%E5%92%A8%E8%AF%A2)，公开源码也适用 |
 | 独立开发类似学习方法，未复制受保护的材料 | 本许可不限制通用想法、事实或普通词汇的使用 |
 
-本项目使用自定义[在场英语非商业同条件共享许可 1.0](LICENSE)，属于源码公开项目。第三方词网保留[原许可](data/NOTICES.txt)。本项目只能就有权许可的材料提供授权。
+本项目使用自定义[《这怎么说？》非商业同条件共享许可 1.0](LICENSE)，属于源码公开项目。第三方词网保留[原许可](data/NOTICES.txt)。本项目只能就有权许可的材料提供授权。
 
 Commercial use requires prior written permission, even if the source is public. Noncommercial redistribution and hosted adaptations require attribution, complete public source and the same license. For [commercial licensing](COMMERCIAL.md), email **[dht6331@163.com](mailto:dht6331@163.com)**. See [LICENSE](LICENSE).

@@ -1,6 +1,6 @@
-# 在场英语 · 商用授权
+# 这怎么说？ · 商用授权
 
-商业使用前，请发邮件至 **[dht6331@163.com](mailto:dht6331@163.com?subject=Field%20English%20commercial%20license)**，建议主题为「在场英语商用授权咨询」。取得相关权利人的明确书面授权后，才可在约定范围内商用。
+商业使用前，请发邮件至 **[dht6331@163.com](mailto:dht6331@163.com?subject=How%20Do%20You%20Say%20It%3F%20%E2%80%94%20commercial%20license)**，建议主题为「《这怎么说？》商用授权咨询」。取得相关权利人的明确书面授权后，才可在约定范围内商用。
 
 ## 什么时候需要联系
 
@@ -18,6 +18,6 @@
 
 ## Commercial licensing
 
-For commercial use, email **[dht6331@163.com](mailto:dht6331@163.com?subject=Field%20English%20commercial%20license)** before you launch or distribute your product. Tell us which version and materials you plan to use, how you will modify or deliver them, and the scope and term you need. Please keep business details out of public issues.
+For commercial use, email **[dht6331@163.com](mailto:dht6331@163.com?subject=How%20Do%20You%20Say%20It%3F%20%E2%80%94%20commercial%20license)** before you launch or distribute your product. Tell us which version and materials you plan to use, how you will modify or deliver them, and the scope and term you need. Please keep business details out of public issues.
 
 Commercial use requires prior written permission even if your source code is public. An inquiry, automated reply or quote grants no rights. See the [license](LICENSE) and [third-party notices](data/NOTICES.txt).

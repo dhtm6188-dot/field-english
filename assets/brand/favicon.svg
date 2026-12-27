@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
+  <title>这怎么说？ · How Do You Say It?</title>
+  <rect width="16" height="16" rx="3.5" fill="#ac3119"/>
+  <g fill="#fffaee">
+    <path id="chair" d="M1.65 5.83 3.3 5.45Q4.02 5.28 4.13 6.03L4.64 8.6 6.34 8.8Q7.01 8.87 7.07 9.53L7.47 13.03Q7.55 13.72 6.84 13.72H6.53Q6.02 13.72 5.96 13.18L5.68 10.51H3.19L3.61 13.08Q3.72 13.72 3.07 13.72H2.68Q2.18 13.72 2.08 13.19L1.05 6.68Q.92 5.99 1.65 5.83Z"/>
+    <use href="#chair" transform="translate(16 0) scale(-1 1)"/>
+  </g>
+  <path d="M7.95 3.29 9.12 4.48M11 1.63V3.59M13 4.02 14.1 2.69" stroke="#fffaee" stroke-width="1.06" stroke-linecap="round"/>
+</svg>

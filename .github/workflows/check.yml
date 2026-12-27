@@ -10,4 +10,5 @@ jobs:
         with:
           persist-credentials: false
       - run: node --check app.js
+      - run: node --check compare.js
       - run: node tests/content.cjs

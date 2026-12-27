@@ -1,12 +1,20 @@
-# Field English · 在场英语
+# <img src="assets/brand/chairs.webp" width="42" height="42" alt=""> How Do You Say It? · 这怎么说？
 
-**English** · [简体中文](README.zh-CN.md) · [Try it online](https://dhtm6188-dot.github.io/field-english/?lang=en) · [Picture library](https://dhtm6188-dot.github.io/field-english/?lang=en#atlas) · [Suggest a scene](https://github.com/dhtm6188-dot/field-english/issues/new?template=scene-en.md)
+**English** · [简体中文](README.zh-CN.md) · [Try it online](https://dhtm6188-dot.github.io/field-english/?lang=en) · [Picture library](https://dhtm6188-dot.github.io/field-english/?lang=en#atlas) · [Compare languages](https://dhtm6188-dot.github.io/field-english/compare.html?ui=en) · [Suggest a scene](https://github.com/dhtm6188-dot/field-english/issues/new?template=scene-en.md)
 
-**Field English helps Chinese speakers practice English for everyday situations.** At an airport, “Any bags to check?” is a simple question once you know what *check* means at that counter. How would you answer if you were taking your backpack on board and checking just one suitcase?
+**Practice everyday English with pictures and conversations, or compare the same request in five languages.** At an airport, “Any bags to check?” is a simple question once you know what *check* means at that counter. How would you answer if you were taking your backpack on board and checking just one suitcase?
 
 [Try the airport conversation](https://dhtm6188-dot.github.io/field-english/?lang=en#lesson/checkin/talk). Listen to the agent, say your answer aloud, then reveal a sample reply. A different answer can work just as well.
 
-![Field English with a guided trip to the US and illustrated scenes for travel, shopping and class](docs/preview-en.png)
+![How Do You Say It? with a guided trip to the US and illustrated scenes for travel, shopping and class](docs/preview-en.png)
+
+## Compare languages · Preview
+
+[Ask a taxi driver to open the trunk](https://dhtm6188-dot.github.io/field-english/compare.html?ui=en&from=en&to=es&scene=taxi&card=trunk). Switch from Spain to Mexico to compare *maletero* and *cajuela*. Switch the direction to read an explanation of the English phrase in Spanish.
+
+Choose the interface language, the language you know and the one you want to practice separately. The preview covers **8 scenes and 32 lines** in English, Spanish, Mandarin Chinese, Japanese and French. It includes regional options for the US, UK, Spain and Mexico. The larger English course retains its English–Chinese format.
+
+![Comparing a taxi conversation in English and Spanish](docs/pair-en.png)
 
 ## Try a scene in a minute
 
@@ -34,7 +42,7 @@ You can follow the eight stops of [a first trip to the US](https://dhtm6188-dot.
 
 Download the repository and open `index.html` in a browser. No sign-up, server or build step is required. Your saved cards and progress stay in browser storage. Clearing that storage, switching browsers or moving a local file can affect your records. Your speech service may need a network connection.
 
-For a local web server, run `python3 -m http.server 8080 --bind 127.0.0.1` in the project folder. Visit [the English interface](http://127.0.0.1:8080/?lang=en) or [the Chinese interface](http://127.0.0.1:8080/?lang=zh). Run `node tests/content.cjs` to check lesson data and localization. Run `python3 tools/bundle.py` for a standalone HTML file.
+For a local web server, run `python3 -m http.server 8080 --bind 127.0.0.1` in the project folder. Visit [the English interface](http://127.0.0.1:8080/?lang=en) or [the Chinese interface](http://127.0.0.1:8080/?lang=zh). Run `node tests/content.cjs` to check lesson data and localization. Run `python3 tools/bundle.py` to build two offline pages. Keep `dist/index.html` and `dist/compare.html` together so you can switch between them.
 
 ## Help improve the English
 
@@ -44,6 +52,6 @@ See [the contribution guide](CONTRIBUTING.md) for editing and testing. The examp
 
 ## License and commercial use
 
-Field English is source-available under a [custom noncommercial share-alike license](LICENSE). Personal study is free. Noncommercial redistribution and hosted adaptations require credit, the same license, disclosure of changes and public access to complete corresponding source and editable materials.
+“How Do You Say It?” is source-available under a [custom noncommercial share-alike license](LICENSE). Personal study is free. Noncommercial redistribution and hosted adaptations require credit, the same license, disclosure of changes and public access to complete corresponding source and editable materials.
 
-**Commercial use requires prior written permission**, even if you publish your source. See [commercial licensing](COMMERCIAL.md) and email [dht6331@163.com](mailto:dht6331@163.com?subject=Field%20English%20commercial%20license). An inquiry alone grants no permission. [Third-party dictionary data](data/NOTICES.txt) retains its own terms.
+**Commercial use requires prior written permission**, even if you publish your source. See [commercial licensing](COMMERCIAL.md) and email [dht6331@163.com](mailto:dht6331@163.com?subject=How%20Do%20You%20Say%20It%3F%20%E2%80%94%20commercial%20license). An inquiry alone grants no permission. [Third-party dictionary data](data/NOTICES.txt) retains its own terms.

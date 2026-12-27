@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#fcfbf7">
+<meta name="description" content="Compare everyday expressions in English, Spanish, Chinese, Japanese and French. 对照五种语言的生活表达与地区用法。">
+<title>这怎么说？ · 多语言对照</title>
+<link rel="stylesheet" href="compare.css">
+<link rel="icon" type="image/png" sizes="16x16" href="assets/brand/favicon-16.png">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/brand/favicon-32.png">
+<link rel="icon" type="image/svg+xml" sizes="any" href="assets/brand/favicon.svg">
+<link rel="apple-touch-icon" href="assets/brand/chairs.webp">
+<link rel="stylesheet" href="brand.css">
+</head>
+<body>
+<header><div class="wrap bar">
+<a class="brand" href="index.html"><i class="chairs"><img src="assets/brand/chairs.webp" width="42" height="42" alt=""></i><span id="brand">这怎么说？</span></a>
+<span class="sub" id="sub"></span><label class="ui"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4.5" ry="10"/><path d="M2 12h20"/></svg><select id="uiLang" aria-label="界面语言"></select></label>
+</div></header>
+<main class="wrap">
+<section class="headline"><h1 id="heading"></h1><div id="stats"></div></section>
+<div class="pair">
+<label><span id="fromLabel"></span><select id="from"></select></label>
+<button id="swap" type="button"><svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h17l-4-4M21 16H4l4 4"/></svg></button>
+<label><span id="toLabel"></span><select id="to"></select></label>
+</div>
+<nav id="topics"></nav>
+<div id="lesson"></div>
+<div id="status" role="status"></div>
+<details id="help"><summary></summary><p></p></details>
+</main>
+<footer class="wrap"><a href="https://github.com/dhtm6188-dot/field-english" target="_blank" rel="noopener">How Do You Say It? · GitHub</a><a id="license" href="https://github.com/dhtm6188-dot/field-english/blob/main/LICENSE" target="_blank" rel="noopener"></a><a href="mailto:dht6331@163.com">dht6331@163.com</a></footer>
+<noscript>请启用 JavaScript。 Please enable JavaScript.</noscript>
+<script src="data/expressions.js"></script>
+<script src="compare.js"></script>
+</body>
+</html>

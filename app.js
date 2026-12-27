@@ -2,6 +2,7 @@
 const $ = s => document.querySelector(s);
 const main = $('#main'), input = $('#q');
 const paths = {
+  translate:'M3 7h17l-4-4M21 17H4l4 4',
   image:'M3 4h18v16H3z M3 16l5-5 4 4 3-3 6 6 M15 8h.01',
   grid:'M3 3h7v7H3z M14 3h7v7h-7z M3 14h7v7H3z M14 14h7v7h-7z',
   book:'M12 6Q7 3 2 5v15q5-2 10 1 5-3 10-1V5q-5-2-10 1v15',
@@ -34,6 +35,7 @@ function hydrateDictionary(key){
 const sourceTitle=w=>w.lesson==='dict'?ui('开放词网','WordNet'):lessonTitle(byId[w.lesson]);
 const lessonUrl=(id,i=0)=>'lesson/'+id+(i?'/p'+i:'');
 const drillUrl=(id,i=0)=>'practice/'+id+(i?'/'+i:'');
+// Keep browser progress saved before the brand change.
 const storageKey='field-english.v1';
 const state={saved:[],done:[],progress:{},accent:'US'};
 let msgTimer, quiz, activeVoice, group='全部', localOnly=false;
@@ -91,7 +93,8 @@ accent();
 $('#find').insertAdjacentHTML('afterbegin',icon('search',17));
 function topNav(active){
   $('#nav').innerHTML=[['explore','grid','探索场景'],['atlas','image','看图认词'],['saved','book','我的词本'],['review','review','今日复习']].map(([page,i,title])=>
-  `<a href="#${page}" ${active===page?'class="active" aria-current="page"':''}>${icon(i)}${labelFor(title)}</a>`).join('');
+  `<a href="#${page}" ${active===page?'class="active" aria-current="page"':''}>${icon(i)}${labelFor(title)}</a>`).join('')+
+    `<a class="compareLink" href="compare.html?ui=${english?'en':'zh'}">${icon('translate')}${ui('多语对照','Compare')}</a>`;
 }
 function art(l,map=false){
   const number=map?(artForPicture[l.id]??l.art):l.art;
@@ -189,10 +192,12 @@ function lesson(l,tab){
     ${w?`<div class="dialogNote" hidden><b>${w.en}</b> · ${w.zh} ${speakBtn(w.en)} ${bookmark(w)}${studyNote(w.note,w.lesson)}</div>`:''}
     </div>`).join('')}`:packMenu(l,part);
   const next=adjacent(l);
+  const parallel=['taxi','produce','coffee','checkin','kitchen','apps','class','friends'].includes(l.id)
+    ? `<a class="link compareLink" href="compare.html?ui=${english?'en':'zh'}&amp;scene=${l.id}">${icon('translate',16)} ${ui('多语对照','Compare languages')}</a>` : '';
   const album=tab==='picture';
   return narrow(`<div class="line">${album?(l.room?back('room/'+l.room,rooms[l.room].title):back('atlas','看图认词')):l.path?back('group/'+encodeURIComponent(l.group),labelFor(l.group)+ui(' · 全部场景',' · All scenes')):back()}${index>=0?back('route',ui('赴美路线 · 第 ','US trip · Stop ')+(index+1)+ui(' 站','')):''}</div>
   ${album?`<section class="pictureTitle"><span class="small">${ui(l.en,l.title)}</span><h1>${lessonTitle(l)}</h1></section>`:`<section class="intro">${art(l)}<div><span class="small">${ui(l.en,l.title)}</span><h1>${lessonTitle(l)}</h1><p>${ui(l.goal,sceneEnglish[l.id].goal)}</p>
-    <div class="flex"><span class="small">${l.items.length} ${ui('条词卡','cards')} · ${l.packs.length} ${ui('组','sets')} · ${l.lines.length} ${ui('轮对话','exchanges')}</span></div></div></section>`}
+    <div class="flex"><span class="small">${l.items.length} ${ui('条词卡','cards')} · ${l.packs.length} ${ui('组','sets')} · ${l.lines.length} ${ui('轮对话','exchanges')}</span>${parallel}</div></div></section>`}
   <div class="tabs">${tabs.map(([name,title])=>
     `<a class="tab${(tab||'')===name?' active':''}" href="#lesson/${l.id}${name?'/'+name:''}">${labelFor(title)}</a>`).join('')}</div>
   ${tab==='picture'&&hasPicture?picture(l):tab==='test'?challenge(l):`${talk||!part?`<details class="tip" ${talk?'open':''}><summary><b>${ui('现场提示',talk?'Language tip':'Show a language tip')}</b>${!talk?ui('点开看本课用法',''):''}</summary>${ui(l.tip,englishTips[l.id])}</details>`:''}${mode}

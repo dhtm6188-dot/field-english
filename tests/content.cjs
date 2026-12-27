@@ -159,3 +159,38 @@ for(const l of lessons){
   }
 }
 console.log('English UI coverage:',lessons.length,'scenes,',packs,'sets');
+
+// Check both published entry points and the separate multilingual preview.
+for(const page of ['index.html','compare.html']){
+  const html=fs.readFileSync(path.join(root,page),'utf8');
+  assert.ok(html.includes('assets/brand/chairs.webp')&&html.includes('assets/brand/favicon.svg'),page);
+  for(const [,ref] of html.matchAll(/(?:src|href)="([^"]+)"/g)){
+    if(!/^(?:https?:|mailto:|#)/.test(ref)) assert.ok(fs.existsSync(path.join(root,ref.split('?')[0])),ref);
+  }
+}
+const sample=fs.readFileSync(path.join(root,'data/expressions.js'),'utf8');
+const {conversations,contrastNotes}=require('node:vm').runInNewContext(sample+'\n;({conversations,contrastNotes})');
+const cardsByScene=new Map(),variants=new Map();
+let sceneId,cardId;
+for(const row of conversations.split('\n')){
+  const [id,...fields]=row.split('|');
+  if(id.startsWith('#')){
+    sceneId=id.slice(1);
+    assert.ok(!cardsByScene.has(sceneId)&&lessons.some(l=>l.id===sceneId&&l.art===+fields[0]),sceneId);
+    assert.ok(fields.length===6||fields.length===16,sceneId);
+    cardsByScene.set(sceneId,[]);
+  }else if(id.startsWith('@')){
+    cardId=id.slice(1);
+    assert.ok(!variants.has(cardId)&&contrastNotes[cardId]?.en&&contrastNotes[cardId]?.es,cardId);
+    cardsByScene.get(sceneId).push(cardId);
+    variants.set(cardId,new Set());
+  }else{
+    assert.ok(['en','gb','es','mx','fr','ja','zh'].includes(id)&&!variants.get(cardId).has(id),cardId);
+    assert.ok(fields.length===3&&fields.every(v=>v.trim()&&!/[<>]/.test(v)),cardId);
+    variants.get(cardId).add(id);
+  }
+}
+assert.equal(cardsByScene.size,8);
+for(const [id,list] of cardsByScene)assert.equal(list.length,4,id);
+for(const [id,set] of variants)for(const v of ['en','es','fr','ja','zh'])assert.ok(set.has(v),id+' '+v);
+console.log('Language pairs:',cardsByScene.size,'scenes,',variants.size,'lines');

@@ -1,4 +1,4 @@
-# Contributing to Field English · 贡献指南
+# Contributing to How Do You Say It? · 贡献指南
 
 You can [suggest a scene or correction in English](https://github.com/dhtm6188-dot/field-english/issues/new?template=scene-en.md) without writing code. Tell us who is speaking, what they want to do and how you would phrase it locally. Keep personal information out of public issues.
 
@@ -10,7 +10,7 @@ For interface changes, edit `language.js`, `app.js` and `atlas.js`. Each lesson 
 
 ## 贡献与许可
 
-提交用于纳入项目的原创代码或课程前，请确认自己有权按[在场英语非商业同条件共享许可 1.0](LICENSE)分享，并标明材料来源。你保留自己贡献的权利。项目对外提供商业授权时，如需使用你的贡献，须另行取得相应商用权利，不能仅凭合并记录推定。提问和反馈无需转让权利。
+提交用于纳入项目的原创代码或课程前，请确认自己有权按[《这怎么说？》非商业同条件共享许可 1.0](LICENSE)分享，并标明材料来源。你保留自己贡献的权利。项目对外提供商业授权时，如需使用你的贡献，须另行取得相应商用权利，不能仅凭合并记录推定。提问和反馈无需转让权利。
 
 ## 不写代码也可以
 

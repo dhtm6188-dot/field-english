@@ -1,4 +1,4 @@
-:root{--ink:#172b40;--muted:#617080;--orange:#eb5326;--rust:#c83e14;--paper:#fcfbf7;--line:#e6e4dd;--green:#13715e}
+:root{--ink:#172b40;--muted:#617080;--orange:#ae321a;--rust:#a33019;--paper:#fcfbf7;--line:#e6e4dd;--green:#13715e}
 *{box-sizing:border-box}
 body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.6 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif}
 button,a,input{font:inherit;color:inherit}
