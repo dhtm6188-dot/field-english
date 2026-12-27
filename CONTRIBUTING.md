@@ -69,3 +69,8 @@ For interface changes, edit `language.js`, `app.js` and `atlas.js`. Each lesson 
 ## 家庭图鉴和物品去重
 
 家庭任务用 `data/house.js` 的 rooms 登记所在空间和关联图集，单图与例句在 `data/housecards.js`。图中物品次序和图集一致。普通物品图集按五列五行排版，`data/crops.js` 保存实际分格坐标，动作和房间图集为三列四行。发布前对照原图和浏览器中的缩略图，检查位置、用词和选项是否对应。只将本来就有图像入口的实物纳入统计，参见[统计口径](docs/INVENTORY.md)和 `data/objects.js` 中的分类规则。运行 `node tools/inventory.cjs > inventory.csv` 审阅合并项。
+
+
+## 日常用品选图
+
+优先选择在家、出门、上课和工作中常用的实物。提交时可以写一件东西和一句会说的话，例如「充电头 / I have the cable. Can I borrow a wall charger?」。优先复用已有词条，保留原来的收藏键和注释。日常用品图集由 `data/daily.js` 维护，生成记录见[日常用品插画](docs/DAILY-ART.md)。请用 `node tools/inventory.cjs` 检查已有配图和同义词，并在手机上核对切图和听句选图的效果。

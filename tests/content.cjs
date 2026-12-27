@@ -99,14 +99,14 @@ const fs=require('node:fs'),path=require('node:path');
 const root=path.join(__dirname,'..');
 const scripts=[...fs.readFileSync(path.join(root,'index.html'),'utf8').matchAll(/<script src="([^"]+)"/g)];
 new (require('node:vm').Script)(scripts.map(m=>fs.readFileSync(path.join(root,m[1]),'utf8')).join('\n'));
-const {visualData,tileData,houseData,houseTiles,rooms}=require('../tools/catalog.cjs');
+const {visualData,tileData,dailyTiles,houseData,houseTiles,rooms}=require('../tools/catalog.cjs');
 for(const line of (visualData+'\n'+houseData).split('\n').filter(Boolean)){
   if(line[0]==='#')continue;
   const count=({'!':1,'@':2,'>':4,'+':9,'?':7})[line[0]]||5;
   parts(line,count,count,line.slice(0,16));
 }
 const tiles=words.filter(w=>w.tile);
-assert.equal(tiles.length,(tileData+'\n'+houseTiles).split('\n').filter(l=>l[0]!=='#').length);
+assert.equal(tiles.length,(tileData+'\n'+houseTiles+'\n'+dailyTiles).split('\n').filter(l=>l[0]!=='#').length);
 const sheets=new Set(tiles.map(w=>w.tile.sheet));
 for(const sheet of [...sheets,'plates']){
   const dir=path.join(root,'assets','atlas');
@@ -203,5 +203,17 @@ for(const doc of ['README.md','README.zh-CN.md']){
     assert.ok(text.includes('issues/new?template='+template+')'),doc+' '+template);
     assert.ok(fs.existsSync(path.join(root,'.github/ISSUE_TEMPLATE',template)),template);
   }
-  assert.ok(text.includes(String(objectKeys.size)),doc+' inventory count');
+  assert.ok(text.includes(objectKeys.size.toLocaleString('en-US')),doc+' inventory count');
+}
+
+// Check that every everyday set has exactly one matching sheet and usable cell bounds.
+const cuts=require('node:vm').runInNewContext(fs.readFileSync(path.join(root,'data/crops.js'),'utf8')+'\n;houseCuts');
+for(const header of dailyTiles.split('\n').filter(row=>row.startsWith('#'))){
+  const id=header.slice(1);
+  assert.ok(css.includes('assets/atlas/'+id+'.webp'),id);
+  assert.equal(cuts[id].length,6,id);
+  for(const edges of cuts[id]){
+    assert.equal(edges.length,6,id);
+    assert.ok(edges[0]===0&&edges[5]===1254&&edges.slice(1).every((e,i)=>e>edges[i]),id);
+  }
 }

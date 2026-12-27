@@ -111,20 +111,24 @@ for(const [id,positions] of parse(extraPoints)){
   if(added.length)l.packs.push({title:'图中细节',items:added});
 }
 // Pictures may illustrate an existing word. Keep one bookmark and review record per lesson.
+const dailySets=new Set(dailyTiles.split('\n').filter(line=>line.startsWith('#')).map(line=>line.slice(1)));
 let sheetName,slotIndex;
-for(const line of (tileData+'\n'+houseTiles).split('\n')){
+for(const line of (tileData+'\n'+houseTiles+'\n'+dailyTiles).split('\n')){
   if(line.startsWith('#')){sheetName=line.slice(1);slotIndex=0;continue}
   const [id,en,zh,ex,cn,note]=line.split('|');
   const l=byId[id];
   let item=l.packs.flatMap(p=>p.items).find(w=>norm(w.en)===norm(en));
   if(!item){
-    const title=['actions','moves','chores'].includes(sheetName)?'看动作学短语':l.group==='居家英语'?roomDecks[sheetName]:'看图认物';
+    const category=dailySets.has(sheetName)&&dailyTopics[id];
+    const title=category?(category[en]||category.default):
+      ['actions','moves','chores'].includes(sheetName)?'看动作学短语':l.group==='居家英语'?roomDecks[sheetName]:'看图认物';
     let pack=l.packs.find(p=>p.title===title);
+    if(!pack&&category)throw Error(id+' · 未找到词组 '+title);
     if(!pack){pack={title,items:[]};l.packs.push(pack)}
     item={en,zh};pack.items.push(item);
   }
   if(item.tile)throw Error('重复配图 '+en);
-  Object.assign(item,{ex,cn,note,tile:{sheet:sheetName,slot:slotIndex++}});
+  Object.assign(item,{ex,cn,note:note||item.note,tile:{sheet:sheetName,slot:slotIndex++}});
 }
 for(const [id,room] of Object.entries(rooms)){
   for(const scene of room.scenes){

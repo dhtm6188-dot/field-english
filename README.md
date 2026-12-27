@@ -17,9 +17,11 @@ The separate [multilingual preview](https://dhtm6188-dot.github.io/field-english
 
 ## What we’re building next
 
-We’re prioritizing pictures for everyday objects. The library now covers **864 of 3,000 distinct objects**. A bowl can appear in several lessons and still count once. These pictures give contributors a shared reference for adding words in any language. [See how we count](docs/INVENTORY.md).
+We’re prioritizing pictures for everyday objects. The library now covers **1,013 of 3,000 distinct objects**. A bowl can appear in several lessons and still count once. These pictures give contributors a shared reference for adding words in any language. [See how we count](docs/INVENTORY.md).
 
-Try the latest 100 cards in [fruit](https://dhtm6188-dot.github.io/field-english/?lang=en#deck/fruit), [vegetables and mushrooms](https://dhtm6188-dot.github.io/field-english/?lang=en#deck/veg), [pantry staples](https://dhtm6188-dot.github.io/field-english/?lang=en#deck/groceries) and [café orders](https://dhtm6188-dot.github.io/field-english/?lang=en#deck/cafe). Each picture comes with an example you can play.
+**“I have the cable. Can I borrow a wall charger?”** Start with 150 cards for things people use, borrow, replace or ask for every day. Choose a set from [personal care](https://dhtm6188-dot.github.io/field-english/?lang=en#deck/groom), [laundry and cleaning](https://dhtm6188-dot.github.io/field-english/?lang=en#deck/tidy), [kitchen and takeout](https://dhtm6188-dot.github.io/field-english/?lang=en#deck/packed), [phones and computers](https://dhtm6188-dot.github.io/field-english/?lang=en#deck/digital), [errands and transit](https://dhtm6188-dot.github.io/field-english/?lang=en#deck/errands), [school and office](https://dhtm6188-dot.github.io/field-english/?lang=en#deck/supplies).
+
+There are also 100 food cards in [fruit](https://dhtm6188-dot.github.io/field-english/?lang=en#deck/fruit), [vegetables and mushrooms](https://dhtm6188-dot.github.io/field-english/?lang=en#deck/veg), [pantry staples](https://dhtm6188-dot.github.io/field-english/?lang=en#deck/groceries) and [café orders](https://dhtm6188-dot.github.io/field-english/?lang=en#deck/cafe). Each picture comes with an example you can play.
 
 ## Compare languages · Preview
 
@@ -39,7 +41,7 @@ Choose the interface language, the language you know and the one you want to pra
 | [At a conference](https://dhtm6188-dot.github.io/field-english/?lang=en#lesson/conference/talk) | Ask a speaker to repeat the last part of a question. |
 | [Doing chores](https://dhtm6188-dot.github.io/field-english/?lang=en#visual/chores/sentence) | Listen to a sentence and choose the picture that shows the action. |
 
-You can follow the eight stops of [a first trip to the US](https://dhtm6188-dot.github.io/field-english/?lang=en#route) or browse **72 scenes**. Together they contain 8,460 cards, including repeated words in different contexts, and 360 conversational exchanges. Vocabulary focuses on American English, with British alternatives and informal phrases in context.
+You can follow the eight stops of [a first trip to the US](https://dhtm6188-dot.github.io/field-english/?lang=en#route) or browse **72 scenes**. Together they contain 8,521 cards, including repeated words in different contexts, and 360 conversational exchanges. Vocabulary focuses on American English, with British alternatives and informal phrases in context.
 
 ![English practice for a first trip to the US](docs/preview-en.png)
 

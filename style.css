@@ -473,3 +473,10 @@ html:lang(en) .tip b{margin-right:6px}
 .foodSets small{display:block;color:var(--muted);font-size:13px;margin-top:6px}
 @media(max-width:900px){.foodSets{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.foodSets .tile{width:32%}}
 @media(max-width:540px){.foodSets a{gap:8px;font-size:13px}.foodSets .tile{width:39%}.foodSets small{font-size:11px;margin-top:2px}}
+.tile.groom{background-image:url(assets/atlas/groom.webp)}
+.tile.tidy{background-image:url(assets/atlas/tidy.webp)}
+.tile.packed{background-image:url(assets/atlas/packed.webp)}
+.tile.digital{background-image:url(assets/atlas/digital.webp)}
+.tile.errands{background-image:url(assets/atlas/errands.webp)}
+.tile.supplies{background-image:url(assets/atlas/supplies.webp)}
+@media(min-width:901px){.dailySets{grid-template-columns:repeat(3,minmax(0,1fr))}.dailySets .tile{width:30%}}
