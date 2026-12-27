@@ -1,0 +1,271 @@
+// ! 为图片上的点击位置，按百分比记录。每个位置的词也会进入本课词卡。
+const visualData = `
+#生活图解
+shirt|衬衫与领口|Shirts and collars|指认衣领、门襟、袖口，试衣时说清哪里紧、哪里长。|button-up 泛指前襟用纽扣扣合的衬衫。严格说 button-down 的领尖还可以用小扣子固定。
+!collar衣领:44,15/shoulder肩部:70,17/sleeve袖子:20,52/cuff袖口:88,86/button纽扣:50,49/chest pocket胸前口袋:61,44/hem下摆:37,94/placket门襟:50,77
+@不同上衣|dress shirt正装衬衫/blouse女式衬衣/undershirt汗衫/tank top背心/camisole吊带背心/crop top短款上衣/turtleneck高领衫/sweater毛衣/sweatshirt卫衣/jersey球衣/tunic长款上衣/vest马甲/flannel shirt法兰绒衬衫/linen shirt亚麻衬衫/short-sleeved短袖的/long-sleeved长袖的
+@看版型和领型|neckline领口/crew neck圆领/V-neck鸡心领/scoop neck大圆领/stand collar立领/spread collar敞角领/buttonhole扣眼/top button最上面的扣子/back panel后片/yoke肩部过肩拼片/seam缝线/side slit侧开衩/armhole袖窿/French cuffs法式双折袖口/cufflinks袖扣/collar point领尖/breast pocket胸袋/curved hem弧形下摆/dropped shoulder落肩/sleeveless无袖的
+@面料与花纹|cotton棉/linen亚麻/silk真丝/wool羊毛/cashmere羊绒/polyester聚酯纤维/nylon尼龙/blend混纺/knit针织面料/striped条纹的/plaid格纹的/polka dots圆点/floral碎花的/solid color纯色/pattern图案/print印花
+@试穿时怎么说|try on试穿/fitting room试衣间/size chart尺码表/regular fit常规版型/slim fit修身版型/relaxed fit宽松版型/oversized宽大的/true to size尺码正常/too tight太紧/too loose太松/see-through透的/itchy扎人的/breathable透气的/wrinkle-resistant抗皱的/shrink缩水/stretch弹性
+@穿上和整理|put on穿上/take off脱下/pull over your head从头套上/roll up your sleeves卷起袖子/roll down your sleeves放下袖子/tuck in a shirt把衬衫塞进裤腰/leave it untucked让衣摆露在外面/undo a button解开扣子/straighten the collar整理衣领/pop the collar竖起领子/smooth out抚平/fold up折好/hang up挂起来/change into换上/layer over叠穿在外面/match搭配
+>How does the shirt fit?|衬衫合身吗？|The collar is a little tight.|领子有点紧。
+>How about the sleeves?|袖子呢？|They’re long. The cuff covers my hand.|太长了，袖口都盖住手了。
+>Would you like a different cut?|要试另一种剪裁吗？|Yes. Do you have a relaxed fit?|好，有宽松版吗？
++商店问尺码|A|This one runs small.|这款偏小。|Could I try a medium, then?|那能试试中号吗？|runs small|尺码偏小|店员常用，偏大是 runs large。
++朋友帮忙看穿搭|B|Are you wearing that to dinner?|你穿这件去吃饭吗？|Yes, I’ll dress it up with a tie.|嗯，我会加条领带，穿正式些。|dress it up|把它搭得正式些|指改变搭配。
+?衬衫肩宽正好，但领口紧。|Where is it too tight?|哪里太紧？|Just around the neck.|The sleeves are too long.|It’s a bit loose at the waist.|around the neck 指脖子周围，试衬衫时即领口处。
+
+jeans|裤子与腰围|Jeans and alterations|量腰围和裤长，请裁缝收腰、放宽或改短。|美式裤装的 W 和 L 常指腰围和内侧裤长。试穿时也可以直接折到想要的长度说 About here.
+!waistband裤腰:36,6/belt loop裤袢:55,8/front pocket前袋:67,18/fly裤门襟:50,23/thigh大腿部:39,38/knee膝盖处:60,57/pant leg裤腿:36,74/hem裤脚边:64,94
+@选裤型|pants裤子/trousers长裤（英）/slacks西裤/chinos斜纹棉布裤/leggings紧身打底裤/joggers束脚运动裤/sweatpants运动长裤/overalls背带工装裤/capri pants七分裤/straight-leg直筒的/skinny紧腿的/wide-leg阔腿的/bootcut微喇的/flared喇叭形的/tapered锥形的/cropped裤脚偏短的
+@认裤子细节|zipper拉链/button fly纽扣门襟/coin pocket零钱袋/back pocket后袋/rivet铆钉/buckle带扣/belt hole皮带孔/elastic松紧带/drawstring抽绳/pleat褶裥/crease裤线/crotch裤裆/back rise后裆长/watch pocket怀表袋/waist measurement腰围尺寸/cuffed jeans翻边牛仔裤/seat裤臀部/side seam侧缝/inseam裤内侧长/outseam裤外侧长
+@量尺寸|waist腰围/hips臀围/rise裤裆深度/high-rise高腰的/mid-rise中腰的/low-rise低腰的/leg opening裤脚口/length长度/width宽度/inch英寸/centimeter厘米/measurement尺寸/petite小个子版/tall加长版/plus size大码/size up选大一号
+@试穿动作|pull them up提上裤子/do up the button扣好纽扣/zip up拉好拉链/buckle a belt系好腰带/thread the belt把腰带穿过裤袢/roll up the cuffs卷起裤脚/turn up折起/sit down坐下/bend over弯腰/squat down蹲下/ride up往上跑/slip down往下滑/pinch夹得疼/gape空出一截/bunch up堆在一起/drag on the floor拖地
+@到裁缝店|tailor裁缝/alterations改衣服务/take in收窄/let out放宽/shorten改短/lengthen加长/hem the pants缝裤脚/original hem原裤脚边/keep the length保留长度/take an inch off改短一英寸/pin up用别针固定/mark the length标出长度/adjust调整/fitting试身/alteration fee改衣费/pickup date取衣日
+>What needs adjusting?|想改哪里？|The waistband is loose, but the hips fit.|裤腰松，臀部合适。
+>Should I shorten the legs too?|裤腿也要改短吗？|Yes, could you keep the original hem?|要，能保留原裤脚边吗？
+>How much should I take off?|要改短多少？|About an inch. Can I try them with my shoes on?|大概一英寸。能穿上鞋再试吗？
++朋友试穿|B|How are the jeans?|这条牛仔裤怎么样？|They fit like a glove.|特别合身。|fit like a glove|非常合身|口语比喻，裤子和外套都能用。
++店员介绍|A|They’ll loosen up a bit.|穿穿会松一点。|Could I try the next size up anyway?|我还是想试大一号的。|loosen up|变松一些|这里说的是裤子穿着后的变化。
+?裤长不用动，只收腰。|Shorter as well?|也要改短吗？|No, just take in the waist.|Yes, two inches shorter.|Please let the waist out.|take in 是收窄，let out 则是放宽。
+
+shoes|鞋子与鞋带|Shoes and laces|找对鞋型，说出哪里磨脚，分清鞋底、鞋垫和鞋舌。|美式日常说 sneakers，英国常说 trainers。heel 既能指脚后跟，也能指鞋跟。
+!tongue鞋舌:39,28/shoelaces鞋带:55,40/toe box鞋头容纳脚趾的部分:85,61/heel鞋跟部:13,57/sole鞋底:53,79/pull tab后跟提环:10,33/eyelet鞋带孔:64,48
+@挑一双鞋|sneakers运动鞋/trainers运动鞋（英）/loafers乐福鞋/flats平底鞋/heels高跟鞋/pumps浅口高跟鞋/flip-flops人字拖/slides一字拖/rain boots雨靴/hiking boots登山靴/work boots工装靴/dress shoes正装鞋/slip-ons一脚蹬鞋/high-tops高帮鞋/low-tops低帮鞋/clogs包头拖鞋
+@鞋子结构|insole鞋垫/heel cap鞋跟底盖/midfoot脚掌中部/ankle collar鞋口/tongue pad鞋舌衬垫/lace hole鞋带孔/outsole外底/midsole中底/upper鞋面/lining内衬/arch support足弓支撑/cushioning缓冲垫层/tread鞋底花纹/heel counter后跟支撑片/ankle strap踝带/buckle搭扣/hook-and-loop fastener粘扣带/zipper拉链/lace tip鞋带头/shoehorn鞋拔/shoe tree鞋撑
+@买鞋试码|shoe size鞋码/half size半码/size seven七码/narrow fit窄版/wide fit宽版/extra wide加宽版/pair一双/left shoe左脚的鞋/right shoe右脚的鞋/foot length脚长/foot width脚宽/room for my toes脚趾活动空间/true to size尺码正常/go up half a size选大半码/try both on两只都试试/walk around走几步
+@穿脱与松紧|slip on套上/kick off蹬掉/lace up系好鞋带/unlace松开鞋带/tighten拉紧/loosen放松/tie a knot打结/tie a bow打蝴蝶结/double knot双结/come undone自己散开/tuck in the ends把带子末端塞进去/fasten扣紧/undo解开/pull on boots把靴子拉上来/take off your shoes脱鞋/put on socks穿袜子
+@磨脚和修鞋|rub摩擦/pinch挤脚/blister水泡/sore heel后跟疼/slip off不跟脚/scuff mark擦痕/worn out穿坏了/worn down磨薄了/come apart开胶分离/replace the soles换鞋底/repair shop修鞋铺/cobbler修鞋匠/polish擦亮/shoe polish鞋油/suede绒面革/waterproof防水的
+>How do they feel?|穿起来感觉如何？|The toe box feels a little narrow.|鞋头有点窄。
+>Do you want a longer pair?|想换长一点的吗？|The length is fine. Do you have a wide fit?|长度正好。有宽版吗？
+>Try these. How’s the heel?|试试这双。后跟怎么样？|It doesn’t slip when I walk.|走路时不掉跟。
++新鞋磨脚|A|Have you broken them in yet?|新鞋穿顺脚了吗？|Not yet. They still rub.|还没有，还是磨脚。|break in new shoes|把新鞋穿软穿合脚|不表示鞋坏了。
++在门口提醒|A|Your laces are undone.|你鞋带开了。|Thanks, I’ll tie them.|谢谢，我系一下。|laces are undone|鞋带松开了|口语中可以把 shoelaces 简称 laces。
+?你想要半码大的鞋，不要大整码。|What size would you like to try next?|接着想试什么码？|Can I go up half a size?|One full size smaller, please.|Same size, different color.|go up 是往大了选，half a size 是半码。
+
+jacket|外套与配饰|Outerwear and accessories|试外套，拉上拉链，描述帽子、袖口和口袋的设计。|hood 是连在衣服上的帽子，hat 是单独佩戴的帽子。puffer jacket 形容蓬松绗缝外形，不保证填充物是羽绒。
+!hood连衣帽:50,10/drawstring帽绳:39,40/zipper拉链:46,65/zipper pull拉链头:54,94/pocket口袋:67,77/cuff袖口:86,92/sleeve袖子:20,55/lining里衬:50,43
+@分清外套|coat大衣/jacket夹克/windbreaker防风外套/parka派克大衣/down jacket羽绒服/fleece jacket抓绒外套/denim jacket牛仔夹克/bomber jacket飞行员夹克/overcoat长大衣/poncho斗篷式雨披/rain jacket防雨夹克/vest背心/suit jacket西装上衣/track jacket运动外套/shell外层冲锋衣/zip-up拉链式上衣
+@看吊牌|outer fabric面料/filling填充物/down羽绒/synthetic fill合成填料/insulated有保温夹层的/waterproof防水的/water-resistant有一定防水性的/windproof防风的/breathable透气的/lightweight轻便的/packable可折叠收纳的/reversible双面可穿的/detachable可拆卸的/adjustable可调节的/machine washable可机洗的/dry clean only只能干洗
+@外套细节|lapel驳领/snap按扣/toggle牛角扣/storm flap挡风片/inside pocket内袋/zippered pocket拉链袋/elastic cuff松紧袖口/ribbed hem罗纹下摆/seam缝线/shoulder pad垫肩/vent开衩/belted带腰带的/double-breasted双排扣的/padding衬垫/faux fur仿毛皮/reflective strip反光条
+@帽子围巾和手套|brim帽檐/visor遮阳帽檐/bucket hat渔夫帽/sun hat遮阳帽/earmuffs耳罩/gloves分指手套/mittens连指手套/shawl披肩/wrap围巾披巾/bandana方巾/neck warmer脖套/sunglasses太阳镜/crossbody bag斜挎包/tote bag托特包/umbrella雨伞/rain boots雨靴
+@穿脱动作|try it on试穿/unzip拉开拉链/button up系扣/pull the hood up戴上连衣帽/take the hood off拆下帽子/put your hood down放下连衣帽/wrap around围在周围/pull tight拉紧/tighten the cuffs收紧袖口/fasten the snaps扣上按扣/leave it open敞开穿/layer up多穿几层/take a layer off脱掉一层/hang it up挂好/turn inside out把里面翻出来/roll it up卷起来
+>What kind of jacket do you need?|想要什么样的外套？|Something lightweight with a hood.|想要轻一点、带帽子的。
+>Do you need pockets on the inside?|要内袋吗？|Yes, does this pocket have a zipper?|要，这个口袋有拉链吗？
+>It does. How’s the fit?|有的。合身吗？|Can I try it over my sweater?|我能套在毛衣外面试一下吗？
++出门前|A|Bundle up! It’s freezing out.|多穿点，外面冷极了。|I’ll grab my scarf.|我带上围巾。|bundle up|穿暖和些|亲友间提醒。
++跟室友聊|B|Are you taking the heavy coat?|你要穿那件厚大衣吗？|No, I’ll throw on a hoodie.|不了，我套件卫衣就走。|throw on|随手穿上|强调动作快，语气随意。
+?想问这件外套的帽子能不能拆。|Any questions about the hood?|帽子有什么想问的吗？|Is the hood detachable?|Is the lining warm?|Are the pockets deep?|detachable 表示可拆下，adjustable 只是可调节。
+
+exterior|车头与驾驶座|Around the front of a car|在租车行指出刮痕和损坏位置，向店员询问部件名称。|美式说 hood 和 windshield，英国常说 bonnet 和 windscreen。说左右时可以补上驾驶员一侧或乘客一侧。
+!hood引擎盖:33,44/windshield前挡风玻璃:49,30/headlight前照灯:51,54/grille进气格栅:27,57/front bumper前保险杠:32,74/tire轮胎:66,76/side mirror外后视镜:74,34/door handle车门把手:82,43/roof车顶:57,19
+@车身从前往后|front end车头/fender翼子板/side panel车身侧板/driver’s door驾驶员侧车门/passenger door乘客侧车门/rear door后车门/door frame门框/window trim车窗饰条/sunroof天窗/roof rack车顶行李架/antenna天线/fog light雾灯/turn signal转向灯/running lights行车灯/number plate车牌（英）/badge车标
+@坐进驾驶座|dashboard仪表台/instrument cluster仪表组/speedometer车速表/tachometer转速表/odometer里程表/fuel gauge油量表/temperature gauge温度表/warning light警示灯/horn喇叭/turn signal lever转向灯拨杆/accelerator油门踏板/brake pedal制动踏板/clutch pedal离合器踏板/parking brake驻车制动/ignition点火装置/start button启动按钮
+@车内小物件|seat cushion坐垫/backrest靠背/armrest扶手/glove compartment手套箱/cup holder杯架/center console中央控制台/sun visor遮阳板/interior light车内灯/air vent出风口/floor mat脚垫/door pocket车门储物槽/charging port充电口/child seat儿童座椅/buckle插扣/window switch车窗开关/door lock门锁/seat cover座套
+@描述外观问题|scratch划痕/dent凹痕/chip小缺口/crack裂缝/scuff擦痕/rust生锈/paint damage漆面损伤/peeling剥落的/faded褪色的/loose松动的/missing缺失的/bent弯曲的/broken破损的/misaligned没有对齐的/shattered碎裂的/leaking漏液的
+@指位置和动作|front left左前方/rear right右后方/driver’s side驾驶员一侧/passenger side乘客一侧/under the hood引擎盖下/above the wheel车轮上方/along the edge沿着边缘/adjust the mirror调后视镜/roll down the window降下车窗/roll it up升起车窗/slide the seat back座椅往后移/tilt the wheel调方向盘倾角/fasten your seat belt系安全带/honk the horn按喇叭/lock the doors锁车门/fold in the mirrors折叠后视镜
+>Where’s the scratch?|划痕在哪？|On the front bumper, just below the headlight.|前保险杠上，正好在前灯下方。
+>Which side?|哪一侧？|On the passenger side.|乘客那侧。
+>Anything else you noticed?|还注意到什么了？|There’s a chip in the windshield too.|前挡风玻璃也有个小缺口。
++还车时|A|Can you point it out?|你能指出来吗？|Right here, next to the grille.|就在这儿，格栅旁。|point it out|把它指出来|指给对方看比只报部件名更直观。
++问同伴|B|Is that mark new?|那道印子是新的吗？|No, it was already there when we picked it up.|不是，提车时就有了。|pick it up|把车取走|租车时 it 指租的车。
+?对方要确认有缺口的是前挡玻璃。|Which window is chipped?|哪块车窗有缺口？|The windshield, near the top.|The left headlight.|The front bumper.|windshield 是前挡风玻璃，另外两项是灯和保险杠。
+
+garage|车尾与维修零件|At the auto shop|说清车尾哪里有异响，听懂修车师傅说的零件和报价。|美式 trunk 是轿车后备箱，英式常说 boot。掀背车整个后门常叫 hatch。练习用来沟通，不凭图判断故障。
+!rear window后车窗:29,27/rear wiper后雨刷:44,35/taillight尾灯:55,45/hatch掀背式后门:28,50/license plate车牌:33,66/rear bumper后保险杠:52,76/tailpipe排气尾管:20,78/rear wheel后轮:69,77/antenna天线:43,12
+@后备箱里|trunk后备箱/trunk lid后备箱盖/liftgate上掀尾门/tailgate货斗尾板/cargo area载货空间/cargo cover行李遮板/rear seat后排座位/folding seats可折叠座椅/spare tire备胎/tool kit工具包/first aid kit急救包/flashlight手电筒/tow hook拖车钩/tow hitch拖挂装置/bungee cord弹力绑绳/trunk release后备箱开启开关
+@发动机舱|engine发动机/radiator散热器/coolant冷却液/engine oil机油/oil filter机油滤清器/air filter空气滤清器/dipstick机油尺/alternator发电机/starter起动机/fuse保险丝/fuse box保险丝盒/hose软管/belt传动带/washer fluid玻璃水/reservoir储液罐/transmission变速箱
+@车轮与制动|tread胎面花纹/sidewall胎侧/valve stem气门嘴/lug nut轮毂螺母/wheel bearing车轮轴承/brake caliper制动卡钳/brake fluid制动液/brake light刹车灯/reverse light倒车灯/suspension悬架/axle车轴/tire pressure胎压/wheel alignment车轮定位/tire rotation轮胎换位/wheel balancing车轮动平衡/puncture扎孔
+@描述声音|squeak吱吱声/rattle哗啦响/grinding摩擦异响/clicking咔嗒声/humming嗡嗡声/clunk沉闷撞击声/vibration振动/jerk突然顿挫/shake抖动/pull to one side往一侧跑偏/when braking刹车时/when turning转弯时/at low speeds低速时/at idle怠速时/over bumps经过颠簸路段时/from the back从后部传来
+@问维修单|estimate估价/diagnostic fee检测费/labor charge工时费/parts零部件/replacement更换/repair维修/inspection检查/second opinion另一家意见/warranty保修/aftermarket part副厂件/original part原厂件/used part二手件/in stock有现货/on back order待补货/total including tax含税总价/pickup time取车时间
+>What are you hearing?|听到什么声音？|There’s a rattle coming from the back.|车后面有哗啦声。
+>When do you hear it?|什么时候出现？|Mostly when I go over bumps.|主要是过颠簸路段时。
+>We can take a look.|我们可以检查。|Could you give me an estimate before doing any work?|开修前能先给我报价吗？
++修车店来电|A|We’ll have to order the part.|我们得订这个零件。|How soon can you get it?|最快多久能拿到？|order the part|订购零件|先确认到货时间和费用。
++同伴问情况|B|Any news about the car?|车有消息吗？|It’s still in the shop.|车还在修理厂。|in the shop|送修中|美国口语中说车在 shop 常指在修理。
+?你要确认报价包不包括工时费。|Here’s the price for the parts.|这是配件价格。|Is labor included in that price?|Is the part in stock?|When can I pick up the car?|labor 指人工费用，parts 指零件。
+
+tools|五金店找工具|At the hardware store|辨认锤子、钳子和紧固件，拿着样品问尺寸和规格。|wrench 在美国常指扳手，英国常说 spanner。钳子说 pliers，一把钳子说 a pair of pliers。
+!claw hammer羊角锤:16,14/handle手柄:15,63/pliers钳子:36,41/jaws钳口:36,11/screwdriver螺丝刀:54,22/shaft刀杆:54,51/tape measure卷尺:76,31/handsaw手锯:52,78/teeth锯齿:42,87
+@螺丝刀和扳手|Phillips screwdriver十字螺丝刀/precision screwdriver精密螺丝刀/hex key内六角扳手/Allen wrench内六角匙/socket套筒/socket wrench套筒扳手/ratchet棘轮扳手/combination wrench两用扳手/pipe wrench管钳/needle-nose pliers尖嘴钳/locking pliers大力钳/wire cutters剪线钳/bit set批头套装/tip刀头尖端/grip握柄/extension bar延长杆
+@配紧固件|screw螺丝/machine screw机螺钉/self-tapping screw自攻螺丝/anchor膨胀锚栓/drywall anchor石膏板锚栓/wing nut蝶形螺母/locknut锁紧螺母/rubber washer橡胶垫圈/bracket支架/hook挂钩/latch门闩/dowel木榫/chain链条/cable tie扎带/thread螺纹/screw head螺丝头
+@量尺寸|length长度/width宽度/thickness厚度/diameter直径/depth深度/inner diameter内径/outer diameter外径/metric公制的/inches英寸/millimeters毫米/half an inch半英寸/quarter inch四分之一英寸/fine thread细牙螺纹/coarse thread粗牙螺纹/shorter短一点的/longer长一点的
+@工作台|workbench工作台/vise台钳/clamp夹具/mallet木槌或橡胶锤/chisel凿子/file锉刀/sandpaper砂纸/carpenter’s square木工角尺/ruler直尺/pencil铅笔/pegboard洞洞板/wood glue木工胶/lumber木料/plywood胶合板/plank木板/shelf搁板
+@装配动作|tighten拧紧/loosen拧松/unscrew旋下/screw in拧入/pull out拔出/line up对齐/attach装上/remove拆掉/assemble组装/take apart拆开/mark a spot标位置/hold steady扶稳/grip firmly握紧/turn clockwise顺时针转/turn counterclockwise逆时针转/fit together拼合
+>What are you looking for?|您想找什么？|A screw like this one, but shorter.|跟这个一样的螺丝，短一点。
+>Do you know the diameter?|知道直径吗？|No. Can you match it to this sample?|不知道，能照这个样品配吗？
+>Do you need a whole box?|需要一整盒吗？|Just four. Do you sell them individually?|只要四颗。可以单买吗？
++问店员|A|Are you all set for tools?|工具都备齐了吗？|I still need a tape measure.|还差一把卷尺。|all set for|某方面准备齐全|柜台问你是否还需要其他东西。
++和室友装家具|B|Is the handle loose?|把手松吗？|Yeah, it’s a bit wobbly.|是，有点晃。|wobbly|摇摇晃晃的|桌椅不稳也能用。
+?你要配的是套在螺栓上的薄金属环。|A nut or a washer?|螺母还是垫圈？|A flat washer, please.|A hex nut, please.|A longer bolt, please.|washer 是垫圈，nut 有内螺纹，bolt 是螺栓。
+
+paint|刷墙与补漆|Painting and touch-ups|认清滚筒、漆盘和遮蔽胶带，拿色样买补漆用品。|美国店员说 finish 可能是问漆面光泽。带照片问色差时可以要求看实物色卡。
+!paint tray油漆盘:16,49/paint roller油漆滚筒:45,18/roller frame滚筒架:44,39/roller handle滚筒手柄:44,71/paintbrush油漆刷:59,61/bristles刷毛:59,40/paint can油漆罐:84,60/paint油漆:84,36
+@选油漆|interior paint内墙漆/exterior paint外墙漆/primer底漆/topcoat面漆/water-based水性的/oil-based油性的/finish漆面效果/flat无光的/matte哑光的/eggshell蛋壳光的/satin缎光的/semi-gloss半光的/high-gloss高光的/clear coat透明面漆/stain木材着色剂/varnish清漆
+@配色和用量|paint chip小色卡/color swatch色样/sample pot试色小罐/shade色调/tint调色/undertone底色/warm white暖白/cool white冷白/off-white米白/beige米色/cream奶油色/color match配色/gallon加仑/quart夸脱/coverage覆盖面积/square foot平方英尺
+@刷墙用品|painter’s tape美纹纸遮蔽胶带/masking tape遮蔽胶带/drop cloth防污罩布/plastic sheeting塑料布/tray liner漆盘内衬/roller cover滚筒套/extension pole延长杆/angled brush斜角刷/foam brush海绵刷/paint stirrer搅漆棒/can opener开罐器/paint bucket漆桶/rag抹布/scraper刮刀/putty knife油灰刀/sanding block砂磨块
+@哪里需要补漆|wall墙面/ceiling天花板/corner墙角/bare wood未上漆的木材/paint splatter油漆溅点/brush mark刷痕/uneven surface不平整的表面/flaking漆膜起片/paint buildup漆层堆积/edge边缘/trim装饰线条/baseboard踢脚线/door frame门框/window sill窗台/cabinet橱柜/plaster灰泥/drywall石膏板/crack裂缝/nail hole钉眼/peeling paint掉皮的漆/water stain水渍/scuff mark擦痕
+@描述动作|touch up补漆/patch a hole补洞/sand down打磨平整/wipe off擦掉/cover up盖住/tape off贴胶带遮挡/stir搅动/pour倒入/dip蘸/roll on滚涂/brush on刷涂/apply a coat涂一层/let it dry晾干/peel off揭掉/drip滴落/splatter飞溅
+>What are you painting?|要刷哪里？|Just one wall in the bedroom.|只刷卧室的一面墙。
+>Do you know the finish?|知道漆面光泽吗？|I think it’s matte. Can I see a sample?|应该是哑光的。能看看样品吗？
+>Do you need a roller too?|还要滚筒吗？|Just a roller cover. I have the frame.|只要滚筒套，架子我有。
++问色差|B|Is that the same color?|是同个颜色吗？|It looks a shade darker.|看着稍微深一点。|a shade darker|深一点点|shade 在这里也表示细微差别。
++搬家前|A|The wall could use a touch-up.|这面墙该补补漆了。|I’ll ask what color they used.|我去问问原来用的什么颜色。|could use|需要，最好有|语气比直接要求柔和。
+?你只想买小罐试色。|How much paint do you need?|要多少漆？|Just a sample pot for now.|Two full gallons.|A bigger tray, please.|sample pot 是小罐试色漆。
+
+vanity|洗漱台与日用品|At the bathroom sink|学会向酒店要洗漱用品、向室友借东西、描述水龙头和马桶的问题。|美式 bathroom 可以指家里的卫生间。公共场合找厕所常说 Where’s the restroom?
+!mirror镜子:34,18/hand towel擦手巾:67,27/toilet paper卫生纸:92,57/toilet马桶:79,78/faucet水龙头:35,44/sink洗手池:43,52/soap dispenser洗手液按压瓶:54,44/drawer抽屉:22,76/cabinet浴室柜:49,81
+@牙齿护理|electric toothbrush电动牙刷/brush head刷头/bristles刷毛/toothbrush holder牙刷架/floss pick牙线棒/interdental brush牙缝刷/tongue scraper刮舌器/rinse cup漱口杯/travel size旅行装/cap盖子/tube软管/squeeze挤出/floss用牙线清洁/rinse your mouth漱口/spit out吐出/put the cap back盖回盖子
+@理发和剃须|shaving cream剃须膏/razor blade剃须刀片/electric shaver电动剃须刀/beard trimmer胡须修剪器/aftershave须后水/hair tie发圈/hair clip发夹/bobby pin一字发卡/headband发带/wide-tooth comb宽齿梳/hair gel发胶/hairspray定型喷雾/part your hair给头发分缝/comb your hair梳头/shave刮胡子/trim修剪
+@洗脸护肤|cleanser洁面产品/face wash洗面奶/makeup remover卸妆液/cotton pad化妆棉/cotton swab棉签/cotton ball棉球/moisturizer保湿霜/lip balm润唇膏/hand cream护手霜/sunscreen防晒霜/contact lens case隐形眼镜盒/tissue纸巾/wet wipes湿巾/pat dry轻拍吸干/apply涂抹/wipe away擦去
+@卫浴设施|countertop台面/medicine cabinet镜柜/drain下水口/stopper水塞/tap水龙头（英）/towel rack毛巾架/toilet seat马桶座圈/toilet lid马桶盖/tank水箱/flush handle冲水把手/toilet bowl马桶内盆/spare roll备用卷纸/wastebasket废纸篓/trash bag垃圾袋/exhaust fan排气扇/light switch灯开关
+@日常小事|turn on the faucet打开水龙头/turn it off关上它/run the water放水/fill the sink往池里放满水/unplug the sink拔掉水塞/wipe the mirror擦镜子/flush the toilet冲马桶/replace the roll换卷纸/empty the bin倒垃圾/refill the dispenser补充洗手液/clip your nails剪指甲/file your nails锉指甲/borrow借用/lend借给/run out of用完了/clogged堵了
+>What’s missing from your room?|您房间缺什么？|There’s no toothpaste, and the soap dispenser is empty.|没有牙膏，洗手液瓶也是空的。
+>Would you like a toothbrush too?|也需要牙刷吗？|Yes, and a clean hand towel, please.|是的，还要一条干净擦手巾。
+>Anything else?|还需要什么？|The faucet keeps dripping. Could someone take a look?|龙头一直滴水。能请人看看吗？
++和室友打招呼|B|Are you heading out?|准备走吗？|I’ll just freshen up first.|我先简单洗漱一下。|freshen up|简单洗漱整理一下|出门前或刚到住处都能说。
++提醒补货|A|We’re down to our last roll.|只剩最后一卷了。|I’ll get some toilet paper today.|今天我去买卫生纸。|down to our last|只剩最后的了|后面接具体物品。
+?你需要整支牙刷，不是牙膏。|What should I bring you?|要给你带什么？|A toothbrush, please.|A tube of toothpaste.|A bottle of mouthwash.|toothbrush 是刷子，toothpaste 是膏体。
+
+shower|淋浴与浴室清洁|Showering and cleaning|找热水开关，分清浴巾、浴垫和浴帘，说清浴室哪里需要清理。|take a shower 是淋浴，take a bath 常指泡澡。rinse off 表示把泡沫等冲掉。
+!showerhead淋浴喷头:46,13/handheld shower手持花洒:39,28/shower hose花洒软管:36,66/shower door淋浴房门:71,25/door handle门把手:66,47/bath mat浴垫:45,95/towel hook毛巾钩:12,17/bath towel浴巾:10,48/shower shelf淋浴置物架:54,46
+@洗澡用品|shampoo洗发水/conditioner护发素/body wash沐浴露/shower gel沐浴啫喱/bubble bath泡泡浴液/bath salts浴盐/body lotion润肤乳/shower cap浴帽/washcloth洗澡小方巾/loofah沐浴球或丝瓜络/back scrubber搓背刷/bath brush沐浴刷/soap dish肥皂盒/refill补充装/pump按压头/scent香味
+@淋浴动作|step into the shower走进淋浴间/turn on the shower打开淋浴/wet your hair打湿头发/lather up揉出泡沫/wash your hair洗头/rinse out冲洗干净/rinse off冲掉身上泡沫/soak泡澡/wrap up in a towel用浴巾裹住/towel off用毛巾擦干/dry your hair弄干头发/hang up the towel挂好毛巾/air-dry自然晾干/squeeze out挤出/wring out拧干/step out迈出去
+@设施和水温|curtain rod浴帘杆/shower liner浴帘内衬/curtain ring浴帘环/tub spout浴缸出水口/drain cover下水盖/overflow drain溢水口/shower stall淋浴间/glass panel玻璃隔板/non-slip mat防滑垫/shower drain淋浴地漏/tub plug浴缸塞/water pressure水压/hot water热水/lukewarm微温的/freezing cold冰凉的/too hot太烫/adjust the temperature调水温/steam蒸汽
+@打扫浴室|rubber gloves橡胶手套/squeegee玻璃刮水器/scrub brush硬毛刷/microfiber cloth超细纤维布/bucket桶/spray bottle喷瓶/bathroom cleaner浴室清洁剂/tile瓷砖/grout瓷砖缝填料/soap scum皂垢/water spots水渍/limescale水垢/mildew霉斑/hair catcher滤发网/puddle积水/slippery滑的
+@清洁动作|wipe down擦一遍/scrub刷洗/sweep扫/mop拖地/spray喷洒/wipe dry擦干/rinse the sponge冲洗海绵/empty the bucket倒空水桶/remove hair清理头发/unclog the drain疏通下水道/clean the glass清洗玻璃/wash the mat清洗垫子/replace the liner换内衬/air out通风/leave the door open让门开着/hang to dry挂起晾干
+>How was the shower?|淋浴用起来怎么样？|The water pressure is fine, but the water is lukewarm.|水压还好，就是水不够热。
+>Is the sink water hot?|洗手池有热水吗？|Yes. It’s just the shower.|有，只有淋浴这样。
+>We’ll have someone check it.|我们会让人检查。|Could I get a dry bath mat too?|还能给我一块干浴垫吗？
++合租日常|A|Can I hop in the shower first?|我可以先冲个澡吗？|Sure. I’m not in a rush.|行，我不赶。|hop in the shower|去冲个澡|朋友间的轻松说法。
++清理地面|B|What happened to the floor?|地上怎么了？|The water went everywhere.|水溅得到处都是。|went everywhere|洒得到处都是|也能形容饮料洒得到处都是。
+?你要的是铺在浴室地上的垫子。|Which one needs replacing?|哪个要换？|The bath mat by the shower.|The curtain on the rod.|The towel on the hook.|mat 铺在地上，curtain 是帘子。
+
+meat|肉柜点单与切法|At the butcher counter|区分鸡腿部位、带骨去骨、整块切片和绞肉，在柜台说出想要的切法。|美式 ground beef 是绞碎的牛肉，英国常说 minced beef。a cut of meat 指肉的部位或分割出来的一块肉。
+!sausages香肠:32,21/hook挂钩:14,9/scale秤:84,22/display case玻璃展示柜:48,39/steak牛排:18,73/chops带骨肉排:65,71/ground meat绞肉:86,72
+@牛肉部位|ribeye肋眼牛排/sirloin西冷部位/tenderloin里脊/filet mignon菲力牛排/strip steak纽约客牛排/flank steak牛腹肉/skirt steak牛横膈膜肉/chuck牛肩胛肉/brisket牛胸肉/short ribs牛小排/shank牛腱部位/oxtail牛尾/beef tongue牛舌/tripe牛肚/stew meat炖肉块/roast大块烤肉用肉
+@猪羊肉部位|pork shoulder猪肩肉/pork butt猪上肩肉/pork loin猪外脊/pork tenderloin猪里脊/pork hock猪肘/pig’s feet猪蹄/ground pork猪肉馅/ham火腿/spare ribs猪腹肋排/baby back ribs猪背肋排/lamb chop羊排/leg of lamb羊腿/lamb shoulder羊肩/rack of lamb法式羊排整架/lamb shank羊小腿/ground lamb羊肉馅
+@家禽和海鲜|leg quarter鸡腿连背部分/wingtip翅尖/wingette翅中/drumette翅根/chicken tender鸡里脊/gizzard鸡胗/liver肝/duck breast鸭胸/turkey breast火鸡胸/fish steak鱼横切厚片/bone鱼骨或肉骨/skin鱼皮或肉皮/scales鱼鳞/shell虾壳/tail虾尾/scallop扇贝
+@让店员加工|bone-in带骨的/boneless去骨的/skin-on带皮的/skinless去皮的/lean瘦的/fatty肥的/marbled有脂肪纹理的/trim the fat修掉肥肉/remove the bones剔骨/leave the skin on留皮/grind绞碎/cut into chunks切大块/slice thinly切薄片/cut across the grain逆纹切/butterfly对剖摊开/tenderize把肉弄嫩
+@分量和包装|butcher肉贩或肉铺师傅/meat counter肉柜/price per pound每磅价格/half a pound半磅/a quarter pound四分之一磅/two pounds两磅/an inch thick一英寸厚/paper-thin极薄的/even slices均匀的切片/thick-cut厚切的/wrap separately分开包/divide in half分成两半/vacuum-packed真空包装的/fresh新鲜的/frozen冷冻的/whole piece整块
+>What are you making?|您打算做什么？|Hot pot. Could you slice the beef very thinly?|涮火锅。能把牛肉切得很薄吗？
+>How much would you like?|要多少？|Two pounds, please.|两磅，谢谢。
+>Is one package okay?|装成一包可以吗？|Could you wrap it in two one-pound portions?|能分成两包，每包一磅吗？
++店员确认重量|A|It’s a little over. Is that okay?|稍微超出了一点，可以吗？|That’s fine.|没关系。|a little over|比要求的重量多一点|也可以说 A little less, please.
++问肉柜师傅|B|Do you want the fat trimmed?|要修掉肥肉吗？|Just trim it a bit. Leave some on.|稍微修掉一点，留一些。|leave some on|在上面保留一些|这里指留一些肥肉。
+?你要的是牛肉丝，准备炒菜。|How should I cut it?|要怎么切？|Into thin strips for a stir-fry, please.|Please grind it.|One thick steak, please.|strips 是条状，grind 会绞成肉馅。
+
+spice|香料与调味|At the spice rack|辨认常用香草和整粒香料，说清少放盐、撒芝麻、酱料另装。|herbs 常指调味用的香草叶，spices 可包括籽、果实、树皮等。whole 是整粒或完整形态，ground 表示已磨碎。
+!frying pan平底锅:39,32/pan handle锅柄:63,13/olive oil橄榄油:84,35/garlic大蒜:12,66/clove of garlic一瓣蒜:19,82/salt shaker撒盐瓶:41,76/red bell pepper红甜椒:68,73
+@中式调料|light soy sauce生抽/dark soy sauce老抽/oyster sauce蚝油/fish sauce鱼露/rice vinegar米醋/black vinegar黑醋/sesame oil香油/chili oil辣椒油/chili crisp油辣椒/bean paste豆酱/fermented black beans豆豉/hoisin sauce海鲜酱/cooking wine料酒/five-spice powder五香粉/Sichuan peppercorns花椒/white pepper白胡椒
+@西式香草和香料|parsley欧芹/cilantro香菜/coriander seeds芫荽籽/thyme百里香/oregano牛至/sage鼠尾草/chives细香葱/tarragon龙蒿/paprika甜椒粉/smoked paprika烟熏红椒粉/cayenne pepper辣椒粉/turmeric姜黄粉/garlic powder蒜粉/onion powder洋葱粉/curry powder咖喱粉/ground cinnamon肉桂粉
+@瓶瓶罐罐|soy sauce酱油/hot sauce辣椒酱/mayonnaise蛋黄酱/relish酸甜碎菜酱/salad dressing沙拉酱/barbecue sauce烧烤酱/maple syrup枫糖浆/balsamic vinegar意大利香醋/wine vinegar葡萄酒醋/peanut butter花生酱/sesame paste芝麻酱/tomato paste浓缩番茄膏/vanilla extract香草精/lemon juice柠檬汁/stock高汤/bouillon cube浓汤块
+@放多少怎么放|a pinch of一小撮/a dash of少许/a splash of少量液体/a drop of一滴/a handful of一把/a sprig of一小枝/a teaspoon of一茶匙/a tablespoon of一汤匙/to taste按口味适量/season调味/garnish点缀/drizzle淋上少量/grind研磨/crush压碎/stir in拌入/marinate腌制
+@说口味|salty咸的/sweet甜的/sour酸的/bitter苦的/spicy辣的/tangy酸爽的/savory咸鲜的/bland寡淡的/rich浓郁的/smoky带烟熏味的/mild温和的/aromatic芳香的/too strong味道太重/less salt少盐/extra sauce多加酱/on the side另外装
+>Whole or ground cumin?|要整粒孜然还是孜然粉？|Whole cumin seeds, please.|要整粒的，谢谢。
+>Anything else?|还要什么？|Do you have star anise?|有八角吗？
+>It’s next to the cinnamon sticks.|在肉桂棒旁边。|Thanks. I’ll take one bag.|谢谢，来一袋。
++跟朋友做饭|A|Go easy on the chili.|辣椒少放点。|Okay, I’ll add just a pinch.|好，我就加一小撮。|go easy on|少放点，别放太多|也常说 go easy on the salt。
++餐馆点单|B|Should I add the dressing?|需要我加沙拉酱吗？|Could I get it on the side?|可以另外装吗？|get it on the side|请把它分开放|适合酱汁、奶油等搭配食物的东西。
+?朋友要你拿的是丁香，不是大蒜。|Can you grab the whole cloves from the spice rack?|能从香料架拿整粒丁香吗？|The little brown spices, right?|Two cloves of garlic, right?|The bottle of olive oil?|whole cloves 在香料架通常指丁香，cloves of garlic 是蒜瓣。
+
+prep|切片、切丁与备菜|Prepping vegetables|看同一种食材切出来的形状，听懂配方里的动作，和室友一起分工做菜。|slice 重在片，dice 重在丁，mince 要切得很碎。中文的切块可以按大小说 chunks 或 cubes。
+!diced carrots胡萝卜丁:29,31/zucchini rounds西葫芦圆片:71,31/pepper strips甜椒条:31,69/tomato wedges番茄瓣:72,69/plate盘子:50,93
+@切成什么样|slice切片/dice切丁/chop切碎或切块/mince切末/julienne切细丝/shred切丝或撕碎/grate擦丝/cube切成立方块/halve切成两半/quarter一切四/cut into wedges切瓣/cut into chunks切成大块/cut into rings切圈/cut lengthwise纵切/cut crosswise横切/cut on the diagonal斜切
+@处理果蔬|peel削皮/core去果核/pit去硬核/seed去籽/trim修掉边缘/snap off掰掉/tear撕开/break apart掰开/remove the stem去梗/pick off the leaves摘叶/scrape off刮掉/scoop out挖出/squeeze挤汁/zest擦取果皮屑/mash压成泥/purée打成泥
+@洗净和沥水|rinse冲洗/wash洗净/scrub刷洗/soak浸泡/drain沥干/strain滤出/pat dry轻拍吸干/spin dry甩干/blot吸去表面水分/wring out拧干/squeeze out挤出水分/set aside放在一旁/leave to drain放着沥水/running water流动的水/cold water冷水/salad spinner蔬菜甩干篮
+@描述大小和分量|thin slices薄片/thick slices厚片/bite-sized一口大小的/finely chopped切得很细的/roughly chopped粗切的/evenly sized大小均匀的/small cubes小方块/large pieces大块/matchsticks火柴棍状细条/a bunch一把/a head一颗/a stalk一根茎/a rib of celery一条芹菜梗/a floret一小朵菜花/a handful一把/diagonal slices斜切片/chunks大块/fine shreds细丝/strands丝条/small dice小丁/ribbons宽薄条/a wedge一瓣
+@备菜常用物|paring knife小削皮刀/serrated knife锯齿刀/peeler削皮器/box grater多面擦丝器/garlic press压蒜器/citrus juicer柑橘榨汁器/colander滤水盆/mixing bowl搅拌碗/seeds籽/orange peel橙皮/pulp果肉/stem茎/apple core苹果核/root end根部/leafy greens绿叶菜/fresh herbs新鲜香草
+>How should I cut the carrots?|胡萝卜怎么切？|Dice them into small cubes.|切成小丁。
+>What about the peppers?|甜椒呢？|Thin strips, please.|请切成细条。
+>Do you want the tomatoes diced too?|番茄也切丁吗？|No, cut them into wedges.|不用，切成瓣。
++跟室友分工|B|Can you help with dinner?|能帮忙做饭吗？|I’ll do the prep.|我负责备菜。|do the prep|做准备工作|厨房里通常指洗、切、量取等准备。
++做沙拉|A|Just toss it all together.|把它们都拌一起就行。|Should I add the dressing now?|现在加沙拉酱吗？|toss together|轻轻拌匀|沙拉语境里是拌匀，不是丢掉。
+?对方想要圆形的西葫芦片。|Could you cut the zucchini into rounds?|能把西葫芦切成圆片吗？|Thin circles, right?|Long strips, right?|Small cubes, right?|rounds 说的是横切出来的圆形片。
+
+laundry|洗衣、晾晒与熨烫|Doing laundry|找洗衣机的设置，问衣服能不能烘干，把洗完的衣服收好。|do the laundry 是洗衣服这件事。a load of laundry 指一机或一批衣物。护理要求要看衣服本身的标签。
+!iron熨斗:15,17/laundry basket洗衣篮:17,76/washing machine洗衣机:35,74/control panel控制面板:53,18/washer door洗衣机门:52,52/drying rack晾衣架:84,43/clothes衣物:16,55
+@准备洗衣|laundry room洗衣房/laundromat自助洗衣店/washer洗衣机/dryer烘干机/hamper脏衣篮/mesh bag网眼洗衣袋/detergent洗衣剂/fabric softener衣物柔顺剂/stain remover去渍剂/laundry pod洗衣凝珠/dryer sheet烘干纸/lint roller粘毛滚筒/clothesline晾衣绳/clothespin晾衣夹/hanger衣架/ironing board熨衣板
+@按键和模式|cycle洗衣程序/normal常规模式/delicates轻柔模式/heavy duty强力模式/quick wash快洗/rinse漂洗/spin脱水/drain排水/prewash预洗/extra rinse额外漂洗/water temperature水温/spin speed脱水转速/load size装载量/start启动/pause暂停/time remaining剩余时间
+@读洗标|care label洗护标签/machine wash机洗/hand wash手洗/wash separately分开洗/wash with like colors同色洗/cold wash冷水洗/warm wash温水洗/do not bleach不可漂白/tumble dry滚筒烘干/low heat低温/high heat高温/line dry挂晾/dry flat平摊晾干/do not wring不可拧干/do not iron不可熨烫/dry clean干洗
+@洗完收衣|sort分类/empty the pockets掏空口袋/turn inside out翻到反面/load the washer把衣服放进洗衣机/run a cycle运行一次程序/transfer to the dryer转入烘干机/hang to dry挂起来晾/air-dry自然晾干/shake out抖开/fold折叠/pair up socks把袜子配成对/smooth out the wrinkles抚平褶皱/steam用蒸汽熨烫/press熨平/put away收好/clean the lint filter清理绒毛滤网
+@衣服洗坏了|stain污渍/oil stain油渍/grass stain草渍/dirt污垢/odor异味/musty有霉味的/still damp还有点潮/soaking wet湿透的/wrinkled皱的/shrink缩水/fade褪色/bleed掉色串染/pilling起球/lint绒毛/static静电/stretched out变松变形的
+@自助洗衣房|coin-operated投币式的/change machine换零机/quarter二十五美分硬币/laundry card洗衣卡/card reader读卡器/available空闲的/in use使用中/out of order故障中/last wash最晚开洗时间/folding table叠衣台/laundry cart洗衣推车/pickup service取件服务/wash and fold代洗代叠/price per load每机价格/extra time加时/refund退款
+>Is this washing machine free?|这台洗衣机空着吗？|Yes, I just took my clothes out.|空着，我刚把衣服拿出来。
+>Can your sweater go in the dryer?|你这件毛衣可以烘吗？|No, the label says dry flat.|不行，标签说要平摊晾干。
+>Should I fold these shirts?|这些衬衫要我叠吗？|Thanks. Please hang the blue one up.|谢谢。蓝色那件请挂起来。
++跟室友说|B|Can I use the washer?|我能用洗衣机吗？|I’ve got a load in. It’ll be done in ten minutes.|我正在洗一机衣服。十分钟就好。|got a load in|正洗着一批衣服|非正式说法，load 是一机的量。
++出门前|A|That shirt’s a bit creased.|那件衬衫有点皱。|I’ll give it a quick iron.|我很快熨一下。|give it a quick iron|简单熨一下|英式口语，也可直接说 I’ll iron it.
+?洗标写着要平摊晾干。|How should I dry this one?|这件怎么晾？|Lay it flat to dry.|Hang it on the line.|Put it in the dryer.|dry flat 说的是平放，和挂起来或滚筒烘干不同。
+
+sewing|缝纽扣与修补|Mending clothes|学会穿针、打结、缝扣子，跟改衣店说明需要换拉链还是补破洞。|thread 是线，也可以是动词。thread a needle 表示把线穿过针眼。sew 读音和 so 相同。
+!thread线:22,27/scissors剪刀:64,25/button纽扣:66,50/measuring tape软尺:26,70/needle针:74,81/spool线轴:23,10
+@针线包|sewing kit针线包/eye of the needle针眼/thimble顶针/pin大头针/safety pin安全别针/pincushion针插/needle threader穿针器/seam ripper拆线器/tailor’s chalk划粉/bobbin梭芯/sewing machine缝纫机/fabric scissors裁布剪/pattern纸样/fabric布料/scrap边角布/patch补丁
+@哪里开线了|hole破洞/tear撕裂口/rip裂口/snag勾丝/frayed edge磨毛的边/loose thread松线/missing button掉了的扣子/broken zipper坏拉链/split seam开裂的接缝/lining衬里/sleeve袖子/elbow肘部/pocket口袋/cuff袖口/hem下摆/waistband裤腰
+@针线动作|thread a needle穿针/tie a knot打结/cut the thread剪线/double the thread把线折成双股/sew缝/stitch缝一针/sew on a button缝上扣子/mend缝补/patch up打补丁/darn织补/embroider刺绣/unpick拆线/pin together用针别在一起/trim the ends剪掉线头/pull through穿过拉出/tie off打结收尾
+@量体裁衣|measure量尺寸/mark标记/trace描轮廓/cut out裁出/fold in half对折/fold over翻折/press flat熨平/turn right side out翻回正面/alter修改/shorten改短/lengthen加长/take in收窄/let out放宽/resize调整大小/replace a zipper换拉链/adjust the straps调肩带
+@布料和配件|denim牛仔布/cotton棉布/silk丝绸/satin缎面/lace蕾丝/velvet天鹅绒/felt毛毡/canvas帆布/elastic松紧带/ribbon丝带/snap按扣/hook and eye钩扣/zipper pull拉链头/buckle搭扣/strap带子/buttonhole扣眼
+@去改衣店|alteration shop改衣店/tailor裁缝/fitting试身/matching thread同色线/spare button备用扣子/identical一样的/matching set配套的一组/same color同色/darker深一点/lighter浅一点/visible能看见的/hidden隐藏的/stronger更牢固的/repair cost修补费/ready for pickup可以取了/rush order加急单
+>What needs fixing?|哪里要修？|A button came off my coat.|我的外套掉了一颗扣子。
+>Do you have a spare button?|有备用纽扣吗？|Yes. It’s in the inside pocket.|有，在里面口袋里。
+>Would you like us to check the others?|要检查其他扣子吗？|Yes, one of them has a loose thread.|好，其中一颗的线松了。
++借针线|B|What do you need?|你需要什么？|Just a needle and thread.|一根针和一点线就行。|a needle and thread|针线|thread 在这里指用来缝补的线，一般不可数。
++取衣服|A|You’re good to go.|都弄好了，可以了。|That was quick. Thanks!|这么快，谢谢！|good to go|已经准备妥当|服务人员表示事情办好了。
+?你要把脱落的扣子重新缝回去。|What should I do with the button?|这颗扣子怎么处理？|Could you sew it back on?|Could you cut it off?|Could you replace the zipper?|sew it back on 指把原来的东西重新缝上去。
+
+utensils|锅铲与烹饪动作|Cooking tools in action|挑对锅勺，学会说打蛋、翻面、沥水和盛汤。|whisk 既是打蛋器，也是快速搅打。ladle 指长柄汤勺，也可以说 ladle the soup into bowls。
+!whisk打蛋器:13,27/box grater四面擦丝器:33,52/ladle长柄汤勺:54,78/tongs食物夹:70,55/slotted spatula漏铲:88,77/handle手柄:89,26
+@锅和容器|wok炒锅/skillet平底煎锅/saucepan长柄小锅/stockpot汤锅/Dutch oven厚壁带盖炖锅/steamer蒸锅/pressure cooker压力锅/rice cooker电饭锅/baking sheet烤盘/cake pan蛋糕模具/lid锅盖/mixing bowl搅拌碗/measuring cup量杯/colander沥水篮/strainer滤网/sieve筛子
+@挑选合适工具|wooden spoon木勺/serving spoon分菜勺/slotted spoon漏勺/rubber spatula硅胶软刮刀/turner翻铲/potato masher土豆压泥器/peeler削皮器/garlic press压蒜器/can opener开罐器/bottle opener开瓶器/rolling pin擀面杖/pastry brush烘焙刷/oven mitt隔热手套/pot holder隔热垫/trivet锅垫/apron围裙
+@打蛋和混合|crack an egg打破蛋壳/separate the eggs分开蛋黄蛋白/beat the eggs把蛋打散/whisk together搅打混合/whip the cream打发奶油/fold in翻拌加入/stir in拌入/mix well拌匀/blend搅打融合/knead the dough揉面/roll out擀开/sift过筛/scrape the bowl刮净碗壁/pour in倒入/measure out量取/sprinkle撒上
+@开火与翻面|preheat预热/turn up the heat调大火/turn down the heat调小火/bring to a boil煮至沸腾/simmer小火煮/steam蒸/boil水煮/blanch焯水/stir-fry翻炒/sauté少油快炒/sear煎至表面焦香/flip over翻面/toss颠拌/braise焖烧/roast烤制/bake烘烤
+@出锅和装盘|drain沥干/strain过滤/scoop out舀出/lift out捞出/ladle into盛入/divide evenly均匀分配/transfer to a plate盛到盘里/plate up装盘/garnish装饰点缀/drizzle淋少量/serve端上桌/pass around传给大家/help yourself随意取用/have seconds再吃一份/pack up the leftovers打包剩菜/wash up洗碗
+@描述口感|crispy酥脆的/crunchy松脆的/tender嫩的/chewy有嚼劲的/juicy多汁的/fluffy松软的/sticky黏的/smooth顺滑的/lumpy有结块的/runny稀的/thick浓稠的/watery水分太多的/soggy湿软的/burnt焦了的/golden brown金黄色的/creamy绵密的
+>Which spatula do you want?|你要哪把铲子？|The slotted spatula for the pancakes.|要那把翻松饼的漏铲。
+>Should I stir the soup too?|还要我搅汤吗？|Yes, with the wooden spoon, please.|好，用木勺就行。
+>What’s the ladle for?|那汤勺用来干什么？|We’ll use it to serve the soup.|我们用它盛汤。
++厨房分工|A|Can you take over for a minute?|能帮我接手一下吗？|Sure. What do I need to do?|当然。我需要做什么？|take over for a minute|临时接手一下|朋友做饭时交接手头的活。
++催大家来吃饭|B|Is dinner ready?|晚饭好了吗？|Almost. Can you set the table?|快了。你能摆餐具吗？|set the table|摆好碗盘餐具|通常不指移动桌子。
+?你要夹起热腾腾的意面，想找夹子。|Which utensil should I get?|该拿哪个工具？|The tongs, please.|The whisk, please.|The box grater, please.|tongs 是夹子，whisk 是打蛋器，grater 是擦丝器。
+`.trim();
+
+// 旧课的场景图。先匹配本课已有词条，新物件才另加词卡。
+const extraPoints=`
+checkin|passenger乘客:86,36/control tower塔台:6,40/airplane飞机:67,42/name tag名牌:46,72
+taxi|taxi出租车:52,67/skyscraper摩天大楼:42,33/front wheel前轮:46,84/back seat window后座侧窗:69,60/headlight前照灯:32,75
+class|raise your hand举手:39,14/laptop笔记本电脑:60,80/classmate同班同学:19,45/notebook笔记本:40,84/ponytail马尾辫:81,56
+plan|boarding pass登机牌:76,40/barcode条形码:90,50
+security|backpack双肩包:48,50/X-ray machine安检光机:79,31/indicator lights指示灯:65,10
+gate|airplane飞机:63,36/jet bridge登机廊桥:89,34/engine发动机:34,47/landing gear起落架:60,55/traffic cone交通锥:81,69/seats座椅:44,83
+flight|flight attendant乘务员:37,30/passenger乘客:92,51/cup杯子:55,82/window舷窗:67,53/scarf丝巾:31,49
+entry|CBP officer边检官员:35,27/passport护照:57,69/traveler旅客:90,46/uniform制服:25,63/booth查验亭:23,89
+bags|wheel滚轮:70,78/handle提手:43,74
+coffee|barista咖啡师:47,28/croissant可颂:83,83/to-go cup外带杯:49,77/espresso machine意式咖啡机:84,34/apron围裙:48,56/vase花瓶:9,48
+apps|smartphone智能手机:37,16/map pin地图定位点:54,39/river河流:59,70/thumb拇指:34,62/park公园:54,15
+friends|sun hat遮阳帽:78,17/earring耳环:33,50/striped shirt条纹上衣:72,82/ponytail马尾辫:14,36/bench长椅:48,87
+library|books书:18,75/desk lamp台灯:88,32/laptop笔记本电脑:47,60/bookshelf书架:12,31/chair椅子:68,52/window窗户:66,23
+lease|key钥匙:13,66/key ring钥匙圈:26,24/pen钢笔:82,76/lease租约:68,25/keychain钥匙扣:42,52
+repair|plumber水管工:49,24/pipe水管:84,42/work gloves劳保手套:65,66/pliers钳子:21,82/hinge铰链:16,22
+moveout|cardboard box纸箱:33,53/broom扫帚:52,70/houseplant室内绿植:85,36/flowerpot花盆:85,82/window窗户:8,20
+clinic|receptionist前台接待员:42,27/telephone电话:56,37/computer monitor电脑显示器:81,73/reception desk接待台:57,88/flowers鲜花:8,45
+symptoms|doctor医生:36,26/stethoscope听诊器:41,66/patient患者:84,53/white coat白大褂:23,68/hand手:59,61
+pharmacy|pharmacist药师:38,31/customer顾客:85,41/paper bag纸袋:55,68/shelf货架:10,54/necktie领带:41,49
+billing|stethoscope听诊器:19,62/insurance card保险卡:47,79/calculator计算器:83,72/bill账单:58,33
+account|banker银行工作人员:32,27/customer客户:80,33/counter柜台:49,91/scarf丝巾:35,61/backpack双肩包:93,76
+cash|bank card银行卡:67,54/chip芯片:48,48/card slot插卡口:79,29/keypad数字键盘:77,90/hand手:22,65
+payments|smartphone智能手机:54,49/coins硬币:51,76/arrow箭头:55,28/index finger食指:77,60
+cardhelp|phone手机:36,40/credit card信用卡:75,63/lamp灯:11,27/cardholder持卡人:51,36/cushion靠垫:94,80
+rental|car key车钥匙:53,76/rental agent租车专员:16,30/renter租车人:86,45/car window车窗:60,51/sunglasses太阳镜:80,18
+fuel|fuel nozzle加油枪:43,58/fuel door油箱外盖:33,42/hose加油软管:68,84/taillight尾灯:9,64/gas pump加油机:80,18
+breakdown|tow truck拖车:24,55/car汽车:81,57/rear wheel后轮:36,72/tow arm拖臂:49,37/road道路:48,90
+interview|interviewer面试官:74,34/candidate应聘者:25,27/pen笔:43,79/blazer西装外套:89,65/notepad便笺本:55,87
+meeting|whiteboard白板:50,19/sticky notes便利贴:41,38/presenter汇报人:76,28/marker白板笔:60,41/laptop笔记本电脑:59,78
+handoff|folder文件夹:55,62/employee badge员工证:31,62/monitor显示器:92,79/colleague同事:77,23/plant盆栽:9,77
+welcome|clock tower钟楼:64,23/backpack背包:18,79/main entrance正门:64,59/student学生:44,60/lawn草坪:76,77
+enroll|academic advisor学业顾问:16,54/student学生:76,38/schedule课表:63,78/glasses眼镜:38,32/bookshelf书架:94,20
+clubs|booth摊位:67,26/student学生:84,41/backpack背包:94,75/table桌子:56,86/flags彩旗:34,17
+mentor|mentor导师:80,34/graduate student研究生:26,34/bookshelf书架:48,26/papers文件:53,89
+analysis|scatterplot散点图:34,31/bar chart条形图:71,29/table表格:33,57/line chart折线图:69,56/monitor stand显示器支架:53,83/pencil holder笔筒:8,69/mouse鼠标:74,88
+conference|presenter报告人:30,30/clicker翻页器:35,59/line chart折线图:64,21/bar chart条形图:77,36/audience听众:73,75
+revision|manuscript稿件:48,35/glasses眼镜:75,55/pen笔:54,78/coffee cup咖啡杯:77,14/laptop笔记本电脑:12,23/figure图:34,50
+`.trim();

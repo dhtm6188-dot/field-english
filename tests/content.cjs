@@ -1,0 +1,148 @@
+const assert = require('node:assert/strict');
+const {lessons, journey, challenges, pictureWords, words, book, lexicon, topicText, exchanges, norm, movedKeys} = require('../tools/catalog.cjs');
+const ids = new Set();
+let total=0, rounds=0;
+function parts(row,min,max,label) {
+  const cols=row.split('|');
+  assert.ok(cols.length>=min && cols.length<=max && cols.every(c=>c.trim()===c && c.length),label+' · '+row);
+  return cols;
+}
+for(const l of lessons){
+  assert.ok(/^[a-z][a-z0-9-]*$/.test(l.id) && !ids.has(l.id) && !['saved','review'].includes(l.id),l.id);
+  ids.add(l.id);
+  assert.ok(['生活','学习','出行','社交','数字生活','租房','医疗','银行','驾驶','职场','校园','学术研究','生活图解','居家英语'].includes(l.group),l.id);
+  assert.ok([l.title,l.en,l.goal,l.tip,l.words,l.talk,challenges[l.id]].every(v=>v && !/[<>]/.test(v)),l.id);
+  assert.ok(Number.isInteger(l.art)&&l.art>=0&&(l.art<44||l.art>=48&&l.art<76),l.id);
+  const keys=new Set();
+  for(const row of l.words.split('\n')){
+    const [en]=parts(row,l.path?2:4,5,l.id);
+    assert.ok(!keys.has(en.toLowerCase()),en);
+    keys.add(en.toLowerCase());
+    total++;
+  }
+  for(const row of l.talk.split('\n')){
+    parts(row,4,4,l.id);
+    rounds++;
+  }
+  const opts=parts(challenges[l.id],7,7,l.id).slice(3,6);
+  assert.equal(new Set(opts).size,3,l.id);
+}
+assert.equal(Object.keys(challenges).length,ids.size);
+assert.ok(journey.length>0 && journey.every(id=>ids.has(id)) && new Set(journey).size===journey.length);
+
+for(const [id,points] of Object.entries(pictureWords)){
+  const l=lessons.find(s=>s.id===id);
+  assert.ok(l,id);
+  for(const [name,x,y] of points){
+    assert.ok(l.items.some(w=>w.en===name),name);
+    assert.ok(x>0&&x<100&&y>0&&y<100,name);
+  }
+}
+console.log('看图认词 · '+Object.keys(pictureWords).length+' 张图 / '+Object.values(pictureWords).flat().length+' 个标注');
+for(const row of topicText.split('\n'))parts(row,3,3,'主题');
+for(const row of exchanges.split('\n')){
+  const fields=parts(row,11,11,'对话');
+  assert.ok(['A','B'].includes(fields[2]));
+}
+assert.equal(book.size,words.length);
+const groups={},english=new Set();
+let packs=0;
+for(const l of lessons){
+  assert.ok(l.packs.length>1 && l.lines.length>l.talk.split('\n').length,l.id);
+  assert.equal(l.packs.length,new Set(l.packs.map(p=>p.title)).size,l.id);
+  assert.equal(l.items.length,new Set(l.items.map(w=>norm(w.en))).size,l.id);
+  groups[l.group]=(groups[l.group]||0)+l.items.length;
+  packs+=l.packs.length;
+  for(const w of l.items){
+    assert.ok(w.en.trim()===w.en&&w.zh.trim()===w.zh&&/[a-z]/i.test(w.en)&&/[一-龥]/.test(w.zh),w.key);
+    assert.ok(!/[<>]/.test(JSON.stringify(w)),w.en);
+    assert.ok(!!w.ex===!!w.cn,w.key);
+    assert.ok(l.packs[w.part].items.includes(w)&&book.get(w.key)===w,w.key);
+    english.add(norm(w.en));
+  }
+  for(const [a,,b,,context,w] of l.lines.slice(l.talk.split('\n').length)){
+    assert.ok(context&&w.note&&book.has(w.key)&&(a===w.ex||b===w.ex),l.id);
+  }
+}
+for(const [oldKey,newKey] of movedKeys)assert.ok(!book.has(oldKey)&&book.has(newKey),oldKey);
+for(const [key,senses] of lexicon){
+  assert.ok(/^[a-z][a-z '-]{1,39}$/.test(key)&&senses.length,key);
+  for(const [id,zh] of senses)assert.ok(/^\d{8}-[nvar]$/.test(id)&&/^[一-龥、]+$/.test(zh),key);
+}
+const common=[...english].filter(w=>lexicon.has(w)).length;
+console.log(groups);
+console.log({scenes:lessons.length,packs,core:total,cards:words.length,distinct:english.size,
+  dialogues:lessons.reduce((n,l)=>n+l.lines.length,0),withExamples:words.filter(w=>w.ex).length,
+  dictionary:lexicon.size,overlap:common,union:english.size+lexicon.size-common});
+const {coursePaths,artForPicture,pathData}=require('../tools/catalog.cjs');
+for(const [group,route] of coursePaths){
+  assert.ok(route.length>=4,group);
+  for(const id of route){
+    const l=lessons.find(v=>v.id===id);
+    assert.equal(l.group,group,id);
+    assert.ok(l.items.length>=100&&l.packs[0].title==='先学这些',id);
+    assert.ok(l.lines.length>=5&&l.lines.filter(v=>v[4]).length>=2,id);
+  }
+}
+for(const line of pathData.split('\n').filter(Boolean)){
+  if(line[0]==='#')continue;
+  const count=({'@':2,'>':4,'+':9,'?':7})[line[0]]||5;
+  parts(line,count,count,line.slice(0,16));
+  if(line[0]==='+')assert.ok(['A','B'].includes(line.split('|')[1]));
+}
+assert.equal(new Set(lessons.map(l=>l.art)).size,lessons.length);
+for(const [id,n] of Object.entries(artForPicture)){
+  assert.ok(pictureWords[id]&&n>=44&&n<48,id);
+}
+// Parse the scripts together, catching accidental global collisions before opening a browser.
+const fs=require('node:fs'),path=require('node:path');
+const root=path.join(__dirname,'..');
+const scripts=[...fs.readFileSync(path.join(root,'index.html'),'utf8').matchAll(/<script src="([^"]+)"/g)];
+new (require('node:vm').Script)(scripts.map(m=>fs.readFileSync(path.join(root,m[1]),'utf8')).join('\n'));
+const {visualData,tileData,houseData,houseTiles,rooms}=require('../tools/catalog.cjs');
+for(const line of (visualData+'\n'+houseData).split('\n').filter(Boolean)){
+  if(line[0]==='#')continue;
+  const count=({'!':1,'@':2,'>':4,'+':9,'?':7})[line[0]]||5;
+  parts(line,count,count,line.slice(0,16));
+}
+const tiles=words.filter(w=>w.tile);
+assert.equal(tiles.length,(tileData+'\n'+houseTiles).split('\n').filter(l=>l[0]!=='#').length);
+const sheets=new Set(tiles.map(w=>w.tile.sheet));
+for(const sheet of [...sheets,'plates']){
+  const dir=path.join(root,'assets','atlas');
+  assert.ok(fs.existsSync(path.join(dir,sheet+'.webp')),sheet);
+  if(sheet==='plates')continue;
+  const cards=tiles.filter(w=>w.tile.sheet===sheet);
+  assert.equal(cards.length,sheet==='actions'?16:['moves','chores'].includes(sheet)?12:25,sheet);
+  assert.equal(new Set(cards.map(w=>w.tile.slot)).size,cards.length);
+  assert.ok(cards.every(w=>w.cn&&w.ex),sheet);
+}
+for(const l of lessons){
+  const points=pictureWords[l.id];
+  assert.ok(points.length>=3,l.id);
+  assert.equal(new Set(points.map(p=>p[0])).size,points.length,l.id);
+  for(const [,x,y] of points){
+    assert.ok(x>=5&&x<=95&&y>=5&&y<=95,l.id);
+  }
+}
+console.log('单图卡',tiles.length,'配图的场景词卡',words.filter(w=>w.tile||pictureWords[w.lesson].some(p=>p[0]===w.en)).length);
+
+const {illustratedWords,objectKey,objectKeys}=require('../tools/catalog.cjs');
+assert.equal(Object.keys(rooms).length,6);
+for(const [id,room] of Object.entries(rooms)){
+  assert.equal(room.scenes.length,2);
+  assert.equal(room.sets.length,3);
+  const localCards=tiles.filter(w=>room.scenes.includes(w.lesson));
+  assert.equal(localCards.filter(w=>room.sets.includes(w.tile.sheet)).length,75,id);
+  assert.ok(localCards.filter(w=>['moves','chores'].includes(w.tile.sheet)).length>=2);
+}
+const actions=tiles.filter(w=>['actions','moves','chores'].includes(w.tile.sheet));
+assert.ok(actions.every(w=>!objectKey(w)));
+assert.equal(new Set(illustratedWords.map(objectKey).filter(Boolean)).size,objectKeys.size);
+assert.equal(objectKey(book.get('porch-parcel')),objectKey(book.get('home-package')));
+assert.notEqual(objectKey(book.get('jacket-hood')),objectKey(book.get('exterior-hood')));
+console.log('配图物品去重后',objectKeys.size,'动作单图',actions.length);
+// Large inline assets plus var() in a single CSS shorthand can lose their
+// sprite offsets in Chromium. Keep these declarations independent.
+const css=fs.readFileSync(path.join(root,'style.css'),'utf8');
+assert.doesNotMatch(css,/background\s*:[^;{}]*url\([^)]+\)[^;{}]*var\(/);

@@ -1,0 +1,43 @@
+在场英语 · 非商业同条件共享许可 1.0
+Field English Noncommercial Share-Alike License 1.0
+
+© 2026 在场英语项目权利人及各自贡献者
+原项目 https://github.com/dhtm6188-dot/field-english
+商用联系 https://github.com/dhtm6188-dot/field-english/issues/new?template=commercial.md
+
+一、适用范围
+
+本许可适用于本项目权利人有权许可的代码、原创课程、例句、图像、文档及其编排，统称“项目材料”。第三方材料按原有许可使用，尤其是 data/dictionary.js 中的第三方词网数据，详见 data/NOTICES.txt。本许可不限制依法无须许可的行为，也不主张对通用单词、事实、学习方法或抽象想法的独占权。
+
+二、免费非商业使用
+
+在遵守下列条件的前提下，权利人授予你全球范围、非独占、免费的许可，允许你为非商业目的运行、复制、修改、展示、传播项目材料，或基于这些材料制作并分享衍生作品。个人自学、个人试验、非商业研究和非商业课堂内教学可免费进行。仅自己使用的私人修改无需公开，学习记录和个人资料无需公开。
+
+三、公开源码和同条件共享
+
+向他人分发项目材料或衍生作品，或通过网站、应用、网络服务等方式向他人提供其功能时，须同时满足以下条件。
+
+1. 在接收者容易找到的位置标注“基于在场英语 · Field English”，链接原项目，保留适用的权利声明、许可全文和第三方声明，并说明做了哪些修改。未修改的副本可以直接保留原署名与链接。
+2. 免费向公众提供所分发或运行版本的完整对应源码、可编辑的课程和素材源文件，以及构建或运行所需的说明和脚本。在作品内提供无需付费或登录即可访问的公开链接。直接发布可编辑源文件及相关说明的公开仓库即可满足相应要求。仅公开截图、演示、压缩后的运行代码或未覆盖实际修改的旧版本不够。
+3. 对项目材料及基于其形成的衍生作品整体沿用本许可，不得另加妨碍接收者行使本许可所授权利的限制。与之独立、仅一同分发的作品和另有许可的第三方材料不因此改用本许可。不得公开密码、密钥、用户隐私或无权公开的资料。
+
+四、商用须事先另获书面授权
+
+本许可不授予以获得商业利益或金钱报酬为主要目的使用项目材料的权利。收费销售、付费订阅或课程、广告变现、商业产品集成、收费部署及面向客户的有偿交付等使用，均须在使用前取得相关权利人的另行书面授权。即使公开全部源码、免费提供入口或标注出处，也不自动取得商业使用权。个人为自己学习英语而使用本项目，不因学习内容涉及工作而构成商用。
+
+请通过上方商用联系入口向项目维护者说明使用范围。提交申请、自动回复、未获答复或获准合并代码均不构成授权。以权利人明确出具的书面授权范围为准。涉及其他权利人的材料时，另须遵守其许可。
+
+五、保留权利与免责声明
+
+未明确授予的权利由各权利人保留。不得暗示原作者认可或担保你的作品。违反条件时，本许可授予你的权利终止。项目按现状提供，在法律允许的范围内不作担保，权利人不对使用项目造成的损失承担责任。
+
+English summary — the Chinese text above governs
+
+You may use and modify the covered materials privately for noncommercial purposes.
+If you distribute them or offer a derivative as a service, credit Field English,
+link to the original project, preserve notices, identify changes, and publicly
+provide the complete corresponding editable source of the version in use,
+including content and build instructions, free of charge under this same license.
+Commercial use requires separate prior written permission, even if you publish
+your source. Third-party materials retain their own licenses. This is a custom
+source-available license. The materials are provided as is, without warranty.
