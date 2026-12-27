@@ -194,3 +194,14 @@ assert.equal(cardsByScene.size,8);
 for(const [id,list] of cardsByScene)assert.equal(list.length,4,id);
 for(const [id,set] of variants)for(const v of ['en','es','fr','ja','zh'])assert.ok(set.has(v),id+' '+v);
 console.log('Language pairs:',cardsByScene.size,'scenes,',variants.size,'lines');
+
+// Contribution links in both READMEs must lead to a template in this repository.
+for(const doc of ['README.md','README.zh-CN.md']){
+  const text=fs.readFileSync(path.join(root,doc),'utf8');
+  for(const suffix of ['-ja','-fr','-es','']){
+    const template='language'+suffix+'.md';
+    assert.ok(text.includes('issues/new?template='+template+')'),doc+' '+template);
+    assert.ok(fs.existsSync(path.join(root,'.github/ISSUE_TEMPLATE',template)),template);
+  }
+  assert.ok(text.includes(String(objectKeys.size)),doc+' inventory count');
+}

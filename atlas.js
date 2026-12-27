@@ -78,12 +78,15 @@ function gallery(){
     <details class="coverage"><summary>${ui('已收录','Illustrated')} <b>${objectKeys.size}</b> / 3,000 ${ui('种物品','objects')}</summary>
       <p>${english?`You’ve practiced ${attempted} objects. The count includes ingredients and parts, combines common aliases and excludes actions.`:`你已练过 ${attempted} 种。收录数合并相同物品和常见别名，含食材与部件，动作另算。`}</p></details></section>
     ${roomShelf()}
+    <div class="line space"><h2>${ui('买菜与点餐','Groceries and café orders')}<small>${ui('100 张','100 cards')}</small></h2></div>
+    <div class="foodSets">${Object.entries(foodCovers).map(([sheet,slot])=>`<a href="#deck/${sheet}">${tileImage({sheet,slot})}<div><b>${deckTitles[sheet]}</b><small>${getSet(sheet).length} ${ui('张图卡','cards')}</small></div></a>`).join('')}</div>
     <div class="line space"><h2>${ui('更多单图卡','More picture sets')}<small>${ui('166 张','166 cards')}</small></h2>${btn('visual/actions/find',ui('听动作找图 ','Try a listening quiz ')+icon('arrow'))}</div>
     <div class="tileSets">${tileSections.map(([name,sheet])=>`<a href="#deck/${sheet}"><div>${tileImage({sheet,slot:({actions:13,hardware:0,bathroom:6,closet:3,butcher:8,spices:11,automotive:0})[sheet]})}</div><b>${labelFor(name)}</b><small>${getSet(sheet).length} ${ui('张','cards')}</small></a>`).join('')}</div>
     ${visualThemes.map(([label,ids])=>`<div class="line section"><h2>${labelFor(label)}</h2></div>
     <div class="grid">${ids.split(' ').map(id=>`<a class="card" href="#${atlasUrl(id)}">${art(byId[id],true)}<div class="info"><h3>${lessonTitle(byId[id])}</h3><div class="meta">${maps[id].length} ${ui('处可点','labels')}${tileSets[id].length?' · '+tileSets[id].length+ui(' 张单图',' cards'):''}</div></div></a>`).join('')}</div>`).join('')}`;
 }
-const deckTitles={...roomDecks,actions:'今天的动作',hardware:'五金工具',bathroom:'洗漱用品',closet:'衣物鞋帽',butcher:'肉类与切法',spices:'香料调味',automotive:'汽车零件'};
+const foodCovers={fruit:0,veg:3,groceries:21,cafe:13};
+const deckTitles={...roomDecks,fruit:ui('新鲜水果','Fruit'),veg:ui('蔬菜与菌菇','Vegetables and fungi'),groceries:ui('日常食材','Pantry staples'),cafe:ui('咖啡与早餐','Café and breakfast'),actions:'今天的动作',hardware:'五金工具',bathroom:'洗漱用品',closet:'衣物鞋帽',butcher:'肉类与切法',spices:'香料调味',automotive:'汽车零件'};
 function getSet(id){
   if(Object.hasOwn(rooms,id))return rooms[id].scenes.flatMap(s=>tileSets[s].filter(p=>isMotion(p.tile)));
   return Object.hasOwn(deckTitles,id)?words.filter(w=>w.tile?.sheet===id).sort((a,b)=>a.tile.slot-b.tile.slot).map(w=>({w,tile:w.tile})):visualSet(id);

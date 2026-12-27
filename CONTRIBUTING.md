@@ -1,5 +1,15 @@
 # Contributing to How Do You Say It? · 贡献指南
 
+## Add a language · 贡献当地说法
+
+The main course pairs Chinese and English. We welcome a single natural expression or an entire set in another language. Choose [日本語](https://github.com/dhtm6188-dot/field-english/issues/new?template=language-ja.md), [français](https://github.com/dhtm6188-dot/field-english/issues/new?template=language-fr.md), [español](https://github.com/dhtm6188-dot/field-english/issues/new?template=language-es.md) or [any other language](https://github.com/dhtm6188-dot/field-english/issues/new?template=language.md). No coding or translation into English is required.
+
+For example, open [vegetable card 11](https://dhtm6188-dot.github.io/field-english/?lang=en#deck/veg), the eggplant. Tell us how you would ask a shopkeeper for one in your region. Include the scene link or the picture number, your preferred term and, if useful, how to pronounce it or who you would say it to. A project maintainer can match it to the existing card. Language proposals are reviewed before inclusion.
+
+例如打开[蔬菜与菌菇](https://dhtm6188-dot.github.io/field-english/?lang=zh#deck/veg)第 11 张茄子，写下当地怎么称呼这种蔬菜，或者你会怎么跟店员说“我想买一根茄子”。标明语种、地区和图卡编号即可。新语言会先做语境核对，再纳入相应课程。
+
+## Scene suggestions
+
 You can [suggest a scene or correction in English](https://github.com/dhtm6188-dot/field-english/issues/new?template=scene-en.md) without writing code. Tell us who is speaking, what they want to do and how you would phrase it locally. Keep personal information out of public issues.
 
 If you submit material for inclusion, make sure you can share it under the [project license](LICENSE). Identify any third-party terms. You keep the rights to your contributions. A merge alone does not grant separate commercial rights.

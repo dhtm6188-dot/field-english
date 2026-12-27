@@ -461,3 +461,15 @@ html:lang(en) .tip b{margin-right:6px}
  html:lang(en) .roomRibbon>div a{font-size:14px;padding:4px}
 }
 @media(min-width:1151px) and (max-width:1200px){.bar nav{gap:20px}.bar{gap:2%}}
+.tile.fruit{background-image:url(assets/atlas/fruit.webp)}
+.tile.veg{background-image:url(assets/atlas/veg.webp)}
+.tile.groceries{background-image:url(assets/atlas/groceries.webp)}
+.tile.cafe{background-image:url(assets/atlas/cafe.webp)}
+.foodSets{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-bottom:34px}
+.foodSets a{display:flex;gap:14px;align-items:center;overflow:hidden;border-radius:15px;border:1px solid var(--line);background:white}
+.foodSets a:hover{border-color:#d2ae83;transform:translateY(-2px)}
+.foodSets .tile{width:38%;flex:none}
+.foodSets a div{padding-right:6px;line-height:1.25}
+.foodSets small{display:block;color:var(--muted);font-size:13px;margin-top:6px}
+@media(max-width:900px){.foodSets{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.foodSets .tile{width:32%}}
+@media(max-width:540px){.foodSets a{gap:8px;font-size:13px}.foodSets .tile{width:39%}.foodSets small{font-size:11px;margin-top:2px}}

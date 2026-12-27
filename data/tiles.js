@@ -173,4 +173,108 @@ prep|slice a cucumber|把黄瓜切成片|Could you slice the cucumber into thin 
 prep|dice an onion|把洋葱切成丁|Dice the onion into small cubes.|把洋葱切成小丁。
 spice|sprinkle salt|撒盐|Sprinkle a little salt on top.|在上面撒一点盐。
 utensils|stir the soup|搅拌汤|Could you stir the soup for me?|能帮我搅一搅汤吗？
+#fruit
+produce|apple|苹果|Could you cut this apple into wedges?|能把这个苹果切成瓣吗？
+produce|pear|梨|This pear is still a little hard.|这个梨还有点硬。
+produce|peach|桃子|Is this peach ripe enough to eat today?|这个桃子今天吃够熟了吗？
+produce|plum|李子|There’s a pit in the middle of the plum.|李子中间有个核。
+produce|grapes|葡萄|Are these grapes seedless?|这些葡萄无籽吗？
+produce|cherries|樱桃|How much are the cherries per pound?|樱桃一磅多少钱？
+produce|strawberries|草莓|I’ll take a carton of strawberries.|我要一盒草莓。
+produce|blueberries|蓝莓|I put blueberries in my oatmeal.|我会在燕麦粥里加蓝莓。
+produce|raspberries|覆盆子|These raspberries are a little tart.|这些覆盆子有点酸。
+produce|blackberries|黑莓|We picked a whole bowl of blackberries.|我们摘了整整一碗黑莓。
+produce|watermelon|西瓜|Can I buy just half a watermelon?|西瓜能只买半个吗？
+produce|cantaloupe|网纹甜瓜|This cantaloupe has orange flesh.|这只网纹甜瓜是橙色果肉的。
+produce|honeydew|蜜瓜|Could you cut the honeydew into chunks?|能把蜜瓜切成块吗？
+produce|banana|香蕉|I’ll grab a banana for the road.|我拿根香蕉路上吃。
+produce|pineapple|菠萝|Could you cut the top off the pineapple?|能把菠萝顶上的叶子切掉吗？
+produce|mango|芒果|Do you want the mango sliced or diced?|芒果要切片还是切丁？
+produce|avocado|牛油果|I’m looking for an avocado that’s ripe today.|我想找一个今天就能吃的牛油果。
+produce|orange|橙子|Could you peel this orange for me?|能帮我剥一下这个橙子吗？
+produce|grapefruit|西柚|Would you like half a grapefruit with breakfast?|早餐要不要来半个西柚？
+produce|lemon|柠檬|Can I get a slice of lemon in my water?|能在水里加一片柠檬吗？
+produce|lime|青柠|Squeeze a little lime over the tacos.|在墨西哥卷饼上挤点青柠汁。
+produce|kiwi|猕猴桃|I cut the kiwi in half and eat it with a spoon.|我把猕猴桃对半切开，用勺子挖着吃。
+produce|pomegranate|石榴|I sprinkled pomegranate seeds on the salad.|我在沙拉上撒了些石榴籽。
+produce|coconut|椰子|Do you sell fresh coconuts here?|这里卖新鲜椰子吗？
+produce|fig|无花果|I’ll have a fresh fig with some cheese.|我要一个新鲜无花果配点奶酪。
+#veg
+produce|cucumber|黄瓜|I need two cucumbers for the salad.|我做沙拉要两根黄瓜。
+produce|cauliflower|花椰菜（菜花）|Do you have frozen cauliflower?|有冷冻菜花吗？
+produce|cabbage|卷心菜，包菜，圆白菜|Can you shred half a head of cabbage?|能把半颗卷心菜切成丝吗？
+produce|napa cabbage|大白菜|We use napa cabbage for the dumpling filling.|我们用大白菜做饺子馅。
+produce|bok choy|小白菜|Do you have any baby bok choy?|你们有小棵青菜吗？
+produce|spinach|菠菜|I’ll add a handful of spinach to the soup.|我往汤里加一把菠菜。
+produce|kale|羽衣甘蓝|Could you remove the tough stems from the kale?|能把羽衣甘蓝的硬梗去掉吗？
+produce|celery|芹菜|The recipe calls for two stalks of celery.|这个食谱需要两根芹菜。
+produce|asparagus|芦笋|Is the asparagus sold by the bunch?|芦笋是按捆卖吗？
+produce|Brussels sprouts|抱子甘蓝|Let’s roast the Brussels sprouts tonight.|今晚烤抱子甘蓝吧。
+produce|eggplant|茄子|I’d like the long purple eggplant.|我想要那根长长的紫茄子。
+produce|pumpkin|南瓜|Can we save the pumpkin seeds?|能把南瓜籽留下来吗？
+produce|bitter melon|苦瓜|Is this bitter melon very bitter?|这根苦瓜苦味重吗？
+produce|potato|土豆|Do you want the potato peeled?|土豆要削皮吗？
+produce|sweet potato|红薯|This sweet potato is orange inside.|这个红薯的瓤是橙色的。
+produce|radish|小萝卜|Can I have a few thin slices of radish?|能给我几片薄薄的小萝卜片吗？
+produce|daikon|白萝卜|Could you grate a little daikon?|能擦一点白萝卜泥吗？
+produce|beet|甜菜根|This beet turned my hands purple.|这个甜菜根把我的手都染紫了。
+produce|lotus root|莲藕|I love how crunchy lotus root is.|我喜欢莲藕脆脆的口感。
+produce|enoki mushroom|金针菇|Do you have any fresh enoki mushrooms for hot pot?|有新鲜金针菇涮火锅吗？
+produce|bean sprouts|豆芽|Could you leave out the bean sprouts?|能不放豆芽吗？
+produce|green beans|四季豆|I’ll trim the ends off the green beans.|我来把四季豆的两头摘掉。
+produce|peas|豌豆|Do you sell fresh peas in the pod?|你们卖带荚的新鲜豌豆吗？
+produce|corn|玉米|Can I get four ears of corn?|能给我四穗玉米吗？
+produce|okra|秋葵|Do you have whole okra or only sliced okra?|有整根秋葵吗，还是只有切片的？
+#groceries
+produce|almond|杏仁|Would you like some sliced almonds on top?|上面要不要撒点杏仁片？
+produce|peanut|花生|Are these peanuts still in the shell?|这些花生还带壳吗？
+produce|walnut|核桃|I cracked a walnut and took out the kernel.|我敲开一颗核桃，取出了核桃仁。
+produce|cashew|腰果|Do you have unsalted cashews?|有无盐腰果吗？
+produce|pistachio|开心果|These pistachios are already shelled.|这些开心果已经去壳了。
+produce|hazelnut|榛子|Can I get a small bag of roasted hazelnuts?|我想要一小袋烤榛子。
+produce|sunflower seeds|葵花籽|Do you have sunflower seeds without the shells?|有去壳的葵花籽吗？
+produce|raisins|葡萄干|Does this bread have raisins in it?|这面包里有葡萄干吗？
+produce|dried apricots|杏干|I packed some dried apricots for the hike.|我带了点杏干，徒步时吃。
+produce|dates|椰枣|Do these dates have pits?|这些椰枣带核吗？
+produce|chickpeas|鹰嘴豆|I need a can of chickpeas to make hummus.|我得买一罐鹰嘴豆做鹰嘴豆泥。
+produce|lentils|扁豆粒|There are some lentils left in the jar.|罐子里还剩一点扁豆。
+produce|black beans|黑豆|Could I get a side of black beans?|可以加一份黑豆当配菜吗？
+produce|edamame|毛豆|Do you want the edamame in the pods or shelled?|你想要带荚的毛豆还是毛豆仁？
+produce|oats|燕麦|I’m looking for rolled oats, not instant oats.|我想找压片燕麦，不是即食燕麦。
+produce|rice|大米|Could I have a small bowl of rice?|能给我一小碗米饭吗？
+produce|noodles|面条|I’d like a bowl of noodles, please.|麻烦给我一碗面。
+produce|pasta|意大利面|Which aisle is the dried pasta in?|干意大利面在哪条过道？
+produce|flour|面粉|I need a bag of all-purpose flour.|我要一袋中筋面粉。
+produce|tortilla|薄饼|Could we get a few extra tortillas?|能多给我们几张墨西哥薄饼吗？
+produce|cheese|奶酪|Could you cut me a wedge of that cheese?|能把那块奶酪切一角给我吗？
+produce|yogurt|酸奶|Is this yogurt plain or flavored?|这是原味酸奶还是调味酸奶？
+produce|eggs|鸡蛋|I’ll take half a dozen eggs.|我要六个鸡蛋。
+produce|tofu|豆腐|Do you have firm tofu for stir-frying?|有适合炒菜的老豆腐吗？
+produce|whole wheat bread|全麦面包|Could you slice this loaf of whole wheat bread?|能把这条全麦面包切片吗？
+#cafe
+coffee|espresso|意式浓缩|I’ll have a single espresso, please.|我想要一份单份意式浓缩。
+coffee|iced latte|冰拿铁|I’ll have a medium iced latte.|我要一杯中杯冰拿铁。
+coffee|cappuccino|卡布奇诺|Can I get a cappuccino with extra foam?|我要一杯多加奶泡的卡布奇诺。
+coffee|coffee beans|咖啡豆|Could you grind these coffee beans for me?|能帮我把这些咖啡豆磨成粉吗？
+coffee|pour-over|手冲咖啡|Which beans are you using for the pour-over today?|今天手冲用的是哪款豆子？
+coffee|hot chocolate|热巧克力|Do you put whipped cream on the hot chocolate?|你们的热巧克力上加打发奶油吗？
+coffee|lemonade|柠檬饮料|Is the lemonade freshly made?|柠檬饮料是现做的吗？
+coffee|smoothie|果昔|What fruit goes into this smoothie?|这杯果昔里放了哪些水果？
+coffee|matcha latte|抹茶拿铁|Is the matcha latte sweetened?|这杯抹茶拿铁加糖了吗？
+coffee|orange juice|橙汁|Can I get a small orange juice with breakfast?|早餐能配一小杯橙汁吗？
+coffee|muffin|松饼蛋糕|Could you warm up this blueberry muffin?|能帮我热一下这个蓝莓玛芬吗？
+coffee|scone|司康|Does the scone come with jam?|司康配果酱吗？
+coffee|bagel|贝果|Could you toast my bagel, please?|能帮我把贝果烤一下吗？
+coffee|donut|甜甜圈|I’d like the donut with pink frosting.|我想要那个粉色糖霜甜甜圈。
+coffee|cookie|曲奇|Do you have any chocolate chip cookies left?|还有巧克力豆曲奇吗？
+coffee|brownie|布朗尼|Can we split a brownie?|咱俩分一块布朗尼好吗？
+coffee|cinnamon roll|肉桂卷|I’ll take a cinnamon roll to go.|我要一个肉桂卷，带走。
+coffee|banana bread|香蕉面包|Can I have a slice of banana bread?|可以给我一片香蕉面包吗？
+coffee|ice cream|冰淇淋|One scoop of vanilla ice cream in a cone, please.|我要一球香草冰淇淋，装蛋筒里。
+coffee|apple pie|苹果派|Could I have a slice of apple pie to go?|能给我一块苹果派带走吗？
+coffee|scrambled eggs|炒蛋|I’d like scrambled eggs with my toast.|我想用炒蛋配吐司。
+coffee|sunny-side up|单面煎蛋|I’d like my egg sunny-side up, please.|我的鸡蛋想要单面煎的。
+coffee|breakfast sandwich|早餐三明治|Could you leave the ham off my breakfast sandwich?|我的早餐三明治能不放火腿吗？
+coffee|pancakes|美式松饼|How many pancakes come in a stack?|一份有几张松饼？
+coffee|waffle|华夫饼|Could I get a waffle with the syrup on the side?|我要一份华夫饼，糖浆请另外放。
 `.trim();

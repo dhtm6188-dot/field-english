@@ -1,16 +1,25 @@
 # <img src="assets/brand/chairs.webp" width="42" height="42" align="top" alt=""> 这怎么说？ · How Do You Say It?
 
-[English](README.md) · **简体中文** · [在线学习](https://dhtm6188-dot.github.io/field-english/?lang=zh) · [看图认词](https://dhtm6188-dot.github.io/field-english/?lang=zh#atlas) · [多语对照](https://dhtm6188-dot.github.io/field-english/compare.html?ui=zh) · [提交场景](https://github.com/dhtm6188-dot/field-english/issues/new?template=scene.md) · [商用授权说明](COMMERCIAL.md)
+[English](README.md) · **简体中文** · [在线学习](https://dhtm6188-dot.github.io/field-english/?lang=zh) · [看图认词](https://dhtm6188-dot.github.io/field-english/?lang=zh#atlas) · [多语试用版](https://dhtm6188-dot.github.io/field-english/compare.html?ui=zh) · [提交场景](https://github.com/dhtm6188-dot/field-english/issues/new?template=scene.md) · [商用授权说明](COMMERCIAL.md)
 
-**个人学习免费。** 非商业复用后向他人分发或提供在线服务，须注明来源、保留许可、说明修改，并公开对应版本的完整源码和可编辑材料，沿用[同一许可](LICENSE)。商用即使公开源码，也须事先另获书面授权。
+**完整课程目前支持中文（简体）与英语对照，界面可切换中英文。** 从厨房里的一只碗到机场柜台的一句问话，你可以在 72 个生活场景里点图认物、听例句、练习接话。
 
-**第一次在美国买菜，看见一张写着 $2.49/lb 的价签。你知道是哪种菜，也听得出店员说的是一磅、一颗，还是一袋吗？**
+**欢迎各地的朋友一起补充日语、法语、西班牙语和其他语言。** 选一张图，告诉我们你平时怎么叫它，或写一句你在这个场景里真的会说的话。只写一个词也可以，无需编程。
 
-给中文使用者的实用英语练习册。每课从一个具体任务出发，把眼前的物品、对方可能说的话、你能怎么回答放在一起。美式英语为主，在打车、做饭、和同学约饭等对话里学口语和俚语，并了解谁在说、什么时候可以用。
+- [日本語で投稿する](https://github.com/dhtm6188-dot/field-english/issues/new?template=language-ja.md)　この場面で、あなたなら何と言いますか？ 単語ひとつでも歓迎です。
+- [Proposer une expression en français](https://github.com/dhtm6188-dot/field-english/issues/new?template=language-fr.md) · Comment le diriez-vous chez vous ? Un mot suffit.
+- [Proponer una expresión en español](https://github.com/dhtm6188-dot/field-english/issues/new?template=language-es.md) · ¿Cómo lo dirías en tu región? Basta con una frase.
+- [用其他语言投稿](https://github.com/dhtm6188-dot/field-english/issues/new?template=language.md) · 附上场景链接或图片编号，方便我们找到你说的物品。
 
-A source-available collection of everyday English situations for Chinese speakers. Learn the words, listen to the other person, and try your own reply before revealing an example.
+日语、法语、西班牙语目前仅在[多语对照试用版](https://dhtm6188-dot.github.io/field-english/compare.html?ui=zh)中提供，共 8 个场景、32 句对话。
 
-![这怎么说？首页](docs/preview.png)
+![家庭图解与日常用品](docs/atlas.png)
+
+## 现阶段优先补图
+
+目前已收录 **864 / 3,000 种配图物品**，下一步优先给常用、容易混淆的东西补图和例句。同一只碗可以出现在厨房、餐桌和餐馆，统计时只算一次。不同语言的贡献者可以指着同一张图，给出各自习惯的说法。[查看统计口径](docs/INVENTORY.md)。
+
+新补的 100 张图可以在[新鲜水果](https://dhtm6188-dot.github.io/field-english/?lang=zh#deck/fruit)、[蔬菜与菌菇](https://dhtm6188-dot.github.io/field-english/?lang=zh#deck/veg)、[日常食材](https://dhtm6188-dot.github.io/field-english/?lang=zh#deck/groceries)和[咖啡与早餐](https://dhtm6188-dot.github.io/field-english/?lang=zh#deck/cafe)中练习。点图可以听词和整句。
 
 ## 多语对照 · 试用版
 
@@ -37,12 +46,12 @@ A source-available collection of everyday English situations for Chinese speaker
 
 ## 看图认词
 
-![图解生活](docs/atlas.png)
+![这怎么说？学习首页](docs/preview.png)
 
-从顶部「看图认词」进入，也可以直接在页面地址末尾加 `#atlas`。72 张场景图有 462 个可点标记。另有 600 张物品图卡和 40 张动作图卡，全部配有双语例句。部分词同时出现在场景图和单图里，合计对应 1,025 张课程词卡。
+从顶部「看图认词」进入，也可以直接在页面地址末尾加 `#atlas`。72 张场景图有 462 个可点标记。另有 700 张物品图卡和 40 张动作图卡，全部配有双语例句。部分词同时出现在场景图和单图里，合计对应 1,125 张课程词卡。
 
 - 从「走进家里的六个空间」进入玄关、客厅、卧室、厨房、阳台或车库。每个房间有两张可点的场景图和三组物品单图。点「听句找图」听一整句话，选择对应动作。物品图集也能听句选图。设备无法发声时可显示英文。
-- 「已收录」是配图实物、食材和部件的估计种数。当前合计 764 种。展开可查看自己练过的种数，单纯点开图片不计入已练。规则和去重示例见[物品统计](docs/INVENTORY.md)。
+- 「已收录」是配图实物、食材和部件的估计种数。当前合计 864 种。展开可查看自己练过的种数，单纯点开图片不计入已练。规则和去重示例见[物品统计](docs/INVENTORY.md)。
 - 选「衬衫与领口」，先隐藏标记，试着说出衣领、袖口和门襟，再点数字查看释义。选「肉类与切法」，比较薄片、牛肉条、牛肉块和牛肉馅。
 - 选单图卡看大图，听单词或例句。电脑上可用左右方向键换图，按 Esc 退出。
 - 在「看图选词」里辨认物品或问号所在的位置。在「听词找图」里听发音点图，也可以点「显示英文」。每轮至多 10 题，优先抽取尚未练过的词。
@@ -69,7 +78,7 @@ A source-available collection of everyday English situations for Chinese speaker
 | 数字生活 | 210 | 查路线、发定位、邮件抄送、开文档权限、线上开会 |
 | 社交 | 146 | 约时间、改期、带菜聚会、告辞、约下一次 |
 
-- 「先学这些」保留短练习。扩展词卡按物品和任务分组。1,184 张卡另配双语例句，其余卡以英汉对照为主。每张都可以朗读、收藏和自评。
+- 「先学这些」保留短练习。扩展词卡按物品和任务分组。1,281 张卡另配双语例句，其余卡以英汉对照为主。每张都可以朗读、收藏和自评。
 - 搜 **cabbage** 先看到超市的「卷心菜」，再展开开放词网看其他词义。搜 **zebra** 可直接查看词网补充的结果。开放词网按编号自动对齐 50,960 个英文词头，词性和中文释义可能有偏差或缺漏。查词结果按词义独立收藏。
 - 两套数据有重叠，不能把两列数字直接相加。口径、来源和再分发声明见[数据说明](docs/SOURCES.md)。
 
@@ -83,9 +92,11 @@ A source-available collection of everyday English situations for Chinese speaker
 
 ## 一起完善
 
-欢迎提交一个自己遇到的英语难题，或者帮忙纠正一句不够自然的英文。看[贡献指南](CONTRIBUTING.md)和[选题地图](docs/ROADMAP.md)。七条新路线在 `data/paths.js`。基础课在 `lessons.js`，扩展词组在 `data/topics.js`，带情境的口语在 `data/conversations.js`，样式在 `style.css`，交互在 `app.js`。用 Node.js 18 或更新版本运行 `node tests/content.cjs` 检查数据。图解场景在 `data/visual.js`，单图及例句在 `data/tiles.js`，家庭场景和物品在 `data/house.js`、`data/housecards.js`，图解交互在 `atlas.js`。提示词见[插画记录](docs/ART.md)、[生活图解插画记录](docs/PICTURES.md)和[家庭图集](docs/HOME-ART.md)。
+欢迎提交一个自己遇到的英语难题，或者帮忙纠正一句不够自然的英文。看[贡献指南](CONTRIBUTING.md)和[选题地图](docs/ROADMAP.md)。七条新路线在 `data/paths.js`。基础课在 `lessons.js`，扩展词组在 `data/topics.js`，带情境的口语在 `data/conversations.js`，样式在 `style.css`，交互在 `app.js`。用 Node.js 18 或更新版本运行 `node tests/content.cjs` 检查数据。图解场景在 `data/visual.js`，单图及例句在 `data/tiles.js`，家庭场景和物品在 `data/house.js`、`data/housecards.js`，图解交互在 `atlas.js`。提示词见[插画记录](docs/ART.md)、[生活图解插画记录](docs/PICTURES.md)和[家庭图集](docs/HOME-ART.md)及[日常食品图集](docs/FOOD-ART.md)。
 
 ## 使用与授权
+
+**个人学习免费。** 非商业复用后向他人分发或提供在线服务，须注明来源、保留许可、说明修改，并公开对应版本的完整源码和可编辑材料，沿用[同一许可](LICENSE)。商用即使公开源码，也须事先另获书面授权。
 
 商用前请发邮件至 **[dht6331@163.com](mailto:dht6331@163.com?subject=%E3%80%8A%E8%BF%99%E6%80%8E%E4%B9%88%E8%AF%B4%EF%BC%9F%E3%80%8B%E5%95%86%E7%94%A8%E6%8E%88%E6%9D%83%E5%92%A8%E8%AF%A2)**，建议主题为「《这怎么说？》商用授权咨询」。[查看申请说明](COMMERCIAL.md)。请勿在公开 Issue 中提交商务信息。发送邮件本身不代表获得授权。
 

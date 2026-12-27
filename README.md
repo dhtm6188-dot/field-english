@@ -1,12 +1,25 @@
 # <img src="assets/brand/chairs.webp" width="42" height="42" align="top" alt=""> How Do You Say It? · 这怎么说？
 
-**English** · [简体中文](README.zh-CN.md) · [Try it online](https://dhtm6188-dot.github.io/field-english/?lang=en) · [Picture library](https://dhtm6188-dot.github.io/field-english/?lang=en#atlas) · [Compare languages](https://dhtm6188-dot.github.io/field-english/compare.html?ui=en) · [Suggest a scene](https://github.com/dhtm6188-dot/field-english/issues/new?template=scene-en.md)
+**English** · [简体中文](README.zh-CN.md) · [Try it online](https://dhtm6188-dot.github.io/field-english/?lang=en) · [Picture library](https://dhtm6188-dot.github.io/field-english/?lang=en#atlas) · [Multilingual preview](https://dhtm6188-dot.github.io/field-english/compare.html?ui=en) · [Suggest a scene](https://github.com/dhtm6188-dot/field-english/issues/new?template=scene-en.md)
 
-**Practice everyday English with pictures and conversations, or compare the same request in five languages.** At an airport, “Any bags to check?” is a simple question once you know what *check* means at that counter. How would you answer if you were taking your backpack on board and checking just one suitcase?
+**The full course currently pairs English with Simplified Chinese.** Learn everyday English in 72 illustrated situations. Tap an object to hear its name, listen to a conversation, then try your own reply. You can switch the interface between English and Chinese.
 
-[Try the airport conversation](https://dhtm6188-dot.github.io/field-english/?lang=en#lesson/checkin/talk). Listen to the agent, say your answer aloud, then reveal a sample reply. A different answer can work just as well.
+**Help us add Japanese, French, Spanish and other languages.** Pick one picture and tell us what you call it, or share a sentence you would actually say. You can write in your own language. No coding or Chinese required.
 
-![How Do You Say It? with a guided trip to the US and illustrated scenes for travel, shopping and class](docs/preview-en.png)
+- [日本語で投稿する](https://github.com/dhtm6188-dot/field-english/issues/new?template=language-ja.md)　この場面で、あなたなら何と言いますか？ 単語ひとつでも歓迎です。
+- [Proposer une expression en français](https://github.com/dhtm6188-dot/field-english/issues/new?template=language-fr.md) · Comment le diriez-vous chez vous ? Un mot suffit.
+- [Proponer una expresión en español](https://github.com/dhtm6188-dot/field-english/issues/new?template=language-es.md) · ¿Cómo lo dirías en tu región? Basta con una frase.
+- [Contribute in another language](https://github.com/dhtm6188-dot/field-english/issues/new?template=language.md) · Include the scene or picture number and, if helpful, the region where you use the expression.
+
+The separate [multilingual preview](https://dhtm6188-dot.github.io/field-english/compare.html?ui=en) has **8 scenes and 32 lines** in five languages. Japanese, French and Spanish are available in this preview only.
+
+![Six rooms and everyday objects in the picture library](docs/atlas-en.png)
+
+## What we’re building next
+
+We’re prioritizing pictures for everyday objects. The library now covers **864 of 3,000 distinct objects**. A bowl can appear in several lessons and still count once. These pictures give contributors a shared reference for adding words in any language. [See how we count](docs/INVENTORY.md).
+
+Try the latest 100 cards in [fruit](https://dhtm6188-dot.github.io/field-english/?lang=en#deck/fruit), [vegetables and mushrooms](https://dhtm6188-dot.github.io/field-english/?lang=en#deck/veg), [pantry staples](https://dhtm6188-dot.github.io/field-english/?lang=en#deck/groceries) and [café orders](https://dhtm6188-dot.github.io/field-english/?lang=en#deck/cafe). Each picture comes with an example you can play.
 
 ## Compare languages · Preview
 
@@ -28,7 +41,7 @@ Choose the interface language, the language you know and the one you want to pra
 
 You can follow the eight stops of [a first trip to the US](https://dhtm6188-dot.github.io/field-english/?lang=en#route) or browse **72 scenes**. Together they contain 8,460 cards, including repeated words in different contexts, and 360 conversational exchanges. Vocabulary focuses on American English, with British alternatives and informal phrases in context.
 
-![The picture library includes six rooms, illustrated actions and everyday objects](docs/atlas-en.png)
+![English practice for a first trip to the US](docs/preview-en.png)
 
 ## Language and practice
 
