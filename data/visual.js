@@ -227,6 +227,51 @@ utensils|锅铲与烹饪动作|Cooking tools in action|挑对锅勺，学会说�
 +厨房分工|A|Can you take over for a minute?|能帮我接手一下吗？|Sure. What do I need to do?|当然。我需要做什么？|take over for a minute|临时接手一下|朋友做饭时交接手头的活。
 +催大家来吃饭|B|Is dinner ready?|晚饭好了吗？|Almost. Can you set the table?|快了。你能摆餐具吗？|set the table|摆好碗盘餐具|通常不指移动桌子。
 ?你要夹起热腾腾的意面，想找夹子。|Which utensil should I get?|该拿哪个工具？|The tongs, please.|The whisk, please.|The box grater, please.|tongs 是夹子，whisk 是打蛋器，grater 是擦丝器。
+
+babyshop|挑选母婴用品|Shopping for baby gear|问清婴儿车能否折叠、配件是否另购，出门前列好清单。|看标签时 included 表示已包含，sold separately 表示另售。买推车时可以直接请店员演示折叠方法。
+!crib婴儿床:14,59/crib mobile婴儿床挂铃:35,19/high chair儿童餐椅:60,49/stroller婴儿车:86,55/teddy bear泰迪熊:30,89/play mat爬行垫:59,88
+@推车与出门|fold up折叠起来/unfold展开/fold flat折平/one-handed单手操作的/carry strap提带/storage basket置物篮/sun canopy遮阳篷/rain cover防雨罩/reclining seat可后仰的座椅/footrest脚踏板/handlebar推把/wheel lock车轮锁/swivel wheel万向轮/double stroller双人婴儿车/lightweight轻便的/fit in the trunk能放进后备厢
+@喂奶与换洗|feeding time喂奶时间/bottle cap奶瓶盖/bottle brush奶瓶刷/drying rack沥干架/bottle liner奶瓶内袋/slow flow慢流量的/leakproof防漏的/milk storage bag储奶袋/nursing cover哺乳巾/nursing pillow哺乳枕/high chair tray餐椅托盘/silicone spoon硅胶勺/spill打翻/wipe up擦干净/diaper尿布/baby wipes婴儿湿巾/diaper bag妈咪包/changing table换尿布台/change of clothes备用衣物
+@问清尺寸与配件|newborn新生儿/infant婴儿/toddler幼儿/age range适用年龄段/weight limit承重上限/height limit身高上限/grow out of长大后穿不下或用不了/adjustable可调节的/removable可拆的/washable可洗的/machine washable可机洗的/replacement part替换零件/spare cover备用布套/assembly required需要组装/display model展示样品/in stock有现货/back order缺货待补的订单/gift receipt礼品收据/baby registry母婴礼物清单
+>Can I try folding this stroller?|我能试着把这辆婴儿车折起来吗？|Of course. I'll show you how it folds.|当然。我给你演示一下。
+>Will it fit in a small trunk?|小后备厢放得下吗？|Let's measure it folded up.|我们量一下它折起来的尺寸吧。
+>Is the rain cover included?|包含防雨罩吗？|No, it's sold separately.|不含，防雨罩单卖。
++问店员要样品|B|The display model is over there.|样品在那边。|Could you walk me through it?|能给我一步步演示吗？|walk me through it|带我一步步了解|可以用来请对方演示操作。
++准备出门|A|We're down to two diapers.|我们只剩两片尿布了。|I'll pack a few more.|我再装几片。|down to two|只剩两个|用 down to 表示剩余的数量。
+?你想确认推车的价格里有没有包含防雨罩。|What would you like to know?|你想了解什么？|Does it come with a rain cover?|Can I try a different color?|Does it fold flat?|come with 用来问买一件东西时会不会附带另一件。
+petshop|宠物店与遛狗|Pet supplies and walks|给宠物挑选用品，问清尺码，在路上礼貌地询问能否靠近。|在美国常用 leash 表示牵引绳。问 May I pet your dog? 是想摸一摸对方的狗。
+!birdcage鸟笼:32,20/leash牵引绳:54,23/dog crate狗笼:24,64/dog bed狗窝:58,77/cat tree猫爬架:83,37/food bowl宠物食盆:86,87
+@挑选宠物用品|pet store宠物用品店/pet supplies宠物用品/pet owner宠物主人/breed品种/size chart尺码表/chest measurement胸围/neck size颈围/snug贴合的/too loose太松/too tight太紧/adjust the straps调节带子/clip on扣上/unclip解开卡扣/buckle up扣紧搭扣/try it on试穿/exchange it换货/keep the receipt保留收据/washable cover可洗外套/pet carrier宠物外出箱
+@遛狗与见面|walk the dog遛狗/dog park狗公园/on a leash拴着牵引绳/off leash未拴牵引绳/leash rules牵绳规定/pick up after your dog清理狗的排泄物/give us some space给我们留点空间/keep your distance保持距离/friendly友好的/shy怕生的/nervous紧张的/bark吠叫/growl低吼/sniff嗅/wag摇摆/paw爪子/tail尾巴/fur毛皮/shed掉毛/fetch接回抛出的物品
+@喂养与托管|wet food湿粮/dry food干粮/treat零食/feeding schedule喂食时间表/refill the bowl给碗里添满/fresh water干净的水/portion每份的量/scoop一勺/canned food罐装食品/pet sitter宠物看护人/dog walker遛狗员/groomer宠物美容师/grooming appointment美容预约/nail trim剪指甲/boarding寄养/overnight stay过夜照看/drop-off time送到时间/pickup time接回时间/vet兽医/vet clinic宠物诊所/adopt领养/animal shelter动物收容所
+>I'm looking for a harness for my dog.|我想给狗买件胸背带。|Do you know his chest measurement?|你知道他的胸围吗？
+>I'm not sure. Can he try one on?|不太清楚。他能试一件吗？|Sure. Let's try a medium.|可以，先试中号吧。
+>This one's a bit loose.|这件有点松。|Let's adjust the straps.|我们调一下带子吧。
++结账换货|B|Do you still have the receipt?|收据还在吗？|Yes. Can I swap this for a smaller one?|在，可以换小一号吗？|swap this for a smaller one|换成小一号的|swap A for B 指用 A 换 B。
++路上遇见小狗|A|Is it okay if I pet her?|我能摸摸她吗？|She's a bit shy today.|她今天有点怕生。|is it okay if I|我可以……吗|做一件事前先征求同意。
+?对方的狗正在靠近，你的狗怕生，你想请对方保持一点距离。|Can our dogs say hello?|可以让它们打个招呼吗？|Could you give us a little space? He's nervous.|He loves playing with other dogs.|We're looking for dog food.|give us a little space 可以礼貌地请求对方留出一点空间。
+transfers|公交换乘与问路|Changing buses|认站牌、确认方向，听懂换乘提示并询问下车站点。|get on 和 get off 常用于公交车和火车，换乘可以说 transfer 或 change buses。
+!bus shelter公交候车亭:21,28/bus bench车站长椅:25,72/bus stop sign公交站牌:58,49/street clock街头大钟:49,18/city bus公交车:81,52/public trash can公共垃圾桶:51,81
+@看站牌找方向|route number线路编号/destination终点方向/inbound进城方向/outbound出城方向/northbound北行/southbound南行/eastbound东行/westbound西行/opposite direction反方向/on this side在这一侧/around the corner拐角那边/near side路口前一侧/far side路口另一侧/last stop终点站/next stop下一站/stop request下车请求/transfer point换乘点
+@车费与换乘|one-way fare单程票价/round trip往返/day pass一日通票/monthly pass月票/reduced fare优惠票价/exact change正好的零钱/tap on刷卡上车/tap off刷卡下车/reload充值/stored value储值余额/free transfer免费换乘/valid for有效期为/change buses换公交车/get on上车/get off下车/let me know提醒我/miss my stop坐过站
+@遇到延误|service alert运营提示/detour绕行/temporary stop临时车站/stop closed车站临时关闭/out of service暂停服务/express快车/local各站停靠的/skips this stop不停这站/running late晚点/ahead of schedule提前/on time准点/estimated arrival预计到达时间/last bus末班车/replacement bus接驳替代巴士
+>Does this bus go to the library?|这趟车去图书馆吗？|You'll need to change buses at Pine Street.|你得在松树街换车。
+>Which bus do I take from there?|到了那儿换几路？|Take the number six heading downtown.|坐开往市中心的六路车。
+>Could you let me know when we get there?|到了能提醒我吗？|Sure. It's the third stop.|没问题，第三站就是。
++确认方向|B|Am I on the right side of the street?|我在街道这一侧等车对吗？|No, you want the stop across the street.|不对，去街对面的站等。|across the street|在街对面|指过街后另一边的位置。
++问到站时间|B|The next bus comes in ten minutes.|下一班车十分钟后到。|Great, I can still make it.|太好了，我还来得及。|make it|及时赶到|这里指能按时到达。
+?你已经坐上公交车，想请司机到松树街提醒你。|Where are you getting off?|你在哪儿下车？|Pine Street. Could you let me know when we get there?|I'm waiting for the next bus.|Does this bus take cash?|let me know 是请对方告诉你或提醒你。
+examvisit|进入诊室做检查|In the exam room|认出诊室设备，确认接下来做什么，表达不舒服并请对方解释。|听不明白时可以说 Could you explain that in plain language? 请对方换成好懂的话。这里练习沟通，具体检查请向医护人员确认。
+!exam table检查床:28,47/IV pole输液架:56,45/IV bag输液袋:62,17/heart monitor心电监护仪:80,24/wheelchair轮椅:83,69/stethoscope听诊器:19,83
+@进诊室先确认|exam room诊室/check in办理登记/waiting area候诊区/appointment time预约时间/full name全名/date of birth出生日期/preferred name常用称呼/interpreter口译员/in person现场的/over the phone通过电话/medical history病史/allergies过敏情况/current medications正在使用的药物/medication list用药清单/previous visit上次就诊/consent form同意书/privacy curtain隐私帘/changing area更衣处
+@检查前问清楚|What is this for?这是做什么用的/roll up my sleeve卷起袖子/lie down躺下/sit up坐起来/turn over翻身/hold still保持不动/take a deep breath深呼吸/breathe out呼气/blood pressure cuff血压袖带/temperature体温/pulse脉搏/height身高/weight体重/sample样本/lab test化验/blood draw抽血/scan扫描/X-ray放射影像（X光片）
+@表达感受和需求|uncomfortable不舒服的/pressure压迫感/pinch夹痛/sting刺痛/sore酸痛的/dizzy头晕的/lightheaded头昏的/numb麻木的/too tight太紧了/a little lower再低一点/need a break需要休息一下/slow down放慢速度/repeat that再说一次/write it down写下来/explain the next step解释下一步/test results检查结果/follow-up visit复诊/printed copy纸质副本/patient portal患者服务网站/contact number联系电话
+>Could you confirm your date of birth?|能确认一下出生日期吗？|May twelfth, nineteen ninety.|一九九〇年五月十二日。
+>Have a seat on the exam table, please.|请坐到检查床上。|Could you lower it a little first?|能先调低一点吗？
+>Is this height okay?|这个高度可以吗？|Yes, thank you. What's next?|可以，谢谢。接下来做什么？
++请对方等一下|A|Could we pause for a moment?|我们能暂停一下吗？|Of course. Take your time.|当然，不着急。|pause for a moment|暂停一会儿|想先停一停时可以直接提出。
++听不懂术语|B|Do you have any questions?|你有什么问题吗？|Could you put that in plain language?|能用通俗的话解释一下吗？|in plain language|用通俗的话|请对方把术语换成日常用语。
+?你没有听清下一步要做什么，想请对方慢一点再讲一遍。|Do you understand the next step?|你明白下一步了吗？|Could you go over it again more slowly?|Yes, everything is clear.|How much is the parking fee?|go over it again 是把内容再讲一遍。
 `.trim();
 
 // 旧课的场景图。先匹配本课已有词条，新物件才另加词卡。

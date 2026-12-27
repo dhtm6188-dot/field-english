@@ -2,10 +2,10 @@
 
 **English** · [简体中文](README.zh-CN.md) · [Try it online](https://dhtm6188-dot.github.io/field-english/?lang=en) · [Picture library](https://dhtm6188-dot.github.io/field-english/?lang=en#atlas) · [Multilingual preview](https://dhtm6188-dot.github.io/field-english/compare.html?ui=en) · [Suggest a scene](https://github.com/dhtm6188-dot/field-english/issues/new?template=scene-en.md)
 
-**The full course currently pairs English with Simplified Chinese.** Learn everyday English in 72 illustrated situations. Tap an object to hear its name, listen to a conversation, then try your own reply. You can switch the interface between English and Chinese.
+**The full course currently pairs English with Simplified Chinese.** Learn everyday English in 76 illustrated situations. Tap an object to hear its name, listen to a conversation, then try your own reply. You can switch the interface between English and Chinese.
 
 <!-- picture-progress -->
-**1,863 / 3,000 · 62.1% objects illustrated** · [1,137 pictures still needed](docs/PICTURES-TODO.md) · [Find or claim an object](https://dhtm6188-dot.github.io/field-english/pictures.html) · [Open CSV](docs/pictures-todo.csv)
+**2,313 / 3,000 · 77.1% objects illustrated** · [687 pictures still needed](docs/PICTURES-TODO.md) · [Find or claim an object](https://dhtm6188-dot.github.io/field-english/pictures.html) · [Open CSV](docs/pictures-todo.csv)
 <!-- end-picture-progress -->
 
 **Help us add Japanese, French, Spanish and other languages.** Pick one picture and tell us what you call it, or share a sentence you would actually say. You can write in your own language. No coding or Chinese required.
@@ -17,9 +17,13 @@
 
 The separate [multilingual preview](https://dhtm6188-dot.github.io/field-english/compare.html?ui=en) has **8 scenes and 32 lines** in five languages. Japanese, French and Spanish are available in this preview only.
 
-![Groceries, storage and clothing picture sets](docs/atlas-en.png)
+![Baby gear, pet supplies, buses and exam rooms with travel picture sets](docs/atlas-en.png)
 
 ## What we’re building next
+
+**450 new pictures and four interactive scenes.** Tap an object, then open Dialogue to ask for a reminder at your stop or a slower explanation at the clinic.
+
+[Baby gear](https://dhtm6188-dot.github.io/field-english/?lang=en#lesson/babyshop/picture) · [At the pet store](https://dhtm6188-dot.github.io/field-english/?lang=en#lesson/petshop/picture) · [Changing buses](https://dhtm6188-dot.github.io/field-english/?lang=en#lesson/transfers/picture) · [In the exam room](https://dhtm6188-dot.github.io/field-english/?lang=en#lesson/examvisit/picture) · [Car parts](https://dhtm6188-dot.github.io/field-english/?lang=en#deck/autocare) · [Computers](https://dhtm6188-dot.github.io/field-english/?lang=en#deck/computerkit) · [Office equipment](https://dhtm6188-dot.github.io/field-english/?lang=en#deck/workdevices)
 
 **350 more pictures in 14 sets.** Ask a butcher to cut a rack of lamb into chops or show a tailor where a seam has come apart. Tap a picture to hear the word and an example.
 
@@ -31,7 +35,7 @@ The separate [multilingual preview](https://dhtm6188-dot.github.io/field-english
 
 **The first 200 pictures from the checklist are ready.** Try a set of 25 with bilingual examples. Choose from [Breakfast and bakery](https://dhtm6188-dot.github.io/field-english/?lang=en#deck/bakery), [Quick meals](https://dhtm6188-dot.github.io/field-english/?lang=en#deck/quickmeal), [Everyday Asian dishes](https://dhtm6188-dot.github.io/field-english/?lang=en#deck/homemeal), [Fresh market](https://dhtm6188-dot.github.io/field-english/?lang=en#deck/market), [Snacks and desserts](https://dhtm6188-dot.github.io/field-english/?lang=en#deck/snacks), [Getting around](https://dhtm6188-dot.github.io/field-english/?lang=en#deck/commute), [Everyday clothing](https://dhtm6188-dot.github.io/field-english/?lang=en#deck/dress), [Home care and pharmacy](https://dhtm6188-dot.github.io/field-english/?lang=en#deck/carekit).
 
-We’re prioritizing pictures for everyday objects. The library now covers **1,863 of 3,000 distinct objects**. A bowl can appear in several lessons and still count once. These pictures give contributors a shared reference for adding words in any language. [See how we count](docs/INVENTORY.md).
+We’re prioritizing pictures for everyday objects. The library now covers **2,313 of 3,000 distinct objects**. A bowl can appear in several lessons and still count once. These pictures give contributors a shared reference for adding words in any language. [See how we count](docs/INVENTORY.md).
 
 **“I have the cable. Can I borrow a wall charger?”** Start with 150 cards for things people use, borrow, replace or ask for every day. Choose a set from [personal care](https://dhtm6188-dot.github.io/field-english/?lang=en#deck/groom), [laundry and cleaning](https://dhtm6188-dot.github.io/field-english/?lang=en#deck/tidy), [kitchen and takeout](https://dhtm6188-dot.github.io/field-english/?lang=en#deck/packed), [phones and computers](https://dhtm6188-dot.github.io/field-english/?lang=en#deck/digital), [errands and transit](https://dhtm6188-dot.github.io/field-english/?lang=en#deck/errands), [school and office](https://dhtm6188-dot.github.io/field-english/?lang=en#deck/supplies).
 
@@ -55,7 +59,7 @@ Choose the interface language, the language you know and the one you want to pra
 | [At a conference](https://dhtm6188-dot.github.io/field-english/?lang=en#lesson/conference/talk) | Ask a speaker to repeat the last part of a question. |
 | [Doing chores](https://dhtm6188-dot.github.io/field-english/?lang=en#visual/chores/sentence) | Listen to a sentence and choose the picture that shows the action. |
 
-You can follow the eight stops of [a first trip to the US](https://dhtm6188-dot.github.io/field-english/?lang=en#route) or browse **72 scenes**. Together they contain 9,122 cards, including repeated words in different contexts, and 360 conversational exchanges. Vocabulary focuses on American English, with British alternatives and informal phrases in context.
+You can follow the eight stops of [a first trip to the US](https://dhtm6188-dot.github.io/field-english/?lang=en#route) or browse **76 scenes**. Together they contain 9,752 cards, including repeated words in different contexts, and 380 conversational exchanges. Vocabulary focuses on American English, with British alternatives and informal phrases in context.
 
 ![English practice for a first trip to the US](docs/preview-en.png)
 

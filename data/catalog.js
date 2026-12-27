@@ -7,6 +7,8 @@ function readPairs(list){
     return {en:pair.slice(0,boundary),zh:pair.slice(boundary)};
   });
 }
+// The four scenes on fieldtrips.webp follow the original 16 visual and 12 home scenes.
+const fieldTripIds=['babyshop','petshop','transfers','examvisit'];
 const coursePaths=new Map();
 const inContext=[];
 let current,groupName;
@@ -48,7 +50,13 @@ for(const line of (pathData+'\n'+visualData+'\n'+houseData).split('\n').filter(B
     default:{
       const [id,title,en,goal,tip]=line.split('|');
       coursePaths.get(groupName).push(id);
-      current={id,title,en,goal,tip,group:groupName,art:groupName==='居家英语'?63+coursePaths.get(groupName).length:groupName==='生活图解'?47+coursePaths.get(groupName).length:lessons.length,packs:[],lines:[],path:true};
+      const idx=fieldTripIds.indexOf(id);
+      const position=coursePaths.get(groupName).length;
+      let art=lessons.length;
+      if(idx>=0)art=76+idx;
+      else if(groupName==='居家英语')art=63+position;
+      else if(groupName==='生活图解')art=47+position;
+      current={id,title,en,goal,tip,group:groupName,art,packs:[],lines:[],path:true};
       lessons.push(current);
     }
   }

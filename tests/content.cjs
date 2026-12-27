@@ -12,7 +12,7 @@ for(const l of lessons){
   ids.add(l.id);
   assert.ok(['生活','学习','出行','社交','数字生活','租房','医疗','银行','驾驶','职场','校园','学术研究','生活图解','居家英语'].includes(l.group),l.id);
   assert.ok([l.title,l.en,l.goal,l.tip,l.words,l.talk,challenges[l.id]].every(v=>v && !/[<>]/.test(v)),l.id);
-  assert.ok(Number.isInteger(l.art)&&l.art>=0&&(l.art<44||l.art>=48&&l.art<76),l.id);
+  assert.ok(Number.isInteger(l.art)&&l.art>=0&&(l.art<44||l.art>=48&&l.art<80),l.id);
   const keys=new Set();
   for(const row of l.words.split('\n')){
     const [en]=parts(row,l.path?2:4,5,l.id);
@@ -97,6 +97,11 @@ for(const [id,n] of Object.entries(artForPicture)){
 // Parse the scripts together, catching accidental global collisions before opening a browser.
 const fs=require('node:fs'),path=require('node:path');
 const root=path.join(__dirname,'..');
+assert.ok(fs.existsSync(path.join(root,'assets/atlas/fieldtrips.webp')));
+for(const [i,id] of ['babyshop','petshop','transfers','examvisit'].entries()){
+  assert.equal(lessons.find(l=>l.id===id).art,76+i,id);
+  assert.equal(pictureWords[id].length,6,id);
+}
 const scripts=[...fs.readFileSync(path.join(root,'index.html'),'utf8').matchAll(/<script src="([^"]+)"/g)];
 new (require('node:vm').Script)(scripts.map(m=>fs.readFileSync(path.join(root,m[1]),'utf8')).join('\n'));
 const {visualData,tileData,dailyTiles,houseData,houseTiles,rooms}=require('../tools/catalog.cjs');
@@ -241,3 +246,16 @@ assert.ok(fs.existsSync(path.join(root,'.github/ISSUE_TEMPLATE/picture.md')));
 const boardHtml=fs.readFileSync(path.join(root,'pictures.html'),'utf8');
 const boardScripts=[...boardHtml.matchAll(/<script src="([^"]+)"/g)].map(m=>fs.readFileSync(path.join(root,m[1]),'utf8'));
 new (require('node:vm').Script)(boardScripts.join('\n'));
+
+// A spelling match in another lesson must not attach art to the wrong sense.
+for(const [key,sheet,other] of [
+  ['babyshop-formula','familykit','class-formula'],
+  ['babyshop-rattle','familykit','garage-rattle'],
+  ['petshop-slide','parkday','conference-slide'],
+  ['transfers-anchor','waterways','tools-anchor'],
+  ['meeting-reflector','avstudio','hobby-reflector'],
+  ['onboarding-led','workdevices','interview-led']
+]){
+  assert.equal(book.get(key).tile.sheet,sheet,key);
+  assert.notEqual(book.get(other).tile?.sheet,sheet,other);
+}

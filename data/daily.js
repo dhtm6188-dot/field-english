@@ -1040,6 +1040,474 @@ home|diaper bag|妈咪包|Did you put the wipes in the diaper bag?|你把湿巾�
 checkin|pet carrier|宠物航空箱|Will this pet carrier fit under the seat in front of me?|这个宠物航空箱能放进前排座位下面吗？
 home|carabiner|快挂扣|I clip my keys to my backpack with a carabiner.|我用快挂扣把钥匙挂在背包上。
 home|cable reel|电缆卷盘|Wind the extension cord back onto the cable reel.|把延长线重新绕回卷线盘上。
+#streetcars
+rental|sedan|轿车|Will two large suitcases fit in the trunk of a sedan?|轿车后备厢放得下两个大行李箱吗？
+rental|hatchback|掀背车|I'd prefer a hatchback for city driving.|在市区开，我更喜欢掀背车。
+rental|station wagon|旅行车|Can we get a station wagon with roof rails?|能租辆带车顶纵杆的旅行车吗？|英国常叫 estate car。
+rental|SUV|运动型多用途车|Is this SUV a five-seater or a seven-seater?|这辆SUV是五座还是七座？
+rental|convertible|敞篷车|How do you put the top down on this convertible?|这辆敞篷车的顶篷怎么收起来？
+rental|coupe|双门轿跑车|Getting into the back of this coupe is tricky.|这辆双门轿跑车的后排不太好进。
+rental|limousine|加长礼宾车|We booked a limousine for the wedding.|我们给婚礼订了辆加长礼宾车。|口语常简称 limo。
+rental|sports car|跑车|That sports car sits really low to the ground.|那辆跑车的底盘真低。
+rental|golf cart|高尔夫球车|Can we rent a golf cart for the afternoon?|我们可以租一辆高尔夫球车用一下午吗？
+rental|go-kart|卡丁车|How much is one lap in a go-kart?|开卡丁车跑一圈多少钱？
+rental|ambulance|救护车|Someone's already called an ambulance.|已经有人叫救护车了。
+rental|fire engine|消防车|A fire engine just pulled up outside.|一辆消防车刚停在外面。|美国口语里也常听到 fire truck。
+rental|police car|警车|There's a police car by the entrance.|入口旁边停着一辆警车。
+rental|garbage truck|垃圾车|The garbage truck comes early on Tuesdays.|垃圾车每周二一大早就来。
+rental|street sweeper|扫路车|What time does the street sweeper come by?|扫路车几点经过？
+rental|snowplow|除雪车|The snowplow hasn't been down our street yet.|除雪车还没来我们这条街。
+rental|mail truck|邮车|I just saw the mail truck turn the corner.|我刚看见邮车拐过街角。
+rental|delivery van|送货面包车|A delivery van is blocking our driveway.|一辆送货车堵住了我家的车道。
+friends|food truck|餐车|Let's grab lunch from that food truck.|咱们去那辆餐车买点午饭吧。
+rental|school bus|校车|Where does the school bus pick up the kids?|校车在哪儿接孩子？
+rental|motorhome|自行式房车|Is there space to park a motorhome here?|这里有地方停自行式房车吗？|美国常说 RV，范围也包括一些拖挂式房车。
+rental|camper trailer|拖挂式房车|Does the campsite have room for a camper trailer?|营地能停下拖挂式房车吗？
+rental|sidecar|摩托车边斗|I've never ridden in a sidecar.|我没坐过摩托车边斗。
+rental|moped|轻便摩托车|Do you rent mopeds by the hour?|你们的轻便摩托车按小时出租吗？
+rental|cargo bike|载货自行车|We use a cargo bike to bring groceries home.|我们用载货自行车把买的东西运回家。
+#workfleet
+road|tractor|拖拉机|We got stuck behind a tractor on a country road.|我们在乡间小路上跟在一辆拖拉机后面，没法超车。
+road|dump truck|自卸卡车|A dump truck dropped off the gravel.|一辆自卸卡车把碎石送来了。
+road|cement mixer|混凝土搅拌车|That's the second cement mixer I've seen today.|这是我今天看到的第二辆混凝土搅拌车了。
+road|tanker truck|罐车|A tanker truck is delivering fuel to the gas station.|一辆油罐车正在给加油站送油。
+road|semi-truck|半挂卡车|The semi-truck needs room to turn.|那辆半挂卡车转弯得留出空间。|美国口语常简称 semi。
+road|crane|起重机|They're using a crane to lift the beams.|他们正用起重机吊横梁。
+road|excavator|挖掘机|The excavator is digging a trench.|挖掘机正在挖沟。
+road|bulldozer|推土机|A bulldozer cleared the lot.|推土机把那块地清出来了。
+road|steamroller|压路机|The steamroller is flattening the new pavement.|压路机正在压平新铺的路面。
+road|backhoe|反铲装载机|There's a backhoe parked by the construction fence.|施工围栏旁停着一辆反铲装载机。
+moveout|dolly|搬运手推车|Can we borrow a dolly to move these boxes?|能借辆平板手推车搬这些箱子吗？
+road|pallet|货运托盘|The boxes came stacked on a wooden pallet.|这些箱子送来时堆在一个木托盘上。
+road|forklift|叉车|Do we need a forklift to unload this?|卸这批货需要叉车吗？
+road|pallet jack|手动液压搬运车|Where do you keep the pallet jack?|手动液压搬运车放在哪儿？
+road|shipping container|集装箱|Our furniture came over in a shipping container.|我们的家具是装在集装箱里运来的。
+hobby|tandem bike|双人自行车|Want to try a tandem bike together?|想一起试试双人自行车吗？
+hobby|mountain bike|山地车|Do you rent mountain bikes here?|这里出租山地车吗？
+hobby|folding bike|折叠自行车|Can I take a folding bike on the train?|折叠自行车可以带上火车吗？
+hobby|unicycle|独轮脚踏车|How long did it take you to learn to ride a unicycle?|你学骑独轮车花了多久？
+hobby|pedicab|人力三轮车|How much is a pedicab ride to the pier?|坐人力三轮车到码头多少钱？
+hobby|bike basket|自行车车筐|My bag fits in the bike basket.|我的包放得进车筐。
+hobby|rear rack|自行车后架|Can you fit a rear rack on this bike?|这辆自行车能装后货架吗？
+hobby|child bike seat|自行车儿童座椅|Does this child bike seat fit my bike?|这个儿童座椅能装在我的自行车上吗？
+hobby|bike trailer|自行车拖车|We've got a bike trailer for the kids.|我们有辆带孩子用的自行车拖车。
+hobby|training wheels|辅助轮|She's ready to ride without training wheels.|她已经可以不用辅助轮骑车了。
+#autocare
+garage|gas cap|油箱盖|I left the gas cap at the pump.|我把油箱盖落在加油机旁了。
+fuel|charging station|充电站|Is there a charging station in the parking garage?|停车楼里有充电桩吗？
+garage|car jack|千斤顶|Does this rental come with a car jack?|这辆租来的车配千斤顶吗？
+garage|jack stand|千斤顶支架|Do you sell jack stands in pairs?|千斤顶支架是成对卖的吗？|jack 用来顶起车辆，jack stand 指支架。
+garage|tire gauge|胎压计|Could I borrow your tire gauge?|能借用一下你的胎压计吗？
+garage|spare tire|备胎|Is the spare tire under the trunk floor?|备胎在后备厢底板下面吗？
+garage|hubcap|轮毂盖|I lost a hubcap on the way home.|回家路上我掉了一个轮毂盖。
+garage|lug nut|轮毂螺母|One lug nut is missing from this wheel.|这个车轮上少了一颗轮毂螺母。
+garage|valve stem|气门嘴|I think the valve stem is leaking.|我怀疑气门嘴在漏气。
+garage|tire tread|轮胎花纹|Could you check the tire tread while I'm here?|能顺便帮我检查一下轮胎花纹吗？
+garage|exhaust pipe|排气管|There's a rattle coming from the exhaust pipe.|排气管那儿有哗啦哗啦的响声。
+garage|catalytic converter|三元催化器|Does the estimate include a new catalytic converter?|报价里包含更换三元催化器吗？
+garage|oil filter|机油滤清器|Does the oil change include a new oil filter?|换机油包括换机油滤芯吗？
+garage|dipstick|机油尺|Can you show me where the dipstick is?|能指给我看机油尺在哪儿吗？
+garage|fuse box|保险丝盒|Where's the fuse box in this car?|这辆车的保险丝盒在哪儿？
+garage|coolant|冷却液|The mechanic found a coolant leak.|修车师傅发现冷却液有泄漏。
+garage|motor oil|机油|What kind of motor oil does this car take?|这辆车用哪种机油？
+garage|washer fluid|玻璃水|We're running low on washer fluid.|玻璃水快用完了。|也常说 windshield washer fluid。
+exterior|sun visor|遮阳板|The sun visor won't stay up.|遮阳板翻上去又掉下来。
+exterior|glove compartment|手套箱|The registration is in the glove compartment.|车辆登记证在手套箱里。|也常叫 glove box。
+exterior|center console|中央控制台|Check inside the center console for the charging cable.|到中央扶手箱里找找充电线。
+exterior|cup holder|杯架|My water bottle won't fit in the cup holder.|我的水瓶放不进杯架。
+exterior|floor mat|脚垫|Do these floor mats fit the back seat too?|这些脚垫后排也能用吗？
+exterior|parking brake|驻车制动|How do I release the parking brake?|驻车制动怎么解除？
+garage|parking pay station|停车缴费机|Do I enter my plate number at the parking pay station?|要在停车缴费机上输入车牌号吗？
+#tripgear
+checkin|baggage tag|行李条|Could you print a new baggage tag? This one's torn.|能重新打印一张行李条吗？这张破了。
+checkin|baggage claim ticket|行李提取凭证|Do you need to see my baggage claim ticket?|需要看我的行李提取凭证吗？
+bags|luggage cart|行李推车|Where can I get a luggage cart?|哪里可以拿到行李推车？
+security|metal detector|金属探测门|Is this the line for the metal detector?|这是排队过金属探测门的队伍吗？
+checkin|windsock|风向袋|You can see the windsock from our gate.|从咱们的登机口能看到风向袋。
+flight|airport shuttle|机场接驳车|Where do I catch the airport shuttle to the hotel?|在哪儿坐去酒店的机场接驳车？
+flight|overhead bin|头顶行李舱|Is there room in the overhead bin?|头顶行李舱还有空位吗？
+flight|tray table|小桌板|Please put your tray table up.|请收起小桌板。
+flight|armrest|扶手|Does this armrest lift up?|这个扶手能抬起来吗？
+flight|window shade|遮光板|Would you mind pulling down the window shade?|能麻烦你把遮光板拉下来吗？
+flight|seat pocket|座椅靠背袋|I left my tablet in the seat pocket.|我的平板电脑落在座椅背袋里了。
+flight|air sickness bag|晕机袋|Could I get an air sickness bag, please?|能给我一个晕机袋吗？
+flight|life vest|救生衣|Where's the life vest for this seat?|这个座位的救生衣在哪儿？
+flight|reading light|阅读灯|How do I turn on my reading light?|我座位上的阅读灯怎么开？
+flight|safety card|安全须知卡|There's no safety card in my seat pocket.|我的座椅背袋里没有安全须知卡。
+gate|boarding stairs|登机梯|Are we using boarding stairs today?|今天要走登机梯吗？
+plan|luggage scale|行李秤|Can I borrow your luggage scale for a minute?|能借你的行李秤用一下吗？
+plan|room key card|酒店房卡|My room key card stopped working.|我的房卡刷不开门了。
+plan|do not disturb sign|请勿打扰挂牌|I put the do not disturb sign on the door.|我把请勿打扰的牌子挂在门上了。
+plan|service bell|服务铃|Ring the service bell if nobody's at the desk.|前台没人就按一下服务铃。
+plan|minibar|迷你吧|Is the water in the minibar complimentary?|迷你吧里的水是免费的吗？
+plan|valet ticket|代客泊车凭条|I can't find my valet ticket.|我找不到代客泊车的取车凭条了。
+plan|housekeeping cart|客房清洁推车|There's a housekeeping cart outside our room.|我们房间外面停着一辆客房清洁推车。
+plan|room service tray|送餐托盘|Could someone pick up our room service tray?|能来个人收一下送餐托盘吗？
+flight|runway light|跑道灯|Is that a runway light out there?|外面那盏是跑道灯吗？
+#railair
+transfers|locomotive|火车头|The locomotive is at the other end of the train.|火车头在列车的另一端。
+transfers|freight train|货运列车|We had to wait for a freight train to pass.|我们得等一列货运列车过去。
+transfers|high-speed train|高铁列车|Is there a high-speed train to the capital?|有去首都的高铁吗？
+transfers|monorail|单轨列车|Does the monorail stop at both terminals?|这趟单轨列车在两个航站楼都停吗？
+transfers|cable car|缆车|Where's the best place to catch the cable car?|在哪儿坐缆车最方便？|在旧金山，cable car 也特指靠地下缆索牵引的街车。
+transfers|gondola lift|吊厢式缆车|Can we take the gondola lift back down?|我们能坐吊厢缆车下去吗？
+transfers|railroad track|铁轨|Our hotel room faces the railroad tracks.|我们的酒店房间正对着铁轨。
+transfers|railroad crossing gate|铁路道口栏杆|The railroad crossing gate is still down.|铁路道口的栏杆还没抬起来。
+transfers|platform screen door|站台屏蔽门|The platform screen doors didn't open on this side.|这边的站台屏蔽门没开。
+transfers|ticket validator|验票机|Where's the ticket validator?|验票机在哪儿？
+transfers|helicopter|直升机|How long is the helicopter ride?|直升机飞一圈要多久？
+transfers|hot-air balloon|热气球|Have you ever been up in a hot-air balloon?|你坐过热气球吗？
+transfers|glider|滑翔机|That glider doesn't have an engine.|那架滑翔机没有发动机。
+transfers|parachute|降落伞|I saw a bright orange parachute in the sky.|我看见天上有一顶亮橙色的降落伞。
+transfers|seaplane|水上飞机|Can we take a seaplane to the island?|我们能坐水上飞机去岛上吗？
+transfers|propeller|螺旋桨|You can see the propeller from my seat.|从我的座位能看见螺旋桨。
+transfers|jet engine|喷气发动机|Our seats are right next to the jet engine.|我们的座位就在喷气发动机旁边。
+transfers|airplane wing|机翼|The airplane wing is blocking my view.|机翼挡住我的视线了。
+transfers|bus shelter|公交候车亭|Let's wait in the bus shelter until it stops raining.|咱们在公交候车亭里等雨停吧。
+transfers|bus stop sign|公交站牌|I'll meet you by the bus stop sign.|我在公交站牌旁边等你。
+transfers|bus bench|公交站长椅|I left my umbrella on the bus bench.|我把伞落在公交站的长椅上了。
+transfers|bike lane divider|自行车道隔离桩|Part of the bike lane divider is missing.|自行车道的隔离设施缺了一段。
+transfers|street clock|街头大钟|Meet me under the street clock at noon.|中午在街边大钟下面见。
+transfers|elevator button|电梯按钮|Could you press the elevator button for me?|能帮我按一下电梯按钮吗？
+transfers|wheelchair ramp|轮椅坡道|Is there a wheelchair ramp at the side entrance?|侧门有轮椅坡道吗？
+#waterways
+transfers|cruise ship|邮轮|Which pier does the cruise ship leave from?|邮轮从哪个码头出发？
+transfers|cargo ship|货轮|That cargo ship is loaded with containers.|那艘货轮上装满了集装箱。
+transfers|tugboat|拖船|A tugboat helped the ship into the harbor.|一艘拖船把大船引进了港。
+transfers|yacht|游艇|Is that your yacht out by the dock?|码头边那艘游艇是你的吗？
+transfers|sailboat|帆船|Can we rent a sailboat for the day?|我们能租一天帆船吗？
+transfers|speedboat|快艇|How long does it take to get there by speedboat?|坐快艇到那儿要多久？
+transfers|rowboat|划艇|Is there room for three in the rowboat?|这艘划艇能坐下三个人吗？
+transfers|submarine|潜水艇|There's a submarine on display at the museum.|博物馆里展出了一艘潜水艇。
+transfers|hovercraft|气垫船|Have you ever taken a hovercraft across the bay?|你坐过气垫船过海湾吗？
+transfers|jet ski|水上摩托|How much is it to rent a jet ski for half an hour?|租半小时水上摩托多少钱？
+transfers|anchor|船锚|We dropped anchor in a quiet bay.|我们在一个安静的海湾抛了锚。|船上说 drop anchor 是抛锚。说汽车抛锚用 break down。
+transfers|buoy|浮标|Can you see the red buoy near the pier?|你看得见码头附近那个红色浮标吗？
+transfers|life ring|救生圈|There's a life ring on the railing.|栏杆上挂着一个救生圈。
+transfers|lifeboat|救生艇|Is that orange boat a lifeboat?|那艘橙色的船是救生艇吗？
+transfers|oar|船桨|One of the oars fell in the water.|有一支船桨掉进水里了。
+transfers|sail|船帆|The wind filled the sail.|风把帆吹鼓了。
+transfers|mast|桅杆|There's a light at the top of the mast.|桅杆顶上有盏灯。
+transfers|rudder|船舵|The boat has a wooden rudder.|这艘船装的是木舵。
+transfers|ship's wheel|船舵轮|The kids wanted a turn at the ship's wheel.|孩子们想轮流试试掌舵。
+transfers|inflatable raft|充气筏|Does the inflatable raft come with a pump?|充气筏配打气筒吗？
+transfers|surfboard|冲浪板|Can I bring a surfboard on the shuttle?|我能带冲浪板上接驳车吗？
+transfers|paddleboard|桨板|Do you have a wider paddleboard for beginners?|有适合新手的宽一点的桨板吗？
+transfers|kayak|皮划艇|Can we get a two-person kayak?|能租一艘双人皮划艇吗？
+transfers|canoe|独木舟|We paddled a canoe across the lake.|我们划独木舟穿过了湖面。
+transfers|snorkel|呼吸管|Does the mask come with a snorkel?|买面镜会配呼吸管吗？
+#roadsigns
+transfers|guardrail|护栏|There's a dent in the guardrail.|护栏上有一处凹痕。
+transfers|road barrier|路障|A road barrier is blocking the entrance.|入口被路障挡住了。
+transfers|reflector post|反光柱|I can barely see the reflector posts in the fog.|雾里我几乎看不清反光柱。
+transfers|street sign|路名牌|I can't read the street sign from here.|我从这儿看不清路牌上的街名。
+transfers|traffic camera|交通摄像头|Is that a traffic camera above the intersection?|路口上面那是交通摄像头吗？
+transfers|streetlight|路灯|The streetlight outside our building is out.|我们楼外的路灯坏了。
+transfers|storm drain|雨水篦子|Leaves are blocking the storm drain.|落叶堵住了雨水口。
+transfers|newspaper box|报刊箱|There's a newspaper box outside the café.|咖啡馆门外有个自动售报箱。
+transfers|mail collection box|公共邮筒|Is there a mail collection box nearby?|附近有公共邮筒吗？
+transfers|phone booth|电话亭|Let's meet by the red phone booth.|咱们在红色电话亭旁边见。
+transfers|payphone|公用电话|I haven't seen a payphone in years.|我好多年没见过公用电话了。
+transfers|public trash can|公共垃圾桶|Is there a public trash can around here?|这附近有公共垃圾桶吗？
+transfers|drinking fountain|直饮水台|Where's the nearest drinking fountain?|最近的直饮水台在哪儿？
+porch|handrail|扶手|The handrail on these steps is loose.|这几级台阶的扶手松了。
+transfers|emergency exit sign|安全出口标志|I can see the emergency exit sign from here.|我从这里能看见安全出口标志。
+transfers|fire alarm|火灾警报器|The fire alarm went off during our meeting.|我们开会时火灾警报响了。|警报器 go off 指响起来。
+transfers|fire hose|消防水带|The fire hose is behind the glass door.|消防水带在玻璃门后面。
+transfers|fire sprinkler|消防喷淋头|There's a fire sprinkler above the doorway.|门口上方有个消防喷淋头。
+transfers|emergency light|应急灯|The emergency lights came on when the power went out.|停电时应急灯亮了。
+transfers|security camera|监控摄像头|Does the security camera cover the bike rack?|监控摄像头拍得到自行车架吗？
+transfers|convex mirror|道路凸面镜|They put a convex mirror at the blind corner.|他们在那个视线受阻的拐角装了凸面镜。
+transfers|wet floor sign|小心地滑警示牌|There's a wet floor sign by the elevator.|电梯旁放着小心地滑的警示牌。
+transfers|warning tape|警戒带|The steps are blocked off with warning tape.|台阶被警戒带围起来了。
+transfers|traffic baton|交通指挥棒|The attendant waved us through with a traffic baton.|工作人员挥着交通指挥棒示意我们通过。
+transfers|billboard|广告牌|Turn left just past the big billboard.|过了那块大广告牌就往左转。
+#bikefix
+hobby|handlebar grip|车把套|The handlebar grip on the left keeps slipping.|左边的车把套老是滑动。
+hobby|brake lever|刹把|Can you move the brake lever closer to the handlebar?|能把刹把调得离车把近一点吗？
+hobby|shifter|变速手柄|The shifter on the right is stuck.|右边的变速手柄卡住了。
+hobby|bike light|车灯|Is this bike light rechargeable?|这盏自行车灯能充电吗？
+hobby|mudguard|挡泥板|Can you fit a mudguard over the rear wheel?|能在后轮上装个挡泥板吗？|美国自行车店也常说 fender。
+hobby|kickstand|脚撑|My kickstand won't stay up.|我的脚撑收上去又掉下来了。
+hobby|seat post|座管|Can you raise the seat post a little?|能把座管调高一点吗？
+hobby|pedal|脚踏板|There's a clicking sound near the left pedal.|左脚踏板附近有咔嗒声。
+hobby|crank|曲柄|How long is the crank on this bike?|这辆车的曲柄有多长？
+hobby|chainring|牙盘|A tooth broke off the chainring.|牙盘上掉了一颗齿。
+hobby|derailleur|拨链器|Could you check the rear derailleur?|能帮我检查一下后拨链器吗？
+hobby|spoke|辐条|I've got a broken spoke on my front wheel.|我前轮有一根辐条断了。
+hobby|wheel rim|轮圈|Is the wheel rim bent?|轮圈是不是变形了？
+hobby|inner tube|内胎|Do you have a spare inner tube in this size?|有这个尺寸的备用内胎吗？
+hobby|tire lever|撬胎棒|Can I borrow a tire lever?|能借我一把撬胎棒吗？
+hobby|patch kit|补胎套装|I carry a patch kit in my bag.|我包里带着一套补胎工具。
+hobby|chain lubricant|链条油|Where do you keep the chain lubricant?|链条润滑油放在哪儿？|骑车的人也常说 chain lube。
+hobby|spoke wrench|辐条扳手|Which spoke wrench fits this wheel?|这个轮子该用哪把辐条扳手？
+hobby|bottle cage|水壶架|Will this bottle cage hold a larger bottle?|这个水壶架放得下更大的水壶吗？
+hobby|saddlebag|车座包|My keys are in the saddlebag.|我的钥匙在车座包里。
+hobby|bike stand|自行车维修架|Is that bike stand free to use?|那个自行车维修架可以免费用吗？
+hobby|bike computer|自行车码表|My bike computer isn't showing my speed.|我的自行车码表不显示速度了。
+hobby|electric motor|电动机|How noisy is the electric motor on this e-bike?|这辆电动自行车的电机声音大吗？
+hobby|gear|齿轮|This little gear is worn down.|这个小齿轮磨损了。
+hobby|toggle switch|拨动开关|Is that toggle switch for the lights?|那个拨动开关是控制车灯的吗？
+#examroom
+examvisit|tongue depressor|压舌板|Is that wooden stick a tongue depressor?|那根小木片是压舌板吗？
+examvisit|otoscope|耳镜|Is the otoscope for looking inside my ear?|耳镜是用来看耳朵里面的吗？
+examvisit|reflex hammer|叩诊锤|What's that little reflex hammer for?|那个小叩诊锤是做什么用的？
+examvisit|exam table|检查床|Could you lower the exam table a bit?|能把检查床调低一点吗？
+examvisit|hospital gown|病号服|Where can I change into the hospital gown?|我可以在哪儿换上病号服？
+examvisit|wristband|患者腕带|The name on my wristband is spelled wrong.|我腕带上的名字拼错了。
+examvisit|stretcher|担架|They brought him in on a stretcher.|他们用担架把他送了进来。
+examvisit|hospital bed|病床|How do I raise the head of this hospital bed?|这张病床的床头怎么升起来？
+examvisit|bedpan|便盆|Could you bring me a bedpan, please?|能麻烦您拿个便盆来吗？
+examvisit|syringe|注射器|Does this syringe come in a smaller size?|这种注射器有小一号的吗？
+pharmacy|vial|小药瓶|The label on this vial is hard to read.|这个小药瓶的标签看不清。
+examvisit|ampoule|安瓿瓶|Is the ampoule made of glass or plastic?|这支安瓿是玻璃的还是塑料的？
+examvisit|IV bag|输液袋|The IV bag is almost empty. Could you check it?|输液袋快空了，能帮我看一下吗？|IV 通常按两个字母读。口语中 an IV 也可指输液。
+examvisit|IV pole|输液架|One of the wheels on the IV pole is stuck.|输液架有个轮子卡住了。
+examvisit|tourniquet|止血带|The tourniquet feels tight on my arm.|我觉得胳膊上的止血带勒得紧。
+examvisit|specimen cup|标本杯|Where should I leave the specimen cup?|标本杯应该放在哪儿？
+examvisit|swab|采样拭子|Will you use a swab for this test?|这次检查会用拭子采样吗？
+examvisit|pulse oximeter|指夹血氧仪|Is that little clip a pulse oximeter?|那个小夹子是指夹血氧仪吗？
+examvisit|glucose meter|血糖仪|Does this glucose meter come with a case?|这台血糖仪配收纳包吗？
+examvisit|test strip|试纸|Which test strips go with this meter?|这台仪器用哪种试纸？
+examvisit|lancet|采血针|Are the lancets sold separately?|采血针是单独卖的吗？
+examvisit|nebulizer|雾化器|Can you show me what comes with the nebulizer?|能给我看一下雾化器配哪些东西吗？
+examvisit|oxygen tank|氧气瓶|Could someone bring over the portable oxygen tank?|能请人把便携氧气瓶拿过来吗？
+examvisit|oxygen mask|氧气面罩|The strap on my oxygen mask is twisted.|我的氧气面罩带子扭了。
+examvisit|CPAP machine|睡眠呼吸机|Does the CPAP machine come with a travel bag?|这台睡眠呼吸机有配旅行包吗？
+#recovery
+examvisit|defibrillator|除颤器|Where's the nearest defibrillator in this building?|这栋楼里最近的除颤器在哪儿？|公共场所的 AED 指 automated external defibrillator，即自动体外除颤器。
+examvisit|heart monitor|心电监护仪|Could you check why the heart monitor is beeping?|能看看心电监护仪为什么一直响吗？
+examvisit|splint|夹板|Is this splint for the left hand or the right?|这块夹板是左手用还是右手用的？
+examvisit|cast|石膏固定套|When do I come back to get the cast taken off?|我什么时候回来拆石膏？
+examvisit|arm sling|吊臂带|Could you help me adjust the arm sling?|能帮我调一下吊臂带吗？
+examvisit|wrist brace|护腕|Do you have a smaller wrist brace?|有小一号的护腕吗？
+examvisit|ankle brace|护踝|Will this ankle brace fit inside my shoe?|戴着这个护踝还穿得进鞋吗？
+examvisit|neck brace|颈托|The neck brace is rubbing against my chin.|这个颈托磨下巴。
+examvisit|compression socks|压力袜|Where can I get fitted for compression socks?|我可以在哪儿量尺寸配压力袜？
+examvisit|shower chair|洗澡椅|Does the hotel have a shower chair I can borrow?|酒店有能借用的洗澡椅吗？
+examvisit|grab bar|安全扶手|Is there a grab bar next to the toilet?|马桶旁边有安全扶手吗？
+pharmacy|cough syrup|止咳糖浆|Does this cough syrup come with a measuring cup?|这瓶止咳糖浆配量杯吗？
+pharmacy|gel cap|软胶囊|Is this a gel cap or a tablet?|这是软胶囊还是药片？
+examvisit|reading glasses|老花镜|I've misplaced my reading glasses.|我找不到老花镜了。
+examvisit|contact lens|隐形眼镜|I think I dropped a contact lens.|我好像掉了一片隐形眼镜。
+examvisit|lens cloth|眼镜布|Can I get a lens cloth with these glasses?|配这副眼镜能给我块眼镜布吗？
+examvisit|eyeglass frame|眼镜框|Can you straighten my eyeglass frame?|能帮我把眼镜框调正吗？
+examvisit|nose pad|眼镜鼻托|One of the nose pads fell off my glasses.|我眼镜上有个鼻托掉了。
+examvisit|eye chart|视力表|I can't make out the bottom line on the eye chart.|我看不清视力表最下面那一行。|make out 在这里指勉强辨认出来。
+clinic|hearing aid|助听器|I wear a hearing aid in my left ear.|我左耳戴着助听器。
+examvisit|eye patch|眼罩贴|Is this eye patch adhesive?|这种眼罩贴自带黏胶吗？
+examvisit|dental mirror|口镜|Can I see that tooth in the dental mirror?|我能从口镜里看看那颗牙吗？
+examvisit|dental chair|牙科椅|Could you bring the dental chair back up?|能把牙科椅调回坐起的位置吗？
+examvisit|braces|牙套|How often do I need to come in to have my braces adjusted?|我多久要来调一次牙套？
+examvisit|retainer|保持器|My retainer doesn't fit anymore.|我的保持器已经戴不合适了。
+#nursery
+babyshop|changing pad|换尿布垫|Does the changing pad fit in the diaper bag?|这块换尿布垫能装进妈咪包吗？
+babyshop|diaper pail|尿布桶|Which bags fit this diaper pail?|这个尿布桶用哪种垃圾袋？
+babyshop|baby bathtub|婴儿浴盆|Can we borrow a baby bathtub during our stay?|我们住店期间能借个婴儿浴盆吗？
+babyshop|bath thermometer|水温计|Where did you put the bath thermometer?|你把水温计放哪儿了？
+babyshop|crib|婴儿床|Does the room have space for a crib?|房间里放得下婴儿床吗？|美式英语常说 crib，英式英语常说 cot。
+babyshop|bassinet|婴儿摇篮床|I'd like to request a bassinet for the flight.|我想为这趟航班申请婴儿摇篮。
+babyshop|crib mobile|婴儿床挂铃|Does the crib mobile play music?|这个婴儿床挂铃会放音乐吗？
+babyshop|playpen|围栏床|How small does the playpen fold up?|这个围栏床折起来有多大？
+babyshop|baby monitor|婴儿监视器|Is the baby monitor rechargeable?|这个婴儿监视器能充电吗？
+babyshop|swaddle|襁褓|Do you have a cotton swaddle?|有纯棉襁褓吗？
+babyshop|sleep sack|婴儿睡袋|Does this sleep sack zip from the bottom?|这款婴儿睡袋能从底下拉开吗？
+babyshop|onesie|婴儿连体衣|I packed an extra onesie in case we need it.|我多带了一件婴儿连体衣备用。|这种衣服也常叫 baby bodysuit。
+babyshop|booties|婴儿软鞋|One of the baby's booties is missing.|宝宝的软鞋少了一只。
+babyshop|baby gate|儿童安全门|How wide does this baby gate open?|这扇儿童安全门打开有多宽？
+checkin|stroller|婴儿车|Can I check the stroller at the gate?|我能在登机口托运婴儿车吗？|gate-check a stroller 指在登机口办理婴儿车托运。
+babyshop|baby carrier|婴儿背带|Can I try on this baby carrier?|我能试背一下这款婴儿背带吗？
+checkin|car seat|儿童安全座椅|Can I add a car seat to my rental reservation?|我的租车订单能加个儿童安全座椅吗？
+babyshop|booster seat|增高坐垫|Do you have a booster seat for my daughter?|有给我女儿用的增高坐垫吗？
+babyshop|high chair|儿童餐椅|Could we get a high chair for the baby?|能给宝宝拿一把儿童餐椅吗？
+babyshop|potty|儿童便盆|Does this potty have a removable bowl?|这个儿童便盆的内胆能取出来吗？
+babyshop|corner protector|防撞角|How many corner protectors come in a pack?|一包里有几个防撞角？
+babyshop|play mat|爬行垫|Can we take this play mat apart to store it?|这张爬行垫能拆开收起来吗？
+babyshop|pacifier|安抚奶嘴|Did you see where the pacifier fell?|你看见安抚奶嘴掉到哪儿了吗？|英国常叫 dummy。
+babyshop|baby bottle|奶瓶|There's a clean baby bottle in the side pocket.|侧袋里有个干净的奶瓶。
+babyshop|teether|磨牙胶|Do you have a silicone teether?|有硅胶磨牙胶吗？
+#familykit
+pharmacy|saline solution|生理盐水|Where can I find saline solution?|生理盐水放在哪儿？
+pharmacy|pregnancy test|验孕棒|Do you sell pregnancy tests here?|这里卖验孕棒吗？
+pharmacy|condom|避孕套|Which aisle are the condoms in?|避孕套在第几排货架？
+babyshop|bottle nipple|奶嘴|Does this bottle nipple fit the wide-neck bottle?|这个奶嘴配宽口奶瓶吗？|英国也常把奶瓶上的奶嘴叫 teat。
+babyshop|bottle warmer|温奶器|Does this bottle warmer fit glass bottles?|这个温奶器能放玻璃奶瓶吗？
+babyshop|breast pump|吸奶器|Is there a private space where I can use my breast pump?|有能用吸奶器的私密空间吗？
+babyshop|formula|婴儿配方奶粉|Do you have this formula in a smaller can?|这款婴儿配方奶粉有小罐装的吗？|在母婴店说 formula 常指婴儿配方奶，课堂里则可以指公式。
+babyshop|sippy cup|学饮杯|The sippy cup leaked in my bag.|学饮杯在我包里漏水了。
+babyshop|bib|围嘴|Can you pass me a clean bib?|能递给我一条干净围嘴吗？
+babyshop|burp cloth|拍嗝巾|There's a burp cloth over my shoulder.|我肩膀上搭着一条拍嗝巾。
+babyshop|rattle|婴儿摇铃|The baby dropped the rattle again.|宝宝的摇铃又掉地上了。
+babyshop|rubber duck|小黄鸭|We left the rubber duck in the bathtub.|我们把小黄鸭落在浴缸里了。
+babyshop|doll|洋娃娃|She takes that doll everywhere.|她走到哪儿都带着那个洋娃娃。
+babyshop|dollhouse|娃娃屋|Does the dollhouse come with furniture?|这个娃娃屋配家具吗？
+babyshop|puppet|手偶|Can you make the puppet wave?|你能让手偶挥挥手吗？
+babyshop|toy car|玩具汽车|The toy car rolled under the couch.|玩具汽车滚到沙发底下了。
+babyshop|train set|玩具火车套装|Let's set up the train set on the floor.|咱们在地板上搭玩具火车轨道吧。
+babyshop|action figure|人偶模型|Do the arms on this action figure move?|这个人偶模型的胳膊能动吗？
+babyshop|stacking rings|套圈塔|We're missing one of the stacking rings.|套圈塔少了一个圈。
+babyshop|spinning top|陀螺|How do you get the spinning top to spin that long?|你怎么让陀螺转那么久的？
+babyshop|yo-yo|悠悠球|The string on my yo-yo got tangled.|我的悠悠球绳子缠住了。
+babyshop|marbles|玻璃弹珠|We kept our marbles in a jar.|我们把玻璃弹珠装在罐子里。
+babyshop|kite|风筝|Is it windy enough to fly a kite?|风够大吗？能放风筝吗？
+babyshop|bubble wand|吹泡泡棒|Dip the bubble wand in the little bottle.|把吹泡泡棒伸到小瓶子里蘸一下。
+babyshop|kaleidoscope|万花筒|Turn the kaleidoscope and watch the colors change.|转一转万花筒，看看颜色怎么变。
+#petgoods
+petshop|dog crate|狗笼|Will this dog crate fit in the back of my car?|这个狗笼放得进我的车后厢吗？
+petshop|kennel|狗屋|Is that kennel meant for outdoor use?|那个狗屋是放在室外用的吗？|kennel 也可指寄养狗的地方，美国家用小狗屋还常叫 doghouse。
+petshop|dog bed|狗窝|Does the dog bed have a washable cover?|这个狗窝的外套能拆洗吗？
+petshop|litter box|猫砂盆|The litter box is in the laundry room.|猫砂盆在洗衣房。
+petshop|cat litter|猫砂|We're almost out of cat litter.|猫砂快用完了。
+petshop|litter scoop|猫砂铲|Where do you keep the litter scoop?|你把猫砂铲放在哪儿？
+petshop|cat tree|猫爬架|How tall is this cat tree once it's put together?|这个猫爬架装好以后有多高？
+petshop|scratching post|猫抓柱|Our cat finally started using the scratching post.|我家猫终于开始用猫抓柱了。
+petshop|pet gate|宠物围栏|Will this pet gate fit a wide doorway?|这个宠物围栏适合宽门口吗？
+petshop|leash|牵引绳|Could you hold the leash for a second?|能帮忙拿一下牵引绳吗？|英国遛狗时也常把牵引绳叫 lead。
+petshop|dog tag|宠物身份牌|Can you put my phone number on the dog tag?|能把我的电话号码刻在狗牌上吗？
+petshop|harness|胸背带|Can I try this harness on my dog?|我能给狗试一下这件胸背带吗？
+petshop|muzzle|嘴套|Do you have this muzzle in another size?|这款嘴套有别的尺寸吗？
+petshop|flea comb|除蚤梳|Is this a flea comb or a regular comb?|这是除蚤梳还是普通梳子？
+petshop|pet brush|宠物毛刷|Which pet brush would you recommend for a long-haired cat?|长毛猫你推荐哪种宠物毛刷？
+petshop|poop bag|拾便袋|Do you have an extra poop bag?|你有多余的拾便袋吗？
+petshop|puppy pad|宠物尿垫|How many puppy pads are in this pack?|这包宠物尿垫有多少片？
+petshop|recovery cone|宠物防舔圈|My dog keeps bumping into things with the recovery cone on.|我的狗戴上防舔圈就老撞到东西。|口语中常简称 the cone。
+petshop|kibble|宠物干粮|Do you sell this kibble in a smaller bag?|这款宠物干粮有小袋装吗？
+petshop|chew toy|磨牙玩具|How long did that chew toy last?|那个磨牙玩具用了多久？
+petshop|cat wand|逗猫棒|The kitten loves chasing the cat wand.|小猫特别爱追逗猫棒。
+petshop|catnip|猫薄荷|Is there catnip inside this toy?|这个玩具里有猫薄荷吗？
+petshop|food bowl|宠物食盆|Can this food bowl go in the dishwasher?|这个宠物食盆能放进洗碗机吗？
+petshop|fish food|鱼食|Do you have fish food in flakes?|你们有薄片状的鱼食吗？
+petshop|birdcage|鸟笼|Does the birdcage come with a perch?|这个鸟笼配栖木吗？
+#parkday
+petshop|dog|狗|Is it okay if I pet your dog?|我可以摸摸你的狗吗？|pet 作动词时指轻轻抚摸动物。
+petshop|cat|猫|Our cat likes to sit by the window.|我家猫喜欢坐在窗边。
+petshop|puppy|小狗|How old is your puppy?|你家小狗多大了？
+petshop|kitten|小猫|We adopted a kitten last weekend.|我们上周末领养了一只小猫。
+petshop|hamster|仓鼠|Our hamster comes out at night.|我家的仓鼠晚上才出来。
+petshop|rabbit|兔子|Is that a rabbit under the bench?|长椅下面那是一只兔子吗？
+petshop|guinea pig|豚鼠|What's your guinea pig's name?|你家豚鼠叫什么名字？
+petshop|parakeet|长尾小鹦鹉|My parakeet has a bright yellow head.|我养的长尾小鹦鹉脑袋是亮黄色的。
+petshop|goldfish|金鱼|Can you spot the goldfish in the pond?|你能找到池塘里的金鱼吗？
+petshop|turtle|龟|There's a turtle on that log.|那根木头上趴着一只龟。
+petshop|dog biscuit|狗饼干|May I give your dog a dog biscuit?|我可以给你的狗一块狗饼干吗？
+petshop|hula hoop|呼啦圈|Can you keep the hula hoop spinning?|你能让呼啦圈一直转吗？
+petshop|tricycle|三轮童车|He's learning to pedal his tricycle.|他在学蹬三轮童车。
+petshop|wagon|儿童拉车|Can we pull the wagon across the grass?|咱们能拉着小拖车穿过草地吗？
+petshop|balance bike|儿童平衡车|Her balance bike doesn't have pedals.|她的平衡车没有脚踏板。
+petshop|sand mold|沙滩模具|Can I borrow your sand mold to make a castle?|能借你的沙滩模具做个城堡吗？
+petshop|sandbox|沙坑|The kids are playing in the sandbox.|孩子们正在沙坑里玩。
+petshop|swing|秋千|Can you give me a push on the swing?|我荡秋千时你能推我一下吗？
+petshop|slide|滑梯|It's your turn to go down the slide.|轮到你滑滑梯了。
+petshop|seesaw|跷跷板|Want to go on the seesaw with me?|想跟我一起玩跷跷板吗？
+petshop|monkey bars|攀爬横梯|Can you make it across the monkey bars?|你能从攀爬横梯这头荡到那头吗？
+petshop|trampoline|蹦床|Does the trampoline have a net around it?|蹦床周围有网吗？
+petshop|wind-up toy|发条玩具|This wind-up toy doesn't need batteries.|这个发条玩具不用电池。
+petshop|toy drum|玩具鼓|Who gave him that toy drum?|谁送了他那个玩具鼓？
+petshop|balloon|气球|My balloon floated away.|我的气球飘走了。
+#computerkit
+onboarding|computer tower|电脑主机箱|The computer tower is under my desk.|电脑主机箱在我的桌子底下。
+onboarding|motherboard|主板|Does the motherboard have a spare memory slot?|这块主板还有空闲的内存插槽吗？
+onboarding|processor|处理器|Which processor does this laptop use?|这台笔记本用的是什么处理器？
+onboarding|RAM module|内存条|Is there room for another RAM module?|还有位置加一根内存条吗？|也常说 a stick of RAM。
+onboarding|graphics card|显卡|Does this computer have a dedicated graphics card?|这台电脑有独立显卡吗？
+onboarding|hard drive|硬盘|My external hard drive isn't showing up.|电脑上找不到我的移动硬盘。
+onboarding|solid-state drive|固态硬盘|Can I upgrade to a solid-state drive?|能升级成固态硬盘吗？|固态硬盘常简称 SSD。
+onboarding|cooling fan|散热风扇|The cooling fan gets loud during video calls.|视频通话时散热风扇声音很大。
+onboarding|power supply|电源模块|How much would it cost to replace the power supply?|换个电源模块要多少钱？
+onboarding|trackpad|触控板|Can I turn off the trackpad when I use a mouse?|用鼠标时能关掉触控板吗？
+onboarding|space bar|空格键|My space bar keeps sticking.|我的空格键老卡住。
+onboarding|mouse wheel|鼠标滚轮|The mouse wheel won't scroll down.|鼠标滚轮没法往下滚了。
+onboarding|wrist rest|腕托|Do you have a wrist rest for this keyboard?|有没有配这款键盘的腕托？
+onboarding|docking station|扩展坞|Can I connect two monitors to this docking station?|这个扩展坞能接两台显示器吗？
+onboarding|charging dock|充电底座|Did I leave my phone on the charging dock?|我是不是把手机落在充电底座上了？
+apps|modem|调制解调器|Is the modem included in the monthly fee?|月费里包含调制解调器的费用吗？
+onboarding|network switch|网络交换机|We need a network switch with more ports.|我们需要一台端口更多的网络交换机。
+onboarding|Ethernet cable|网线|Could I borrow a longer Ethernet cable?|能借我一根长一点的网线吗？
+onboarding|coaxial cable|同轴电缆|Does the modem come with a coaxial cable?|这个调制解调器配同轴电缆吗？|口语里常简称 coax。
+onboarding|adapter plug|转换插头|Do I need an adapter plug for this outlet?|这个插座需要用转换插头吗？
+onboarding|USB port|USB 接口|Is there a free USB port on your laptop?|你笔记本上有空闲的USB接口吗？
+onboarding|headphone jack|耳机插孔|Does this phone still have a headphone jack?|这款手机还有耳机插孔吗？
+onboarding|circuit board|电路板|The repair shop replaced the circuit board.|维修店换了电路板。
+onboarding|smart plug|智能插座|Can I control this smart plug from my phone?|我能用手机控制这个智能插座吗？
+onboarding|outlet timer|定时插座|I put the desk lamp on an outlet timer.|我给台灯接了个定时插座。
+#avstudio
+meeting|digital camera|数码相机|Can I borrow your digital camera for the event?|活动时能借用你的数码相机吗？
+meeting|instant camera|拍立得相机|Does this instant camera come with film?|这台即时成像相机附带相纸吗？
+meeting|action camera|运动相机|Can I mount an action camera on this bike?|这辆自行车能装运动相机吗？
+meeting|film camera|胶片相机|My dad still uses a film camera.|我爸现在还用胶片相机。
+meeting|drone|无人机|Did you shoot that overhead view with a drone?|那段俯拍是用无人机拍的吗？
+meeting|tripod|三脚架|Can you lower the tripod a little?|能把三脚架调低一点吗？
+meeting|camera lens|相机镜头|Does this camera lens fit my camera body?|这个镜头适配我的机身吗？
+meeting|lens cap|镜头盖|I left the lens cap in my pocket.|我把镜头盖放在口袋里了。
+meeting|camera strap|相机背带|Can you shorten the camera strap for me?|能帮我把相机背带调短一点吗？
+meeting|film roll|胶卷|Where can I get this film roll developed?|这卷胶卷在哪儿能冲洗？|也常说 a roll of film。
+meeting|photo booth strip|大头贴照片条|Can we get another copy of the photo booth strip?|能再印一份大头贴照片条吗？
+meeting|flash unit|外置闪光灯|Does the flash unit need separate batteries?|这个外置闪光灯需要单独装电池吗？
+meeting|reflector|反光板|Could you hold the reflector a little higher?|能把反光板举高一点吗？
+meeting|ring light|环形补光灯|I use a ring light for video calls.|我视频通话时用环形补光灯。
+meeting|softbox|柔光箱|Let's put the softbox to the left of the camera.|把柔光箱放在相机左边吧。
+meeting|backdrop|摄影背景布|Do you have a plain white backdrop?|你们有纯白的背景布吗？
+meeting|gimbal|手持云台|Will this gimbal work with my phone?|这个云台适配我的手机吗？
+meeting|teleprompter|提词器|Can you slow down the teleprompter?|能把提词器调慢一点吗？
+meeting|microphone stand|麦克风支架|The microphone stand keeps sliding down.|麦克风支架老是往下滑。
+conference|lapel mic|领夹麦克风|Could I get a lapel mic instead?|能换成领夹麦克风吗？|现场也可能听到 lav mic，指领夹式麦克风。
+meeting|mixing console|调音台|Who's running the mixing console today?|今天谁负责调音台？
+meeting|amplifier|功放|Is the amplifier switched on?|功放开了吗？
+meeting|subwoofer|低音炮|There's a low hum coming from the subwoofer.|低音炮里传出低沉的嗡嗡声。
+meeting|cassette tape|盒式磁带|I found an old cassette tape in a drawer.|我在抽屉里发现了一盘旧磁带。
+meeting|CD player|光盘播放器|Does this car have a CD player?|这辆车有CD播放器吗？
+#desktools
+class|ink cartridge|墨囊|Which ink cartridges fit this fountain pen?|这支钢笔用哪种墨囊？
+class|ink bottle|墨水瓶|The cap on my ink bottle is stuck.|我的墨水瓶盖拧不开了。
+class|gel pen|中性笔|Can I borrow a black gel pen?|能借支黑色中性笔吗？
+class|ballpoint pen|圆珠笔|This ballpoint pen has run out of ink.|这支圆珠笔没油了。
+class|mechanical pencil|自动铅笔|What size lead does this mechanical pencil take?|这支自动铅笔用多粗的笔芯？
+class|pencil lead|替换铅芯|Do you have any extra pencil lead?|有多余的铅笔芯吗？
+class|pencil grip|握笔器|This pencil grip keeps slipping off.|这个握笔器老往下滑。
+class|correction fluid|涂改液|Has the correction fluid dried yet?|涂改液干了吗？
+class|staple remover|起钉器|Does anyone have a staple remover?|谁有起钉器？
+class|paper fastener|两脚钉|I used a brass paper fastener to hold the pages together.|我用黄铜两脚钉把这几页纸固定在一起。
+class|paper cutter|裁纸刀|Where's the paper cutter in this office?|办公室的裁纸刀在哪儿？
+class|graph paper|方格纸|Can I get a sheet of graph paper?|能给我一张方格纸吗？
+class|loose-leaf paper|活页纸|We need more loose-leaf paper for the binders.|活页夹得再添点活页纸。
+class|construction paper|彩色卡纸|Do you have blue construction paper?|有蓝色的手工卡纸吗？
+class|tracing paper|描图纸|I put tracing paper over the drawing.|我把描图纸盖在图上。
+class|graphing calculator|图形计算器|Can I use a graphing calculator on the test?|考试可以用图形计算器吗？
+class|compass|圆规|I need a compass to draw a circle.|我需要圆规画个圆。|在文具店里 compass 可以指圆规，在户外也可以指指南针。
+class|protractor|量角器|Can I borrow your protractor to measure this angle?|能借你的量角器量一下这个角吗？
+class|set square|三角尺|Use a set square to draw a right angle.|用三角尺画一个直角。
+class|stencil|镂空模板|Do you have a stencil with different shapes?|有带不同形状的镂空模板吗？
+class|index tab|索引贴|I marked the page with an index tab.|我在那一页贴了索引贴。
+class|file divider|分隔页|Put a file divider between the two sections.|在这两部分之间放一张分隔页。
+class|bookmark|书签|I left my bookmark in the library book.|我把书签落在图书馆借的书里了。
+class|chalk|粉笔|We're out of chalk in this classroom.|这间教室没粉笔了。
+class|hourglass|沙漏|Flip the hourglass over when you're ready.|准备好了就把沙漏倒过来。
+#workdevices
+onboarding|SIM ejector tool|取卡针|Does anyone have a SIM ejector tool?|谁有取卡针？
+onboarding|phone grip|手机指环扣|My phone grip came off the case.|手机指环扣从壳上掉下来了。
+onboarding|selfie stick|自拍杆|Could you fold up the selfie stick?|能把自拍杆收起来吗？
+onboarding|fitness tracker|运动手环|My fitness tracker isn't syncing with my phone.|我的运动手环和手机同步不了。
+onboarding|digital photo frame|电子相框|Can I send pictures to this digital photo frame from my phone?|我能从手机往这个电子相框里发照片吗？
+conference|podium|讲台|I left my notes on the podium.|我把讲稿落在讲台上了。
+onboarding|projector screen|投影幕|Can you pull down the projector screen?|能把投影幕拉下来吗？
+conference|laser pointer|激光笔|The laser pointer needs a new battery.|激光笔该换电池了。
+onboarding|flip chart|挂纸板|Let's write everyone's ideas on the flip chart.|把大家的想法写到挂纸板上吧。
+onboarding|nameplate|姓名牌|My name is spelled wrong on the nameplate.|桌牌上我的名字拼错了。
+onboarding|photocopier|复印机|The photocopier is out of paper.|复印机没纸了。|办公室里常直接说 the copier。
+onboarding|shredder|碎纸机|The shredder is jammed again.|碎纸机又卡纸了。
+onboarding|laminator|塑封机|Is the laminator warmed up yet?|塑封机预热好了吗？
+onboarding|time clock|打卡机|The time clock didn't register my punch.|打卡机没记上我这次打卡。
+onboarding|desk calendar|台历|I'll mark the deadline on my desk calendar.|我把截止日期标在台历上。
+conference|business card|名片|May I have your business card?|能给我一张您的名片吗？
+onboarding|rubber stamp|橡皮印章|Do we have a rubber stamp for incoming mail?|我们有收件用的橡皮印章吗？
+onboarding|ink pad|印台|The ink pad has dried out.|印台干了。
+onboarding|portable radio|便携收音机|Does this portable radio run on batteries?|这台便携收音机用电池吗？
+cash|receipt printer|凭条打印机|The receipt printer needs a new roll of paper.|小票打印机要换一卷纸。
+onboarding|self-checkout kiosk|自助结账机|The self-checkout kiosk won't scan this item.|自助结账机扫不出这件商品。
+onboarding|battery charger|电池充电器|Can I borrow your battery charger overnight?|能借你的电池充电器用一晚吗？
+onboarding|alligator clip|鳄鱼夹|I need a pair of small alligator clips.|我需要一对小鳄鱼夹。
+onboarding|LED|发光二极管|The green LED is blinking.|绿色指示灯在闪。|LED 在电子设备里指发光二极管，按字母逐个读。
+onboarding|battery holder|电池座|One of the springs in the battery holder is loose.|电池座里有根弹簧松了。
 `.trim();
 
 // 新词按任务放入原课程，避免在长词表末尾单独生成只有一张卡的练习。
@@ -1058,6 +1526,24 @@ const dailyTopics={
 };
 
 const communityTopics={
+  "streetcars": "街头常见车型",
+  "workfleet": "工程车与骑行出行",
+  "autocare": "汽车零件与养护",
+  "tripgear": "机场、客舱与酒店",
+  "railair": "换乘与飞行",
+  "waterways": "船只与水上出行",
+  "roadsigns": "街道设施与路标",
+  "bikefix": "自行车零件与维修",
+  "examroom": "诊室与医院用品",
+  "recovery": "康复、眼耳与牙科",
+  "nursery": "宝宝洗护与出门",
+  "familykit": "家庭用品与幼儿玩具",
+  "petgoods": "养宠日用品",
+  "parkday": "宠物与户外玩耍",
+  "computerkit": "电脑与网络设备",
+  "avstudio": "摄影与音视频",
+  "desktools": "书写与办公文具",
+  "workdevices": "办公室与随身设备",
   "condiments": "酱料与香草",
   "bakepantry": "调味粉与烘焙原料",
   "grains": "杂粮豆类与抹酱",

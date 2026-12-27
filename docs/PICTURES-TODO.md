@@ -1,6 +1,6 @@
 # 一起给生活用品补图 · Picture checklist
 
-**1,863 / 3,000 · 62.1%**　待补 **1,137** remaining · 本期已收录 **850** of 1,987 planned objects
+**2,313 / 3,000 · 77.1%**　待补 **687** remaining · 本期已收录 **1,300** of 1,987 planned objects
 
 [按词或编号搜索并认领 · Find a picture](https://dhtm6188-dot.github.io/field-english/pictures.html) · [待补 CSV · Open list](pictures-todo.csv) · [全部编号 · Full plan](../data/picture-plan.csv) · [已收录 · Completed](https://dhtm6188-dot.github.io/field-english/pictures.html?status=done)
 
@@ -32,35 +32,35 @@ Pick an ID and check open issues first. Join an existing thread or [open a pictu
 | [鱼肉蛋奶 · Meat and dairy](https://dhtm6188-dot.github.io/field-english/pictures.html?group=protein&status=done) | 60 / 60 | 0 |
 | [常用衣物与配饰 · Clothes and accessories](https://dhtm6188-dot.github.io/field-english/pictures.html?group=clothing&status=done) | 47 / 47 | 0 |
 | [衣物部件与纺织 · Garment details](https://dhtm6188-dot.github.io/field-english/pictures.html?group=seams) | 26 / 34 | 8 |
-| [婴幼儿用品 · Baby essentials](https://dhtm6188-dot.github.io/field-english/pictures.html?group=baby) | 7 / 39 | 32 |
-| [玩具与亲子游戏 · Toys and games](https://dhtm6188-dot.github.io/field-english/pictures.html?group=toys) | 0 / 42 | 42 |
-| [养宠物 · Pet care](https://dhtm6188-dot.github.io/field-english/pictures.html?group=pets) | 1 / 37 | 36 |
-| [诊室与居家康复 · Clinic and recovery](https://dhtm6188-dot.github.io/field-english/pictures.html?group=clinic) | 4 / 45 | 41 |
-| [眼耳与牙科用品 · Vision and hearing and dental care](https://dhtm6188-dot.github.io/field-english/pictures.html?group=optical) | 1 / 13 | 12 |
+| [婴幼儿用品 · Baby essentials](https://dhtm6188-dot.github.io/field-english/pictures.html?group=baby&status=done) | 39 / 39 | 0 |
+| [玩具与亲子游戏 · Toys and games](https://dhtm6188-dot.github.io/field-english/pictures.html?group=toys) | 29 / 42 | 13 |
+| [养宠物 · Pet care](https://dhtm6188-dot.github.io/field-english/pictures.html?group=pets&status=done) | 37 / 37 | 0 |
+| [诊室与居家康复 · Clinic and recovery](https://dhtm6188-dot.github.io/field-english/pictures.html?group=clinic&status=done) | 45 / 45 | 0 |
+| [眼耳与牙科用品 · Vision and hearing and dental care](https://dhtm6188-dot.github.io/field-english/pictures.html?group=optical&status=done) | 13 / 13 | 0 |
 | [五金与常见耗材 · Hardware](https://dhtm6188-dot.github.io/field-english/pictures.html?group=hardware) | 6 / 34 | 28 |
 | [家居维修与装修 · Home repairs](https://dhtm6188-dot.github.io/field-english/pictures.html?group=repair) | 0 / 39 | 39 |
 | [院子与园艺材料 · Gardening supplies](https://dhtm6188-dot.github.io/field-english/pictures.html?group=plants) | 0 / 20 | 20 |
-| [书写与文具 · Stationery](https://dhtm6188-dot.github.io/field-english/pictures.html?group=stationery) | 4 / 28 | 24 |
-| [校园与办公 · School and office](https://dhtm6188-dot.github.io/field-english/pictures.html?group=campus) | 1 / 36 | 35 |
+| [书写与文具 · Stationery](https://dhtm6188-dot.github.io/field-english/pictures.html?group=stationery&status=done) | 28 / 28 | 0 |
+| [校园与办公 · School and office](https://dhtm6188-dot.github.io/field-english/pictures.html?group=campus) | 16 / 36 | 20 |
 | [美术与手工 · Arts and crafts](https://dhtm6188-dot.github.io/field-english/pictures.html?group=art) | 0 / 38 | 38 |
-| [自然科学课堂 · Science classroom](https://dhtm6188-dot.github.io/field-english/pictures.html?group=lab) | 0 / 27 | 27 |
-| [手机与电脑配件 · Phones and computers](https://dhtm6188-dot.github.io/field-english/pictures.html?group=device) | 2 / 29 | 27 |
-| [摄影与影音 · Photography and audio](https://dhtm6188-dot.github.io/field-english/pictures.html?group=mediawork) | 1 / 27 | 26 |
-| [商店与付款 · Retail and payments](https://dhtm6188-dot.github.io/field-english/pictures.html?group=checkout) | 4 / 29 | 25 |
-| [邮寄与搬家 · Mail and moving](https://dhtm6188-dot.github.io/field-english/pictures.html?group=delivery) | 4 / 14 | 10 |
+| [自然科学课堂 · Science classroom](https://dhtm6188-dot.github.io/field-english/pictures.html?group=lab) | 6 / 27 | 21 |
+| [手机与电脑配件 · Phones and computers](https://dhtm6188-dot.github.io/field-english/pictures.html?group=device&status=done) | 29 / 29 | 0 |
+| [摄影与影音 · Photography and audio](https://dhtm6188-dot.github.io/field-english/pictures.html?group=mediawork&status=done) | 27 / 27 | 0 |
+| [商店与付款 · Retail and payments](https://dhtm6188-dot.github.io/field-english/pictures.html?group=checkout) | 6 / 29 | 23 |
+| [邮寄与搬家 · Mail and moving](https://dhtm6188-dot.github.io/field-english/pictures.html?group=delivery) | 9 / 14 | 5 |
 | [餐厅与外卖 · Eating out](https://dhtm6188-dot.github.io/field-english/pictures.html?group=eatout) | 16 / 29 | 13 |
 | [点餐常见菜品 · Menu favorites](https://dhtm6188-dot.github.io/field-english/pictures.html?group=menu) | 0 / 34 | 34 |
 | [点心与街边小吃 · Dim sum and street food](https://dhtm6188-dot.github.io/field-english/pictures.html?group=asianfood) | 0 / 30 | 30 |
 | [甜食与烘焙 · Sweet treats](https://dhtm6188-dot.github.io/field-english/pictures.html?group=treats) | 0 / 27 | 27 |
-| [街上常见的车 · Vehicles](https://dhtm6188-dot.github.io/field-english/pictures.html?group=vehicles) | 0 / 39 | 39 |
-| [养车与道路设施 · Car care and roads](https://dhtm6188-dot.github.io/field-english/pictures.html?group=motoring) | 0 / 31 | 31 |
-| [旅行与住店 · Travel and lodging](https://dhtm6188-dot.github.io/field-english/pictures.html?group=travel) | 6 / 30 | 24 |
-| [水陆空交通 · Trains and ships and aircraft](https://dhtm6188-dot.github.io/field-english/pictures.html?group=transport) | 0 / 38 | 38 |
+| [街上常见的车 · Vehicles](https://dhtm6188-dot.github.io/field-english/pictures.html?group=vehicles&status=done) | 39 / 39 | 0 |
+| [养车与道路设施 · Car care and roads](https://dhtm6188-dot.github.io/field-english/pictures.html?group=motoring&status=done) | 31 / 31 | 0 |
+| [旅行与住店 · Travel and lodging](https://dhtm6188-dot.github.io/field-english/pictures.html?group=travel&status=done) | 30 / 30 | 0 |
+| [水陆空交通 · Trains and ships and aircraft](https://dhtm6188-dot.github.io/field-english/pictures.html?group=transport&status=done) | 38 / 38 | 0 |
 | [球类运动 · Ball sports](https://dhtm6188-dot.github.io/field-english/pictures.html?group=sport) | 0 / 32 | 32 |
 | [健身与冰雪运动 · Fitness and winter sports](https://dhtm6188-dot.github.io/field-english/pictures.html?group=exercise) | 0 / 35 | 35 |
-| [沙滩与露营 · Beach and camping](https://dhtm6188-dot.github.io/field-english/pictures.html?group=outside) | 1 / 46 | 45 |
+| [沙滩与露营 · Beach and camping](https://dhtm6188-dot.github.io/field-english/pictures.html?group=outside) | 7 / 46 | 39 |
 | [乐器与排练 · Music and rehearsal](https://dhtm6188-dot.github.io/field-english/pictures.html?group=music) | 0 / 50 | 50 |
-| [社区与公共设施 · Neighborhood fixtures](https://dhtm6188-dot.github.io/field-english/pictures.html?group=street) | 0 / 34 | 34 |
+| [社区与公共设施 · Neighborhood fixtures](https://dhtm6188-dot.github.io/field-english/pictures.html?group=street) | 26 / 34 | 8 |
 | [节日与聚会 · Celebrations](https://dhtm6188-dot.github.io/field-english/pictures.html?group=celebrate) | 2 / 26 | 24 |
 | [公园与街道植物 · Trees and shrubs](https://dhtm6188-dot.github.io/field-english/pictures.html?group=trees) | 0 / 40 | 40 |
 | [花店与阳台植物 · Flowers and houseplants](https://dhtm6188-dot.github.io/field-english/pictures.html?group=flowers) | 0 / 39 | 39 |
@@ -71,8 +71,8 @@ Pick an ID and check open issues first. Join an existing thread or [open a pictu
 | [超市配料区 · Pantry extras](https://dhtm6188-dot.github.io/field-english/pictures.html?group=pantryplus&status=done) | 26 / 26 | 0 |
 | [休闲和修补 · Hobbies and repairs](https://dhtm6188-dot.github.io/field-english/pictures.html?group=hobbytools) | 2 / 15 | 13 |
 | [洗衣店与衣物保养 · Laundromat and clothing care](https://dhtm6188-dot.github.io/field-english/pictures.html?group=laundromat&status=done) | 23 / 23 | 0 |
-| [照明与家庭设备 · Home power and lighting](https://dhtm6188-dot.github.io/field-english/pictures.html?group=power) | 2 / 18 | 16 |
-| [自行车修理 · Bike repairs](https://dhtm6188-dot.github.io/field-english/pictures.html?group=bikeparts) | 0 / 27 | 27 |
+| [照明与家庭设备 · Home power and lighting](https://dhtm6188-dot.github.io/field-english/pictures.html?group=power) | 6 / 18 | 12 |
+| [自行车修理 · Bike repairs](https://dhtm6188-dot.github.io/field-english/pictures.html?group=bikeparts&status=done) | 27 / 27 | 0 |
 | [商超与厨房包装 · Grocery packaging](https://dhtm6188-dot.github.io/field-english/pictures.html?group=packaging&status=done) | 20 / 20 | 0 |
 | [厨房电器与餐具 · Cookware and small appliances](https://dhtm6188-dot.github.io/field-english/pictures.html?group=kitchenmore&status=done) | 8 / 8 | 0 |
 
@@ -148,77 +148,12 @@ Pick an ID and check open issues first. Join an existing thread or [open a pictu
 | P0725 | velvet | 天鹅绒 |
 | P0726 | felt | 毛毡 |
 
-### 婴幼儿用品 · Baby essentials
-
-[查认领与投稿 · Check issues and contribute](https://dhtm6188-dot.github.io/field-english/pictures.html?group=baby)
-
-| ID | English | 中文 |
-| --- | --- | --- |
-| P0729 | changing pad | 换尿布垫 |
-| P0730 | diaper pail | 尿布桶 |
-| P0735 | baby bathtub | 婴儿浴盆 |
-| P0736 | bath thermometer | 水温计 |
-| P0737 | crib | 婴儿床 |
-| P0738 | bassinet | 婴儿摇篮床 |
-| P0739 | crib mobile | 婴儿床挂铃 |
-| P0740 | playpen | 围栏床 |
-| P0741 | baby monitor | 婴儿监视器 |
-| P0742 | swaddle | 襁褓 |
-| P0743 | sleep sack | 婴儿睡袋 |
-| P0744 | onesie | 婴儿连体衣 |
-| P0745 | booties | 婴儿软鞋 |
-| P0746 | baby gate | 儿童安全门 |
-| P0747 | stroller | 婴儿车 |
-| P0748 | baby carrier | 婴儿背带 |
-| P0749 | car seat | 儿童安全座椅 |
-| P0750 | booster seat | 增高坐垫 |
-| P0751 | high chair | 儿童餐椅 |
-| P0752 | potty | 儿童便盆 |
-| P0753 | corner protector | 防撞角 |
-| P0755 | play mat | 爬行垫 |
-| P0756 | pacifier | 安抚奶嘴 |
-| P0757 | baby bottle | 奶瓶 |
-| P0758 | bottle nipple | 奶嘴 |
-| P0759 | bottle warmer | 温奶器 |
-| P0760 | breast pump | 吸奶器 |
-| P0761 | formula | 婴儿配方奶粉 |
-| P0762 | sippy cup | 学饮杯 |
-| P0763 | bib | 围嘴 |
-| P0764 | burp cloth | 拍嗝巾 |
-| P0765 | teether | 磨牙胶 |
-
 ### 玩具与亲子游戏 · Toys and games
 
 [查认领与投稿 · Check issues and contribute](https://dhtm6188-dot.github.io/field-english/pictures.html?group=toys)
 
 | ID | English | 中文 |
 | --- | --- | --- |
-| P0766 | rattle | 拨浪鼓 |
-| P0767 | rubber duck | 小黄鸭 |
-| P0768 | doll | 洋娃娃 |
-| P0769 | dollhouse | 娃娃屋 |
-| P0770 | puppet | 手偶 |
-| P0771 | toy car | 玩具汽车 |
-| P0772 | train set | 玩具火车套装 |
-| P0773 | action figure | 人偶模型 |
-| P0774 | stacking rings | 套圈塔 |
-| P0775 | spinning top | 陀螺 |
-| P0776 | yo-yo | 悠悠球 |
-| P0777 | marbles | 玻璃弹珠 |
-| P0778 | kite | 风筝 |
-| P0779 | bubble wand | 吹泡泡棒 |
-| P0780 | kaleidoscope | 万花筒 |
-| P0781 | hula hoop | 呼啦圈 |
-| P0782 | tricycle | 三轮童车 |
-| P0783 | wagon | 儿童拉车 |
-| P0784 | balance bike | 儿童平衡车 |
-| P0785 | sand mold | 沙滩模具 |
-| P0786 | sandbox | 沙坑 |
-| P0787 | swing | 秋千 |
-| P0788 | slide | 滑梯 |
-| P0789 | seesaw | 跷跷板 |
-| P0790 | monkey bars | 攀爬横梯 |
-| P0791 | trampoline | 蹦床 |
 | P0792 | chessboard | 国际象棋棋盘 |
 | P0793 | pawn | 兵棋子 |
 | P0794 | dominoes | 多米诺骨牌 |
@@ -226,125 +161,12 @@ Pick an ID and check open issues first. Join an existing thread or [open a pictu
 | P0796 | mahjong tiles | 麻将牌 |
 | P0797 | bingo card | 宾果卡 |
 | P0798 | puzzle cube | 魔方 |
-| P0799 | wind-up toy | 发条玩具 |
 | P0800 | play dough | 彩泥 |
 | P0801 | finger paint | 手指画颜料 |
 | P0802 | coloring book | 涂色本 |
-| P0803 | toy drum | 玩具鼓 |
-| P0804 | balloon | 气球 |
 | P0805 | party hat | 派对帽 |
 | P0806 | party horn | 派对吹卷 |
 | P0807 | beanbag | 沙包 |
-
-### 养宠物 · Pet care
-
-[查认领与投稿 · Check issues and contribute](https://dhtm6188-dot.github.io/field-english/pictures.html?group=pets)
-
-| ID | English | 中文 |
-| --- | --- | --- |
-| P0808 | dog | 狗 |
-| P0809 | cat | 猫 |
-| P0810 | puppy | 小狗 |
-| P0811 | kitten | 小猫 |
-| P0812 | hamster | 仓鼠 |
-| P0813 | rabbit | 兔子 |
-| P0814 | guinea pig | 豚鼠 |
-| P0815 | parakeet | 长尾小鹦鹉 |
-| P0816 | goldfish | 金鱼 |
-| P0817 | turtle | 龟 |
-| P0819 | dog crate | 狗笼 |
-| P0820 | kennel | 狗屋 |
-| P0821 | dog bed | 狗窝 |
-| P0822 | litter box | 猫砂盆 |
-| P0823 | cat litter | 猫砂 |
-| P0824 | litter scoop | 猫砂铲 |
-| P0825 | cat tree | 猫爬架 |
-| P0826 | scratching post | 猫抓柱 |
-| P0827 | pet gate | 宠物围栏 |
-| P0828 | leash | 牵引绳 |
-| P0829 | dog tag | 宠物身份牌 |
-| P0830 | harness | 胸背带 |
-| P0831 | muzzle | 嘴套 |
-| P0832 | flea comb | 除蚤梳 |
-| P0833 | pet brush | 宠物毛刷 |
-| P0834 | poop bag | 拾便袋 |
-| P0835 | puppy pad | 宠物尿垫 |
-| P0836 | recovery cone | 宠物防舔圈 |
-| P0837 | kibble | 宠物干粮 |
-| P0838 | dog biscuit | 狗饼干 |
-| P0839 | chew toy | 磨牙玩具 |
-| P0840 | cat wand | 逗猫棒 |
-| P0841 | catnip | 猫薄荷 |
-| P0842 | food bowl | 宠物食盆 |
-| P0843 | fish food | 鱼食 |
-| P0844 | birdcage | 鸟笼 |
-
-### 诊室与居家康复 · Clinic and recovery
-
-[查认领与投稿 · Check issues and contribute](https://dhtm6188-dot.github.io/field-english/pictures.html?group=clinic)
-
-| ID | English | 中文 |
-| --- | --- | --- |
-| P0845 | tongue depressor | 压舌板 |
-| P0846 | otoscope | 耳镜 |
-| P0847 | reflex hammer | 叩诊锤 |
-| P0848 | exam table | 检查床 |
-| P0849 | hospital gown | 病号服 |
-| P0850 | wristband | 腕带 |
-| P0851 | stretcher | 担架 |
-| P0852 | hospital bed | 病床 |
-| P0853 | bedpan | 便盆 |
-| P0854 | syringe | 注射器 |
-| P0855 | vial | 药剂瓶 |
-| P0856 | ampoule | 安瓿瓶 |
-| P0857 | IV bag | 输液袋 |
-| P0858 | IV pole | 输液架 |
-| P0859 | tourniquet | 止血带 |
-| P0860 | specimen cup | 标本杯 |
-| P0861 | swab | 采样拭子 |
-| P0863 | pulse oximeter | 指夹血氧仪 |
-| P0864 | glucose meter | 血糖仪 |
-| P0865 | test strip | 试纸 |
-| P0866 | lancet | 采血针 |
-| P0867 | nebulizer | 雾化器 |
-| P0868 | oxygen tank | 氧气瓶 |
-| P0869 | oxygen mask | 氧气面罩 |
-| P0870 | CPAP machine | 睡眠呼吸机 |
-| P0871 | defibrillator | 除颤器 |
-| P0872 | heart monitor | 心电监护仪 |
-| P0873 | splint | 夹板 |
-| P0874 | cast | 石膏固定套 |
-| P0875 | arm sling | 吊臂带 |
-| P0876 | wrist brace | 护腕 |
-| P0877 | ankle brace | 护踝 |
-| P0878 | neck brace | 颈托 |
-| P0879 | compression socks | 压力袜 |
-| P0880 | shower chair | 洗澡椅 |
-| P0881 | grab bar | 安全扶手 |
-| P0883 | cough syrup | 止咳糖浆 |
-| P0885 | gel cap | 软胶囊 |
-| P0887 | saline solution | 生理盐水 |
-| P0888 | pregnancy test | 验孕棒 |
-| P0889 | condom | 避孕套 |
-
-### 眼耳与牙科用品 · Vision and hearing and dental care
-
-[查认领与投稿 · Check issues and contribute](https://dhtm6188-dot.github.io/field-english/pictures.html?group=optical)
-
-| ID | English | 中文 |
-| --- | --- | --- |
-| P0890 | reading glasses | 老花镜 |
-| P0891 | contact lens | 隐形眼镜 |
-| P0893 | lens cloth | 眼镜布 |
-| P0894 | eyeglass frame | 眼镜框 |
-| P0895 | nose pad | 眼镜鼻托 |
-| P0896 | eye chart | 视力表 |
-| P0897 | hearing aid | 助听器 |
-| P0898 | eye patch | 眼罩贴 |
-| P0899 | dental mirror | 口镜 |
-| P0900 | dental chair | 牙科椅 |
-| P0901 | braces | 牙套 |
-| P0902 | retainer | 保持器 |
 
 ### 五金与常见耗材 · Hardware
 
@@ -454,44 +276,12 @@ Pick an ID and check open issues first. Join an existing thread or [open a pictu
 | P0994 | solar light | 太阳能灯 |
 | P0995 | fire pit | 户外火盆 |
 
-### 书写与文具 · Stationery
-
-[查认领与投稿 · Check issues and contribute](https://dhtm6188-dot.github.io/field-english/pictures.html?group=stationery)
-
-| ID | English | 中文 |
-| --- | --- | --- |
-| P0996 | ink cartridge | 墨囊 |
-| P0997 | ink bottle | 墨水瓶 |
-| P0998 | gel pen | 中性笔 |
-| P0999 | ballpoint pen | 圆珠笔 |
-| P1000 | mechanical pencil | 自动铅笔 |
-| P1001 | pencil lead | 替换铅芯 |
-| P1002 | pencil grip | 握笔器 |
-| P1003 | correction fluid | 涂改液 |
-| P1004 | staple remover | 起钉器 |
-| P1005 | paper fastener | 两脚钉 |
-| P1006 | paper cutter | 裁纸刀 |
-| P1007 | graph paper | 方格纸 |
-| P1008 | loose-leaf paper | 活页纸 |
-| P1009 | construction paper | 彩色卡纸 |
-| P1010 | tracing paper | 描图纸 |
-| P1011 | graphing calculator | 图形计算器 |
-| P1012 | compass | 圆规 |
-| P1013 | protractor | 量角器 |
-| P1014 | set square | 三角尺 |
-| P1015 | stencil | 镂空模板 |
-| P1016 | index tab | 索引贴 |
-| P1018 | file divider | 分隔页 |
-| P1021 | bookmark | 书签 |
-| P1023 | chalk | 粉笔 |
-
 ### 校园与办公 · School and office
 
 [查认领与投稿 · Check issues and contribute](https://dhtm6188-dot.github.io/field-english/pictures.html?group=campus)
 
 | ID | English | 中文 |
 | --- | --- | --- |
-| P1024 | school bus | 校车 |
 | P1025 | school uniform | 校服 |
 | P1027 | combination lock | 密码锁 |
 | P1028 | diploma | 毕业证书 |
@@ -508,24 +298,10 @@ Pick an ID and check open issues first. Join an existing thread or [open a pictu
 | P1039 | answer sheet | 答题卡 |
 | P1040 | flashcards | 单词卡 |
 | P1041 | abacus | 算盘 |
-| P1042 | hourglass | 沙漏 |
 | P1043 | chalkboard | 黑板 |
 | P1044 | board eraser | 板擦 |
 | P1045 | trophy | 奖杯 |
 | P1046 | medal | 奖牌 |
-| P1047 | podium | 讲台 |
-| P1048 | projector screen | 投影幕 |
-| P1049 | laser pointer | 激光笔 |
-| P1050 | flip chart | 挂式白板 |
-| P1051 | nameplate | 姓名牌 |
-| P1052 | photocopier | 复印机 |
-| P1053 | shredder | 碎纸机 |
-| P1054 | laminator | 塑封机 |
-| P1055 | time clock | 打卡机 |
-| P1056 | desk calendar | 台历 |
-| P1057 | business card | 名片 |
-| P1058 | rubber stamp | 橡皮印章 |
-| P1059 | ink pad | 印台 |
 
 ### 美术与手工 · Arts and crafts
 
@@ -596,82 +372,9 @@ Pick an ID and check open issues first. Join an existing thread or [open a pictu
 | P1113 | lab coat | 实验服 |
 | P1114 | balance scale | 天平 |
 | P1115 | solar panel | 太阳能板 |
-| P1116 | electric motor | 电动机 |
-| P1117 | gear | 齿轮 |
-| P1118 | circuit board | 电路板 |
-| P1119 | LED | 发光二极管 |
 | P1120 | resistor | 电阻器 |
 | P1121 | capacitor | 电容器 |
-| P1122 | toggle switch | 拨动开关 |
-| P1123 | alligator clip | 鳄鱼夹 |
 | P1124 | magnet wire | 漆包线 |
-
-### 手机与电脑配件 · Phones and computers
-
-[查认领与投稿 · Check issues and contribute](https://dhtm6188-dot.github.io/field-english/pictures.html?group=device)
-
-| ID | English | 中文 |
-| --- | --- | --- |
-| P1125 | computer tower | 电脑主机箱 |
-| P1126 | motherboard | 主板 |
-| P1127 | processor | 处理器 |
-| P1128 | memory stick | 内存条 |
-| P1129 | graphics card | 显卡 |
-| P1130 | hard drive | 硬盘 |
-| P1131 | solid-state drive | 固态硬盘 |
-| P1132 | cooling fan | 散热风扇 |
-| P1133 | power supply | 电源模块 |
-| P1134 | trackpad | 触控板 |
-| P1135 | space bar | 空格键 |
-| P1136 | mouse wheel | 鼠标滚轮 |
-| P1137 | wrist rest | 腕托 |
-| P1140 | docking station | 扩展坞 |
-| P1141 | charging dock | 充电底座 |
-| P1142 | SIM ejector tool | 取卡针 |
-| P1143 | phone grip | 手机指环扣 |
-| P1144 | selfie stick | 自拍杆 |
-| P1145 | fitness tracker | 运动手环 |
-| P1146 | digital photo frame | 电子相框 |
-| P1147 | modem | 调制解调器 |
-| P1148 | network switch | 网络交换机 |
-| P1149 | Ethernet cable | 网线 |
-| P1150 | coaxial cable | 同轴电缆 |
-| P1151 | adapter plug | 转换插头 |
-| P1152 | USB port | USB 接口 |
-| P1153 | headphone jack | 耳机插孔 |
-
-### 摄影与影音 · Photography and audio
-
-[查认领与投稿 · Check issues and contribute](https://dhtm6188-dot.github.io/field-english/pictures.html?group=mediawork)
-
-| ID | English | 中文 |
-| --- | --- | --- |
-| P1154 | digital camera | 数码相机 |
-| P1155 | instant camera | 拍立得相机 |
-| P1156 | action camera | 运动相机 |
-| P1157 | film camera | 胶片相机 |
-| P1158 | drone | 无人机 |
-| P1159 | tripod | 三脚架 |
-| P1160 | camera lens | 相机镜头 |
-| P1161 | lens cap | 镜头盖 |
-| P1162 | camera strap | 相机背带 |
-| P1164 | film roll | 胶卷 |
-| P1165 | photo booth strip | 大头贴照片条 |
-| P1166 | flash unit | 外置闪光灯 |
-| P1167 | reflector | 反光板 |
-| P1168 | ring light | 环形补光灯 |
-| P1169 | softbox | 柔光箱 |
-| P1170 | backdrop | 摄影背景布 |
-| P1171 | gimbal | 手持云台 |
-| P1172 | teleprompter | 提词器 |
-| P1173 | microphone stand | 麦克风支架 |
-| P1174 | lapel mic | 领夹麦克风 |
-| P1175 | mixing console | 调音台 |
-| P1176 | amplifier | 功放 |
-| P1177 | subwoofer | 低音炮 |
-| P1178 | cassette tape | 盒式磁带 |
-| P1179 | CD player | 光盘播放器 |
-| P1180 | portable radio | 便携收音机 |
 
 ### 商店与付款 · Retail and payments
 
@@ -680,9 +383,7 @@ Pick an ID and check open issues first. Join an existing thread or [open a pictu
 | ID | English | 中文 |
 | --- | --- | --- |
 | P1181 | checkout counter | 收银台 |
-| P1183 | receipt printer | 小票打印机 |
 | P1184 | checkout divider | 结账分隔棒 |
-| P1185 | self-checkout kiosk | 自助结账机 |
 | P1186 | security tag | 防盗扣 |
 | P1187 | shelf label | 货架标签 |
 | P1188 | coupon | 优惠券 |
@@ -714,13 +415,8 @@ Pick an ID and check open issues first. Join an existing thread or [open a pictu
 | P1210 | postcard | 明信片 |
 | P1212 | packing slip | 装箱单 |
 | P1213 | shipping label | 快递面单 |
-| P1215 | dolly | 平板搬运车 |
 | P1216 | moving blanket | 搬家保护毯 |
-| P1217 | pallet | 货运托盘 |
-| P1218 | forklift | 叉车 |
-| P1219 | pallet jack | 手动液压搬运车 |
 | P1221 | shrink wrap | 热缩膜 |
-| P1223 | shipping container | 集装箱 |
 
 ### 餐厅与外卖 · Eating out
 
@@ -854,166 +550,6 @@ Pick an ID and check open issues first. Join an existing thread or [open a pictu
 | P1342 | fudge | 软巧克力糖 |
 | P1343 | granola bar | 谷物棒 |
 
-### 街上常见的车 · Vehicles
-
-[查认领与投稿 · Check issues and contribute](https://dhtm6188-dot.github.io/field-english/pictures.html?group=vehicles)
-
-| ID | English | 中文 |
-| --- | --- | --- |
-| P1344 | sedan | 轿车 |
-| P1345 | hatchback | 掀背车 |
-| P1346 | station wagon | 旅行车 |
-| P1347 | SUV | 运动型多用途车 |
-| P1348 | convertible | 敞篷车 |
-| P1349 | coupe | 双门轿跑车 |
-| P1350 | limousine | 加长礼宾车 |
-| P1351 | sports car | 跑车 |
-| P1352 | golf cart | 高尔夫球车 |
-| P1353 | go-kart | 卡丁车 |
-| P1354 | ambulance | 救护车 |
-| P1355 | fire engine | 消防车 |
-| P1356 | police car | 警车 |
-| P1357 | garbage truck | 垃圾车 |
-| P1358 | street sweeper | 扫路车 |
-| P1359 | snowplow | 除雪车 |
-| P1360 | mail truck | 邮车 |
-| P1361 | delivery van | 送货面包车 |
-| P1362 | food truck | 餐车 |
-| P1363 | tractor | 拖拉机 |
-| P1364 | dump truck | 自卸卡车 |
-| P1365 | cement mixer | 混凝土搅拌车 |
-| P1366 | tanker truck | 罐车 |
-| P1367 | semi-truck | 半挂卡车 |
-| P1368 | crane | 起重机 |
-| P1369 | excavator | 挖掘机 |
-| P1370 | bulldozer | 推土机 |
-| P1371 | steamroller | 压路机 |
-| P1372 | backhoe | 反铲装载机 |
-| P1373 | motorhome | 自行式房车 |
-| P1374 | camper trailer | 拖挂式房车 |
-| P1375 | sidecar | 摩托车边斗 |
-| P1376 | moped | 轻便摩托车 |
-| P1377 | cargo bike | 载货自行车 |
-| P1378 | tandem bike | 双人自行车 |
-| P1379 | mountain bike | 山地车 |
-| P1380 | folding bike | 折叠自行车 |
-| P1381 | unicycle | 独轮脚踏车 |
-| P1382 | pedicab | 人力三轮车 |
-
-### 养车与道路设施 · Car care and roads
-
-[查认领与投稿 · Check issues and contribute](https://dhtm6188-dot.github.io/field-english/pictures.html?group=motoring)
-
-| ID | English | 中文 |
-| --- | --- | --- |
-| P1383 | gas cap | 油箱盖 |
-| P1384 | charging station | 充电桩 |
-| P1385 | car jack | 千斤顶 |
-| P1386 | jack stand | 千斤顶支架 |
-| P1387 | tire gauge | 胎压计 |
-| P1388 | spare tire | 备胎 |
-| P1389 | hubcap | 轮毂盖 |
-| P1390 | lug nut | 轮毂螺母 |
-| P1391 | valve stem | 气门嘴 |
-| P1392 | tire tread | 轮胎花纹 |
-| P1393 | exhaust pipe | 排气管 |
-| P1394 | catalytic converter | 三元催化器 |
-| P1395 | oil filter | 机油滤芯 |
-| P1396 | dipstick | 机油尺 |
-| P1397 | fuse box | 保险丝盒 |
-| P1398 | coolant | 冷却液 |
-| P1399 | motor oil | 机油 |
-| P1400 | washer fluid | 玻璃水 |
-| P1401 | sun visor | 遮阳板 |
-| P1402 | glove compartment | 手套箱 |
-| P1403 | center console | 中央控制台 |
-| P1404 | cup holder | 杯架 |
-| P1405 | floor mat | 脚垫 |
-| P1406 | parking brake | 驻车制动器 |
-| P1407 | guardrail | 护栏 |
-| P1408 | road barrier | 路障 |
-| P1409 | reflector post | 反光柱 |
-| P1410 | street sign | 路名牌 |
-| P1411 | traffic camera | 交通摄像头 |
-| P1412 | streetlight | 路灯 |
-| P1413 | storm drain | 雨水篦子 |
-
-### 旅行与住店 · Travel and lodging
-
-[查认领与投稿 · Check issues and contribute](https://dhtm6188-dot.github.io/field-english/pictures.html?group=travel)
-
-| ID | English | 中文 |
-| --- | --- | --- |
-| P1414 | baggage tag | 行李条 |
-| P1415 | baggage claim ticket | 行李提取凭证 |
-| P1416 | luggage cart | 行李推车 |
-| P1417 | metal detector | 金属探测门 |
-| P1418 | windsock | 风向袋 |
-| P1419 | airport shuttle | 机场接驳车 |
-| P1420 | overhead bin | 头顶行李舱 |
-| P1421 | tray table | 小桌板 |
-| P1422 | armrest | 扶手 |
-| P1423 | window shade | 遮光板 |
-| P1424 | seat pocket | 座椅背袋 |
-| P1425 | air sickness bag | 晕机袋 |
-| P1426 | life vest | 救生衣 |
-| P1427 | reading light | 阅读灯 |
-| P1428 | safety card | 安全须知卡 |
-| P1429 | boarding stairs | 登机梯 |
-| P1430 | luggage scale | 行李秤 |
-| P1436 | room key card | 酒店房卡 |
-| P1437 | do not disturb sign | 请勿打扰挂牌 |
-| P1439 | service bell | 服务铃 |
-| P1440 | minibar | 迷你吧 |
-| P1441 | valet ticket | 代客泊车凭条 |
-| P1442 | housekeeping cart | 客房清洁推车 |
-| P1443 | room service tray | 送餐托盘 |
-
-### 水陆空交通 · Trains and ships and aircraft
-
-[查认领与投稿 · Check issues and contribute](https://dhtm6188-dot.github.io/field-english/pictures.html?group=transport)
-
-| ID | English | 中文 |
-| --- | --- | --- |
-| P1444 | locomotive | 火车头 |
-| P1445 | freight train | 货运列车 |
-| P1446 | high-speed train | 高铁列车 |
-| P1447 | monorail | 单轨列车 |
-| P1448 | cable car | 缆车 |
-| P1449 | gondola lift | 吊厢式缆车 |
-| P1450 | railroad track | 铁轨 |
-| P1451 | railroad crossing gate | 铁路道口栏杆 |
-| P1452 | platform screen door | 站台屏蔽门 |
-| P1453 | ticket validator | 验票机 |
-| P1454 | helicopter | 直升机 |
-| P1455 | hot-air balloon | 热气球 |
-| P1456 | glider | 滑翔机 |
-| P1457 | parachute | 降落伞 |
-| P1458 | seaplane | 水上飞机 |
-| P1459 | propeller | 螺旋桨 |
-| P1460 | jet engine | 喷气发动机 |
-| P1461 | airplane wing | 机翼 |
-| P1462 | runway light | 跑道灯 |
-| P1463 | cruise ship | 邮轮 |
-| P1464 | cargo ship | 货轮 |
-| P1465 | tugboat | 拖船 |
-| P1466 | yacht | 游艇 |
-| P1467 | sailboat | 帆船 |
-| P1468 | speedboat | 快艇 |
-| P1469 | rowboat | 划艇 |
-| P1470 | submarine | 潜水艇 |
-| P1471 | hovercraft | 气垫船 |
-| P1472 | jet ski | 水上摩托 |
-| P1473 | anchor | 船锚 |
-| P1474 | buoy | 浮标 |
-| P1475 | life ring | 救生圈 |
-| P1476 | lifeboat | 救生艇 |
-| P1477 | oar | 船桨 |
-| P1478 | sail | 船帆 |
-| P1479 | mast | 桅杆 |
-| P1480 | rudder | 船舵 |
-| P1481 | ship's wheel | 船舵轮 |
-
 ### 球类运动 · Ball sports
 
 [查认领与投稿 · Check issues and contribute](https://dhtm6188-dot.github.io/field-english/pictures.html?group=sport)
@@ -1104,16 +640,10 @@ Pick an ID and check open issues first. Join an existing thread or [open a pictu
 | P1549 | swim cap | 泳帽 |
 | P1550 | swim goggles | 泳镜 |
 | P1551 | swim fins | 脚蹼 |
-| P1552 | snorkel | 呼吸管 |
 | P1553 | diving mask | 潜水面镜 |
 | P1554 | kickboard | 浮板 |
 | P1555 | pool noodle | 泡沫浮条 |
-| P1556 | inflatable raft | 充气筏 |
 | P1557 | beach ball | 沙滩球 |
-| P1558 | surfboard | 冲浪板 |
-| P1559 | paddleboard | 桨板 |
-| P1560 | kayak | 皮划艇 |
-| P1561 | canoe | 独木舟 |
 | P1562 | beach umbrella | 沙滩伞 |
 | P1563 | beach chair | 沙滩椅 |
 | P1564 | sandcastle | 沙堡 |
@@ -1210,33 +740,7 @@ Pick an ID and check open issues first. Join an existing thread or [open a pictu
 
 | ID | English | 中文 |
 | --- | --- | --- |
-| P1645 | bus shelter | 公交候车亭 |
-| P1646 | bus stop sign | 公交站牌 |
-| P1647 | bus bench | 车站长椅 |
-| P1648 | bike lane divider | 自行车道隔离桩 |
-| P1649 | street clock | 街头大钟 |
-| P1650 | newspaper box | 报刊箱 |
-| P1651 | mail collection box | 公共邮筒 |
-| P1652 | phone booth | 电话亭 |
-| P1653 | payphone | 公用电话 |
-| P1654 | public trash can | 公共垃圾桶 |
-| P1655 | drinking fountain | 直饮水台 |
-| P1656 | parking pay station | 停车缴费机 |
-| P1657 | elevator button | 电梯按钮 |
-| P1658 | handrail | 栏杆扶手 |
-| P1659 | wheelchair ramp | 轮椅坡道 |
-| P1660 | emergency exit sign | 安全出口标志 |
-| P1661 | fire alarm | 火灾警报器 |
-| P1662 | fire hose | 消防水带 |
-| P1663 | fire sprinkler | 消防喷淋头 |
-| P1664 | emergency light | 应急灯 |
-| P1665 | security camera | 监控摄像头 |
-| P1666 | convex mirror | 道路凸面镜 |
-| P1667 | wet floor sign | 小心地滑警示牌 |
-| P1668 | warning tape | 警戒带 |
-| P1669 | traffic baton | 交通指挥棒 |
 | P1670 | banner | 横幅 |
-| P1671 | billboard | 广告牌 |
 | P1672 | awning | 遮阳篷 |
 | P1673 | shop sign | 店铺招牌 |
 | P1674 | sandwich board | 人字广告牌 |
@@ -1448,47 +952,9 @@ Pick an ID and check open issues first. Join an existing thread or [open a pictu
 | P1918 | halogen bulb | 卤素灯泡 |
 | P1919 | LED strip | 灯带 |
 | P1920 | lantern battery | 方形手提灯电池 |
-| P1922 | battery holder | 电池座 |
-| P1923 | battery charger | 电池充电器 |
-| P1924 | smart plug | 智能插座 |
-| P1925 | outlet timer | 定时插座 |
 | P1927 | boiler | 锅炉 |
 | P1928 | furnace | 暖气炉 |
 | P1929 | sump pump | 集水坑排水泵 |
 | P1930 | water softener | 软水机 |
 | P1931 | septic tank | 化粪池 |
 | P1932 | air duct | 通风管道 |
-
-### 自行车修理 · Bike repairs
-
-[查认领与投稿 · Check issues and contribute](https://dhtm6188-dot.github.io/field-english/pictures.html?group=bikeparts)
-
-| ID | English | 中文 |
-| --- | --- | --- |
-| P1933 | handlebar grip | 车把套 |
-| P1934 | brake lever | 刹车把 |
-| P1935 | shifter | 变速手柄 |
-| P1936 | bike basket | 自行车车筐 |
-| P1937 | bike light | 自行车灯 |
-| P1938 | rear rack | 自行车后架 |
-| P1939 | mudguard | 挡泥板 |
-| P1940 | kickstand | 脚撑 |
-| P1941 | child bike seat | 自行车儿童座椅 |
-| P1942 | seat post | 座管 |
-| P1943 | pedal | 脚踏板 |
-| P1944 | crank | 曲柄 |
-| P1945 | chainring | 牙盘 |
-| P1946 | derailleur | 拨链器 |
-| P1947 | spoke | 辐条 |
-| P1948 | wheel rim | 轮圈 |
-| P1949 | inner tube | 内胎 |
-| P1950 | tire lever | 撬胎棒 |
-| P1951 | patch kit | 补胎套装 |
-| P1952 | chain lubricant | 链条油 |
-| P1953 | spoke wrench | 辐条扳手 |
-| P1954 | bottle cage | 水壶架 |
-| P1955 | saddlebag | 车座包 |
-| P1956 | bike trailer | 自行车拖车 |
-| P1957 | training wheels | 辅助轮 |
-| P1958 | bike stand | 自行车维修架 |
-| P1959 | bike computer | 自行车码表 |

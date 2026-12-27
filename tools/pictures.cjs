@@ -55,6 +55,8 @@ const overlap=[...distinct].filter(s=>lexicon.has(s)).length;
 const matched=words.filter(w=>lexicon.get(norm(w.en))?.some(([,z])=>z.split('、').includes(w.zh))).length;
 const packs=lessons.reduce((v,l)=>v+l.packs.length,0);
 const count=fmt(words.length), illustrated=fmt(illustratedWords.length), objects=fmt(tiles.length-actions);
+const sceneCount=lessons.length;
+const exchanges=lessons.reduce((sum,l)=>sum+l.lines.length,0);
 const marks=fmt(Object.values(pictureWords).flat().length);
 const groupsByName=new Map();
 for(const l of lessons)groupsByName.set(l.group,(groupsByName.get(l.group)||0)+l.items.length);
@@ -64,10 +66,17 @@ function banner(text,line){
   return text.replace(re,`<!-- picture-progress -->\n${line}\n<!-- end-picture-progress -->`);
 }
 publish('README.md',banner(en,`**${summary} objects illustrated** · [${missing} pictures still needed](docs/PICTURES-TODO.md) · [Find or claim an object](${board}) · [Open CSV](docs/pictures-todo.csv)`)
+  .replace(/\d+ illustrated situations/,sceneCount+' illustrated situations')
+  .replace(/\d+ scenes\*\*/,sceneCount+' scenes**')
+  .replace(/\d+ conversational exchanges/,exchanges+' conversational exchanges')
   .replace(/[\d,]+ of 3,000 distinct objects/,n+' of 3,000 distinct objects')
   .replace(/Together they contain [\d,]+ cards/,'Together they contain '+count+' cards'));
 publish('README.zh-CN.md',banner(cn,`**已配图 ${summary}** · [待补 ${missing} 种](docs/PICTURES-TODO.md) · [搜索、查认领和投稿](${board}) · [待补 CSV](docs/pictures-todo.csv)`)
   .replace(/[\d,]+ \/ 3,000 种配图物品/,n+' / 3,000 种配图物品')
+  .replace(/\d+ 个生活场景/,sceneCount+' 个生活场景')
+  .replace(/\d+ 张场景图/,sceneCount+' 张场景图')
+  .replace(/\d+ 个场景共/,sceneCount+' 个场景共')
+  .replace(/\d+ 轮对话、\d+ 道现场挑战/,exchanges+' 轮对话、'+sceneCount+' 道现场挑战')
   .replace(/当前合计 [\d,]+ 种/,'当前合计 '+n+' 种')
   .replace(/[\d,]+ 个可点标记。另有 [\d,]+ 张物品图卡和 [\d,]+ 张动作图卡/,`${marks} 个可点标记。另有 ${objects} 张物品图卡和 ${actions} 张动作图卡`)
   .replace(/合计对应 [\d,]+ 张课程词卡/,'合计对应 '+illustrated+' 张课程词卡')

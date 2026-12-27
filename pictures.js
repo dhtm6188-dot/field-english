@@ -8,7 +8,12 @@
   const res=await fetch('data/picture-plan.csv');
   if(!res.ok)throw Error(res.status);
   const rows=picturePlan(await res.text(),objectKeys,objectKey);
-  const lookup=new Map(illustratedWords.map(w=>[objectKey(w),w]));
+  // Prefer the numbered tile when the same object is also a hotspot in a scene.
+  const lookup=new Map();
+  for(const w of illustratedWords){
+    const key=objectKey(w);
+    if(key && (w.tile || !lookup.has(key)))lookup.set(key,w);
+  }
   const total=objectKeys.size,open=rows.filter(o=>!o.done).length;
   get('meter').textContent=`已配图 ${format(total)} / 3,000 illustrated · ${(total/30).toFixed(1)}%　待补 ${format(open)} remaining`;
   document.querySelector('progress').value=total;
@@ -45,7 +50,7 @@
       actions.className='actions';
       if(o.done){
         const w=lookup.get(o.key);
-        const dest=w.tile?'deck/'+w.tile.sheet:'atlas';
+        const dest=w.tile?'deck/'+w.tile.sheet:'lesson/'+w.lesson+'/picture';
         link(actions,'已收录 · Study'+(w.tile?' #'+(w.tile.slot+1):'')+' →','index.html#'+dest);
       }else{
         link(actions,'查认领 · Issues',endpoint+'?q='+encodeURIComponent('is:issue is:open '+o.id));

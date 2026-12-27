@@ -50,64 +50,6 @@ P0723,lace trim,蕾丝花边,Garment details,衣物部件与纺织,seams
 P0724,denim,牛仔布,Garment details,衣物部件与纺织,seams
 P0725,velvet,天鹅绒,Garment details,衣物部件与纺织,seams
 P0726,felt,毛毡,Garment details,衣物部件与纺织,seams
-P0729,changing pad,换尿布垫,Baby essentials,婴幼儿用品,baby
-P0730,diaper pail,尿布桶,Baby essentials,婴幼儿用品,baby
-P0735,baby bathtub,婴儿浴盆,Baby essentials,婴幼儿用品,baby
-P0736,bath thermometer,水温计,Baby essentials,婴幼儿用品,baby
-P0737,crib,婴儿床,Baby essentials,婴幼儿用品,baby
-P0738,bassinet,婴儿摇篮床,Baby essentials,婴幼儿用品,baby
-P0739,crib mobile,婴儿床挂铃,Baby essentials,婴幼儿用品,baby
-P0740,playpen,围栏床,Baby essentials,婴幼儿用品,baby
-P0741,baby monitor,婴儿监视器,Baby essentials,婴幼儿用品,baby
-P0742,swaddle,襁褓,Baby essentials,婴幼儿用品,baby
-P0743,sleep sack,婴儿睡袋,Baby essentials,婴幼儿用品,baby
-P0744,onesie,婴儿连体衣,Baby essentials,婴幼儿用品,baby
-P0745,booties,婴儿软鞋,Baby essentials,婴幼儿用品,baby
-P0746,baby gate,儿童安全门,Baby essentials,婴幼儿用品,baby
-P0747,stroller,婴儿车,Baby essentials,婴幼儿用品,baby
-P0748,baby carrier,婴儿背带,Baby essentials,婴幼儿用品,baby
-P0749,car seat,儿童安全座椅,Baby essentials,婴幼儿用品,baby
-P0750,booster seat,增高坐垫,Baby essentials,婴幼儿用品,baby
-P0751,high chair,儿童餐椅,Baby essentials,婴幼儿用品,baby
-P0752,potty,儿童便盆,Baby essentials,婴幼儿用品,baby
-P0753,corner protector,防撞角,Baby essentials,婴幼儿用品,baby
-P0755,play mat,爬行垫,Baby essentials,婴幼儿用品,baby
-P0756,pacifier,安抚奶嘴,Baby essentials,婴幼儿用品,baby
-P0757,baby bottle,奶瓶,Baby essentials,婴幼儿用品,baby
-P0758,bottle nipple,奶嘴,Baby essentials,婴幼儿用品,baby
-P0759,bottle warmer,温奶器,Baby essentials,婴幼儿用品,baby
-P0760,breast pump,吸奶器,Baby essentials,婴幼儿用品,baby
-P0761,formula,婴儿配方奶粉,Baby essentials,婴幼儿用品,baby
-P0762,sippy cup,学饮杯,Baby essentials,婴幼儿用品,baby
-P0763,bib,围嘴,Baby essentials,婴幼儿用品,baby
-P0764,burp cloth,拍嗝巾,Baby essentials,婴幼儿用品,baby
-P0765,teether,磨牙胶,Baby essentials,婴幼儿用品,baby
-P0766,rattle,拨浪鼓,Toys and games,玩具与亲子游戏,toys
-P0767,rubber duck,小黄鸭,Toys and games,玩具与亲子游戏,toys
-P0768,doll,洋娃娃,Toys and games,玩具与亲子游戏,toys
-P0769,dollhouse,娃娃屋,Toys and games,玩具与亲子游戏,toys
-P0770,puppet,手偶,Toys and games,玩具与亲子游戏,toys
-P0771,toy car,玩具汽车,Toys and games,玩具与亲子游戏,toys
-P0772,train set,玩具火车套装,Toys and games,玩具与亲子游戏,toys
-P0773,action figure,人偶模型,Toys and games,玩具与亲子游戏,toys
-P0774,stacking rings,套圈塔,Toys and games,玩具与亲子游戏,toys
-P0775,spinning top,陀螺,Toys and games,玩具与亲子游戏,toys
-P0776,yo-yo,悠悠球,Toys and games,玩具与亲子游戏,toys
-P0777,marbles,玻璃弹珠,Toys and games,玩具与亲子游戏,toys
-P0778,kite,风筝,Toys and games,玩具与亲子游戏,toys
-P0779,bubble wand,吹泡泡棒,Toys and games,玩具与亲子游戏,toys
-P0780,kaleidoscope,万花筒,Toys and games,玩具与亲子游戏,toys
-P0781,hula hoop,呼啦圈,Toys and games,玩具与亲子游戏,toys
-P0782,tricycle,三轮童车,Toys and games,玩具与亲子游戏,toys
-P0783,wagon,儿童拉车,Toys and games,玩具与亲子游戏,toys
-P0784,balance bike,儿童平衡车,Toys and games,玩具与亲子游戏,toys
-P0785,sand mold,沙滩模具,Toys and games,玩具与亲子游戏,toys
-P0786,sandbox,沙坑,Toys and games,玩具与亲子游戏,toys
-P0787,swing,秋千,Toys and games,玩具与亲子游戏,toys
-P0788,slide,滑梯,Toys and games,玩具与亲子游戏,toys
-P0789,seesaw,跷跷板,Toys and games,玩具与亲子游戏,toys
-P0790,monkey bars,攀爬横梯,Toys and games,玩具与亲子游戏,toys
-P0791,trampoline,蹦床,Toys and games,玩具与亲子游戏,toys
 P0792,chessboard,国际象棋棋盘,Toys and games,玩具与亲子游戏,toys
 P0793,pawn,兵棋子,Toys and games,玩具与亲子游戏,toys
 P0794,dominoes,多米诺骨牌,Toys and games,玩具与亲子游戏,toys
@@ -115,104 +57,12 @@ P0795,checkers,西洋跳棋,Toys and games,玩具与亲子游戏,toys
 P0796,mahjong tiles,麻将牌,Toys and games,玩具与亲子游戏,toys
 P0797,bingo card,宾果卡,Toys and games,玩具与亲子游戏,toys
 P0798,puzzle cube,魔方,Toys and games,玩具与亲子游戏,toys
-P0799,wind-up toy,发条玩具,Toys and games,玩具与亲子游戏,toys
 P0800,play dough,彩泥,Toys and games,玩具与亲子游戏,toys
 P0801,finger paint,手指画颜料,Toys and games,玩具与亲子游戏,toys
 P0802,coloring book,涂色本,Toys and games,玩具与亲子游戏,toys
-P0803,toy drum,玩具鼓,Toys and games,玩具与亲子游戏,toys
-P0804,balloon,气球,Toys and games,玩具与亲子游戏,toys
 P0805,party hat,派对帽,Toys and games,玩具与亲子游戏,toys
 P0806,party horn,派对吹卷,Toys and games,玩具与亲子游戏,toys
 P0807,beanbag,沙包,Toys and games,玩具与亲子游戏,toys
-P0808,dog,狗,Pet care,养宠物,pets
-P0809,cat,猫,Pet care,养宠物,pets
-P0810,puppy,小狗,Pet care,养宠物,pets
-P0811,kitten,小猫,Pet care,养宠物,pets
-P0812,hamster,仓鼠,Pet care,养宠物,pets
-P0813,rabbit,兔子,Pet care,养宠物,pets
-P0814,guinea pig,豚鼠,Pet care,养宠物,pets
-P0815,parakeet,长尾小鹦鹉,Pet care,养宠物,pets
-P0816,goldfish,金鱼,Pet care,养宠物,pets
-P0817,turtle,龟,Pet care,养宠物,pets
-P0819,dog crate,狗笼,Pet care,养宠物,pets
-P0820,kennel,狗屋,Pet care,养宠物,pets
-P0821,dog bed,狗窝,Pet care,养宠物,pets
-P0822,litter box,猫砂盆,Pet care,养宠物,pets
-P0823,cat litter,猫砂,Pet care,养宠物,pets
-P0824,litter scoop,猫砂铲,Pet care,养宠物,pets
-P0825,cat tree,猫爬架,Pet care,养宠物,pets
-P0826,scratching post,猫抓柱,Pet care,养宠物,pets
-P0827,pet gate,宠物围栏,Pet care,养宠物,pets
-P0828,leash,牵引绳,Pet care,养宠物,pets
-P0829,dog tag,宠物身份牌,Pet care,养宠物,pets
-P0830,harness,胸背带,Pet care,养宠物,pets
-P0831,muzzle,嘴套,Pet care,养宠物,pets
-P0832,flea comb,除蚤梳,Pet care,养宠物,pets
-P0833,pet brush,宠物毛刷,Pet care,养宠物,pets
-P0834,poop bag,拾便袋,Pet care,养宠物,pets
-P0835,puppy pad,宠物尿垫,Pet care,养宠物,pets
-P0836,recovery cone,宠物防舔圈,Pet care,养宠物,pets
-P0837,kibble,宠物干粮,Pet care,养宠物,pets
-P0838,dog biscuit,狗饼干,Pet care,养宠物,pets
-P0839,chew toy,磨牙玩具,Pet care,养宠物,pets
-P0840,cat wand,逗猫棒,Pet care,养宠物,pets
-P0841,catnip,猫薄荷,Pet care,养宠物,pets
-P0842,food bowl,宠物食盆,Pet care,养宠物,pets
-P0843,fish food,鱼食,Pet care,养宠物,pets
-P0844,birdcage,鸟笼,Pet care,养宠物,pets
-P0845,tongue depressor,压舌板,Clinic and recovery,诊室与居家康复,clinic
-P0846,otoscope,耳镜,Clinic and recovery,诊室与居家康复,clinic
-P0847,reflex hammer,叩诊锤,Clinic and recovery,诊室与居家康复,clinic
-P0848,exam table,检查床,Clinic and recovery,诊室与居家康复,clinic
-P0849,hospital gown,病号服,Clinic and recovery,诊室与居家康复,clinic
-P0850,wristband,腕带,Clinic and recovery,诊室与居家康复,clinic
-P0851,stretcher,担架,Clinic and recovery,诊室与居家康复,clinic
-P0852,hospital bed,病床,Clinic and recovery,诊室与居家康复,clinic
-P0853,bedpan,便盆,Clinic and recovery,诊室与居家康复,clinic
-P0854,syringe,注射器,Clinic and recovery,诊室与居家康复,clinic
-P0855,vial,药剂瓶,Clinic and recovery,诊室与居家康复,clinic
-P0856,ampoule,安瓿瓶,Clinic and recovery,诊室与居家康复,clinic
-P0857,IV bag,输液袋,Clinic and recovery,诊室与居家康复,clinic
-P0858,IV pole,输液架,Clinic and recovery,诊室与居家康复,clinic
-P0859,tourniquet,止血带,Clinic and recovery,诊室与居家康复,clinic
-P0860,specimen cup,标本杯,Clinic and recovery,诊室与居家康复,clinic
-P0861,swab,采样拭子,Clinic and recovery,诊室与居家康复,clinic
-P0863,pulse oximeter,指夹血氧仪,Clinic and recovery,诊室与居家康复,clinic
-P0864,glucose meter,血糖仪,Clinic and recovery,诊室与居家康复,clinic
-P0865,test strip,试纸,Clinic and recovery,诊室与居家康复,clinic
-P0866,lancet,采血针,Clinic and recovery,诊室与居家康复,clinic
-P0867,nebulizer,雾化器,Clinic and recovery,诊室与居家康复,clinic
-P0868,oxygen tank,氧气瓶,Clinic and recovery,诊室与居家康复,clinic
-P0869,oxygen mask,氧气面罩,Clinic and recovery,诊室与居家康复,clinic
-P0870,CPAP machine,睡眠呼吸机,Clinic and recovery,诊室与居家康复,clinic
-P0871,defibrillator,除颤器,Clinic and recovery,诊室与居家康复,clinic
-P0872,heart monitor,心电监护仪,Clinic and recovery,诊室与居家康复,clinic
-P0873,splint,夹板,Clinic and recovery,诊室与居家康复,clinic
-P0874,cast,石膏固定套,Clinic and recovery,诊室与居家康复,clinic
-P0875,arm sling,吊臂带,Clinic and recovery,诊室与居家康复,clinic
-P0876,wrist brace,护腕,Clinic and recovery,诊室与居家康复,clinic
-P0877,ankle brace,护踝,Clinic and recovery,诊室与居家康复,clinic
-P0878,neck brace,颈托,Clinic and recovery,诊室与居家康复,clinic
-P0879,compression socks,压力袜,Clinic and recovery,诊室与居家康复,clinic
-P0880,shower chair,洗澡椅,Clinic and recovery,诊室与居家康复,clinic
-P0881,grab bar,安全扶手,Clinic and recovery,诊室与居家康复,clinic
-P0883,cough syrup,止咳糖浆,Clinic and recovery,诊室与居家康复,clinic
-P0885,gel cap,软胶囊,Clinic and recovery,诊室与居家康复,clinic
-P0887,saline solution,生理盐水,Clinic and recovery,诊室与居家康复,clinic
-P0888,pregnancy test,验孕棒,Clinic and recovery,诊室与居家康复,clinic
-P0889,condom,避孕套,Clinic and recovery,诊室与居家康复,clinic
-P0890,reading glasses,老花镜,Vision and hearing and dental care,眼耳与牙科用品,optical
-P0891,contact lens,隐形眼镜,Vision and hearing and dental care,眼耳与牙科用品,optical
-P0893,lens cloth,眼镜布,Vision and hearing and dental care,眼耳与牙科用品,optical
-P0894,eyeglass frame,眼镜框,Vision and hearing and dental care,眼耳与牙科用品,optical
-P0895,nose pad,眼镜鼻托,Vision and hearing and dental care,眼耳与牙科用品,optical
-P0896,eye chart,视力表,Vision and hearing and dental care,眼耳与牙科用品,optical
-P0897,hearing aid,助听器,Vision and hearing and dental care,眼耳与牙科用品,optical
-P0898,eye patch,眼罩贴,Vision and hearing and dental care,眼耳与牙科用品,optical
-P0899,dental mirror,口镜,Vision and hearing and dental care,眼耳与牙科用品,optical
-P0900,dental chair,牙科椅,Vision and hearing and dental care,眼耳与牙科用品,optical
-P0901,braces,牙套,Vision and hearing and dental care,眼耳与牙科用品,optical
-P0902,retainer,保持器,Vision and hearing and dental care,眼耳与牙科用品,optical
 P0903,anchor bolt,地脚螺栓,Hardware,五金与常见耗材,hardware
 P0904,wall plug,膨胀管,Hardware,五金与常见耗材,hardware
 P0905,wing nut,蝶形螺母,Hardware,五金与常见耗材,hardware
@@ -300,31 +150,6 @@ P0992,stepping stone,踏脚石,Gardening supplies,院子与园艺材料,plants
 P0993,garden arch,花园拱门,Gardening supplies,院子与园艺材料,plants
 P0994,solar light,太阳能灯,Gardening supplies,院子与园艺材料,plants
 P0995,fire pit,户外火盆,Gardening supplies,院子与园艺材料,plants
-P0996,ink cartridge,墨囊,Stationery,书写与文具,stationery
-P0997,ink bottle,墨水瓶,Stationery,书写与文具,stationery
-P0998,gel pen,中性笔,Stationery,书写与文具,stationery
-P0999,ballpoint pen,圆珠笔,Stationery,书写与文具,stationery
-P1000,mechanical pencil,自动铅笔,Stationery,书写与文具,stationery
-P1001,pencil lead,替换铅芯,Stationery,书写与文具,stationery
-P1002,pencil grip,握笔器,Stationery,书写与文具,stationery
-P1003,correction fluid,涂改液,Stationery,书写与文具,stationery
-P1004,staple remover,起钉器,Stationery,书写与文具,stationery
-P1005,paper fastener,两脚钉,Stationery,书写与文具,stationery
-P1006,paper cutter,裁纸刀,Stationery,书写与文具,stationery
-P1007,graph paper,方格纸,Stationery,书写与文具,stationery
-P1008,loose-leaf paper,活页纸,Stationery,书写与文具,stationery
-P1009,construction paper,彩色卡纸,Stationery,书写与文具,stationery
-P1010,tracing paper,描图纸,Stationery,书写与文具,stationery
-P1011,graphing calculator,图形计算器,Stationery,书写与文具,stationery
-P1012,compass,圆规,Stationery,书写与文具,stationery
-P1013,protractor,量角器,Stationery,书写与文具,stationery
-P1014,set square,三角尺,Stationery,书写与文具,stationery
-P1015,stencil,镂空模板,Stationery,书写与文具,stationery
-P1016,index tab,索引贴,Stationery,书写与文具,stationery
-P1018,file divider,分隔页,Stationery,书写与文具,stationery
-P1021,bookmark,书签,Stationery,书写与文具,stationery
-P1023,chalk,粉笔,Stationery,书写与文具,stationery
-P1024,school bus,校车,School and office,校园与办公,campus
 P1025,school uniform,校服,School and office,校园与办公,campus
 P1027,combination lock,密码锁,School and office,校园与办公,campus
 P1028,diploma,毕业证书,School and office,校园与办公,campus
@@ -341,24 +166,10 @@ P1038,report card,成绩单,School and office,校园与办公,campus
 P1039,answer sheet,答题卡,School and office,校园与办公,campus
 P1040,flashcards,单词卡,School and office,校园与办公,campus
 P1041,abacus,算盘,School and office,校园与办公,campus
-P1042,hourglass,沙漏,School and office,校园与办公,campus
 P1043,chalkboard,黑板,School and office,校园与办公,campus
 P1044,board eraser,板擦,School and office,校园与办公,campus
 P1045,trophy,奖杯,School and office,校园与办公,campus
 P1046,medal,奖牌,School and office,校园与办公,campus
-P1047,podium,讲台,School and office,校园与办公,campus
-P1048,projector screen,投影幕,School and office,校园与办公,campus
-P1049,laser pointer,激光笔,School and office,校园与办公,campus
-P1050,flip chart,挂式白板,School and office,校园与办公,campus
-P1051,nameplate,姓名牌,School and office,校园与办公,campus
-P1052,photocopier,复印机,School and office,校园与办公,campus
-P1053,shredder,碎纸机,School and office,校园与办公,campus
-P1054,laminator,塑封机,School and office,校园与办公,campus
-P1055,time clock,打卡机,School and office,校园与办公,campus
-P1056,desk calendar,台历,School and office,校园与办公,campus
-P1057,business card,名片,School and office,校园与办公,campus
-P1058,rubber stamp,橡皮印章,School and office,校园与办公,campus
-P1059,ink pad,印台,School and office,校园与办公,campus
 P1060,sketchbook,素描本,Arts and crafts,美术与手工,art
 P1061,easel,画架,Arts and crafts,美术与手工,art
 P1062,canvas,画布,Arts and crafts,美术与手工,art
@@ -415,72 +226,11 @@ P1112,glass rod,玻璃棒,Science classroom,自然科学课堂,lab
 P1113,lab coat,实验服,Science classroom,自然科学课堂,lab
 P1114,balance scale,天平,Science classroom,自然科学课堂,lab
 P1115,solar panel,太阳能板,Science classroom,自然科学课堂,lab
-P1116,electric motor,电动机,Science classroom,自然科学课堂,lab
-P1117,gear,齿轮,Science classroom,自然科学课堂,lab
-P1118,circuit board,电路板,Science classroom,自然科学课堂,lab
-P1119,LED,发光二极管,Science classroom,自然科学课堂,lab
 P1120,resistor,电阻器,Science classroom,自然科学课堂,lab
 P1121,capacitor,电容器,Science classroom,自然科学课堂,lab
-P1122,toggle switch,拨动开关,Science classroom,自然科学课堂,lab
-P1123,alligator clip,鳄鱼夹,Science classroom,自然科学课堂,lab
 P1124,magnet wire,漆包线,Science classroom,自然科学课堂,lab
-P1125,computer tower,电脑主机箱,Phones and computers,手机与电脑配件,device
-P1126,motherboard,主板,Phones and computers,手机与电脑配件,device
-P1127,processor,处理器,Phones and computers,手机与电脑配件,device
-P1128,memory stick,内存条,Phones and computers,手机与电脑配件,device
-P1129,graphics card,显卡,Phones and computers,手机与电脑配件,device
-P1130,hard drive,硬盘,Phones and computers,手机与电脑配件,device
-P1131,solid-state drive,固态硬盘,Phones and computers,手机与电脑配件,device
-P1132,cooling fan,散热风扇,Phones and computers,手机与电脑配件,device
-P1133,power supply,电源模块,Phones and computers,手机与电脑配件,device
-P1134,trackpad,触控板,Phones and computers,手机与电脑配件,device
-P1135,space bar,空格键,Phones and computers,手机与电脑配件,device
-P1136,mouse wheel,鼠标滚轮,Phones and computers,手机与电脑配件,device
-P1137,wrist rest,腕托,Phones and computers,手机与电脑配件,device
-P1140,docking station,扩展坞,Phones and computers,手机与电脑配件,device
-P1141,charging dock,充电底座,Phones and computers,手机与电脑配件,device
-P1142,SIM ejector tool,取卡针,Phones and computers,手机与电脑配件,device
-P1143,phone grip,手机指环扣,Phones and computers,手机与电脑配件,device
-P1144,selfie stick,自拍杆,Phones and computers,手机与电脑配件,device
-P1145,fitness tracker,运动手环,Phones and computers,手机与电脑配件,device
-P1146,digital photo frame,电子相框,Phones and computers,手机与电脑配件,device
-P1147,modem,调制解调器,Phones and computers,手机与电脑配件,device
-P1148,network switch,网络交换机,Phones and computers,手机与电脑配件,device
-P1149,Ethernet cable,网线,Phones and computers,手机与电脑配件,device
-P1150,coaxial cable,同轴电缆,Phones and computers,手机与电脑配件,device
-P1151,adapter plug,转换插头,Phones and computers,手机与电脑配件,device
-P1152,USB port,USB 接口,Phones and computers,手机与电脑配件,device
-P1153,headphone jack,耳机插孔,Phones and computers,手机与电脑配件,device
-P1154,digital camera,数码相机,Photography and audio,摄影与影音,mediawork
-P1155,instant camera,拍立得相机,Photography and audio,摄影与影音,mediawork
-P1156,action camera,运动相机,Photography and audio,摄影与影音,mediawork
-P1157,film camera,胶片相机,Photography and audio,摄影与影音,mediawork
-P1158,drone,无人机,Photography and audio,摄影与影音,mediawork
-P1159,tripod,三脚架,Photography and audio,摄影与影音,mediawork
-P1160,camera lens,相机镜头,Photography and audio,摄影与影音,mediawork
-P1161,lens cap,镜头盖,Photography and audio,摄影与影音,mediawork
-P1162,camera strap,相机背带,Photography and audio,摄影与影音,mediawork
-P1164,film roll,胶卷,Photography and audio,摄影与影音,mediawork
-P1165,photo booth strip,大头贴照片条,Photography and audio,摄影与影音,mediawork
-P1166,flash unit,外置闪光灯,Photography and audio,摄影与影音,mediawork
-P1167,reflector,反光板,Photography and audio,摄影与影音,mediawork
-P1168,ring light,环形补光灯,Photography and audio,摄影与影音,mediawork
-P1169,softbox,柔光箱,Photography and audio,摄影与影音,mediawork
-P1170,backdrop,摄影背景布,Photography and audio,摄影与影音,mediawork
-P1171,gimbal,手持云台,Photography and audio,摄影与影音,mediawork
-P1172,teleprompter,提词器,Photography and audio,摄影与影音,mediawork
-P1173,microphone stand,麦克风支架,Photography and audio,摄影与影音,mediawork
-P1174,lapel mic,领夹麦克风,Photography and audio,摄影与影音,mediawork
-P1175,mixing console,调音台,Photography and audio,摄影与影音,mediawork
-P1176,amplifier,功放,Photography and audio,摄影与影音,mediawork
-P1177,subwoofer,低音炮,Photography and audio,摄影与影音,mediawork
-P1178,cassette tape,盒式磁带,Photography and audio,摄影与影音,mediawork
-P1179,CD player,光盘播放器,Photography and audio,摄影与影音,mediawork
-P1180,portable radio,便携收音机,Photography and audio,摄影与影音,mediawork
 P1181,checkout counter,收银台,Retail and payments,商店与付款,checkout
-P1183,receipt printer,小票打印机,Retail and payments,商店与付款,checkout
 P1184,checkout divider,结账分隔棒,Retail and payments,商店与付款,checkout
-P1185,self-checkout kiosk,自助结账机,Retail and payments,商店与付款,checkout
 P1186,security tag,防盗扣,Retail and payments,商店与付款,checkout
 P1187,shelf label,货架标签,Retail and payments,商店与付款,checkout
 P1188,coupon,优惠券,Retail and payments,商店与付款,checkout
@@ -505,13 +255,8 @@ P1209,safe deposit box,银行保管箱,Retail and payments,商店与付款,check
 P1210,postcard,明信片,Mail and moving,邮寄与搬家,delivery
 P1212,packing slip,装箱单,Mail and moving,邮寄与搬家,delivery
 P1213,shipping label,快递面单,Mail and moving,邮寄与搬家,delivery
-P1215,dolly,平板搬运车,Mail and moving,邮寄与搬家,delivery
 P1216,moving blanket,搬家保护毯,Mail and moving,邮寄与搬家,delivery
-P1217,pallet,货运托盘,Mail and moving,邮寄与搬家,delivery
-P1218,forklift,叉车,Mail and moving,邮寄与搬家,delivery
-P1219,pallet jack,手动液压搬运车,Mail and moving,邮寄与搬家,delivery
 P1221,shrink wrap,热缩膜,Mail and moving,邮寄与搬家,delivery
-P1223,shipping container,集装箱,Mail and moving,邮寄与搬家,delivery
 P1224,menu,菜单,Eating out,餐厅与外卖,eatout
 P1225,menu board,点餐牌,Eating out,餐厅与外卖,eatout
 P1226,reservation sign,预订桌牌,Eating out,餐厅与外卖,eatout
@@ -616,138 +361,6 @@ P1340,wafer,威化饼,Sweet treats,甜食与烘焙,treats
 P1341,fortune cookie,幸运饼干,Sweet treats,甜食与烘焙,treats
 P1342,fudge,软巧克力糖,Sweet treats,甜食与烘焙,treats
 P1343,granola bar,谷物棒,Sweet treats,甜食与烘焙,treats
-P1344,sedan,轿车,Vehicles,街上常见的车,vehicles
-P1345,hatchback,掀背车,Vehicles,街上常见的车,vehicles
-P1346,station wagon,旅行车,Vehicles,街上常见的车,vehicles
-P1347,SUV,运动型多用途车,Vehicles,街上常见的车,vehicles
-P1348,convertible,敞篷车,Vehicles,街上常见的车,vehicles
-P1349,coupe,双门轿跑车,Vehicles,街上常见的车,vehicles
-P1350,limousine,加长礼宾车,Vehicles,街上常见的车,vehicles
-P1351,sports car,跑车,Vehicles,街上常见的车,vehicles
-P1352,golf cart,高尔夫球车,Vehicles,街上常见的车,vehicles
-P1353,go-kart,卡丁车,Vehicles,街上常见的车,vehicles
-P1354,ambulance,救护车,Vehicles,街上常见的车,vehicles
-P1355,fire engine,消防车,Vehicles,街上常见的车,vehicles
-P1356,police car,警车,Vehicles,街上常见的车,vehicles
-P1357,garbage truck,垃圾车,Vehicles,街上常见的车,vehicles
-P1358,street sweeper,扫路车,Vehicles,街上常见的车,vehicles
-P1359,snowplow,除雪车,Vehicles,街上常见的车,vehicles
-P1360,mail truck,邮车,Vehicles,街上常见的车,vehicles
-P1361,delivery van,送货面包车,Vehicles,街上常见的车,vehicles
-P1362,food truck,餐车,Vehicles,街上常见的车,vehicles
-P1363,tractor,拖拉机,Vehicles,街上常见的车,vehicles
-P1364,dump truck,自卸卡车,Vehicles,街上常见的车,vehicles
-P1365,cement mixer,混凝土搅拌车,Vehicles,街上常见的车,vehicles
-P1366,tanker truck,罐车,Vehicles,街上常见的车,vehicles
-P1367,semi-truck,半挂卡车,Vehicles,街上常见的车,vehicles
-P1368,crane,起重机,Vehicles,街上常见的车,vehicles
-P1369,excavator,挖掘机,Vehicles,街上常见的车,vehicles
-P1370,bulldozer,推土机,Vehicles,街上常见的车,vehicles
-P1371,steamroller,压路机,Vehicles,街上常见的车,vehicles
-P1372,backhoe,反铲装载机,Vehicles,街上常见的车,vehicles
-P1373,motorhome,自行式房车,Vehicles,街上常见的车,vehicles
-P1374,camper trailer,拖挂式房车,Vehicles,街上常见的车,vehicles
-P1375,sidecar,摩托车边斗,Vehicles,街上常见的车,vehicles
-P1376,moped,轻便摩托车,Vehicles,街上常见的车,vehicles
-P1377,cargo bike,载货自行车,Vehicles,街上常见的车,vehicles
-P1378,tandem bike,双人自行车,Vehicles,街上常见的车,vehicles
-P1379,mountain bike,山地车,Vehicles,街上常见的车,vehicles
-P1380,folding bike,折叠自行车,Vehicles,街上常见的车,vehicles
-P1381,unicycle,独轮脚踏车,Vehicles,街上常见的车,vehicles
-P1382,pedicab,人力三轮车,Vehicles,街上常见的车,vehicles
-P1383,gas cap,油箱盖,Car care and roads,养车与道路设施,motoring
-P1384,charging station,充电桩,Car care and roads,养车与道路设施,motoring
-P1385,car jack,千斤顶,Car care and roads,养车与道路设施,motoring
-P1386,jack stand,千斤顶支架,Car care and roads,养车与道路设施,motoring
-P1387,tire gauge,胎压计,Car care and roads,养车与道路设施,motoring
-P1388,spare tire,备胎,Car care and roads,养车与道路设施,motoring
-P1389,hubcap,轮毂盖,Car care and roads,养车与道路设施,motoring
-P1390,lug nut,轮毂螺母,Car care and roads,养车与道路设施,motoring
-P1391,valve stem,气门嘴,Car care and roads,养车与道路设施,motoring
-P1392,tire tread,轮胎花纹,Car care and roads,养车与道路设施,motoring
-P1393,exhaust pipe,排气管,Car care and roads,养车与道路设施,motoring
-P1394,catalytic converter,三元催化器,Car care and roads,养车与道路设施,motoring
-P1395,oil filter,机油滤芯,Car care and roads,养车与道路设施,motoring
-P1396,dipstick,机油尺,Car care and roads,养车与道路设施,motoring
-P1397,fuse box,保险丝盒,Car care and roads,养车与道路设施,motoring
-P1398,coolant,冷却液,Car care and roads,养车与道路设施,motoring
-P1399,motor oil,机油,Car care and roads,养车与道路设施,motoring
-P1400,washer fluid,玻璃水,Car care and roads,养车与道路设施,motoring
-P1401,sun visor,遮阳板,Car care and roads,养车与道路设施,motoring
-P1402,glove compartment,手套箱,Car care and roads,养车与道路设施,motoring
-P1403,center console,中央控制台,Car care and roads,养车与道路设施,motoring
-P1404,cup holder,杯架,Car care and roads,养车与道路设施,motoring
-P1405,floor mat,脚垫,Car care and roads,养车与道路设施,motoring
-P1406,parking brake,驻车制动器,Car care and roads,养车与道路设施,motoring
-P1407,guardrail,护栏,Car care and roads,养车与道路设施,motoring
-P1408,road barrier,路障,Car care and roads,养车与道路设施,motoring
-P1409,reflector post,反光柱,Car care and roads,养车与道路设施,motoring
-P1410,street sign,路名牌,Car care and roads,养车与道路设施,motoring
-P1411,traffic camera,交通摄像头,Car care and roads,养车与道路设施,motoring
-P1412,streetlight,路灯,Car care and roads,养车与道路设施,motoring
-P1413,storm drain,雨水篦子,Car care and roads,养车与道路设施,motoring
-P1414,baggage tag,行李条,Travel and lodging,旅行与住店,travel
-P1415,baggage claim ticket,行李提取凭证,Travel and lodging,旅行与住店,travel
-P1416,luggage cart,行李推车,Travel and lodging,旅行与住店,travel
-P1417,metal detector,金属探测门,Travel and lodging,旅行与住店,travel
-P1418,windsock,风向袋,Travel and lodging,旅行与住店,travel
-P1419,airport shuttle,机场接驳车,Travel and lodging,旅行与住店,travel
-P1420,overhead bin,头顶行李舱,Travel and lodging,旅行与住店,travel
-P1421,tray table,小桌板,Travel and lodging,旅行与住店,travel
-P1422,armrest,扶手,Travel and lodging,旅行与住店,travel
-P1423,window shade,遮光板,Travel and lodging,旅行与住店,travel
-P1424,seat pocket,座椅背袋,Travel and lodging,旅行与住店,travel
-P1425,air sickness bag,晕机袋,Travel and lodging,旅行与住店,travel
-P1426,life vest,救生衣,Travel and lodging,旅行与住店,travel
-P1427,reading light,阅读灯,Travel and lodging,旅行与住店,travel
-P1428,safety card,安全须知卡,Travel and lodging,旅行与住店,travel
-P1429,boarding stairs,登机梯,Travel and lodging,旅行与住店,travel
-P1430,luggage scale,行李秤,Travel and lodging,旅行与住店,travel
-P1436,room key card,酒店房卡,Travel and lodging,旅行与住店,travel
-P1437,do not disturb sign,请勿打扰挂牌,Travel and lodging,旅行与住店,travel
-P1439,service bell,服务铃,Travel and lodging,旅行与住店,travel
-P1440,minibar,迷你吧,Travel and lodging,旅行与住店,travel
-P1441,valet ticket,代客泊车凭条,Travel and lodging,旅行与住店,travel
-P1442,housekeeping cart,客房清洁推车,Travel and lodging,旅行与住店,travel
-P1443,room service tray,送餐托盘,Travel and lodging,旅行与住店,travel
-P1444,locomotive,火车头,Trains and ships and aircraft,水陆空交通,transport
-P1445,freight train,货运列车,Trains and ships and aircraft,水陆空交通,transport
-P1446,high-speed train,高铁列车,Trains and ships and aircraft,水陆空交通,transport
-P1447,monorail,单轨列车,Trains and ships and aircraft,水陆空交通,transport
-P1448,cable car,缆车,Trains and ships and aircraft,水陆空交通,transport
-P1449,gondola lift,吊厢式缆车,Trains and ships and aircraft,水陆空交通,transport
-P1450,railroad track,铁轨,Trains and ships and aircraft,水陆空交通,transport
-P1451,railroad crossing gate,铁路道口栏杆,Trains and ships and aircraft,水陆空交通,transport
-P1452,platform screen door,站台屏蔽门,Trains and ships and aircraft,水陆空交通,transport
-P1453,ticket validator,验票机,Trains and ships and aircraft,水陆空交通,transport
-P1454,helicopter,直升机,Trains and ships and aircraft,水陆空交通,transport
-P1455,hot-air balloon,热气球,Trains and ships and aircraft,水陆空交通,transport
-P1456,glider,滑翔机,Trains and ships and aircraft,水陆空交通,transport
-P1457,parachute,降落伞,Trains and ships and aircraft,水陆空交通,transport
-P1458,seaplane,水上飞机,Trains and ships and aircraft,水陆空交通,transport
-P1459,propeller,螺旋桨,Trains and ships and aircraft,水陆空交通,transport
-P1460,jet engine,喷气发动机,Trains and ships and aircraft,水陆空交通,transport
-P1461,airplane wing,机翼,Trains and ships and aircraft,水陆空交通,transport
-P1462,runway light,跑道灯,Trains and ships and aircraft,水陆空交通,transport
-P1463,cruise ship,邮轮,Trains and ships and aircraft,水陆空交通,transport
-P1464,cargo ship,货轮,Trains and ships and aircraft,水陆空交通,transport
-P1465,tugboat,拖船,Trains and ships and aircraft,水陆空交通,transport
-P1466,yacht,游艇,Trains and ships and aircraft,水陆空交通,transport
-P1467,sailboat,帆船,Trains and ships and aircraft,水陆空交通,transport
-P1468,speedboat,快艇,Trains and ships and aircraft,水陆空交通,transport
-P1469,rowboat,划艇,Trains and ships and aircraft,水陆空交通,transport
-P1470,submarine,潜水艇,Trains and ships and aircraft,水陆空交通,transport
-P1471,hovercraft,气垫船,Trains and ships and aircraft,水陆空交通,transport
-P1472,jet ski,水上摩托,Trains and ships and aircraft,水陆空交通,transport
-P1473,anchor,船锚,Trains and ships and aircraft,水陆空交通,transport
-P1474,buoy,浮标,Trains and ships and aircraft,水陆空交通,transport
-P1475,life ring,救生圈,Trains and ships and aircraft,水陆空交通,transport
-P1476,lifeboat,救生艇,Trains and ships and aircraft,水陆空交通,transport
-P1477,oar,船桨,Trains and ships and aircraft,水陆空交通,transport
-P1478,sail,船帆,Trains and ships and aircraft,水陆空交通,transport
-P1479,mast,桅杆,Trains and ships and aircraft,水陆空交通,transport
-P1480,rudder,船舵,Trains and ships and aircraft,水陆空交通,transport
-P1481,ship's wheel,船舵轮,Trains and ships and aircraft,水陆空交通,transport
 P1482,basketball hoop,篮球筐,Ball sports,球类运动,sport
 P1483,backboard,篮板,Ball sports,球类运动,sport
 P1484,scoreboard,计分牌,Ball sports,球类运动,sport
@@ -818,16 +431,10 @@ P1548,hockey puck,冰球,Fitness and winter sports,健身与冰雪运动,exercis
 P1549,swim cap,泳帽,Beach and camping,沙滩与露营,outside
 P1550,swim goggles,泳镜,Beach and camping,沙滩与露营,outside
 P1551,swim fins,脚蹼,Beach and camping,沙滩与露营,outside
-P1552,snorkel,呼吸管,Beach and camping,沙滩与露营,outside
 P1553,diving mask,潜水面镜,Beach and camping,沙滩与露营,outside
 P1554,kickboard,浮板,Beach and camping,沙滩与露营,outside
 P1555,pool noodle,泡沫浮条,Beach and camping,沙滩与露营,outside
-P1556,inflatable raft,充气筏,Beach and camping,沙滩与露营,outside
 P1557,beach ball,沙滩球,Beach and camping,沙滩与露营,outside
-P1558,surfboard,冲浪板,Beach and camping,沙滩与露营,outside
-P1559,paddleboard,桨板,Beach and camping,沙滩与露营,outside
-P1560,kayak,皮划艇,Beach and camping,沙滩与露营,outside
-P1561,canoe,独木舟,Beach and camping,沙滩与露营,outside
 P1562,beach umbrella,沙滩伞,Beach and camping,沙滩与露营,outside
 P1563,beach chair,沙滩椅,Beach and camping,沙滩与露营,outside
 P1564,sandcastle,沙堡,Beach and camping,沙滩与露营,outside
@@ -910,33 +517,7 @@ P1641,capo,变调夹,Music and rehearsal,乐器与排练,music
 P1642,violin bow,小提琴弓,Music and rehearsal,乐器与排练,music
 P1643,tuning peg,弦钮,Music and rehearsal,乐器与排练,music
 P1644,guitar strap,吉他背带,Music and rehearsal,乐器与排练,music
-P1645,bus shelter,公交候车亭,Neighborhood fixtures,社区与公共设施,street
-P1646,bus stop sign,公交站牌,Neighborhood fixtures,社区与公共设施,street
-P1647,bus bench,车站长椅,Neighborhood fixtures,社区与公共设施,street
-P1648,bike lane divider,自行车道隔离桩,Neighborhood fixtures,社区与公共设施,street
-P1649,street clock,街头大钟,Neighborhood fixtures,社区与公共设施,street
-P1650,newspaper box,报刊箱,Neighborhood fixtures,社区与公共设施,street
-P1651,mail collection box,公共邮筒,Neighborhood fixtures,社区与公共设施,street
-P1652,phone booth,电话亭,Neighborhood fixtures,社区与公共设施,street
-P1653,payphone,公用电话,Neighborhood fixtures,社区与公共设施,street
-P1654,public trash can,公共垃圾桶,Neighborhood fixtures,社区与公共设施,street
-P1655,drinking fountain,直饮水台,Neighborhood fixtures,社区与公共设施,street
-P1656,parking pay station,停车缴费机,Neighborhood fixtures,社区与公共设施,street
-P1657,elevator button,电梯按钮,Neighborhood fixtures,社区与公共设施,street
-P1658,handrail,栏杆扶手,Neighborhood fixtures,社区与公共设施,street
-P1659,wheelchair ramp,轮椅坡道,Neighborhood fixtures,社区与公共设施,street
-P1660,emergency exit sign,安全出口标志,Neighborhood fixtures,社区与公共设施,street
-P1661,fire alarm,火灾警报器,Neighborhood fixtures,社区与公共设施,street
-P1662,fire hose,消防水带,Neighborhood fixtures,社区与公共设施,street
-P1663,fire sprinkler,消防喷淋头,Neighborhood fixtures,社区与公共设施,street
-P1664,emergency light,应急灯,Neighborhood fixtures,社区与公共设施,street
-P1665,security camera,监控摄像头,Neighborhood fixtures,社区与公共设施,street
-P1666,convex mirror,道路凸面镜,Neighborhood fixtures,社区与公共设施,street
-P1667,wet floor sign,小心地滑警示牌,Neighborhood fixtures,社区与公共设施,street
-P1668,warning tape,警戒带,Neighborhood fixtures,社区与公共设施,street
-P1669,traffic baton,交通指挥棒,Neighborhood fixtures,社区与公共设施,street
 P1670,banner,横幅,Neighborhood fixtures,社区与公共设施,street
-P1671,billboard,广告牌,Neighborhood fixtures,社区与公共设施,street
 P1672,awning,遮阳篷,Neighborhood fixtures,社区与公共设施,street
 P1673,shop sign,店铺招牌,Neighborhood fixtures,社区与公共设施,street
 P1674,sandwich board,人字广告牌,Neighborhood fixtures,社区与公共设施,street
@@ -1099,40 +680,9 @@ P1917,fluorescent tube,日光灯管,Home power and lighting,照明与家庭设�
 P1918,halogen bulb,卤素灯泡,Home power and lighting,照明与家庭设备,power
 P1919,LED strip,灯带,Home power and lighting,照明与家庭设备,power
 P1920,lantern battery,方形手提灯电池,Home power and lighting,照明与家庭设备,power
-P1922,battery holder,电池座,Home power and lighting,照明与家庭设备,power
-P1923,battery charger,电池充电器,Home power and lighting,照明与家庭设备,power
-P1924,smart plug,智能插座,Home power and lighting,照明与家庭设备,power
-P1925,outlet timer,定时插座,Home power and lighting,照明与家庭设备,power
 P1927,boiler,锅炉,Home power and lighting,照明与家庭设备,power
 P1928,furnace,暖气炉,Home power and lighting,照明与家庭设备,power
 P1929,sump pump,集水坑排水泵,Home power and lighting,照明与家庭设备,power
 P1930,water softener,软水机,Home power and lighting,照明与家庭设备,power
 P1931,septic tank,化粪池,Home power and lighting,照明与家庭设备,power
 P1932,air duct,通风管道,Home power and lighting,照明与家庭设备,power
-P1933,handlebar grip,车把套,Bike repairs,自行车修理,bikeparts
-P1934,brake lever,刹车把,Bike repairs,自行车修理,bikeparts
-P1935,shifter,变速手柄,Bike repairs,自行车修理,bikeparts
-P1936,bike basket,自行车车筐,Bike repairs,自行车修理,bikeparts
-P1937,bike light,自行车灯,Bike repairs,自行车修理,bikeparts
-P1938,rear rack,自行车后架,Bike repairs,自行车修理,bikeparts
-P1939,mudguard,挡泥板,Bike repairs,自行车修理,bikeparts
-P1940,kickstand,脚撑,Bike repairs,自行车修理,bikeparts
-P1941,child bike seat,自行车儿童座椅,Bike repairs,自行车修理,bikeparts
-P1942,seat post,座管,Bike repairs,自行车修理,bikeparts
-P1943,pedal,脚踏板,Bike repairs,自行车修理,bikeparts
-P1944,crank,曲柄,Bike repairs,自行车修理,bikeparts
-P1945,chainring,牙盘,Bike repairs,自行车修理,bikeparts
-P1946,derailleur,拨链器,Bike repairs,自行车修理,bikeparts
-P1947,spoke,辐条,Bike repairs,自行车修理,bikeparts
-P1948,wheel rim,轮圈,Bike repairs,自行车修理,bikeparts
-P1949,inner tube,内胎,Bike repairs,自行车修理,bikeparts
-P1950,tire lever,撬胎棒,Bike repairs,自行车修理,bikeparts
-P1951,patch kit,补胎套装,Bike repairs,自行车修理,bikeparts
-P1952,chain lubricant,链条油,Bike repairs,自行车修理,bikeparts
-P1953,spoke wrench,辐条扳手,Bike repairs,自行车修理,bikeparts
-P1954,bottle cage,水壶架,Bike repairs,自行车修理,bikeparts
-P1955,saddlebag,车座包,Bike repairs,自行车修理,bikeparts
-P1956,bike trailer,自行车拖车,Bike repairs,自行车修理,bikeparts
-P1957,training wheels,辅助轮,Bike repairs,自行车修理,bikeparts
-P1958,bike stand,自行车维修架,Bike repairs,自行车修理,bikeparts
-P1959,bike computer,自行车码表,Bike repairs,自行车修理,bikeparts

@@ -77,6 +77,11 @@ function gallery(){
     <p class="muted">${ui('点图听发音，再试试看图选词、听词找图或听句找图。','Tap a picture to hear a word. Then match pictures with words or spoken sentences.')}</p></div>
     <details class="coverage"><summary>${ui('已收录','Illustrated')} <b>${objectKeys.size.toLocaleString('en-US')}</b> / 3,000 ${ui('种物品','objects')}</summary>
       <p>${english?`You’ve practiced ${attempted} objects. The count includes ingredients and parts, combines common aliases and excludes actions.`:`你已练过 ${attempted} 种。收录数合并相同物品和常见别名，含食材与部件，动作另算。`} <a href="https://dhtm6188-dot.github.io/field-english/pictures.html">${ui("查看待补清单，参与配图","Help illustrate the next objects")}</a></p></details></section>
+    <div class="line space"><h2>${ui('出门办事','Everyday errands')}</h2></div>
+    <div class="errandScenes">${cards(fieldTripIds.map(id=>byId[id]))}</div>
+    ${collectionRow(transitCovers,ui('交通出行与汽车','Travel and vehicles'),'weekSets freshSets')}
+    ${collectionRow(familyCovers,ui('就医、育儿与养宠','Health, kids and pets'),'weekSets dailySets freshSets')}
+    ${collectionRow(officeCovers,ui('办公与电子设备','Office and tech'),'weekSets freshSets')}
     ${collectionRow(pantryCovers,ui('食材、调味与肉柜','Groceries and seasonings'),'pantrySets freshSets')}
     ${collectionRow(closetCovers,ui('居家收纳与穿搭','Storage and clothing'),'pantrySets dailySets freshSets')}
     ${collectionRow(householdCovers,ui('洗护、家务与厨房','Bath, home and kitchen'),'householdSets freshSets')}
@@ -95,6 +100,9 @@ function collectionRow(covers,title,extra=''){
   return `<div class="line space"><h2>${title}<small>${total} ${ui('张','cards')}</small></h2></div>
     <div class="foodSets ${extra}">${sets.map(({sheet,slot,count})=>`<a href="#deck/${sheet}">${tileImage({sheet,slot})}<div><b>${deckTitles[sheet]}</b><small>${count} ${ui('张图卡','cards')}</small></div></a>`).join('')}</div>`;
 }
+const transitCovers={streetcars:3,workfleet:1,autocare:6,tripgear:2,railair:2,waterways:0,roadsigns:3,bikefix:10};
+const familyCovers={examroom:1,recovery:22,nursery:14,familykit:11,petgoods:6,parkday:2};
+const officeCovers={computerkit:0,avstudio:0,desktools:2,workdevices:10};
 const pantryCovers={condiments:0,bakepantry:14,grains:10,produceaisle:16,fruitstand:3,meatcuts:1,seafood:0,dairycase:2};
 const closetCovers={stow:3,organize:3,bedlinen:20,outfit:3,accessories:18,fasteners:21};
 const householdCovers={bathline:0,washroom:6,cosmetics:4,laundryday:7,scrub:4,carehome:1,wraps:0,refills:2,hotcook:0,knifeprep:3,bakeware:4,brewcup:3};

@@ -44,6 +44,10 @@ mentor|Explain your research interest and turn a broad topic into a specific que
 analysis|Explain your sample, how you handled missing data and what the results support.|A listener wants to know how precise the estimate is.|A confidence interval describes uncertainty around the estimate.|Checking the sample size|Questions in a research meeting
 conference|Present a finding, clarify a question and explain what you haven’t tested.|You missed the last few words of a question.|“Catch” means hear or understand. Say which part you want repeated.|A time reminder|Continuing over coffee
 revision|Read an editorial decision and explain where you revised the paper.|You clarified the sampling procedure on page six. Tell the reviewer.|A specific response says what changed and where to find it.|Sharing revision work|The last check
+babyshop|Ask to fold a stroller and check which accessories are included.|You want to know whether the stroller price includes a rain cover.|Ask what it comes with to check what the price includes.|Asking for a demonstration|Packing the diaper bag
+petshop|Choose a harness, ask about fit and talk to other dog owners.|Your dog is nervous. Ask the other owner to keep a little distance.|Asking for a little space politely sets a boundary.|Exchanging an item|Meeting a dog
+transfers|Find the right stop, change buses and ask the driver for a reminder.|You are on the bus. Ask the driver to remind you at Pine Street.|“Let me know” asks for a reminder.|Checking the direction|Asking about arrival time
+examvisit|Identify equipment and ask what will happen next.|You missed the next step. Ask for a slower explanation.|“Go over it again” asks the speaker to repeat an explanation.|Asking to pause|Understanding technical terms
 shirt|Point out a collar, cuff or seam and explain where a shirt feels tight.|The shoulders fit. Only the collar feels tight.|The collar goes around the neck.|Finding your size|Choosing an outfit
 jeans|Ask a tailor to adjust the waist or length.|The length is fine. You only want a smaller waist.|Take in means make narrower. Let out means make wider.|Trying on jeans|A sales assistant explains
 shoes|Ask for a different fit and explain where a shoe rubs.|You want half a size larger.|“Up” means larger. Specify half a size.|Breaking in shoes|A reminder at the door
@@ -122,6 +126,10 @@ mentor|Mention a specific paper you’ve read, explain your research question an
 analysis|An association means two things are related. A claim about a causal effect goes further. Explain what the evidence supports.
 conference|Try restating the question before you answer. “We haven’t tested that yet” is a clear way to acknowledge a limit.
 revision|“Revise and resubmit” is an invitation to send a revised paper. The editor still has to make a decision.
+babyshop|“Included” means it comes with the purchase. “Sold separately” means it costs extra.
+petshop|In the US a dog walks on a leash. “May I pet your dog?” asks permission to touch the dog.
+transfers|Get on and get off a bus or train. Say “change buses” or “transfer” when switching routes.
+examvisit|Ask for plain language if a term is unclear. Check the details of any exam with your care team.
 shirt|A button-up shirt has buttons down the front. A button-down collar has buttons holding its points in place.
 jeans|W and L often stand for waist and inseam length. Fold the fabric to the length you want and say “About here.”
 shoes|Sneakers in the US are often called trainers in Britain. Heel can refer to part of your foot or part of your shoe.

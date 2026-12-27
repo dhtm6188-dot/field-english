@@ -98,6 +98,10 @@ function topNav(active){
 }
 function art(l,map=false){
   const number=map?(artForPicture[l.id]??l.art):l.art;
+  if(fieldTripIds.includes(l.id)){
+    const cell=fieldTripIds.indexOf(l.id);
+    return `<div class="photo" aria-hidden="true"><div class="art fieldtrips" style="--x:${cell%2*100}%;--y:${Math.floor(cell/2)*100}%"></div></div>`;
+  }
   if(l.room){
     const n=number-64;
     return `<div class="photo roomPhoto" aria-hidden="true"><div class="art rooms" style="--x:${(n%3)*50}%;--y:${Math.floor(n/3)*100/3}%"></div></div>`;
@@ -119,7 +123,7 @@ const done=l=>state.done.includes(l.id);
 function cards(list){
   return '<div class="grid">'+list.map(l=>`<a class="card" href="#${l.group==='生活图解'||l.room?atlasUrl(l.id):lessonUrl(l.id)}">${art(l)}
     <div class="info"><div class="line"><h3>${lessonTitle(l)}</h3>${icon('next',16)}</div>
-    <div class="meta">${l.items.length} ${ui('条词卡','cards')}<i></i>${l.lines.length} ${ui('轮对话','exchanges')}<span class="category"><i></i>${labelFor(l.group)}</span></div></div>
+    <div class="meta"><span>${l.items.length} ${ui('条词卡','cards')}</span><i></i><span>${l.lines.length} ${ui('轮对话','exchanges')}</span><span class="category"><i></i>${labelFor(l.group)}</span></div></div>
     ${done(l)?`<span class="tag">${ui('已练习','Practiced')}</span>`:''}</a>`).join('')+'</div>';
 }
 function home(){
