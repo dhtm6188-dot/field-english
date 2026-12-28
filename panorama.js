@@ -27,8 +27,49 @@ const english = new URLSearchParams(location.search).get("lang") !== "zh";
 document.documentElement.lang = english ? "en" : "zh-CN";
 const t = (zh, en) => (english ? en : zh);
 const scenes = $("#scenes");
+const groups = [
+  ["all", t("全部", "All"), panoramas.map((s) => s.id)],
+  [
+    "home",
+    t("家庭生活", "At home"),
+    [
+      "entryway",
+      "living",
+      "bedroom",
+      "kitchen",
+      "bathroom",
+      "laundry",
+      "kids",
+      "study",
+      "balcony",
+      "garage",
+      "backyard",
+    ],
+  ],
+  [
+    "travel",
+    t("交通出行", "Travel"),
+    ["street", "airport", "subway", "station", "hotel", "fuel", "parking"],
+  ],
+  [
+    "errands",
+    t("社区办事", "Errands"),
+    ["homes", "bank", "post", "clinic", "pharmacy"],
+  ],
+  ["food", t("购物餐饮", "Food & shopping"), ["market", "diner", "cafe"]],
+  [
+    "daily",
+    t("学习与休闲", "Work & leisure"),
+    ["office", "campus", "gym", "park"],
+  ],
+];
+let group =
+  groups.find(
+    (g) => g[0] === new URLSearchParams(location.search).get("group"),
+  ) || groups[0];
 const current = () =>
   panoramas.find((s) => s.id === location.hash.slice(1).split("/")[0]) ||
+  panoramas.find((s) => s.id === group[2][0]) ||
   panoramas[0];
 const scene = current(),
   id = scene.id,
@@ -102,15 +143,53 @@ if (english) {
     el.textContent = strings[el.textContent];
 }
 const search = $("#sceneSearch");
+$("#sceneGroups").setAttribute("aria-label", t("场景分类", "Scene groups"));
+for (const g of groups) {
+  const button = document.createElement("button");
+  button.textContent = g[1] + " · " + g[2].length;
+  button.dataset.group = g[0];
+  button.onclick = () => {
+    group = g;
+    const url = new URL(location.href);
+    if (g === groups[0]) url.searchParams.delete("group");
+    else url.searchParams.set("group", g[0]);
+    try {
+      history.replaceState(null, "", url);
+    } catch {}
+    filterScenes();
+  };
+  $("#sceneGroups").append(button);
+}
 function filterScenes() {
   scenes.scrollTop = 0;
   const q = search.value.trim().toLowerCase();
+  for (const button of $("#sceneGroups").children) {
+    button.setAttribute(
+      "aria-pressed",
+      String(button.dataset.group === group[0]),
+    );
+  }
+  const list = $("#sceneList");
+  if (list.dataset.group !== group[0]) {
+    // Match keyboard traversal to the visual order, including the kitchen.
+    for (const key of group[2]) {
+      const tile = list.querySelector('[href="#' + key + '"]');
+      if (tile) list.append(tile);
+    }
+    list.dataset.group = group[0];
+  }
   let visible = 0;
   const results = [];
-  for (const [i, s] of panoramas.entries()) {
+  for (const s of panoramas) {
+    const tile = list.querySelector('[href="#' + s.id + '"]');
+    if (!group[2].includes(s.id)) {
+      tile.hidden = true;
+      continue;
+    }
+
     const match =
       !q || [s.en.toLowerCase(), s.zh].some((label) => label.includes(q));
-    $("#sceneList").children[i].hidden = !match;
+    tile.hidden = !match;
     if (match) visible++;
     if (!q) continue;
     for (const [j, row] of s.rows.entries()) {
@@ -164,6 +243,7 @@ function openLinkedWord() {
 function picker() {
   window.speechSynthesis?.cancel();
   $("#sceneList").replaceChildren();
+  delete $("#sceneList").dataset.group;
   for (const s of panoramas) {
     const a = document.createElement("a"),
       img = document.createElement("img"),
@@ -179,7 +259,7 @@ function picker() {
     } catch {}
     count.textContent = n + " / " + s.rows.length;
     a.append(img, t(s.zh, s.en), count);
-    if (s.id === id) a.setAttribute("aria-current", "page");
+    if (s.id === id && location.hash) a.setAttribute("aria-current", "page");
     a.onclick = () => scenes.close();
     $("#sceneList").append(a);
   }
@@ -256,7 +336,8 @@ function say(txt) {
   }
   speechSynthesis.cancel();
   // Standalone "bow" is the ribbon on the parcel.
-  const spoken = txt === "bow" ? "beau" : txt.replace(/\bPO box\b/gi, "P O box");
+  const spoken =
+    txt === "bow" ? "beau" : txt.replace(/\bPO box\b/gi, "P O box");
   const u = new SpeechSynthesisUtterance(spoken);
   u.lang = accent ? "en-GB" : "en-US";
   u.rate = 0.9;

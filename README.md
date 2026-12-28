@@ -17,17 +17,21 @@
 
 The separate [multilingual preview](https://dhtm6188-dot.github.io/field-english/compare.html?ui=en) has **8 scenes and 32 lines** in five languages. Japanese, French and Spanish are available in this preview only.
 
-## Explore 20 panoramas
+## Explore 30 panoramas
 
 [Choose a panorama](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=en) or go straight to [the street](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=en#street), [airport](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=en#airport), [supermarket](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=en#market) or [diner](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=en#diner). You can also explore a kitchen, campus, clinic, office, gym and park.
 
 [Subway](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=en#subway) · [Train station](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=en#station) · [Gas station](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=en#fuel) · [Bank](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=en#bank) · [Post office](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=en#post) · [Hotel](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=en#hotel) · [Pharmacy](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=en#pharmacy) · [Coffee shop](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=en#cafe) · [Parking lot](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=en#parking) · [Neighborhood](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=en#homes)
 
+**[At home · 11 spaces](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=en&group=home)**  The kitchen joins ten new scenes. Practice everyday tasks as you [make the bed](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=en&group=home#bedroom/81), [sort laundry](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=en&group=home#laundry/81) and [grill burgers](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=en&group=home#backyard/81).
+
+[Entryway](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=en&group=home#entryway) · [Living room](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=en&group=home#living) · [Bedroom](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=en&group=home#bedroom) · [Kitchen](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=en&group=home#kitchen) · [Bathroom](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=en&group=home#bathroom) · [Laundry room](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=en&group=home#laundry) · [Kids’ room](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=en&group=home#kids) · [Study](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=en&group=home#study) · [Balcony](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=en&group=home#balcony) · [Garage](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=en&group=home#garage) · [Backyard](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=en&group=home#backyard)
+
 Search **check** in the panorama picker to compare [a bank check](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=en#bank/33) with [the check at a diner](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=en#diner/21). English and Chinese searches jump straight to the matching spot.
 
 Each panorama has 100 places to tap. Hear *taxi* on the yellow cab and *hail a cab* on the person waving. Tap the title to switch scenes. Drag or zoom in, find a term under **Words**, then try **Listen & find**. Switch between US and UK to see the IPA and play the examples.
 
-The 2,000 markers cover 1,251 distinct English labels. Words can recur in different settings. These scenes are separate from the 84 lesson illustrations. [About the illustrations and pronunciation](docs/PANORAMAS.md)
+The 3,000 markers cover 1,758 distinct English labels. Words can recur in different settings. These scenes are separate from the 84 lesson illustrations. [About the illustrations and pronunciation](docs/PANORAMAS.md)
 
 [![American street panorama](assets/panorama/street-sm.webp)](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=en#street) [![Airport departure hall](assets/panorama/airport-sm.webp)](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=en#airport)
 

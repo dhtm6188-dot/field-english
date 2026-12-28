@@ -414,12 +414,22 @@ console.log('IPA:',ipaLexicon.size,'word forms,',splitCards,'multiword cards,',s
     categories.forEach((c,i)=>assert.ok(c.length===2&&/^[A-Za-z]/.test(c[0])&&/[一-龥]/.test(c[1])&&rows.filter(r=>r[2]===i).length>=4,id));
     assert.ok(rows.length>=100,id);
   }
+  const homeScenes = 'entryway living bedroom bathroom laundry kids study balcony garage backyard'.split(' ');
   const expected='street market airport kitchen diner campus clinic office gym park subway station fuel bank post hotel pharmacy cafe parking homes';
-  for(const id of expected.split(' '))assert.ok(seen.has(id),id);
+  for(const id of [...expected.split(' '),...homeScenes])assert.ok(seen.has(id),id);
+  for(const id of homeScenes){
+    const s=scenes.find(s=>s.id===id);
+    assert.equal(s.categories[4][0],'Actions',id);
+    for(let i=0;i<5;i++)assert.ok(s.rows.filter(row=>row[2]===i).length>=20,id);
+  }
   for(const [id,term,meaning] of [
     ['bank','check','支票'],['diner','check','账单'],['pharmacy','tablet','药片'],
     ['campus','tablet','平板电脑'],['hotel','check in','办理入住'],
-    ['airport','check in','办理登机手续'],['homes','gate','院门']
+    ['airport','check in','办理登机手续'],['homes','gate','院门'],
+    ['kids','gate','城堡大门'],['backyard','gate','院门'],
+    ['bedroom','compass','指南针'],['garage','washer','垫圈'],
+    ['laundry','hose','吸尘器软管'],['laundry','whites','白色衣物'],
+    ['study','tablet','平板电脑']
   ]){
     const target=scenes.find(s=>s.id===id).rows.find(row=>row[3]===term);
     assert.equal(target?.[4],meaning,id+' '+term);

@@ -871,4 +871,48 @@ input {
   }
 }
 
-#sceneTitle:focus { outline: none; }
+#sceneTitle:focus {
+  outline: none;
+}
+#sceneGroups {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin: 0 0 17px;
+  flex-wrap: wrap;
+}
+#sceneGroups button {
+  min-height: 33px;
+  font-size: 14px;
+  padding: 0 13px;
+  background: #f5f3ec;
+  color: #4e6171;
+  border-radius: 100px;
+}
+#sceneGroups button:hover {
+  background: #fbeade;
+  color: #9b351e;
+}
+#sceneGroups button[aria-pressed="true"] {
+  background: #182f43;
+  color: white;
+}
+@media (max-width: 700px) {
+  #sceneGroups {
+    gap: 5px;
+    margin: 0 0 9px;
+  }
+  #sceneGroups button {
+    padding: 0 9px;
+    min-height: 31px;
+    font-size: 12px;
+  }
+}
+
+@media (min-width: 1001px) {
+  #sceneList[data-group="home"],
+  #sceneList[data-group="travel"],
+  #sceneList[data-group="daily"] {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
