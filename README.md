@@ -17,6 +17,16 @@
 
 The separate [multilingual preview](https://dhtm6188-dot.github.io/field-english/compare.html?ui=en) has **8 scenes and 32 lines** in five languages. Japanese, French and Spanish are available in this preview only.
 
+## Explore 10 panoramas
+
+[Choose a panorama](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=en) or go straight to [the street](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=en#street), [airport](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=en#airport), [supermarket](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=en#market) or [diner](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=en#diner). You can also explore a kitchen, campus, clinic, office, gym and park.
+
+Each panorama has 100 places to tap. Hear *taxi* on the yellow cab and *hail a cab* on the person waving. Tap the title to switch scenes. Drag or zoom in, find a term under **Words**, then try **Listen & find**. Switch between US and UK to see the IPA and play the examples.
+
+The 1,000 markers cover 781 distinct English labels. Words can recur in different settings. These scenes are separate from the 84 lesson illustrations. [About the illustrations and pronunciation](docs/PANORAMAS.md)
+
+[![American street panorama](assets/panorama/street-sm.webp)](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=en#street) [![Airport departure hall](assets/panorama/airport-sm.webp)](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=en#airport)
+
 ## One picture, one word
 
 [3,000 flashcards in 27 topics](https://dhtm6188-dot.github.io/field-english/?lang=en#cards) · [Sports](https://dhtm6188-dot.github.io/field-english/?lang=en#cards/sports/1) · [Shopping](https://dhtm6188-dot.github.io/field-english/?lang=en#cards/shopping/1) · [Kitchen](https://dhtm6188-dot.github.io/field-english/?lang=en#cards/kitchen/1) · [Fruit and vegetables](https://dhtm6188-dot.github.io/field-english/?lang=en#cards/produce/160)
@@ -102,7 +112,7 @@ You can follow the eight stops of [a first trip to the US](https://dhtm6188-dot.
 
 Download the repository and open `index.html` in a browser. No sign-up, server or build step is required. Your saved cards and progress stay in browser storage. Clearing that storage, switching browsers or moving a local file can affect your records. Your speech service may need a network connection.
 
-For a local web server, run `python3 -m http.server 8080 --bind 127.0.0.1` in the project folder. Visit [the English interface](http://127.0.0.1:8080/?lang=en) or [the Chinese interface](http://127.0.0.1:8080/?lang=zh). Run `node tests/content.cjs` to check lesson data and localization. Run `python3 tools/bundle.py` to build two offline pages. Keep `dist/index.html` and `dist/compare.html` together so you can switch between them.
+For a local web server, run `python3 -m http.server 8080 --bind 127.0.0.1` in the project folder. Visit [the English interface](http://127.0.0.1:8080/?lang=en) or [the Chinese interface](http://127.0.0.1:8080/?lang=zh). Run `node tests/content.cjs` to check lesson data and localization. Run `python3 tools/bundle.py` to build three offline pages. Keep `dist/index.html`, `dist/panorama.html` and `dist/compare.html` together so you can switch between them.
 
 ## Help improve the English
 

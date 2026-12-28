@@ -1,0 +1,19 @@
+# Interactive panoramas · 互动全景
+
+[Choose a scene](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=en) · [全景目录](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=zh)
+
+Each image supports five groups of words or actions. Only a selection of dots appears at once. Zoom or filter to separate nearby items. The word list includes every marker and searches translations and examples. The scene picker shows progress saved in the current browser.
+
+每张图都能放大和拖动。点标题旁的箭头换场景，点眼睛图标隐藏标记。画面拥挤时只显示部分标记，从「词表」选择任意词都能直接定位。已点过的词和听力答对的词都计入探索进度，进度按图保存在当前浏览器中。
+
+## Sources and editing · 素材与维护
+
+The ten illustrations were generated for this project with OpenAI image generation. They depict fictional settings. Signs, building layouts and depicted activities are illustrative. Voice playback uses the browser’s speech engine. Broad US and UK IPA follows the [pronunciation notes](PRONUNCIATION.md). Phrasing and stress can vary in connected speech.
+
+插画由 OpenAI 图像生成工具为项目生成，画面为虚构场景。标牌、平面布局和人物动作只用于语言练习。音标由词典转写、规则和人工补充得到，尚未逐条人工审音。设备语音可能与标注有差异。
+
+- Images live in `assets/panorama`. The small WebP files are used in the picker.
+- Edit `data/panoramas.js`. Each row contains x and y on a 1774 × 887 canvas, a zero-based group, English term, Chinese meaning, English example, Chinese translation, US IPA and an optional UK reading. Preserve existing row order because the browser stores completed indices by scene.
+- Run `node tests/content.cjs`. Check the target at phone and desktop sizes, try both voices and open the word list. For corrections include the scene link and English label.
+
+提交纠错时请附上场景链接和英文名称。修改点位沿用原行号，新词追加到末尾，以免影响已经保存的进度。

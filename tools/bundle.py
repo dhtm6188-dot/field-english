@@ -1,4 +1,4 @@
-"""Build the offline main page and its sibling compare.html with embedded assets."""
+"""Build the offline main page and its companion pages with embedded assets."""
 from base64 import b64encode
 from pathlib import Path
 from urllib.parse import quote
@@ -7,8 +7,8 @@ import sys
 
 root = Path(__file__).resolve().parents[1]
 out = Path(sys.argv[1]) if len(sys.argv) > 1 else root / 'dist' / 'index.html'
-if out.name.lower() == 'compare.html' or out.resolve().parent == root:
-    raise SystemExit('Choose a main page outside the source directory, separate from compare.html.')
+if out.name.lower() in ('compare.html','panorama.html') or out.resolve().parent == root:
+    raise SystemExit('Choose a main page outside the source directory, separate from the companion pages.')
 out.parent.mkdir(parents=True, exist_ok=True)
 license_text = (root / 'LICENSE').read_text(encoding='utf8')
 assert '-->' not in license_text
@@ -27,15 +27,19 @@ def script(match):
     js = (root / match[1]).read_text(encoding='utf8')
     if '</script' in js.lower():
         raise ValueError('Unexpected script delimiter')
-    if match[1] == 'compare.js':
+    if match[1] == 'data/panoramas.js':
+        js = re.sub(r'"(assets/panorama/[^"]+\.webp)"',lambda m: '"'+data_uri(m[1])+'"',js)
+    if match[1] == 'app.js':
+        js = js.replace('assets/panorama/street-sm.webp',data_uri('assets/panorama/street-sm.webp'))
+    if match[1] in ('compare.js','panorama.js'):
         js = js.replace('index.html?lang=', quote(out.name)+'?lang=')
     return '<script>' + js + '</script>'
 
-for src, target in [('index.html',out),('compare.html',out.with_name('compare.html'))]:
+for src, target in [('index.html',out),('compare.html',out.with_name('compare.html')),('panorama.html',out.with_name('panorama.html'))]:
     html = (root / src).read_text(encoding='utf8')
     html = html.replace('</head>', '<!--\n'+license_text+'\n-->\n</head>', 1)
     html = re.sub(r'(?:href|src)="(assets/[^"]+)"',lambda m: m[0].replace(m[1],data_uri(m[1])),html)
-    html = re.sub(r'<link rel="stylesheet" href="([^"]+)">',styles,html)
+    html = re.sub(r'<link rel="stylesheet" href="([^"]+)"\s*/?>',styles,html)
     html = re.sub(r'<script src="([^"]+)"></script>',script,html)
     if src == 'index.html':
         assert (root / 'data/NOTICES.txt').read_text(encoding='utf8') in html

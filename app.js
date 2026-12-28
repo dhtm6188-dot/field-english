@@ -116,10 +116,10 @@ function cards(list){
     ${done(l)?`<span class="tag">${ui('已练习','Practiced')}</span>`:''}</a>`).join('')+'</div>';
 }
 function panoramaLink(){
-  return `<a class="panoramaLink" href="panorama.html?lang=${english?'en':'zh'}#street">
+  return `<a class="panoramaLink" href="panorama.html?lang=${english?'en':'zh'}">
     <img src="assets/panorama/street-sm.webp" alt="" width="160" height="80">
-    <span><strong>${ui('全景学英语 · 美国街头','Panoramas · A Street in America')}</strong>
-    <small>${ui('点图听读、看例句，探索 100 个学习点','Explore 100 words and actions with audio and examples')}</small></span>
+    <span><strong>${ui('全景学英语 · 10 个场景','Explore 10 panoramas')}</strong>
+    <small>${ui('从美国街头到机场、超市和校园，点图练习 1,000 处词汇和动作','Tap 1,000 spots to hear words and actions at the airport, supermarket, park and more.')}</small></span>
     ${icon('arrow',22)}</a>`;
 }
 function home(){

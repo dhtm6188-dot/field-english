@@ -116,7 +116,7 @@ function picker() {
       ).length;
     } catch {}
     count.textContent = n + " / " + s.rows.length;
-    a.append(img, count, t(s.zh, s.en));
+    a.append(img, t(s.zh, s.en), count);
     if (s.id === id) a.setAttribute("aria-current", "page");
     a.onclick = () => scenes.close();
     $("#sceneList").append(a);
@@ -299,14 +299,12 @@ function render() {
   map.classList.toggle("left", left);
   const drawn = [],
     list = quiz ? choices : [...new Set([at, ...pool()])];
-  const step = quiz
-    ? 31
-    : cat
-      ? 39
-      : Math.max(
-          W < 700 && !cat ? 61 : 40,
-          Math.min(105, W * 0.092) * Math.min(1, Math.pow(min / s, 0.84)),
-        );
+  const step = cat
+    ? 39
+    : Math.max(
+        W < 700 && !cat ? 61 : 40,
+        Math.min(105, W * 0.092) * Math.min(1, Math.pow(min / s, 0.84)),
+      );
   for (const i of list) {
     const [x, y] = pos(i);
     if (
@@ -634,7 +632,8 @@ map.addEventListener(
 map.addEventListener(
   "wheel",
   (e) => {
-    if (quiz) return;
+    if (quiz || (s <= min && e.deltaY > 0) || (s >= max && e.deltaY < 0))
+      return;
     e.preventDefault();
     const r = map.getBoundingClientRect();
     zoom(

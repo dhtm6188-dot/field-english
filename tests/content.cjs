@@ -383,3 +383,37 @@ assert.equal(pronunciationFor('file cabinet').words[0].zh,'文件');
 assert.equal(pronunciationFor('chest of drawers').words[0].zh,'柜子');
 assert.equal(spokenForm('USB flash drive'),'U S B flash drive');
 console.log('IPA:',ipaLexicon.size,'word forms,',splitCards,'multiword cards,',sharedCards,'shared US/UK forms');
+
+// Panorama points may recur in different places. Each scene has its own
+// coordinates, word list and five listening pools.
+{
+  const fs=require('node:fs'),path=require('node:path');
+  const file=name=>fs.readFileSync(path.join(__dirname,'..',name));
+  const scenes=require('node:vm').runInNewContext(file('data/panoramas.js')+'\n;panoramas');
+  const seen=new Set(),terms=new Set();
+  let points=0;
+  for(const {id,en,zh,image,thumb,rows,categories} of scenes){
+    assert.ok(!seen.has(id)&&/^[a-z-]+$/.test(id)&&en&&zh,id);
+    seen.add(id);
+    for(const src of [image,thumb]){
+      const bytes=file(src);
+      assert.equal(bytes.toString('ascii',8,12),'WEBP',src);
+    }
+    assert.equal(categories.length,5,id);
+    const labels=new Set(),positions=new Set();
+    for(const [x,y,cat,term,meaning,ex,cn,us,uk] of rows){
+      assert.ok(x>0&&x<1774&&y>0&&y<887&&categories[cat],id+' '+term);
+      assert.ok(!positions.has(x+','+y)&&!labels.has(term),id+' '+term);
+      assert.match(meaning,/[一-龥]/,term);
+      assert.match(cn,/[一-龥]/,term);
+      assert.match(ex,/[a-z]/i,term);
+      checkIPA(us,term);
+      if(uk!==undefined)checkIPA(uk,term);
+      labels.add(term);positions.add(x+','+y);terms.add(term.toLowerCase());points++;
+    }
+    categories.forEach((c,i)=>assert.ok(c[0]&&c[1]&&rows.filter(r=>r[2]===i).length>=4,id));
+    assert.ok(rows.length>=100,id);
+  }
+  assert.ok(seen.has('street')&&seen.size>=10);
+  console.log('Panoramas:',scenes.length,'scenes,',points,'points,',terms.size,'distinct labels');
+}

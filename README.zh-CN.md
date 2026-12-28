@@ -17,6 +17,16 @@
 
 日语、法语、西班牙语目前仅在[多语对照试用版](https://dhtm6188-dot.github.io/field-english/compare.html?ui=zh)中提供，共 8 个场景、32 句对话。
 
+## 逛 10 张互动全景图
+
+[进入全景学英语](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=zh)，或直接去 [美国街头](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=zh#street)、[机场](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=zh#airport)、[超市](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=zh#market)、[餐厅](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=zh#diner)。另外还有家庭厨房、大学校园、社区诊所、办公室、健身房和公园。
+
+点黄色出租车听 **taxi**，点路边举手的人听 **hail a cab**。点标题切换场景，拖动或放大找细节，用「词表」定位中英文词条，再试试「听词找图」。切换 US 和 UK 可查看参考音标并试听词语和例句。
+
+每张全景有 100 个学习点，合计 1,000 个，按英文名称去重后为 781 个单词和短语。相同物品会在不同场景再次出现。原有 84 张课程场景图单独统计。[插画和读音说明](docs/PANORAMAS.md)
+
+[![美国街头](assets/panorama/street-sm.webp)](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=zh#street) [![机场出发大厅](assets/panorama/airport-sm.webp)](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=zh#airport)
+
 ## 一图一词，练到能开口
 
 [27 个主题，3,000 张单词卡](https://dhtm6188-dot.github.io/field-english/?lang=zh#cards) · [运动篇](https://dhtm6188-dot.github.io/field-english/?lang=zh#cards/sports/1) · [购物篇](https://dhtm6188-dot.github.io/field-english/?lang=zh#cards/shopping/1) · [厨房篇](https://dhtm6188-dot.github.io/field-english/?lang=zh#cards/kitchen/1) · [果蔬篇](https://dhtm6188-dot.github.io/field-english/?lang=zh#cards/produce/160)
@@ -84,7 +94,7 @@
 
 ## 试一试
 
-下载后双击 `index.html`。运行 `python3 tools/bundle.py` 可生成离线版，把 `dist/index.html` 和 `dist/compare.html` 放在同一目录即可互相切换。无需登录或安装依赖。也可以在项目目录运行 `python3 -m http.server 8080 --bind 127.0.0.1`，然后打开 [本地网页](http://127.0.0.1:8080/)。
+下载后双击 `index.html`。运行 `python3 tools/bundle.py` 可生成离线版，把 `dist/index.html`、`dist/panorama.html` 和 `dist/compare.html` 放在同一目录即可互相切换。无需登录或安装依赖。也可以在项目目录运行 `python3 -m http.server 8080 --bind 127.0.0.1`，然后打开 [本地网页](http://127.0.0.1:8080/)。
 
 - **第一次去美国**。从订票、值机、安检、找登机口到机舱、入境、取行李、打车，沿着 8 站路线走。完成「先学这些」的词卡后记录这一站，其余小组可以自由选练。
 - **临时想查一个词**。按 `/` 输入中文或英文，试试「一个碗怎么说」「西葫芦」「司机找不到我」「courgette」。搜索匹配本地内容，不会自动生成新翻译。

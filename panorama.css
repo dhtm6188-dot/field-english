@@ -692,7 +692,7 @@ input {
   padding: 4px;
 }
 #scenes {
-  width: min(1020px, 96%);
+  width: min(1200px, 96%);
   max-height: 90dvh;
   padding: 0 22px 22px;
 }
@@ -701,7 +701,7 @@ input {
 }
 #sceneList {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(5, 1fr);
   gap: 18px;
 }
 #sceneList a {
@@ -717,9 +717,10 @@ input {
   margin-bottom: 8px;
 }
 #sceneList small {
-  float: right;
+  display: block;
   color: #636e71;
-  margin-left: 5px;
+  margin-top: 4px;
+  font-weight: 500;
 }
 #sceneList a:hover {
   color: #ac321b;
@@ -786,5 +787,25 @@ input {
   }
   #list {
     grid-template-columns: 1fr;
+  }
+}
+
+@media (min-width: 701px) and (max-width: 1000px) {
+  #sceneList {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+@media (max-width: 700px) {
+  #sceneList a {
+    font-size: 13px;
+  }
+  #sceneList {
+    gap: 13px 9px;
+  }
+  #sceneList img {
+    margin-bottom: 5px;
+  }
+  .choices {
+    flex-wrap: wrap;
   }
 }
