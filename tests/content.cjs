@@ -411,7 +411,7 @@ console.log('IPA:',ipaLexicon.size,'word forms,',splitCards,'multiword cards,',s
       if(uk!==undefined)checkIPA(uk,term);
       labels.add(term);positions.add(x+','+y);terms.add(term.toLowerCase());points++;
     }
-    categories.forEach((c,i)=>assert.ok(c[0]&&c[1]&&rows.filter(r=>r[2]===i).length>=4,id));
+    categories.forEach((c,i)=>assert.ok(c.length===2&&/^[A-Za-z]/.test(c[0])&&/[一-龥]/.test(c[1])&&rows.filter(r=>r[2]===i).length>=4,id));
     assert.ok(rows.length>=100,id);
   }
   assert.ok(seen.has('street')&&seen.size>=10);

@@ -343,7 +343,7 @@ const panoramas = [
   [478,572,4,"carry a tote bag","拎手提袋","I always carry a tote bag.","我总带一个手提袋。","ˈkær.i ə toʊt bæɡ","ˈkær.i ə təʊt bæɡ"],
   [1153,456,4,"board a plane","登机","We're about to board the plane.","我们就要登机了。","bɔːrd ə pleɪn","bɔːd ə pleɪn"]
 ]},
-{"id":"kitchen","en":"In the Kitchen","zh":"家庭厨房","categories":[["Kitchen","厨房"],["Dishes","餐厨用具"],["Tools","工具"],["Food","食材"],["At","home","居家活动"]],"image":"assets/panorama/kitchen.webp","thumb":"assets/panorama/kitchen-sm.webp","rows":[
+{"id":"kitchen","en":"In the Kitchen","zh":"家庭厨房","categories":[["Kitchen","厨房"],["Dishes","餐厨用具"],["Tools","工具"],["Food","食材"],["At home","居家活动"]],"image":"assets/panorama/kitchen.webp","thumb":"assets/panorama/kitchen-sm.webp","rows":[
   [148,195,0,"refrigerator","冰箱，冷藏柜","Is the milk in the refrigerator?","牛奶在冷藏柜里吗？","rəˈfrɪdʒ.ə.reɪ.tɚ","rəˈfrɪdʒ.ə.reɪ.tə"],
   [126,145,0,"fridge magnet","冰箱贴","The fridge magnet holds up a photo.","冰箱贴压着一张照片。","ˈfrɪdʒ ˌmæɡ.nɪt"],
   [116,356,0,"water dispenser","饮水机，出水器","Where's the water dispenser?","饮水机在哪儿？","ˈwɑː.tɚ dɪˌspen.sɚ","ˈwɔː.tə dɪˌspen.sə"],
@@ -445,7 +445,7 @@ const panoramas = [
   [1658,786,4,"lie on a rug","躺在小地毯上","The cat likes to lie on the rug.","猫喜欢躺在这块地毯上。","laɪ ɑːn ə rʌɡ","laɪ ɒn ə rʌɡ"],
   [302,821,4,"follow a recipe","照着食谱做","I'm following a recipe.","我在照着食谱做。","ˈfɑː.loʊ ə ˈres.ə.pi","ˈfɒl.əʊ ə ˈres.ə.pi"]
 ]},
-{"id":"diner","en":"At the Diner","zh":"美式餐厅","categories":[["Food","餐食"],["Table","餐桌"],["Counter","吧台"],["Dining","room","餐厅"],["Actions","动作"]],"image":"assets/panorama/diner.webp","thumb":"assets/panorama/diner-sm.webp","rows":[
+{"id":"diner","en":"At the Diner","zh":"美式餐厅","categories":[["Food","餐食"],["Table","餐桌"],["Counter","吧台"],["Dining room","餐厅"],["Actions","动作"]],"image":"assets/panorama/diner.webp","thumb":"assets/panorama/diner-sm.webp","rows":[
   [1140,713,0,"cheeseburger","芝士汉堡","I'll have a cheeseburger.","我要一个芝士汉堡。","ˈtʃiːz.bɝː.ɡɚ","ˈtʃiːz.bɜː.ɡə"],
   [1232,757,0,"French fries","薯条","Want to split some French fries?","一起分份薯条吗？","ˌfrentʃ ˈfraɪz"],
   [1130,740,0,"cheese","奶酪","Could you cut me a wedge of that cheese?","能把那块奶酪切一角给我吗？","tʃiːz"],
