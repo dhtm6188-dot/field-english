@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Panoramas · How Do You Say It?</title>
+
+    <link rel="stylesheet" href="panorama.css" />
+    <link rel="icon" href="assets/brand/favicon.svg" />
+  </head>
+  <body>
+    <header>
+      <a href="index.html" class="brand"
+        ><img src="assets/brand/favicon.svg" alt="" />How Do You Say It?</a
+      >
+      <div class="tools">
+        <div class="progress">
+          <div id="count"></div>
+          <div class="track"><div id="bar"></div></div>
+        </div>
+        <button id="accent" class="light" aria-label="切换英美口音">US</button
+        ><button
+          id="library"
+          title="词表"
+          aria-label="打开词表"
+          class="light"
+          data-icon="list"
+        >
+          <span>词表</span></button
+        ><button
+          id="quiz"
+          class="primary"
+          data-icon="head"
+          title="听词找图"
+          aria-label="听词找图"
+        >
+          <span>听词找图</span>
+        </button>
+      </div>
+    </header>
+    <main>
+      <nav>
+        <h1>
+          <button id="switch">
+            <span id="city"></span
+            ><svg viewBox="0 0 24 24"><path d="m5 9 7 7 7-7" /></svg>
+          </button>
+        </h1>
+        <div class="choices"></div>
+      </nav>
+      <div id="map" aria-label="手绘全景，可放大和拖动">
+        <img id="art" draggable="false" alt="" />
+        <div id="markers"></div>
+        <div id="bubble" class="bubble" hidden></div>
+        <div id="zoom">
+          <button data-icon="plus" aria-label="放大" title="放大"></button
+          ><button data-icon="minus" aria-label="缩小" title="缩小"></button
+          ><button data-icon="fit" aria-label="全景" title="全景"></button
+          ><button
+            data-icon="eye"
+            title="隐藏标记"
+            aria-label="隐藏标记"
+          ></button>
+        </div>
+      </div>
+      <div class="panel">
+        <div class="details" aria-live="polite">
+          <button
+            id="say"
+            class="read"
+            data-icon="sound"
+            aria-label="听词"
+          ></button>
+          <div class="entry">
+            <div class="word"><span id="term"></span><span id="zh"></span></div>
+            <div id="ipa"></div>
+          </div>
+          <div class="example">
+            <button id="sentence"></button>
+            <div id="translation"></div>
+          </div>
+        </div>
+        <div class="question" hidden>
+          <button
+            class="read"
+            id="again"
+            data-icon="sound"
+            aria-label="再听一遍"
+          ></button>
+          <div id="task"></div>
+          <small id="feedback"></small>
+        </div>
+        <div class="actions">
+          <button
+            class="light"
+            id="prev"
+            aria-label="上一个"
+            data-icon="left"
+          ></button
+          ><button
+            id="next"
+            class="primary"
+            aria-label="下一个"
+            data-icon="right"
+          ></button>
+        </div>
+      </div>
+      <div class="note"></div>
+    </main>
+    <dialog id="words">
+      <div class="row">
+        <b>词表</b
+        ><input
+          type="search"
+          placeholder="搜索英文或中文"
+          aria-label="搜索英文或中文"
+        /><button data-icon="close" aria-label="关闭"></button>
+      </div>
+      <div id="list"></div>
+    </dialog>
+
+    <dialog id="scenes">
+      <div class="row">
+        <b></b><button data-icon="close" aria-label="关闭"></button>
+      </div>
+      <div id="sceneList"></div>
+    </dialog>
+    <script src="data/panoramas.js"></script>
+    <script src="panorama.js"></script>
+  </body>
+</html>

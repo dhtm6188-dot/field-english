@@ -115,6 +115,13 @@ function cards(list){
     <div class="meta"><span>${l.items.length} ${ui('条词卡','cards')}</span><i></i><span>${l.lines.length} ${ui('轮对话','exchanges')}</span><span class="category"><i></i>${labelFor(l.group)}</span></div></div>
     ${done(l)?`<span class="tag">${ui('已练习','Practiced')}</span>`:''}</a>`).join('')+'</div>';
 }
+function panoramaLink(){
+  return `<a class="panoramaLink" href="panorama.html?lang=${english?'en':'zh'}#street">
+    <img src="assets/panorama/street-sm.webp" alt="" width="160" height="80">
+    <span><strong>${ui('全景学英语 · 美国街头','Panoramas · A Street in America')}</strong>
+    <small>${ui('点图听读、看例句，探索 100 个学习点','Explore 100 words and actions with audio and examples')}</small></span>
+    ${icon('arrow',22)}</a>`;
+}
 function home(){
   const stage=journey.find(id=>!state.done.includes(id));
   const count=journey.filter(id=>state.done.includes(id)).length;
@@ -124,6 +131,7 @@ function home(){
     <div class="flex">${btn('lesson/'+(stage||journey[0]),(stage?(count?ui('继续旅程','Continue'):ui('开始旅程','Start the trip')):ui('再练一次','Start again'))+icon('arrow'))}
     <a class="link" href="#route">${icon('route',20)} ${ui('查看路线','View stops')}</a></div>
   </section>
+  ${panoramaLink()}
   <div class="roomRibbon"><a href="#atlas" class="link">${icon('image')} ${ui('家庭看图认词','Explore a home')}</a><div>${roomLinks()}</div></div>
   <div class="section filtersWrap"><div class="line shelfTop"><h2>${ui('场景库','Explore scenes')}<small>${lessons.filter(l=>group==='全部'||l.group===group).reduce((n,l)=>n+l.items.length,0).toLocaleString('en-US')} ${ui('条词卡','cards')}</small></h2><a class="link openAtlas" href="#atlas">${icon('image')}${ui('看图认词','Picture library')} ${icon('arrow',16)}</a></div>
   <div class="flex filters">${courseGroups.map(g=>`<button data-group="${g}" class="chip ${group===g?'active':''}" aria-pressed="${g===group}">${labelFor(g)}</button>`).join('')}</div></div>

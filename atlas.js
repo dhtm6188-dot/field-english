@@ -45,6 +45,7 @@ function gallery(){
     <p class="muted">${ui('点图听发音，再试试看图选词、听词找图或听句找图。','Tap a picture to hear a word. Then match pictures with words or spoken sentences.')}</p></div>
     <details class="coverage"><summary>${ui('已收录','Illustrated')} <b>${objectKeys.size.toLocaleString('en-US')}</b> / 3,000 ${ui('种物品','objects')}</summary>
       <p>${english?`You’ve practiced ${attempted} objects. The count includes ingredients and parts, combines common aliases and excludes actions.`:`你已练过 ${attempted} 种。收录数合并相同物品和常见别名，含食材与部件，动作另算。`}</p></details></section>
+    ${panoramaLink()}
     <div class="line space"><h2>${ui('逛店、赶集与聚会','Around the neighborhood')}</h2><a class="link" href="https://dhtm6188-dot.github.io/field-english/pictures.html">${ui('实物图录','Picture index')} ${icon('arrow',16)}</a></div>
     <div class="errandScenes">${cards(neighborhoodIds.map(id=>byId[id]))}</div>
     ${collectionRow(neighborhoodCovers,ui('乐器、花木与生活用品','Music, plants and daily life'),'finishSets dailySets freshSets')}
