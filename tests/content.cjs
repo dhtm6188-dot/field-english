@@ -414,6 +414,15 @@ console.log('IPA:',ipaLexicon.size,'word forms,',splitCards,'multiword cards,',s
     categories.forEach((c,i)=>assert.ok(c.length===2&&/^[A-Za-z]/.test(c[0])&&/[一-龥]/.test(c[1])&&rows.filter(r=>r[2]===i).length>=4,id));
     assert.ok(rows.length>=100,id);
   }
-  assert.ok(seen.has('street')&&seen.size>=10);
+  const expected='street market airport kitchen diner campus clinic office gym park subway station fuel bank post hotel pharmacy cafe parking homes';
+  for(const id of expected.split(' '))assert.ok(seen.has(id),id);
+  for(const [id,term,meaning] of [
+    ['bank','check','支票'],['diner','check','账单'],['pharmacy','tablet','药片'],
+    ['campus','tablet','平板电脑'],['hotel','check in','办理入住'],
+    ['airport','check in','办理登机手续'],['homes','gate','院门']
+  ]){
+    const target=scenes.find(s=>s.id===id).rows.find(row=>row[3]===term);
+    assert.equal(target?.[4],meaning,id+' '+term);
+  }
   console.log('Panoramas:',scenes.length,'scenes,',points,'points,',terms.size,'distinct labels');
 }

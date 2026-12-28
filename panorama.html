@@ -119,11 +119,19 @@
       <div id="list"></div>
     </dialog>
 
-    <dialog id="scenes">
+    <dialog id="scenes" aria-labelledby="sceneTitle">
       <div class="row">
-        <b></b><button data-icon="close" aria-label="关闭"></button>
+        <b id="sceneTitle" tabindex="-1" autofocus></b
+        ><input
+          id="sceneSearch"
+          type="search"
+          autocomplete="off"
+          aria-label="搜索全景或单词"
+          placeholder="搜索全景或单词"
+        /><button data-icon="close" aria-label="关闭"></button>
       </div>
       <div id="sceneList"></div>
+      <div id="matches" hidden></div>
     </dialog>
     <script src="data/panoramas.js"></script>
     <script src="panorama.js"></script>

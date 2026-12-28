@@ -3,7 +3,7 @@ const $ = (s) => document.querySelector(s),
   art = $("#art"),
   bubble = $("#bubble"),
   markers = $("#markers"),
-  dialog = $("dialog");
+  dialog = $("#words");
 const paths = {
   sound: "M11 4 5 9H2v6h3l6 5z M15 8q4 4 0 8 M18 4q8 8 0 16",
   list: "M3 5h2m4 0h12M3 12h2m4 0h12M3 19h2m4 0h12",
@@ -28,7 +28,8 @@ document.documentElement.lang = english ? "en" : "zh-CN";
 const t = (zh, en) => (english ? en : zh);
 const scenes = $("#scenes");
 const current = () =>
-  panoramas.find((s) => s.id === location.hash.slice(1)) || panoramas[0];
+  panoramas.find((s) => s.id === location.hash.slice(1).split("/")[0]) ||
+  panoramas[0];
 const scene = current(),
   id = scene.id,
   storeKey = "field-english.panorama." + id;
@@ -79,6 +80,7 @@ if (english) {
     打开词表: "Open word list",
     听词找图: "Listen & find",
     关闭: "Close",
+    搜索全景或单词: "Search scenes or words",
     搜索英文或中文: "Search English or Chinese",
     上一个: "Previous",
     下一个: "Next",
@@ -98,6 +100,66 @@ if (english) {
         el.setAttribute(key, strings[el.getAttribute(key)]);
   for (const el of document.querySelectorAll(".tools span"))
     el.textContent = strings[el.textContent];
+}
+const search = $("#sceneSearch");
+function filterScenes() {
+  scenes.scrollTop = 0;
+  const q = search.value.trim().toLowerCase();
+  let visible = 0;
+  const results = [];
+  for (const [i, s] of panoramas.entries()) {
+    const match =
+      !q || [s.en.toLowerCase(), s.zh].some((label) => label.includes(q));
+    $("#sceneList").children[i].hidden = !match;
+    if (match) visible++;
+    if (!q) continue;
+    for (const [j, row] of s.rows.entries()) {
+      const labels = [row[3].toLowerCase(), row[4]];
+      if (labels.some((label) => label.includes(q))) {
+        results.push({
+          s,
+          j,
+          row,
+          rank: labels.includes(q)
+            ? 0
+            : labels.some((label) => label.startsWith(q))
+              ? 1
+              : 2,
+        });
+      }
+    }
+  }
+  const matches = $("#matches");
+  matches.replaceChildren();
+  matches.hidden = !q || (visible && !results.length);
+  if (matches.hidden) return;
+  const title = document.createElement("strong");
+  title.textContent = results.length
+    ? t("单词与短语", "Words and phrases") + " · " + results.length
+    : t("没找到，试试其他单词。", "No matches. Try another word.");
+  matches.append(title);
+  for (const { s, j, row } of results.sort((a, b) => a.rank - b.rank)) {
+    const a = document.createElement("a"),
+      sceneName = document.createElement("small");
+    a.href = "#" + s.id + "/" + (j + 1);
+    sceneName.textContent = t(s.zh, s.en);
+    a.append(row[3] + " · " + row[4], sceneName);
+    a.onclick = () => {
+      scenes.close();
+      if (location.hash === a.hash) openLinkedWord();
+    };
+    matches.append(a);
+  }
+}
+search.oninput = filterScenes;
+function openLinkedWord() {
+  const [key, number] = location.hash.slice(1).split("/");
+  if (key !== id) return;
+  const index = Number(number) - 1;
+  if (!Number.isInteger(index) || !data[index]) return;
+  if (quiz) mode();
+  category(data[index].cat + 1);
+  select(index, true, false);
 }
 function picker() {
   window.speechSynthesis?.cancel();
@@ -121,7 +183,10 @@ function picker() {
     a.onclick = () => scenes.close();
     $("#sceneList").append(a);
   }
+  search.value = "";
+  filterScenes();
   scenes.showModal();
+  scenes.scrollTop = 0;
 }
 scenes.querySelector("button").onclick = () => scenes.close();
 scenes.onclick = (e) => {
@@ -131,8 +196,8 @@ $("#switch").onclick = picker;
 window.addEventListener("hashchange", () => {
   if (current() !== scene) location.reload();
   else if (!location.hash) picker();
+  else openLinkedWord();
 });
-if (!location.hash) picker();
 
 const featured =
   id === "street"
@@ -190,7 +255,9 @@ function say(txt) {
     return;
   }
   speechSynthesis.cancel();
-  const u = new SpeechSynthesisUtterance(txt);
+  // Standalone "bow" is the ribbon on the parcel.
+  const spoken = txt === "bow" ? "beau" : txt.replace(/\bPO box\b/gi, "P O box");
+  const u = new SpeechSynthesisUtterance(spoken);
   u.lang = accent ? "en-GB" : "en-US";
   u.rate = 0.9;
   const v = speechSynthesis
@@ -435,7 +502,7 @@ zoomButtons[3].onclick = () => {
   render();
 };
 function fill() {
-  const q = $("input").value.trim().toLowerCase();
+  const q = $("#words input").value.trim().toLowerCase();
   $("#list").replaceChildren();
   data.forEach((p, i) => {
     if (
@@ -465,12 +532,12 @@ function fill() {
     );
 }
 $("#library").onclick = () => {
-  $("input").value = "";
+  $("#words input").value = "";
   fill();
   dialog.showModal();
-  $("input").focus();
+  $("#words input").focus();
 };
-$("input").oninput = fill;
+$("#words input").oninput = fill;
 dialog.querySelector("button").onclick = () => dialog.close();
 dialog.onclick = (e) => {
   if (e.target === dialog && !inside(e, dialog)) dialog.close();
@@ -659,3 +726,6 @@ new ResizeObserver(() => {
 category(0);
 progress();
 note();
+
+if (!location.hash) picker();
+else openLinkedWord();

@@ -6,9 +6,15 @@ Each image supports five groups of words or actions. Only a selection of dots ap
 
 每张图都能放大和拖动。点标题旁的箭头换场景，点眼睛图标隐藏标记。画面拥挤时只显示部分标记，从「词表」选择任意词都能直接定位。已点过的词和听力答对的词都计入探索进度，进度按图保存在当前浏览器中。
 
+## Find a word · 搜索与定位
+
+Search across all 20 scenes in the picker. Selecting a result opens its category and zooms to the marker. For example, [a tablet on campus](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=en#campus/52) and [a tablet at the pharmacy](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=en#pharmacy/43) have different meanings. Direct links use the scene ID and the one-based row number.
+
+全景目录可以按中英文场景名、词语或中文释义搜索。选中结果会放大对应位置。例如 [机场值机](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=zh#airport/81) 和 [酒店入住](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=zh#hotel/81) 都可以说 **check in**。场景内的「词表」还能检索本图的双语例句。
+
 ## Sources and editing · 素材与维护
 
-The ten illustrations were generated for this project with OpenAI image generation. They depict fictional settings. Signs, building layouts and depicted activities are illustrative. Voice playback uses the browser’s speech engine. Broad US and UK IPA follows the [pronunciation notes](PRONUNCIATION.md). Phrasing and stress can vary in connected speech.
+The 20 illustrations were generated for this project with OpenAI image generation. They depict fictional settings. Signs, building layouts and depicted activities are illustrative. Voice playback uses the browser’s speech engine. Broad US and UK IPA follows the [pronunciation notes](PRONUNCIATION.md). Phrasing and stress can vary in connected speech.
 
 插画由 OpenAI 图像生成工具为项目生成，画面为虚构场景。标牌、平面布局和人物动作只用于语言练习。音标由词典转写、规则和人工补充得到，尚未逐条人工审音。设备语音可能与标注有差异。
 

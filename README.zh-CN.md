@@ -17,13 +17,17 @@
 
 日语、法语、西班牙语目前仅在[多语对照试用版](https://dhtm6188-dot.github.io/field-english/compare.html?ui=zh)中提供，共 8 个场景、32 句对话。
 
-## 逛 10 张互动全景图
+## 逛 20 张互动全景图
 
 [进入全景学英语](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=zh)，或直接去 [美国街头](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=zh#street)、[机场](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=zh#airport)、[超市](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=zh#market)、[餐厅](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=zh#diner)。另外还有家庭厨房、大学校园、社区诊所、办公室、健身房和公园。
 
+[地铁站](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=zh#subway) · [火车站](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=zh#station) · [加油站](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=zh#fuel) · [银行](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=zh#bank) · [邮局](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=zh#post) · [酒店](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=zh#hotel) · [药店](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=zh#pharmacy) · [咖啡馆](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=zh#cafe) · [停车场](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=zh#parking) · [居民区](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=zh#homes)
+
+在全景目录搜 **check**，点 [银行里的支票](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=zh#bank/33) 或 [餐厅里的账单](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=zh#diner/21)，比较同一个词在两种场合的意思。支持中英文搜索，结果能直接定位到画面中的物品或动作。
+
 点黄色出租车听 **taxi**，点路边举手的人听 **hail a cab**。点标题切换场景，拖动或放大找细节，用「词表」定位中英文词条，再试试「听词找图」。切换 US 和 UK 可查看参考音标并试听词语和例句。
 
-每张全景有 100 个学习点，合计 1,000 个，按英文名称去重后为 781 个单词和短语。相同物品会在不同场景再次出现。原有 84 张课程场景图单独统计。[插画和读音说明](docs/PANORAMAS.md)
+每张全景有 100 个学习点，合计 2,000 个，按英文名称去重后为 1,251 个单词和短语。相同物品会在不同场景再次出现。原有 84 张课程场景图单独统计。[插画和读音说明](docs/PANORAMAS.md)
 
 [![美国街头](assets/panorama/street-sm.webp)](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=zh#street) [![机场出发大厅](assets/panorama/airport-sm.webp)](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=zh#airport)
 
