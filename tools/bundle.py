@@ -42,7 +42,7 @@ def script(match):
             js = header + 'const panoramas = ' + json.dumps(selected, ensure_ascii=False) + ';'
         js = re.sub(r'"(assets/panorama/[^"]+\.webp)"',lambda m: '"'+data_uri(m[1])+'"',js)
     if match[1] == 'app.js':
-        for path in ('assets/panorama/street-sm.webp', 'assets/panorama/rental-sm.webp', 'assets/panorama/fastfood-sm.webp', 'assets/panorama/familymeal-sm.webp'):
+        for path in ('assets/panorama/street-sm.webp', 'assets/panorama/rental-sm.webp', 'assets/panorama/fastfood-sm.webp', 'assets/panorama/familymeal-sm.webp', 'assets/panorama/park-sm.webp'):
             js = js.replace(path, data_uri(path))
     if match[1] in ('compare.js','panorama.js','dialogue.js'):
         js = js.replace('index.html?lang=', quote(out.name)+'?lang=')

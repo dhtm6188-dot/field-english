@@ -17,7 +17,11 @@
 
 日语、法语、西班牙语目前仅在[多语对照试用版](https://dhtm6188-dot.github.io/field-english/compare.html?ui=zh)中提供，共 8 个场景、32 句对话。
 
-## 沉浸式对话 · 130 段
+## 沉浸式对话 · 142 段
+
+[美国生活中的潜台词 · 12 段](https://dhtm6188-dot.github.io/field-english/dialogue.html?lang=zh&group=subtext) · [猜潜台词 · 24 个情境](https://dhtm6188-dot.github.io/field-english/dialogue.html?lang=zh&group=subtext&level=beginner&quick=1)
+
+刚铺开野餐毯就下起大雨，朋友笑着说 “Great timing.” 如果刚下雨你就带伞赶到，同样一句话又是什么意思？[试试两个情境](https://dhtm6188-dot.github.io/field-english/dialogue.html?lang=zh&group=subtext&level=beginner&quick=1&section=5)，先判断，再看线索、听回应。每组的情境 A 都能接着练六轮。朗读用于示范发音，请结合当时发生的事判断语气。
 
 [美国生活中的人情世故 · 20 段](https://dhtm6188-dot.github.io/field-english/dialogue.html?lang=zh&group=social) · [语气对照 · 60 种开场回应](https://dhtm6188-dot.github.io/field-english/dialogue.html?lang=zh&group=social&level=beginner&quick=1)
 
@@ -41,6 +45,12 @@
 
 | 专题 | 练习场景 |
 | --- | --- |
+| [委婉拒绝 · 2](https://dhtm6188-dot.github.io/field-english/dialogue.html?lang=zh&group=subtext&level=beginner&quick=1&section=1) | [电影票要不要多买一张](https://dhtm6188-dot.github.io/field-english/dialogue.html?lang=zh&group=subtext#movie-plans) · [朋友还想吃一块吗](https://dhtm6188-dot.github.io/field-english/dialogue.html?lang=zh&group=subtext#second-helping) |
+| [客套寒暄 · 2](https://dhtm6188-dot.github.io/field-english/dialogue.html?lang=zh&group=subtext&level=beginner&quick=1&section=2) | [大堂里碰到同事](https://dhtm6188-dot.github.io/field-english/dialogue.html?lang=zh&group=subtext#lobby-hello) · [会后聊到喝咖啡](https://dhtm6188-dot.github.io/field-english/dialogue.html?lang=zh&group=subtext#coffee-sometime) |
+| [言外暗示 · 2](https://dhtm6188-dot.github.io/field-english/dialogue.html?lang=zh&group=subtext&level=beginner&quick=1&section=3) | [室友提起屋里有点冷](https://dhtm6188-dot.github.io/field-english/dialogue.html?lang=zh&group=subtext#cold-room) · [烧烤聚会只剩你一位客人](https://dhtm6188-dot.github.io/field-english/dialogue.html?lang=zh&group=subtext#late-host) |
+| [不满与顾虑 · 2](https://dhtm6188-dot.github.io/field-english/dialogue.html?lang=zh&group=subtext&level=beginner&quick=1&section=4) | [朋友试穿你送的夹克](https://dhtm6188-dot.github.io/field-english/dialogue.html?lang=zh&group=subtext#gift-fit) · [会上提了个新方案](https://dhtm6188-dot.github.io/field-english/dialogue.html?lang=zh&group=subtext#interesting-idea) |
+| [玩笑与反话 · 2](https://dhtm6188-dot.github.io/field-english/dialogue.html?lang=zh&group=subtext&level=beginner&quick=1&section=5) | [刚铺好野餐毯](https://dhtm6188-dot.github.io/field-english/dialogue.html?lang=zh&group=subtext#perfect-timing) · [小组汇报刚结束](https://dhtm6188-dot.github.io/field-english/dialogue.html?lang=zh&group=subtext#group-talk) |
+| [真实邀请 · 2](https://dhtm6188-dot.github.io/field-english/dialogue.html?lang=zh&group=subtext&level=beginner&quick=1&section=6) | [邻居提到周日晚餐](https://dhtm6188-dot.github.io/field-english/dialogue.html?lang=zh&group=subtext#dinner-invite) · [社团答题赛还有一个名额](https://dhtm6188-dot.github.io/field-english/dialogue.html?lang=zh&group=subtext#one-more) |
 | [初识与寒暄 · 5](https://dhtm6188-dot.github.io/field-english/dialogue.html?lang=zh&group=social&section=1) | [聚会上初次见面](https://dhtm6188-dot.github.io/field-english/dialogue.html?lang=zh&group=social#first-meeting) · [排队时寒暄](https://dhtm6188-dot.github.io/field-english/dialogue.html?lang=zh&group=social#coffee-chat) · [加入陌生人的聊天](https://dhtm6188-dot.github.io/field-english/dialogue.html?lang=zh&group=social#join-in) · [大方接受赞美](https://dhtm6188-dot.github.io/field-english/dialogue.html?lang=zh&group=social#compliment) · [自然结束谈话](https://dhtm6188-dot.github.io/field-english/dialogue.html?lang=zh&group=social#wrap-up) |
 | [邀约与聚餐 · 5](https://dhtm6188-dot.github.io/field-english/dialogue.html?lang=zh&group=social&section=2) | [把“改天约”变成具体计划](https://dhtm6188-dot.github.io/field-english/dialogue.html?lang=zh&group=social#make-plans) · [婉拒朋友邀请](https://dhtm6188-dot.github.io/field-english/dialogue.html?lang=zh&group=social#rain-check) · [迟到、道歉与改约](https://dhtm6188-dot.github.io/field-english/dialogue.html?lang=zh&group=social#running-late) · [去朋友家聚餐带什么](https://dhtm6188-dot.github.io/field-english/dialogue.html?lang=zh&group=social#potluck) · [聚餐分账与回请](https://dhtm6188-dot.github.io/field-english/dialogue.html?lang=zh&group=social#split-check) |
 | [帮忙与边界 · 5](https://dhtm6188-dot.github.io/field-english/dialogue.html?lang=zh&group=social&section=3) | [提醒朋友还钱](https://dhtm6188-dot.github.io/field-english/dialogue.html?lang=zh&group=social#pay-back) · [开口请人帮忙](https://dhtm6188-dot.github.io/field-english/dialogue.html?lang=zh&group=social#ask-favor) · [拒绝临时帮忙](https://dhtm6188-dot.github.io/field-english/dialogue.html?lang=zh&group=social#say-no) · [和室友谈留宿边界](https://dhtm6188-dot.github.io/field-english/dialogue.html?lang=zh&group=social#roommate-rules) · [被问收入和隐私](https://dhtm6188-dot.github.io/field-english/dialogue.html?lang=zh&group=social#private-question) |

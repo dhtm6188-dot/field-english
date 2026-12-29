@@ -28,6 +28,10 @@ Use `level=beginner`, `level=intermediate` or `level=advanced` in a conversation
 
 [美国生活中的人情世故](https://dhtm6188-dot.github.io/field-english/dialogue.html?lang=zh&group=social)复用 20 张全景图，新增 20 段独立对话。比如在同一家餐厅，既能练点菜，也能练[怎么私下提醒朋友还钱](https://dhtm6188-dot.github.io/field-english/dialogue.html?lang=zh&group=social#pay-back)。初级可打开[语气对照](https://dhtm6188-dot.github.io/field-english/dialogue.html?lang=zh&group=social&level=beginner&quick=1)，听完三种回应再进入完整对话。中高级在复盘时再看语气提示。
 
+[Reading between the lines](https://dhtm6188-dot.github.io/field-english/dialogue.html?lang=en&group=subtext&level=beginner&quick=1) adds 12 six-turn conversations on existing panoramas. Each opening has two contexts and three plausible interpretations. Each entry in `inference.cases` has a bilingual `setup`, a zero-based `key` into `inference.options`, and a bilingual `why`. Situation A uses the first scripted reply as its example. Situation B supplies its own `response`. Guesses stay in memory during the visit. Only role-play completion counts toward lesson progress.
+
+[美国生活中的潜台词](https://dhtm6188-dot.github.io/field-english/dialogue.html?lang=zh&group=subtext&level=beginner&quick=1)复用已有全景图，用文字补充动作和前后经过。初级的「猜潜台词」可在两种情境中判断同一句话的意思，查看线索和接话示范。每组的情境 A 可继续练六轮对话。判断记录只保留在本次页面中，刷新后清除。三档对话的完成情况依旧分开保存。
+
 For contributors, the two views share topic membership in `data/dialogue-topics.js`. Edit prompts in `data/dialogues.js`. An additional dialogue has its own ID and bilingual name. The topic maps that ID to an illustration via `sources`. For the phrase sheet, each `quick` pair selects a zero-based main turn and answer. Each variant replaces its parent turn when the preceding answer matches its zero-based branch index. Point numbers start at 1. Run `node tests/dialogue.cjs` to check every path.
 
 ## At home · 家庭生活

@@ -1759,3 +1759,174 @@
     gap: 5px;
   }
 }
+#dialogue .rl-gallery.rl-inferences {
+  display: block;
+  scroll-margin-top: 80px;
+}
+#dialogue .rl-pair-practice {
+  background: var(--rl-base);
+  border: 1px solid var(--rl-edge);
+  border-radius: 20px;
+  padding: 20px 28px;
+}
+#dialogue .rl-pair-nav {
+  color: var(--rl-dim);
+  font-size: 14px;
+}
+#dialogue .rl-pair-practice button:disabled {
+  opacity: 0.45;
+  cursor: default;
+}
+#dialogue .rl-pair-title {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  margin: 4px 0 12px;
+}
+#dialogue .rl-pair-title h2 {
+  font-size: clamp(24px, 3vw, 38px);
+  line-height: 1.2;
+  letter-spacing: -0.03em;
+}
+#dialogue .rl-pair-title p {
+  color: var(--rl-dim);
+  margin-top: 4px;
+}
+#dialogue .rl-pair-question {
+  text-align: center;
+  color: var(--rl-dim);
+  margin: 0 0 18px;
+  font-size: 15px;
+}
+#dialogue .rl-cases {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+}
+#dialogue .rl-cases section {
+  padding: 18px;
+  background: var(--rl-fill);
+  border-radius: 16px;
+}
+#dialogue .rl-cases h3 {
+  margin: 0 0 7px;
+  font-size: 14px;
+  color: var(--rl-red);
+}
+#dialogue .rl-cases p {
+  font-size: 16px;
+  line-height: 1.6;
+}
+#dialogue .rl-interpret {
+  display: grid;
+  gap: 8px;
+  margin-top: 14px;
+}
+#dialogue .rl-interpret button {
+  text-align: left;
+  justify-content: start;
+  background: var(--rl-base);
+  border: 1px solid var(--rl-edge);
+  border-radius: 12px;
+  padding: 10px 14px;
+  gap: 12px;
+  font-size: 15px;
+  font-weight: 550;
+}
+#dialogue .rl-interpret button span {
+  color: var(--rl-dim);
+  font-size: 13px;
+}
+#dialogue .rl-interpret button:hover,
+#dialogue .rl-interpret button[aria-pressed="true"] {
+  border-color: var(--rl-red);
+  color: var(--rl-red);
+  background: var(--rl-pale);
+}
+#dialogue .rl-reading {
+  margin-top: 15px;
+  color: var(--rl-ok);
+}
+#dialogue .rl-reading p {
+  font-size: 15px;
+  margin-top: 4px;
+  color: var(--rl-ink);
+}
+#dialogue .rl-reading .rl-context {
+  background: var(--rl-base);
+  margin-top: 12px;
+}
+#dialogue .rl-pair-end {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  margin-top: 14px;
+}
+#dialogue .rl-pair-end a {
+  color: var(--rl-red);
+}
+#dialogue p.rl-cue {
+  background: var(--rl-fill);
+  color: var(--rl-dim);
+  padding: 10px 14px;
+  border-radius: 10px;
+  font-size: 15px;
+  margin: 0 0 12px;
+}
+@container (max-width:720px) {
+  #dialogue .rl-cases {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 12px;
+  }
+  #dialogue .rl-pair-title {
+    margin: 14px 0;
+    gap: 6px;
+    justify-content: start;
+  }
+  #dialogue .rl-pair-practice {
+    padding: 12px;
+  }
+  #dialogue .rl-pair-question {
+    text-align: left;
+    font-size: 14px;
+  }
+  #dialogue .rl-cases section {
+    padding: 13px;
+  }
+  #dialogue .rl-pair-end {
+    font-size: 13px;
+  }
+}
+
+#dialogue .rl-interpret button.rl-likely {
+  color: var(--rl-ok);
+  border-color: var(--rl-ok);
+  background: var(--rl-base);
+}
+#dialogue .rl-interpret button.rl-likely::after {
+  content: "✓";
+  margin-left: auto;
+}
+#dialogue .rl-pair-end {
+  flex-wrap: wrap;
+}
+#dialogue .rl-pair-end button,
+#dialogue .rl-pair-nav button {
+  min-height: 32px;
+}
+@container (max-width:720px) {
+  #dialogue #gallery.rl-guess-view .rl-intro {
+    display: flex;
+    gap: 6px;
+    flex-wrap: wrap;
+    margin: 4px 0 10px;
+  }
+  #dialogue #gallery.rl-guess-view .rl-intro p {
+    display: block;
+    font-size: 13px;
+  }
+  #dialogue #gallery.rl-guess-view .rl-intro b {
+    font-size: 13px;
+  }
+}

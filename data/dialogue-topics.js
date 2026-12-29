@@ -125,6 +125,89 @@ const dialogueTopics = [
     ]
   },
   {
+    "key": "subtext",
+    "zh": "美国生活中的潜台词",
+    "en": "Reading between the lines",
+    "ids": [
+      "movie-plans",
+      "second-helping",
+      "lobby-hello",
+      "coffee-sometime",
+      "cold-room",
+      "late-host",
+      "gift-fit",
+      "interesting-idea",
+      "perfect-timing",
+      "group-talk",
+      "dinner-invite",
+      "one-more"
+    ],
+    "sources": {
+      "movie-plans": "cinema",
+      "second-helping": "diner",
+      "lobby-hello": "reception",
+      "coffee-sometime": "conference",
+      "cold-room": "dorm",
+      "late-host": "backyard",
+      "gift-fit": "clothing",
+      "interesting-idea": "meeting",
+      "perfect-timing": "park",
+      "group-talk": "classroom",
+      "dinner-invite": "familymeal",
+      "one-more": "campus"
+    },
+    "sections": [
+      {
+        "zh": "委婉拒绝",
+        "en": "Soft refusals",
+        "ids": [
+          "movie-plans",
+          "second-helping"
+        ]
+      },
+      {
+        "zh": "客套寒暄",
+        "en": "Small talk",
+        "ids": [
+          "lobby-hello",
+          "coffee-sometime"
+        ]
+      },
+      {
+        "zh": "言外暗示",
+        "en": "Hints",
+        "ids": [
+          "cold-room",
+          "late-host"
+        ]
+      },
+      {
+        "zh": "不满与顾虑",
+        "en": "Reservations",
+        "ids": [
+          "gift-fit",
+          "interesting-idea"
+        ]
+      },
+      {
+        "zh": "玩笑与反话",
+        "en": "Irony",
+        "ids": [
+          "perfect-timing",
+          "group-talk"
+        ]
+      },
+      {
+        "zh": "真实邀请",
+        "en": "Invitations",
+        "ids": [
+          "dinner-invite",
+          "one-more"
+        ]
+      }
+    ]
+  },
+  {
     "key": "food",
     "zh": "餐饮与美食",
     "en": "Food & drink",

@@ -14,7 +14,8 @@
   );
   const problems = dialogueTopics.find((g) => g.key === "problems");
   const social = dialogueTopics.find((g) => g.key === "social");
-  const featured = [problems, social];
+  const subtext = dialogueTopics.find((g) => g.key === "subtext");
+  const featured = [problems, social, subtext];
   let quick = new URLSearchParams(location.search).get("quick") === "1";
   const quickMode = () =>
     featured.includes(active) && level === "beginner" && quick;
@@ -23,12 +24,11 @@
       (g) => g.key === new URLSearchParams(location.search).get("group"),
     );
   let active = topicFilter();
-  let section =
-    active === social
-      ? social.sections[
-          Number(new URLSearchParams(location.search).get("section")) - 1
-        ]
-      : undefined;
+  let section = active?.sections
+    ? active.sections[
+        Number(new URLSearchParams(location.search).get("section")) - 1
+      ]
+    : undefined;
   let query = "";
   const inGroup = () =>
     active
@@ -420,16 +420,6 @@
       '<div class="rl-sections" role="group" aria-label="' +
       t("社交情境", "Social situations") +
       '" hidden>' +
-      [null, ...social.sections]
-        .map(
-          (item, i) =>
-            '<button data-section="' +
-            i +
-            '">' +
-            (item ? t(item.zh, item.en) : t("全部", "All")) +
-            "</button>",
-        )
-        .join("") +
       "</div>" +
       '<a id="rl-pdf" class="rl-link" href="docs/everyday-problems.pdf" target="_blank" rel="noopener">' +
       t("下载 30 句中英速查表", "Download all 30 phrases") +
@@ -497,26 +487,214 @@
       "</a></article>"
     );
   }
+  // Interpretations belong to their context. Keep guesses in memory, separate from role-play progress.
+  const guesses = new Map();
+  let currentPair;
+  function inferenceText(l) {
+    return [
+      ...l.rounds[0].ask,
+      ...l.inference.options.flat(),
+      ...l.inference.cases.flatMap((c) => [
+        ...c.setup,
+        ...c.why,
+        ...(c.response || []),
+      ]),
+      ...l.rounds[0].choices[0].line,
+    ];
+  }
+  function caseCard(l, index) {
+    const { options, cases } = l.inference;
+    const item = cases[index];
+    const picked = guesses.get(item);
+    const example = item.response || l.rounds[0].choices[0].line;
+    const choices = options
+      .map(
+        (pair, i) =>
+          '<button data-guess="' +
+          i +
+          '" aria-pressed="' +
+          (picked === i) +
+          '" class="' +
+          (picked === undefined || i !== item.key ? "" : "rl-likely") +
+          '">' +
+          "<span>" +
+          String(i + 1) +
+          "</span>" +
+          esc(show(pair)) +
+          "</button>",
+      )
+      .join("");
+    const feedback =
+      picked === undefined
+        ? ""
+        : '<div class="rl-reading"><b>' +
+          (picked === item.key
+            ? t("这个理解更贴合情境", "That fits the clues")
+            : t("再看看线索", "Look at the clues again")) +
+          "</b><p>" +
+          esc(show(item.why)) +
+          "</p>" +
+          (picked !== item.key
+            ? "<p><strong>" +
+              t("更可能是「", "More likely “") +
+              esc(show(options[item.key])) +
+              t("」", "”") +
+              "</strong></p>"
+            : "") +
+          '<div class="rl-context"><div><small>' +
+          t("可以这样接", "Try replying") +
+          '</small><br><strong lang="en">' +
+          esc(example[0]) +
+          "</strong>" +
+          (english ? "" : '<div lang="zh-CN">' + esc(example[1]) + "</div>") +
+          "</div>" +
+          audio(example[0], "rl-small") +
+          "</div></div>";
+    return (
+      "<h3>" +
+      t("情境 ", "Situation ") +
+      "AB"[index] +
+      "</h3><p>" +
+      esc(show(item.setup)) +
+      '</p><div class="rl-interpret" role="group" aria-label="' +
+      t("哪种理解更合适？", "What do they likely mean?") +
+      '">' +
+      choices +
+      '</div><div aria-live="polite">' +
+      feedback +
+      "</div>"
+    );
+  }
+  function updateGuessCount() {
+    const cases = inGroup().flatMap((l) => l.inference.cases);
+    $("#rl-count").textContent =
+      t("本次已判断 ", "Situations tried ") +
+      cases.filter((c) => guesses.has(c)).length +
+      " / " +
+      cases.length;
+  }
+  function renderPair(matches) {
+    updateGuessCount();
+    const grid = $(".rl-gallery");
+    if (!matches.length) {
+      grid.replaceChildren();
+      return;
+    }
+    if (!matches.includes(currentPair)) currentPair = matches[0];
+    const l = currentPair;
+    const index = matches.indexOf(l);
+    const line = l.rounds[0].ask;
+    const move = (step, label) =>
+      '<button class="rl-link" data-move="' +
+      step +
+      '"' +
+      (matches[index + step] ? "" : " disabled") +
+      ">" +
+      label +
+      "</button>";
+    grid.innerHTML =
+      '<article class="rl-pair-practice">' +
+      '<div class="rl-flex rl-pair-nav">' +
+      move(-1, t("上一句", "Previous")) +
+      "<b>" +
+      (index + 1) +
+      " / " +
+      matches.length +
+      "</b>" +
+      move(1, t("下一句", "Next")) +
+      "</div>" +
+      '<div class="rl-pair-title"><div><h2 tabindex="-1" lang="en">' +
+      esc(line[0]) +
+      "</h2>" +
+      (english ? "" : '<p lang="zh-CN">' + esc(line[1]) + "</p>") +
+      "</div>" +
+      audio(line[0], "rl-audio") +
+      audio(line[0], "rl-small", true) +
+      "</div>" +
+      '<p class="rl-pair-question">' +
+      t(
+        "同一句话，放在下面两个情境里，分别更可能是什么意思？",
+        "What does the same line most likely mean in each situation?",
+      ) +
+      "</p>" +
+      '<div class="rl-cases">' +
+      l.inference.cases
+        .map(
+          (c, i) =>
+            '<section data-case="' + i + '">' + caseCard(l, i) + "</section>",
+        )
+        .join("") +
+      "</div>" +
+      '<div class="rl-pair-end"><a class="rl-link rl-next" href="#' +
+      l.id +
+      '">' +
+      t("进入情境 A 练六轮对话", "Practice six turns in situation A") +
+      icon("arrow") +
+      "</a>" +
+      '<button class="rl-link" data-again ' +
+      (l.inference.cases.some((c) => guesses.has(c)) ? "" : "hidden") +
+      ">" +
+      t("重新判断", "Try again") +
+      "</button>" +
+      (matches[index + 1] ? move(1, t("下一句", "Next")) : "") +
+      "</div></article>";
+    grid.querySelector("[data-again]").onclick = () => {
+      stopSpeech();
+      for (const c of l.inference.cases) guesses.delete(c);
+      renderPair(matches);
+      grid.querySelector("h2").focus();
+    };
+    grid.querySelectorAll("[data-move]").forEach(
+      (b) =>
+        (b.onclick = () => {
+          stopSpeech();
+          currentPair = matches[index + Number(b.dataset.move)];
+          renderPair(matches);
+          grid.querySelector("h2").focus({ preventScroll: true });
+          grid.scrollIntoView({ block: "start" });
+        }),
+    );
+    grid.querySelectorAll("[data-case]").forEach((panel) => {
+      const i = Number(panel.dataset.case);
+      panel.onclick = (event) => {
+        const pick = event.target.closest("[data-guess]");
+        if (!pick) return;
+        stopSpeech();
+        guesses.set(l.inference.cases[i], Number(pick.dataset.guess));
+        updateGuessCount();
+        grid.querySelector("[data-again]").hidden = false;
+        panel.innerHTML = caseCard(l, i);
+        panel
+          .querySelector('[data-guess="' + pick.dataset.guess + '"]')
+          .focus({ preventScroll: true });
+      };
+    });
+  }
+
   function listTiles() {
     stopSpeech();
     status("");
     const short = quickMode();
     const special = featured.includes(active);
     gallery.classList.toggle("rl-problem-view", special);
+    gallery.classList.toggle("rl-guess-view", short && active === subtext);
     const heading = special
       ? t(active.zh, active.en)
       : t("沉浸式对话", "Conversations");
     document.title = heading + " · How Do You Say It?";
     $(".rl-title-row h1").textContent = heading;
-    gallery.querySelector(".rl-caution").textContent =
-      active === social ? socialHint : hint;
+    gallery.querySelector(".rl-caution").textContent = active?.sections
+      ? socialHint
+      : hint;
     gallery.querySelector("input").placeholder =
-      active === social
-        ? t(
-            "搜场景或说法，如分账、rain check",
-            "Try splitting the check or rain check",
-          )
-        : t("搜问题或说法，如退款、半码", "Search for a scene or phrase");
+      active === subtext
+        ? t("搜场景或原话，如关窗、timing", "Search situations or phrases")
+        : active === social
+          ? t(
+              "搜场景或说法，如分账、rain check",
+              "Try splitting the check or rain check",
+            )
+          : t("搜问题或说法，如退款、半码", "Search for a scene or phrase");
     for (const g of featured) {
       const b = gallery.querySelector('[data-topic="' + g.key + '"]');
       b.hidden = special && active !== g;
@@ -525,28 +703,50 @@
           ? icon("back") + t("全部对话", "All conversations")
           : icon("chat") + t(g.zh, g.en) + " · " + g.ids.length;
     }
-    $(".rl-sections").hidden = active !== social;
+    const filters = $(".rl-sections");
+    filters.hidden = !active?.sections;
+    if (filters.dataset.group !== active?.key) {
+      filters.dataset.group = active?.key || "";
+      filters.innerHTML = [null, ...(active?.sections || [])]
+        .map(
+          (item, i) =>
+            '<button data-section="' +
+            i +
+            '">' +
+            (item ? t(item.zh, item.en) : t("全部", "All")) +
+            "</button>",
+        )
+        .join("");
+    }
     for (const b of gallery.querySelectorAll("[data-section]"))
       b.setAttribute(
         "aria-pressed",
-        String(section === social.sections[Number(b.dataset.section) - 1]),
+        String(section === active?.sections?.[Number(b.dataset.section) - 1]),
       );
     $('[data-format="quick"]').innerHTML =
       icon("book") +
-      (active === social
-        ? t("语气对照", "Compare replies")
-        : t("急用短句", "Quick phrases"));
-    $("#rl-activity").textContent = short
-      ? active === social
+      (active === subtext
+        ? t("猜潜台词", "Read the clues")
+        : active === social
+          ? t("语气对照", "Compare replies")
+          : t("急用短句", "Quick phrases"));
+    $("#rl-activity").textContent =
+      short && active === subtext
         ? t(
-            "同一个开场，听听三种接法。选一句符合你和对方的关系、也符合你本意的回答。",
-            "Listen to three ways to respond. Choose one that fits the relationship and what you want to say.",
+            "先看前后发生了什么，再选最可能的意思。朗读只示范发音。",
+            "Use the context to infer intent. Audio demonstrates pronunciation only.",
           )
-        : t(
-            "每个问题三句话，点喇叭听发音，点小乌龟慢放。",
-            "Three lines per situation. Play each at normal or slow speed.",
-          )
-      : gallery.dataset.intro;
+        : short
+          ? active === social
+            ? t(
+                "同一个开场，听听三种接法。选一句符合你和对方的关系、也符合你本意的回答。",
+                "Listen to three ways to respond. Choose one that fits the relationship and what you want to say.",
+              )
+            : t(
+                "每个问题三句话，点喇叭听发音，点小乌龟慢放。",
+                "Three lines per situation. Play each at normal or slow speed.",
+              )
+          : gallery.dataset.intro;
 
     $("#rl-pdf").hidden =
       active !== problems || !short || location.protocol === "file:";
@@ -559,11 +759,20 @@
     }
     $('[data-format="voice"]').hidden = !short;
     $('[data-format="voice"] span').textContent = accent;
-    $(".rl-gallery").classList.toggle("rl-quick-list", short);
+    $(".rl-gallery").classList.toggle(
+      "rl-quick-list",
+      short && active !== subtext,
+    );
+    $(".rl-gallery").classList.toggle(
+      "rl-inferences",
+      short && active === subtext,
+    );
     const available = inGroup();
     const phrase = searchKey(query);
     const examples = new Map(
-      phrase ? available.map((l) => [l.id, findExample(l, phrase)]) : [],
+      !short && phrase
+        ? available.map((l) => [l.id, findExample(l, phrase)])
+        : [],
     );
     const matches = available.filter((l) =>
       short
@@ -571,10 +780,12 @@
           [
             ...l.name,
             ...(active === social ? l.rounds[0].ask : []),
-            ...l.quick.flatMap(([i, j]) => {
-              const c = l.rounds[i].choices[j];
-              return [...c.line, ...(c.tone || [])];
-            }),
+            ...(l.inference
+              ? inferenceText(l)
+              : l.quick.flatMap(([i, j]) => {
+                  const c = l.rounds[i].choices[j];
+                  return [...c.line, ...(c.tone || [])];
+                })),
           ].some((v) => searchKey(v).includes(phrase))
         : !phrase ||
           examples.get(l.id) ||
@@ -584,6 +795,7 @@
             l.scene.zh,
             ...l.title,
             ...l.role,
+            ...(l.inference ? inferenceText(l) : []),
             ...l.rounds.flatMap((r) =>
               [r, r.variant]
                 .filter(Boolean)
@@ -591,12 +803,13 @@
             ),
           ].some((value) => searchKey(value).includes(phrase)),
     );
-    $("#rl-count").textContent =
-      levelInfo[level][0] +
-      t("已完成 ", " completed ") +
-      available.filter((l) => finished.has(sessionKey(l.id))).length +
-      " / " +
-      available.length;
+    if (!short || active !== subtext)
+      $("#rl-count").textContent =
+        levelInfo[level][0] +
+        t("已完成 ", " completed ") +
+        available.filter((l) => finished.has(sessionKey(l.id))).length +
+        " / " +
+        available.length;
     for (const b of gallery.querySelectorAll("[data-topic]"))
       if (special && b.dataset.topic === active.key)
         b.removeAttribute("aria-pressed");
@@ -614,6 +827,7 @@
           )
       : "";
     if (short) {
+      if (active === subtext) return renderPair(matches);
       $(".rl-gallery").innerHTML = matches.map(quickCard).join("");
       return;
     }
@@ -658,7 +872,7 @@
     const format = event.target.closest("[data-format]")?.dataset.format;
     const selected = event.target.closest("[data-section]");
     if (selected) {
-      section = social.sections[Number(selected.dataset.section) - 1];
+      section = active.sections[Number(selected.dataset.section) - 1];
     }
     if (!selected && !control && !format) return;
     if (format === "voice") {
@@ -681,7 +895,7 @@
     if (section)
       url.searchParams.set(
         "section",
-        String(social.sections.indexOf(section) + 1),
+        String(active.sections.indexOf(section) + 1),
       );
     else url.searchParams.delete("section");
     if (quickMode()) url.searchParams.set("quick", "1");
@@ -769,8 +983,9 @@
       return;
     }
     const scene = lesson.scene;
-    play.querySelector(".rl-caution").textContent =
-      lesson.topic === social ? socialHint : hint;
+    play.querySelector(".rl-caution").textContent = lesson.topic.sections
+      ? socialHint
+      : hint;
     gallery.replaceChildren();
     enterSession(true);
     document.title = lesson.name[0] + " · " + t("沉浸式对话", "Conversation");
@@ -988,12 +1203,21 @@
       ? r.ask
       : r.ask.map((s, i) => reply[i] + (i ? "" : " ") + s);
   }
+  function sceneCue() {
+    const context = lesson.inference.cases[0].setup;
+    return (
+      '<p class="rl-cue">' +
+      esc(english || (!zh && view.guided) ? context[0] : context[1]) +
+      "</p>"
+    );
+  }
   function renderQuestion() {
     const n = history.length,
       r = current(),
       done = n === count();
     const line = dialogueLine();
-    question.innerHTML = agent(...line, r, done);
+    question.innerHTML =
+      (!n && lesson.inference ? sceneCue() : "") + agent(...line, r, done);
     if (!done && r.role && n && view.captions) {
       const prior = history[n - 1].choice.reply;
       question.insertAdjacentHTML(
@@ -1312,6 +1536,7 @@
           '<div class="rl-label">' +
           role +
           "</div>" +
+          (!i && lesson.inference ? sceneCue() : "") +
           sayLine(r.ask) +
           '<div class="rl-compare"><div><div class="rl-label">' +
           t("我的回答", "My reply") +

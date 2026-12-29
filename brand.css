@@ -61,3 +61,6 @@ header .wrap.bar{gap:2.2%}
 
 .practiceLinks .socialLink{background:#eef6f2;border-color:#cfe2d9}
 .practiceLinks .socialLink:hover{border-color:var(--accent)}
+
+.practiceLinks .subtextLink{grid-column:1/-1;background:#edf4fb;border-color:#d3dfeb}
+.practiceLinks .subtextLink:hover{border-color:var(--accent)}
