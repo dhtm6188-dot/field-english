@@ -239,6 +239,49 @@
       hint +
       "</p>";
   }
+  // Keep the thumbnail visible on slow connections. A previous request
+  // must not replace the current picture after a scene change.
+  function loadSceneArt(scene) {
+    const display = (url) =>
+      root.style.setProperty("--rl-art", 'url("' + url + '")');
+    if (scene.image.startsWith("data:")) {
+      display(scene.image);
+      return;
+    }
+    display(scene.thumb);
+    const image = new Image();
+    image.onload = () => {
+      if (lesson?.scene === scene) display(image.src);
+    };
+    let attempts = 0;
+    image.onerror = () => {
+      if (attempts >= 2 || lesson?.scene !== scene) return;
+      attempts++;
+      setTimeout(() => {
+        if (lesson?.scene === scene)
+          image.src = scene.image + "?retry=" + attempts;
+      }, 600 * attempts);
+    };
+    image.src = scene.image;
+  }
+  gallery.addEventListener(
+    "error",
+    (event) => {
+      const image = event.target;
+      if (
+        image.tagName !== "IMG" ||
+        image.dataset.retried ||
+        image.src.startsWith("data:")
+      )
+        return;
+      image.dataset.retried = "1";
+      setTimeout(() => {
+        if (image.isConnected) image.src += "?retry=1";
+      }, 600);
+    },
+    true,
+  );
+
   function route() {
     clearInput();
     if (modal.open) modal.close();
@@ -256,7 +299,7 @@
     if (history.length === count()) history = [];
     sessions.set(lesson.id, history);
     document.title = scene.en + " · " + t("沉浸式对话", "Conversation");
-    root.style.setProperty("--rl-art", 'url("' + scene.image + '")');
+    loadSceneArt(scene);
     $(".rl-art").setAttribute("aria-label", t(scene.zh, scene.en));
     $("#explore").href =
       "panorama.html?lang=" + lang + "&group=errands#" + lesson.id;
