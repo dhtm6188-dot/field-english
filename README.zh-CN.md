@@ -17,11 +17,15 @@
 
 日语、法语、西班牙语目前仅在[多语对照试用版](https://dhtm6188-dot.github.io/field-english/compare.html?ui=zh)中提供，共 8 个场景、32 句对话。
 
-## 逛 70 张互动全景图
+## 逛 80 张互动全景图
 
 [进入全景学英语](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=zh)，或直接去 [美国街头](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=zh#street)、[机场](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=zh#airport)、[超市](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=zh#market)、[餐厅](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=zh#diner)。另外还有家庭厨房、大学校园、社区诊所、办公室、健身房和公园。
 
 [地铁站](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=zh#subway) · [火车站](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=zh#station) · [加油站](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=zh#fuel) · [银行](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=zh#bank) · [邮局](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=zh#post) · [酒店](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=zh#hotel) · [药店](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=zh#pharmacy) · [咖啡馆](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=zh#cafe) · [停车场](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=zh#parking) · [居民区](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=zh#homes)
+
+**[职业与工作 · 11 个场景](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=zh&group=work)**  试着在[会议中礼貌插话](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=zh&group=work#meeting/97)、[面试时询问薪资范围](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=zh&group=work#interview/91)、[向主管报告零件缺陷](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=zh&group=work#factory/99)，或在[修车时问清工时费](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=zh&group=work#mechanic/95)。
+
+[公司前台](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=zh&group=work#reception) · [办公区](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=zh&group=work#office) · [会议室](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=zh&group=work#meeting) · [求职面试](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=zh&group=work#interview) · [工厂车间](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=zh&group=work#factory) · [建筑工地](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=zh&group=work#construction) · [汽车维修厂](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=zh&group=work#mechanic) · [物流仓库](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=zh&group=work#warehouse) · [摄影工作室](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=zh&group=work#studio) · [农场](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=zh&group=work#farm) · [消防站](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=zh&group=work#firehouse)
 
 **[餐饮与美食 · 12 个场景](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=zh&group=food)**  试着[订一张八人圆桌](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=zh&group=food#chinese/81)、[给一张披萨选两种口味](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=zh&group=food#pizza/96)、[问能不能分账](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=zh&group=food#bistro/98)，或在家庭聚餐后[向主人道谢](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=zh&group=food#familymeal/100)。
 
@@ -47,7 +51,7 @@
 
 点黄色出租车听 **taxi**，点路边举手的人听 **hail a cab**。点标题切换场景，拖动或放大找细节，用「词表」定位中英文词条，再试试「听词找图」。切换 US 和 UK 可查看参考音标并试听词语和例句。
 
-每张全景有 100 个学习点，合计 7,000 个，按英文名称去重后为 3,510 个单词和短语。相同物品会在不同场景再次出现。原有 84 张课程场景图单独统计。[插画和读音说明](docs/PANORAMAS.md)
+每张全景有 100 个学习点，合计 8,000 个，按英文名称去重后为 4,003 个单词和短语。相同物品会在不同场景再次出现。原有 84 张课程场景图单独统计。[插画和读音说明](docs/PANORAMAS.md)
 
 [![美国街头](assets/panorama/street-sm.webp)](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=zh#street) [![机场出发大厅](assets/panorama/airport-sm.webp)](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=zh#airport)
 

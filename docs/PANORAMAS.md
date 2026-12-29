@@ -48,15 +48,23 @@ The diner and coffee shop join ten new panoramas for 1,200 learning points. Each
 
 从订位、点菜、提出口味要求，到打包、付款和分账，都可以在场景中练习。搜 **host**，分别听听[西餐厅的迎宾员](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=zh&group=food#bistro/44)和[家庭聚餐做东的主人](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=zh&group=food#familymeal/67)在例句中怎么用。
 
+## Workplaces · 职业与工作
+
+[Explore 11 scenes](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=en&group=work) · [进入职业与工作专题](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=zh&group=work)
+
+The office and ten new scenes cover 1,100 learning points. Try [asking about benefits](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=en&group=work#interview/89) in a job interview or [asking a speaker to clarify a point](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=en&group=work#meeting/86). In the repair shop, ask for [a rough estimate](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=en&group=work#mechanic/84), then [check the labor cost](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=en&group=work#mechanic/95). The illustrations are for language practice only. Follow the training and procedures at your workplace.
+
+原有办公区和十张新图共 1,100 个学习点。可以在面试时[询问福利](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=zh&group=work#interview/89)，开会时[请对方解释上一点](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=zh&group=work#meeting/86)。到了汽车维修厂，先[问大概多少钱](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=zh&group=work#mechanic/84)，再[问其中有多少是工时费](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=zh&group=work#mechanic/95)。车间、工地和消防站等插画仅供语言练习，实际作业请遵循所在单位的培训和操作规程。
+
 ## Find a word · 搜索与定位
 
-Search across all 70 scenes in the picker. Selecting a result opens its category and zooms to the marker. For example, [a tablet on campus](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=en#campus/52) and [a tablet at the pharmacy](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=en#pharmacy/43) have different meanings. Direct links use the scene ID and the one-based row number.
+Search across all 80 scenes in the picker. Selecting a result opens its category and zooms to the marker. For example, [a tablet on campus](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=en#campus/52) and [a tablet at the pharmacy](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=en#pharmacy/43) have different meanings. Direct links use the scene ID and the one-based row number.
 
 全景目录可以按中英文场景名、词语或中文释义搜索。选中结果会放大对应位置。例如 [机场值机](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=zh#airport/81) 和 [酒店入住](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=zh#hotel/81) 都可以说 **check in**。场景内的「词表」还能检索本图的双语例句。
 
 ## Sources and editing · 素材与维护
 
-The 70 illustrations were generated for this project with OpenAI image generation. They depict fictional settings. Signs, building layouts and depicted activities are illustrative. Voice playback uses the browser’s speech engine. Broad US and UK IPA follows the [pronunciation notes](PRONUNCIATION.md). Phrasing and stress can vary in connected speech.
+The 80 illustrations were generated for this project with OpenAI image generation. They depict fictional settings. Signs, building layouts and depicted activities are illustrative. Voice playback uses the browser’s speech engine. Broad US and UK IPA follows the [pronunciation notes](PRONUNCIATION.md). Phrasing and stress can vary in connected speech.
 
 插画由 OpenAI 图像生成工具为项目生成，画面为虚构场景。标牌、平面布局和人物动作只用于语言练习。音标由词典转写、规则和人工补充得到，尚未逐条人工审音。设备语音可能与标注有差异。
 

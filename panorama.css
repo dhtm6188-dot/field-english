@@ -884,7 +884,7 @@ input {
 #sceneGroups button {
   min-height: 33px;
   font-size: 14px;
-  padding: 0 13px;
+  padding: 0 9px;
   background: #f5f3ec;
   color: #4e6171;
   border-radius: 100px;
@@ -910,6 +910,7 @@ input {
 }
 
 @media (min-width: 1001px) {
+  #sceneList[data-group="work"],
   #sceneList[data-group="food"],
   #sceneList[data-group="shopping"],
   #sceneList[data-group="health"],

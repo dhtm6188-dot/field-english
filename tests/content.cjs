@@ -419,9 +419,10 @@ console.log('IPA:',ipaLexicon.size,'word forms,',splitCards,'multiword cards,',s
   const healthScenes = 'hospital emergency ward dental vision checkup imaging rehab baby vet'.split(' ');
   const shoppingScenes = 'mall clothing shoes furniture hardware electronics convenience farmers salon laundromat'.split(' ');
   const foodScenes = 'chinese bistro fastfood pizza bakery dessert pub buffet kitchenpro familymeal'.split(' ');
+  const workScenes = 'reception meeting interview factory construction mechanic warehouse studio farm firehouse'.split(' ');
   const expected='street market airport kitchen diner campus clinic office gym park subway station fuel bank post hotel pharmacy cafe parking homes';
-  for(const id of [...expected.split(' '),...homeScenes,...academicScenes, ...healthScenes, ...shoppingScenes, ...foodScenes])assert.ok(seen.has(id),id);
-  for(const id of [...homeScenes, ...academicScenes, ...healthScenes, ...shoppingScenes, ...foodScenes]){
+  for(const id of [...expected.split(' '),...homeScenes,...academicScenes, ...healthScenes, ...shoppingScenes, ...foodScenes, ...workScenes])assert.ok(seen.has(id),id);
+  for(const id of [...homeScenes, ...academicScenes, ...healthScenes, ...shoppingScenes, ...foodScenes, ...workScenes]){
     const s=scenes.find(s=>s.id===id);
     assert.equal(s.categories[4][0],'Actions',id);
     for(let i=0;i<5;i++)assert.ok(s.rows.filter(row=>row[2]===i).length>=20,id);
@@ -453,7 +454,12 @@ console.log('IPA:',ipaLexicon.size,'word forms,',splitCards,'multiword cards,',s
     ['fastfood','nozzle','饮料机出液嘴'],['pizza','thermometer','烤炉温度计'],
     ['bakery','thermometer','烤箱温度计'],['pub','foam','啤酒泡沫'],
     ['buffet','rice','米饭'],['kitchenpro','pass','出餐台'],
-    ['dessert','topping','冰淇淋配料']
+    ['dessert','topping','冰淇淋配料'],
+    ['reception','company directory','公司名录'],['meeting','dip','小幅下滑'],
+    ['interview','candidate','求职者'],['factory','shaft','转轴'],
+    ['construction','track','履带'],['mechanic','repair estimate','维修报价单'],
+    ['warehouse','load','货物'],['studio','model','模特'],['studio','filter','滤镜'],
+    ['farm','calf','小牛'],['farm','lamb','小羊羔'],['firehouse','nozzle','消防水枪喷嘴']
   ]){
     const target=scenes.find(s=>s.id===id).rows.find(row=>row[3]===term);
     assert.equal(target?.[4],meaning,id+' '+term);

@@ -17,11 +17,15 @@
 
 The separate [multilingual preview](https://dhtm6188-dot.github.io/field-english/compare.html?ui=en) has **8 scenes and 32 lines** in five languages. Japanese, French and Spanish are available in this preview only.
 
-## Explore 70 panoramas
+## Explore 80 panoramas
 
 [Choose a panorama](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=en) or go straight to [the street](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=en#street), [airport](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=en#airport), [supermarket](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=en#market) or [diner](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=en#diner). You can also explore a kitchen, campus, clinic, office, gym and park.
 
 [Subway](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=en#subway) · [Train station](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=en#station) · [Gas station](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=en#fuel) · [Bank](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=en#bank) · [Post office](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=en#post) · [Hotel](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=en#hotel) · [Pharmacy](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=en#pharmacy) · [Coffee shop](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=en#cafe) · [Parking lot](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=en#parking) · [Neighborhood](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=en#homes)
+
+**[Workplaces · 11 scenes](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=en&group=work)**  Practice [joining a discussion](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=en&group=work#meeting/97), [asking about the salary range](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=en&group=work#interview/91), [reporting a defect](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=en&group=work#factory/99) or [checking the labor cost on a repair estimate](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=en&group=work#mechanic/95).
+
+[At Reception](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=en&group=work#reception) · [At the Office](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=en&group=work#office) · [Team Meeting](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=en&group=work#meeting) · [Job Interview](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=en&group=work#interview) · [On the Factory Floor](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=en&group=work#factory) · [Construction Site](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=en&group=work#construction) · [Auto Repair Shop](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=en&group=work#mechanic) · [At the Warehouse](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=en&group=work#warehouse) · [Photo Studio](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=en&group=work#studio) · [On the Farm](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=en&group=work#farm) · [Fire Station](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=en&group=work#firehouse)
 
 **[Food & drink · 12 scenes](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=en&group=food)**  Practice [booking a table for eight](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=en&group=food#chinese/81), [ordering a half-and-half pizza](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=en&group=food#pizza/96), [asking for separate checks](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=en&group=food#bistro/98) or [thanking your host](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=en&group=food#familymeal/100).
 
@@ -47,7 +51,7 @@ Search **check** in the panorama picker to compare [a bank check](https://dhtm61
 
 Each panorama has 100 places to tap. Hear *taxi* on the yellow cab and *hail a cab* on the person waving. Tap the title to switch scenes. Drag or zoom in, find a term under **Words**, then try **Listen & find**. Switch between US and UK to see the IPA and play the examples.
 
-The 7,000 markers cover 3,510 distinct English labels. Words can recur in different settings. These scenes are separate from the 84 lesson illustrations. [About the illustrations and pronunciation](docs/PANORAMAS.md)
+The 8,000 markers cover 4,003 distinct English labels. Words can recur in different settings. These scenes are separate from the 84 lesson illustrations. [About the illustrations and pronunciation](docs/PANORAMAS.md)
 
 [![American street panorama](assets/panorama/street-sm.webp)](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=en#street) [![Airport departure hall](assets/panorama/airport-sm.webp)](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=en#airport)
 

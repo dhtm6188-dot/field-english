@@ -99,6 +99,23 @@ const groups = [
     ],
   ],
   [
+    "work",
+    t("职业与工作", "Workplaces"),
+    [
+      "reception",
+      "office",
+      "meeting",
+      "interview",
+      "factory",
+      "construction",
+      "mechanic",
+      "warehouse",
+      "studio",
+      "farm",
+      "firehouse",
+    ],
+  ],
+  [
     "travel",
     t("交通出行", "Travel"),
     ["street", "airport", "subway", "station", "hotel", "fuel", "parking"],
@@ -128,8 +145,8 @@ const groups = [
   ],
   [
     "daily",
-    t("工作与休闲", "Work & leisure"),
-    ["office", "gym", "park"],
+    t("运动与休闲", "Leisure"),
+    ["gym", "park"],
   ],
 ];
 let group =
