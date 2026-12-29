@@ -24,6 +24,10 @@ Use `level=beginner`, `level=intermediate` or `level=advanced` in a conversation
 
 [生活小麻烦](https://dhtm6188-dot.github.io/field-english/dialogue.html?lang=zh&group=problems)为已有插画增加 10 段对话。例如，同一张机场图现在可练值机、行李未到和航班取消，三者分开记录进度。从新对话进入全景后再点「练对话」会回到同一段练习。
 
+[Everyday social skills in the US](https://dhtm6188-dot.github.io/field-english/dialogue.html?lang=en&group=social) uses 20 existing illustrations for new conversations. In Beginner, [Compare replies](https://dhtm6188-dot.github.io/field-english/dialogue.html?lang=en&group=social&level=beginner&quick=1) pairs one opening with three ways to respond. The four groups use `section=1` through `section=4`. Each opening reply carries a bilingual `tone` note. Each prompt has a Chinese `note` and an English `noteEn` for usage in context.
+
+[美国生活中的人情世故](https://dhtm6188-dot.github.io/field-english/dialogue.html?lang=zh&group=social)复用 20 张全景图，新增 20 段独立对话。比如在同一家餐厅，既能练点菜，也能练[怎么私下提醒朋友还钱](https://dhtm6188-dot.github.io/field-english/dialogue.html?lang=zh&group=social#pay-back)。初级可打开[语气对照](https://dhtm6188-dot.github.io/field-english/dialogue.html?lang=zh&group=social&level=beginner&quick=1)，听完三种回应再进入完整对话。中高级在复盘时再看语气提示。
+
 For contributors, the two views share topic membership in `data/dialogue-topics.js`. Edit prompts in `data/dialogues.js`. An additional dialogue has its own ID and bilingual name. The topic maps that ID to an illustration via `sources`. For the phrase sheet, each `quick` pair selects a zero-based main turn and answer. Each variant replaces its parent turn when the preceding answer matches its zero-based branch index. Point numbers start at 1. Run `node tests/dialogue.cjs` to check every path.
 
 ## At home · 家庭生活

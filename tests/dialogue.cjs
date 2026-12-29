@@ -46,6 +46,7 @@ assert.deepEqual(
   Object.fromEntries(dialogueTopics.map((g) => [g.key, g.ids.length])),
   {
     problems: 10,
+    social: 20,
     food: 12,
     shopping: 11,
     travel: 7,
@@ -57,15 +58,21 @@ assert.deepEqual(
     daily: 12,
   },
 );
-assert.equal(new Set(expected).size, 110);
+assert.equal(new Set(expected).size, 130);
 const originalIds = dialogueTopics
   .filter((t) => !t.sources)
   .flatMap((t) => t.ids);
-const problemTopic = dialogueTopics.find((t) => t.key === "problems");
+const social = dialogueTopics.find((t) => t.key === "social");
+assert.equal(social.sections.length, 4);
 assert.deepEqual(
-  Object.keys(problemTopic.sources).sort(),
-  Array.from(problemTopic.ids).sort(),
+  social.sections.flatMap((s) => s.ids),
+  social.ids,
 );
+for (const group of dialogueTopics.filter((t) => t.sources))
+  assert.deepEqual(
+    Object.keys(group.sources).sort(),
+    Array.from(group.ids).sort(),
+  );
 assert.equal(originalIds.length, 100);
 assert.deepEqual(
   Array.from(originalIds).sort(),
@@ -95,11 +102,21 @@ for (const s of lessons) {
   assert.ok(image, s.id);
   assert.ok(s.imageTopic.ids.includes(image.id));
   bilingual(s.name);
-  if (s.topic.key === "problems") {
+  if (s.topic.sources) {
     assert.notEqual(s.id, image.id);
-    assert.equal(image.id, problemTopic.sources[s.id]);
+    assert.equal(image.id, s.topic.sources[s.id]);
     assert.equal(s.quick.length, 3);
-    assert.equal(new Set(s.quick.map(([turn]) => turn)).size, 3);
+    if (s.topic === social) {
+      assert.deepEqual(
+        Array.from(s.quick, (pair) => Array.from(pair)),
+        [
+          [0, 0],
+          [0, 1],
+          [0, 2],
+        ],
+      );
+      for (const c of s.rounds[0].choices) bilingual(c.tone);
+    } else assert.equal(new Set(s.quick.map(([turn]) => turn)).size, 3);
     for (const [turn, key] of s.quick)
       bilingual(s.rounds[turn].choices[key].line);
     for (const level of levels)
@@ -132,6 +149,7 @@ for (const s of lessons) {
         r.word,
       );
       assert.ok(r.meaning && r.note && r.phrase, r.word);
+      if (s.topic === social) bilingual([r.noteEn, r.note]);
       assert.ok(
         r.pins.length >= 3 && new Set(r.pins).size === r.pins.length,
         r.word,
@@ -162,6 +180,12 @@ for (const s of lessons) {
 }
 // These routes should respond to what the learner actually said.
 for (const [id, turn, choice, topic] of [
+  ["rain-check", 0, 0, "Alternative"],
+  ["rain-check", 2, 2, "Repair"],
+  ["split-check", 3, 2, "Payment"],
+  ["roommate-rules", 0, 2, "Visit"],
+  ["push-back", 3, 1, "Staff"],
+  ["bad-news", 3, 2, "Break"],
   ["wrong-order", 2, 0, "Refund"],
   ["missing-package", 0, 2, "Photo"],
   ["double-charge", 2, 0, "Pending"],

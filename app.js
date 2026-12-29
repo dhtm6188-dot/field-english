@@ -123,8 +123,13 @@ function panoramaLink(){
     ${icon('arrow',22)}</a>
     <a class="panoramaLink dialogueLink" href="dialogue.html?lang=${english?'en':'zh'}">
     <img src="assets/panorama/rental-sm.webp" alt="" width="160" height="80">
-    <span><strong>${ui('沉浸式对话 · 110 段','110 conversations')}</strong>
+    <span><strong>${ui('沉浸式对话 · 130 段','130 conversations')}</strong>
     <small>${ui('三档难度，六轮对话，逐轮复盘','Read, listen or speak. Six turns each.')}</small></span>
+    ${icon('arrow',22)}</a>
+    <a class="panoramaLink socialLink" href="dialogue.html?lang=${english?'en':'zh'}&group=social">
+    <img src="assets/panorama/familymeal-sm.webp" alt="" width="160" height="80">
+    <span><strong>${ui('美国生活中的人情世故 · 20 段','20 US social situations')}</strong>
+    <small>${ui('朋友邀约、聚餐分账、委婉拒绝','Invitations, splitting the check and saying no')}</small></span>
     ${icon('arrow',22)}</a>
     <a class="panoramaLink problemLink" href="dialogue.html?lang=${english?'en':'zh'}&group=problems">
     <img src="assets/panorama/fastfood-sm.webp" alt="" width="160" height="80">

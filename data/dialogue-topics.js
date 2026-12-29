@@ -30,6 +30,101 @@ const dialogueTopics = [
     }
   },
   {
+    "key": "social",
+    "zh": "美国生活中的人情世故",
+    "en": "Everyday social skills in the US",
+    "ids": [
+      "first-meeting",
+      "coffee-chat",
+      "join-in",
+      "compliment",
+      "wrap-up",
+      "make-plans",
+      "rain-check",
+      "running-late",
+      "potluck",
+      "split-check",
+      "pay-back",
+      "ask-favor",
+      "say-no",
+      "roommate-rules",
+      "private-question",
+      "push-back",
+      "share-credit",
+      "my-bad",
+      "bad-news",
+      "follow-up"
+    ],
+    "sources": {
+      "first-meeting": "backyard",
+      "coffee-chat": "cafe",
+      "join-in": "campus",
+      "compliment": "clothing",
+      "wrap-up": "conference",
+      "make-plans": "park",
+      "rain-check": "pub",
+      "running-late": "cinema",
+      "potluck": "familymeal",
+      "split-check": "diner",
+      "pay-back": "bistro",
+      "ask-favor": "moving",
+      "say-no": "reception",
+      "roommate-rules": "dorm",
+      "private-question": "salon",
+      "push-back": "meeting",
+      "share-credit": "classroom",
+      "my-bad": "living",
+      "bad-news": "balcony",
+      "follow-up": "office"
+    },
+    "sections": [
+      {
+        "zh": "初识与寒暄",
+        "en": "Small talk",
+        "ids": [
+          "first-meeting",
+          "coffee-chat",
+          "join-in",
+          "compliment",
+          "wrap-up"
+        ]
+      },
+      {
+        "zh": "邀约与聚餐",
+        "en": "Making plans",
+        "ids": [
+          "make-plans",
+          "rain-check",
+          "running-late",
+          "potluck",
+          "split-check"
+        ]
+      },
+      {
+        "zh": "帮忙与边界",
+        "en": "Setting boundaries",
+        "ids": [
+          "pay-back",
+          "ask-favor",
+          "say-no",
+          "roommate-rules",
+          "private-question"
+        ]
+      },
+      {
+        "zh": "分歧与修复",
+        "en": "Difficult conversations",
+        "ids": [
+          "push-back",
+          "share-credit",
+          "my-bad",
+          "bad-news",
+          "follow-up"
+        ]
+      }
+    ]
+  },
+  {
     "key": "food",
     "zh": "餐饮与美食",
     "en": "Food & drink",

@@ -13,16 +13,29 @@
     panoramas,
   );
   const problems = dialogueTopics.find((g) => g.key === "problems");
+  const social = dialogueTopics.find((g) => g.key === "social");
+  const featured = [problems, social];
   let quick = new URLSearchParams(location.search).get("quick") === "1";
-  const quickMode = () => active === problems && level === "beginner" && quick;
+  const quickMode = () =>
+    featured.includes(active) && level === "beginner" && quick;
   const topicFilter = () =>
     dialogueTopics.find(
       (g) => g.key === new URLSearchParams(location.search).get("group"),
     );
   let active = topicFilter();
+  let section =
+    active === social
+      ? social.sections[
+          Number(new URLSearchParams(location.search).get("section")) - 1
+        ]
+      : undefined;
   let query = "";
   const inGroup = () =>
-    active ? lessons.filter((l) => l.topic === active) : lessons;
+    active
+      ? lessons.filter(
+          (l) => l.topic === active && (!section || section.ids.includes(l.id)),
+        )
+      : lessons;
   const searchKey = (s) =>
     s.trim().toLowerCase().replaceAll("’", "'").replace(/\s+/g, " ");
   // Keep the turn and route with each expression so search results can show
@@ -32,8 +45,11 @@
       for (const r of [base, base.variant].filter(Boolean)) {
         const pairs = [
           r.ask,
-          ...r.choices.flatMap((c) => [c.line, c.reply]),
+          ...r.choices.flatMap((c) =>
+            c.tone ? [c.line, c.reply, c.tone] : [c.line, c.reply],
+          ),
           [r.phrase, r.note],
+          ...(r.noteEn ? [[r.noteEn, r.note]] : []),
         ];
         const line = pairs.find((pair) =>
           pair.some((s) => searchKey(s).includes(phrase)),
@@ -129,6 +145,10 @@
   const hint = t(
     "本页是语言练习。请使用虚构信息，实际手续和收费以当地机构为准。",
     "Use fictional details for practice. Confirm actual procedures and fees locally.",
+  );
+  const socialHint = t(
+    "人物和经历均为虚构。关系远近、场合和个人习惯都会影响说法，请用虚构信息练习。",
+    "These are fictional examples. Consider the relationship, setting and personal preferences. Use fictional details when practicing.",
   );
   const getPrompt = () => dialogueModel.round(lesson, history);
   const count = () => lesson.rounds.length;
@@ -328,7 +348,7 @@
     const title = t("沉浸式对话", "Conversations");
     const options = [
       { key: "all", zh: "全部", en: "All", ids: lessons },
-      ...dialogueTopics.filter((g) => g !== problems),
+      ...dialogueTopics.filter((g) => !featured.includes(g)),
     ];
     gallery.innerHTML =
       '<div class="rl-title-row"><h1>' +
@@ -359,12 +379,14 @@
       '</p><b id="rl-count"></b></div>' +
       '<div class="rl-difficulty-row">' +
       levelPicker() +
-      '<button class="rl-problems" data-topic="problems">' +
-      icon("chat") +
-      t(problems.zh, problems.en) +
-      " · " +
-      problems.ids.length +
-      "</button></div>" +
+      '<div class="rl-featured">' +
+      featured
+        .map(
+          (g) =>
+            '<button class="rl-problems" data-topic="' + g.key + '"></button>',
+        )
+        .join("") +
+      "</div></div>" +
       '<div class="rl-filters"><div class="rl-topic-list" role="group" aria-label="' +
       t("话题", "Topics") +
       '">' +
@@ -395,6 +417,20 @@
       '">' +
       icon("sound") +
       "<span></span></button></div>" +
+      '<div class="rl-sections" role="group" aria-label="' +
+      t("社交情境", "Social situations") +
+      '" hidden>' +
+      [null, ...social.sections]
+        .map(
+          (item, i) =>
+            '<button data-section="' +
+            i +
+            '">' +
+            (item ? t(item.zh, item.en) : t("全部", "All")) +
+            "</button>",
+        )
+        .join("") +
+      "</div>" +
       '<a id="rl-pdf" class="rl-link" href="docs/everyday-problems.pdf" target="_blank" rel="noopener">' +
       t("下载 30 句中英速查表", "Download all 30 phrases") +
       " · PDF " +
@@ -420,10 +456,13 @@
     ];
     const lines = l.quick
       .map(([step, option], i) => {
-        const [en, cn] = l.rounds[step].choices[option].line;
+        const {
+          line: [en, cn],
+          tone,
+        } = l.rounds[step].choices[option];
         return (
           '<div class="rl-quick-line"><div><b>' +
-          prompts[i] +
+          (tone ? esc(show(tone)) : prompts[i]) +
           '</b><p lang="en">' +
           esc(en) +
           '</p><div lang="zh-CN">' +
@@ -440,6 +479,15 @@
       '<article class="rl-quick-card"><h2>' +
       esc(show(l.name)) +
       "</h2>" +
+      (l.topic === social
+        ? '<div class="rl-context"><div><strong lang="en">' +
+          esc(l.rounds[0].ask[0]) +
+          '</strong><div lang="zh-CN">' +
+          esc(l.rounds[0].ask[1]) +
+          "</div></div>" +
+          audio(l.rounds[0].ask[0], "rl-small") +
+          "</div>"
+        : "") +
       lines +
       '<a class="rl-link rl-next" href="#' +
       l.id +
@@ -453,27 +501,56 @@
     stopSpeech();
     status("");
     const short = quickMode();
-    gallery.classList.toggle("rl-problem-view", active === problems);
-    document.title =
-      (active === problems
-        ? t(problems.zh, problems.en)
-        : t("沉浸式对话", "Conversations")) + " · How Do You Say It?";
-    $(".rl-problems").innerHTML =
-      active === problems
-        ? icon("back") + t("全部对话", "All conversations")
-        : icon("chat") +
-          t(problems.zh, problems.en) +
-          " · " +
-          problems.ids.length;
+    const special = featured.includes(active);
+    gallery.classList.toggle("rl-problem-view", special);
+    const heading = special
+      ? t(active.zh, active.en)
+      : t("沉浸式对话", "Conversations");
+    document.title = heading + " · How Do You Say It?";
+    $(".rl-title-row h1").textContent = heading;
+    gallery.querySelector(".rl-caution").textContent =
+      active === social ? socialHint : hint;
+    gallery.querySelector("input").placeholder =
+      active === social
+        ? t(
+            "搜场景或说法，如分账、rain check",
+            "Try splitting the check or rain check",
+          )
+        : t("搜问题或说法，如退款、半码", "Search for a scene or phrase");
+    for (const g of featured) {
+      const b = gallery.querySelector('[data-topic="' + g.key + '"]');
+      b.hidden = special && active !== g;
+      b.innerHTML =
+        active === g
+          ? icon("back") + t("全部对话", "All conversations")
+          : icon("chat") + t(g.zh, g.en) + " · " + g.ids.length;
+    }
+    $(".rl-sections").hidden = active !== social;
+    for (const b of gallery.querySelectorAll("[data-section]"))
+      b.setAttribute(
+        "aria-pressed",
+        String(section === social.sections[Number(b.dataset.section) - 1]),
+      );
+    $('[data-format="quick"]').innerHTML =
+      icon("book") +
+      (active === social
+        ? t("语气对照", "Compare replies")
+        : t("急用短句", "Quick phrases"));
     $("#rl-activity").textContent = short
-      ? t(
-          "每个问题三句话，点喇叭听发音，点小乌龟慢放。",
-          "Three lines per situation. Play each at normal or slow speed.",
-        )
+      ? active === social
+        ? t(
+            "同一个开场，听听三种接法。选一句符合你和对方的关系、也符合你本意的回答。",
+            "Listen to three ways to respond. Choose one that fits the relationship and what you want to say.",
+          )
+        : t(
+            "每个问题三句话，点喇叭听发音，点小乌龟慢放。",
+            "Three lines per situation. Play each at normal or slow speed.",
+          )
       : gallery.dataset.intro;
 
-    $("#rl-pdf").hidden = !short || location.protocol === "file:";
-    $("#rl-problem-tools").hidden = active !== problems || level !== "beginner";
+    $("#rl-pdf").hidden =
+      active !== problems || !short || location.protocol === "file:";
+    $("#rl-problem-tools").hidden = !special || level !== "beginner";
     for (const b of gallery.querySelectorAll(".rl-shortcuts button")) {
       b.setAttribute(
         "aria-pressed",
@@ -483,10 +560,6 @@
     $('[data-format="voice"]').hidden = !short;
     $('[data-format="voice"] span').textContent = accent;
     $(".rl-gallery").classList.toggle("rl-quick-list", short);
-    $(".rl-title-row h1").textContent =
-      active === problems
-        ? t(problems.zh, problems.en)
-        : t("沉浸式对话", "Conversations");
     const available = inGroup();
     const phrase = searchKey(query);
     const examples = new Map(
@@ -497,7 +570,11 @@
         ? !phrase ||
           [
             ...l.name,
-            ...l.quick.flatMap(([i, j]) => l.rounds[i].choices[j].line),
+            ...(active === social ? l.rounds[0].ask : []),
+            ...l.quick.flatMap(([i, j]) => {
+              const c = l.rounds[i].choices[j];
+              return [...c.line, ...(c.tone || [])];
+            }),
           ].some((v) => searchKey(v).includes(phrase))
         : !phrase ||
           examples.get(l.id) ||
@@ -521,7 +598,7 @@
       " / " +
       available.length;
     for (const b of gallery.querySelectorAll("[data-topic]"))
-      if (b.dataset.topic === "problems" && active === problems)
+      if (special && b.dataset.topic === active.key)
         b.removeAttribute("aria-pressed");
       else
         b.setAttribute(
@@ -579,7 +656,11 @@
   gallery.addEventListener("click", (event) => {
     const control = event.target.closest("[data-topic]");
     const format = event.target.closest("[data-format]")?.dataset.format;
-    if (!control && !format) return;
+    const selected = event.target.closest("[data-section]");
+    if (selected) {
+      section = social.sections[Number(selected.dataset.section) - 1];
+    }
+    if (!selected && !control && !format) return;
     if (format === "voice") {
       stopSpeech();
       accent = accent === "US" ? "UK" : "US";
@@ -587,13 +668,22 @@
       $('[data-format="voice"] span').textContent = accent;
       return;
     }
-    if (control)
+    if (control) {
+      section = undefined;
+      const target = dialogueTopics.find(
+        (g) => g.key === control.dataset.topic,
+      );
       active =
-        control.dataset.topic === "problems" && active === problems
-          ? undefined
-          : dialogueTopics.find((g) => g.key === control.dataset.topic);
-    quick = format === "quick";
+        featured.includes(active) && target === active ? undefined : target;
+    }
+    if (!selected) quick = format === "quick";
     const url = new URL(location.href);
+    if (section)
+      url.searchParams.set(
+        "section",
+        String(social.sections.indexOf(section) + 1),
+      );
+    else url.searchParams.delete("section");
     if (quickMode()) url.searchParams.set("quick", "1");
     else url.searchParams.delete("quick");
     if (active) url.searchParams.set("group", active.key);
@@ -657,8 +747,9 @@
     if (modal.open) modal.close();
     lesson = lessons.find((l) => l.id === location.hash.slice(1));
     if (lesson && active && lesson.topic !== active) active = lesson.topic;
-    if (!fromGallery && !active && lesson?.topic === problems)
-      active = problems;
+    if (!fromGallery && !active && featured.includes(lesson?.topic))
+      active = lesson.topic;
+    if (lesson && !section?.ids.includes(lesson.id)) section = undefined;
     $("#browse").innerHTML =
       icon("back") +
       (active ? t(active.zh, active.en) : t("全部对话", "All conversations"));
@@ -678,6 +769,8 @@
       return;
     }
     const scene = lesson.scene;
+    play.querySelector(".rl-caution").textContent =
+      lesson.topic === social ? socialHint : hint;
     gallery.replaceChildren();
     enterSession(true);
     document.title = lesson.name[0] + " · " + t("沉浸式对话", "Conversation");
@@ -916,6 +1009,8 @@
       );
     }
   }
+  const usage = (r) => (r.noteEn && (english || !zh) ? r.noteEn : r.note);
+  const toneText = (pair) => (english || !zh ? pair[0] : pair[1]);
   function render() {
     const n = history.length,
       r = current(),
@@ -1027,7 +1122,7 @@
         '<div class="rl-options">' +
         r.choices
           .map(
-            ({ line: [en, cn] }, i) =>
+            ({ line: [en, cn], tone }, i) =>
               '<div class="rl-choice"><button class="rl-pick" data-act="choose:' +
               i +
               '"><span class="rl-letter">' +
@@ -1036,6 +1131,9 @@
               esc(en) +
               "</strong>" +
               (zh ? "<small>" + cn + "</small>" : "") +
+              (tone && view.guided
+                ? '<span class="rl-tone">' + esc(toneText(tone)) + "</span>"
+                : "") +
               "</span></button>" +
               audio(en) +
               "</div>",
@@ -1156,13 +1254,15 @@
           : "<strong>" +
             esc(r.phrase) +
             "</strong>　" +
-            (zh
-              ? r.note
-              : esc(
-                  r.choices.find((c) =>
-                    c.line[0].toLowerCase().includes(r.phrase.toLowerCase()),
-                  )?.line[0] || r.ask[0],
-                ));
+            (r.noteEn
+              ? esc(usage(r))
+              : zh
+                ? r.note
+                : esc(
+                    r.choices.find((c) =>
+                      c.line[0].toLowerCase().includes(r.phrase.toLowerCase()),
+                    )?.line[0] || r.ask[0],
+                  ));
     $("#rl-note").innerHTML =
       '<div class="rl-foot"><span class="rl-chip">' +
       icon("bulb") +
@@ -1190,6 +1290,8 @@
       "</div>" +
       audio(en, "rl-small") +
       "</div>";
+    const toneNote = (c) =>
+      c.tone ? '<div class="rl-tone">' + esc(toneText(c.tone)) + "</div>" : "";
     const rows = history
       .map(({ round: r, choice, answer, custom }, i) => {
         const role = show(r.role || lesson.role);
@@ -1215,12 +1317,14 @@
           t("我的回答", "My reply") +
           "</div>" +
           sayLine([answer, custom ? "" : choice.line[1]]) +
+          (custom ? "" : toneNote(choice)) +
           "</div>" +
           (custom
             ? '<div class="rl-reference"><div class="rl-label">' +
               t("参考说法", "Suggested phrasing") +
               "</div>" +
               sayLine(choice.line) +
+              toneNote(choice) +
               "</div>"
             : "") +
           "</div>" +
@@ -1233,7 +1337,7 @@
           "</summary>" +
           r.choices
             .filter((c) => c !== choice)
-            .map((c) => sayLine(c.line))
+            .map((c) => sayLine(c.line) + toneNote(c))
             .join("") +
           "</details>" +
           '<div class="rl-tipline">' +
@@ -1241,7 +1345,7 @@
           "<span><strong>" +
           esc(r.phrase) +
           "</strong>" +
-          (zh ? " · " + esc(r.note) : "") +
+          (r.noteEn || zh ? " · " + esc(usage(r)) : "") +
           "</span></div></article>"
         );
       })
@@ -1700,7 +1804,6 @@
   $(".rl-logo").href = "index.html?lang=" + lang;
   $(".rl-mode").textContent = t("场景对话", "Conversations");
   $("#explore").innerHTML = icon("pin") + t("探索全景", "Explore panorama");
-  $(".rl-caution").textContent = hint;
   if (english) {
     label("accent", "Switch US / UK pronunciation");
     label("translate", "Show Chinese translations");

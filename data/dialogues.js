@@ -5610,5 +5610,1025 @@ const dialogueScenes = [
         {"line":["Let me know if we're ever too loud, too.","如果我们也太吵，你也告诉我。"],"reply":["Will do.","一定。"],"match":["let","know","we're","ever","too"]},
         {"line":["Thanks for understanding.","谢谢理解。"],"reply":["Have a good night.","晚安。"],"match":["understanding","thanks for understanding"]}
       ]}
+  ]},
+  {"id":"first-meeting","role":["Fellow guest","同场客人"],"title":["Meet someone at a cookout","报名字、找共同点、把朋友介绍进来"],"quick":[[0,0],[0,1],[0,2]],"name":["First introductions","聚会上初次见面"],
+    "rounds":[
+    {"stage":["Hello","打招呼"],"pins":[21,1,3],"ask":["Hey, I don't think we've met. I'm Sam.","嗨，咱们好像还没见过。我叫萨姆。"],"word":"met","meaning":"见过面","phrase":"I don't think we've met","note":"即使不确定以前见过没有，也能自然开场。","noteEn":"Use this if you're unsure whether you've met.","ipa":["met"],
+      "choices":[
+        {"line":["Hi, I'm Lin. Nice to meet you.","嗨，我叫林，很高兴认识你。"],"reply":["Likewise!","我也是！"],"tone":["A simple first hello","初次见面的稳妥开场"],"match":["hi","nice","meet","hi i'm lin nice to meet you"]},
+        {"line":["Hey, I'm Lin. How do you know Maya?","嗨，我是林，你怎么认识玛雅的？"],"reply":["We grew up together.","我们从小一起长大。"],"tone":["Find a mutual friend","用共同认识的人打开话题"],"match":["hey","know","maya","hey i'm lin how do you know maya"]},
+        {"line":["I'm Lin. I think we met last spring.","我是林，去年春天我们好像见过。"],"reply":["Oh, help me place you.","哦，帮我想想吧。"],"tone":["Leave room for a previous meeting","不确定见过时给对方留余地"],"match":["think","met","last","spring","i'm lin i think we met last spring"]}
+      ]},
+    {"stage":["Host","认识主人"],"pins":[25,21,29],"ask":["What brought you here today?","今天怎么想到来这儿的？"],"word":"here","meaning":"这里","phrase":"a friend of a friend","note":"朋友的朋友，不必交代完整关系网。","noteEn":"A shared friend gives you an easy starting point.","ipa":["hɪr","hɪə"],
+      "choices":[
+        {"line":["Maya and I work together.","我跟玛雅是同事。"],"reply":["Small world!","世界真小！"],"match":["maya","work","together","maya and i work together"]},
+        {"line":["I'm a friend of a friend.","我是朋友的朋友。"],"reply":["Glad you made it.","很高兴你来了。"],"match":["i'm","friend","i'm a friend of a friend"]},
+        {"line":["I live next door.","我就住隔壁。"],"reply":["We must've crossed paths.","那我们可能碰过面。"],"match":["live","next","door","i live next door"]}
+      ],
+      "variant":{"stage":["Memory","唤起记忆"],"branch":2,"pins":[3,1,45],"ask":["Was it at another cookout?","是另一次户外烧烤吗？"],"word":"cookout","meaning":"户外聚餐","phrase":"ring a bell","note":"听起来耳熟，帮对方回忆时给一个具体线索。","noteEn":"Give one detail that might jog their memory.","ipa":["ˈkʊk.aʊt"],
+      "choices":[
+        {"line":["Yes, the one at the lake.","对，湖边那次。"],"reply":["Now I remember!","我想起来了！"],"match":["yes","one","lake","yes the one at the lake"]},
+        {"line":["It was at Maya's wedding.","是在玛雅的婚礼上。"],"reply":["That's right!","对啊！"],"match":["was","maya's","wedding","it was at maya's wedding"]},
+        {"line":["I may have you mixed up with someone else.","我可能认错人了。"],"reply":["No worries.","没关系。"],"match":["may","mixed","up","someone","else"]}
+      ]}},
+    {"stage":["Name","名字"],"pins":[3,1,9],"ask":["Am I saying your name right?","你的名字我念对了吗？"],"word":"name","meaning":"名字","phrase":"go by","note":"向别人说明平时希望被怎样称呼。","noteEn":"Say which name you prefer people to use.","ipa":["neɪm"],
+      "choices":[
+        {"line":["You got it.","念对了。"],"reply":["Great.","太好了。"],"match":["got","you got it"]},
+        {"line":["Almost. It's Lin, like Lynn.","差一点，林，发音像英文名 Lynn。"],"reply":["Thanks for helping me get it right.","谢谢你教我。"],"match":["almost","lin","lynn","almost it's lin like lynn"]},
+        {"line":["Yes, but you can also call me Lee.","对，叫我李也行。"],"reply":["Lin it is, then.","那我就叫你林吧。"],"match":["yes","but","also","call","lee"]}
+      ]},
+    {"stage":["Connection","找话题"],"pins":[49,21,33],"ask":["Have you tried the food yet?","尝过这儿的东西了吗？"],"word":"food","meaning":"食物","phrase":"what's good","note":"问对方推荐什么，比直接盘问工作收入容易接话。","noteEn":"Ask what food they'd recommend to keep things light.","ipa":["fuːd"],
+      "choices":[
+        {"line":["Not yet. What's good?","还没，有什么推荐？"],"reply":["Try the grilled corn.","试试烤玉米。"],"match":["not","yet","good","not yet what's good"]},
+        {"line":["The watermelon's amazing.","西瓜太好吃了。"],"reply":["I'll grab some.","我去拿点。"],"match":["watermelon's","amazing","the watermelon's amazing"]},
+        {"line":["I brought the salad.","沙拉是我带来的。"],"reply":["I loved it!","我特别喜欢！"],"match":["brought","salad","i brought the salad"]}
+      ],
+      "variant":{"stage":["Pronunciation","耐心纠音"],"branch":1,"pins":[1,3,45],"ask":["Could you say it again for me?","能再念一遍给我听吗？"],"word":"again","meaning":"再一次","phrase":"thanks for asking","note":"愿意纠正对方时也可以先肯定对方用心。","noteEn":"Acknowledge the effort before correcting a pronunciation.","ipa":["əˈɡen"],
+      "choices":[
+        {"line":["Lin. Thanks for asking.","林，谢谢你特意问。"],"reply":["I'll remember that.","我会记住的。"],"match":["asking","lin thanks for asking"]},
+        {"line":["Sure, it's just one syllable.","当然，只有一个音节。"],"reply":["That helps.","这就好记了。"],"match":["sure","one","syllable","sure it's just one syllable"]},
+        {"line":["You can call me Lin.","叫我林就好。"],"reply":["Thanks, Lin.","谢谢你，林。"],"match":["call","you can call me lin"]}
+      ]}},
+    {"stage":["Introduce","介绍朋友"],"pins":[3,9,21],"ask":["My friend Jo just got here. Want to meet her?","我朋友乔刚到，想认识一下吗？"],"word":"meet","meaning":"认识","phrase":"I'd love to","note":"用热情的语气接住介绍，不等于另约时间。","noteEn":"Accept an introduction without making plans.","ipa":["miːt"],
+      "choices":[
+        {"line":["I'd love to.","好啊。"],"reply":["Jo, this is Lin.","乔，这位是林。"],"match":["love","i'd love to"]},
+        {"line":["Sure. Is she the one who gardens?","好啊，她就是喜欢园艺的那位吗？"],"reply":["Yes, you two should talk.","对，你俩可以聊聊。"],"match":["sure","one","who","gardens","sure is she the one who gardens"]},
+        {"line":["In a minute. I'll grab a plate first.","等一下，我先去拿个盘子。"],"reply":["We'll be by the grill.","我们在烤炉旁。"],"match":["minute","grab","plate","first","in a minute i'll grab a plate first"]}
+      ]},
+    {"stage":["Parting","暂时分开"],"pins":[21,27,3],"ask":["I'm going to check on the grill. Anything you need?","我去看一下烤炉，你要带点什么吗？"],"word":"grill","meaning":"烧烤炉","phrase":"catch you later","note":"在同一场合暂时走开时说，语气很随意。","noteEn":"A casual goodbye when you may see each other again soon.","ipa":["ɡrɪl"],
+      "choices":[
+        {"line":["I'm all set, thanks.","不用了，谢谢。"],"reply":["Enjoy!","慢用！"],"match":["i'm","set","i'm all set thanks"]},
+        {"line":["I'll come with you.","我跟你一起去。"],"reply":["Right this way.","这边走。"],"match":["come","i'll come with you"]},
+        {"line":["Catch you later, Sam.","回头聊，萨姆。"],"reply":["See you in a bit.","一会儿见。"],"match":["catch","later","sam","catch you later sam"]}
+      ]}
+  ]},
+  {"id":"coffee-chat","face":[553,87],"role":["Person in line","排队的人"],"title":["Chat while waiting for coffee","回应寒暄、判断话题深浅、礼貌收尾"],"quick":[[0,0],[0,1],[0,2]],"name":["Small talk in line","排队时寒暄"],"scale":22,
+    "rounds":[
+    {"stage":["Greeting","回应问候"],"pins":[57,45,1],"ask":["Morning! How's it going?","早啊，最近怎么样？"],"word":"going","meaning":"进展如何","phrase":"How's it going?","note":"排队偶遇时多是打招呼，先简短回应，看对方是否继续聊。","noteEn":"In line, this often works as a greeting. Keep the first answer short.","ipa":["ˈɡoʊ.ɪŋ","ˈɡəʊ.ɪŋ"],
+      "choices":[
+        {"line":["Pretty good, thanks. You?","挺好的，谢谢。你呢？"],"reply":["Can't complain.","还不错。"],"tone":["Return the greeting","轻松回问，把话递回去"],"match":["pretty","pretty good thanks you"]},
+        {"line":["Hanging in there. Long morning.","还撑得住，今天早上真够忙的。"],"reply":["I hear you.","我懂。"],"tone":["Share a little about a hard day","透露一点疲惫，给对方接话机会"],"match":["hanging","long","morning","hanging in there long morning"]},
+        {"line":["Good, thanks.","挺好，谢谢。"],"reply":["Glad to hear it.","那就好。"],"tone":["Keep it short in a busy line","排队时简短回应，不必展开"],"match":["good thanks"]}
+      ]},
+    {"stage":["Line","聊队伍"],"pins":[45,57,48],"ask":["Is the line always this long?","这里平时也排这么长吗？"],"word":"line","meaning":"队伍","phrase":"line","note":"美式口语里排队常说 wait in line。","noteEn":"In the US, people often say they're waiting in line.","ipa":["laɪn"],
+      "choices":[
+        {"line":["Only before nine.","九点前才这样。"],"reply":["Good to know.","下次知道了。"],"match":["only","before","nine","only before nine"]},
+        {"line":["I'm new here, too.","我也是头一次来。"],"reply":["We'll find out together.","那我们一起看看吧。"],"match":["i'm","new","too","i'm new here too"]},
+        {"line":["It moves pretty fast.","队走得挺快的。"],"reply":["That's a relief.","那就好。"],"match":["moves","pretty","fast","it moves pretty fast"]}
+      ],
+      "variant":{"stage":["Morning","忙碌早晨"],"branch":1,"pins":[1,79,61],"ask":["One of those days?","今天有点不顺？"],"word":"days","meaning":"不太顺的一天","phrase":"one of those days","note":"用来表示理解，不要求对方讲私事。","noteEn":"Sympathize without pressing for personal details.","ipa":["deɪz"],
+      "choices":[
+        {"line":["Yeah, I missed my bus.","是啊，没赶上公交。"],"reply":["That's rough.","真够呛。"],"match":["yeah","missed","bus","yeah i missed my bus"]},
+        {"line":["Nothing a coffee can't fix.","一杯咖啡就能解决。"],"reply":["Now you're talking.","这话我爱听。"],"match":["nothing","coffee","can't","fix","nothing a coffee can't fix"]},
+        {"line":["A bit. How about you?","有点，你呢？"],"reply":["Same here.","我也是。"],"match":["bit","about","a bit how about you"]}
+      ]}},
+    {"stage":["Weather","天气"],"pins":[77,61,57],"ask":["Some weather we're having, huh?","最近这天气，真是的，对吧？"],"word":"weather","meaning":"天气","phrase":"huh","note":"放在句末邀请对方附和，适合轻松场合。","noteEn":"At the end of a comment, this invites agreement.","ipa":["ˈweð.ɚ","ˈweð.ə"],
+      "choices":[
+        {"line":["Yeah, it came out of nowhere.","是啊，天气变得太突然了。"],"reply":["Tell me about it.","可不是嘛。"],"match":["yeah","came","out","nowhere","yeah it came out of nowhere"]},
+        {"line":["At least it's sunny now.","好歹现在出太阳了。"],"reply":["I'll take it.","这样我就满意了。"],"match":["least","sunny","now","at least it's sunny now"]},
+        {"line":["I forgot my umbrella.","我忘带伞了。"],"reply":["Been there.","我也有过这事。"],"match":["forgot","umbrella","i forgot my umbrella"]}
+      ]},
+    {"stage":["Coffee","咖啡"],"pins":[48,1,2],"ask":["What's your go-to here?","你来这里一般点什么？"],"word":"go-to","meaning":"惯常首选","phrase":"go-to","note":"用来问一个人经常选的饮品或地方。","noteEn":"Ask about someone's usual order.","ipa":["ˈɡoʊ.tuː","ˈɡəʊ.tuː"],
+      "choices":[
+        {"line":["Usually an iced latte.","通常喝冰拿铁。"],"reply":["That sounds good.","听着不错。"],"match":["usually","iced","latte","usually an iced latte"]},
+        {"line":["I'm still deciding.","我还没想好。"],"reply":["So many choices.","选择太多了。"],"match":["i'm","still","deciding","i'm still deciding"]},
+        {"line":["Whatever has the most caffeine.","哪个最提神就点哪个。"],"reply":["I like your style.","我喜欢你的风格。"],"match":["whatever","most","caffeine","whatever has the most caffeine"]}
+      ],
+      "variant":{"stage":["Agreement","接住附和"],"branch":0,"pins":[57,1,45],"ask":["You know what I mean?","你懂我说的吧？"],"word":"mean","meaning":"意思是","phrase":"Tell me about it.","note":"重读时常是深有同感，不一定在请你讲经过。","noteEn":"With emphasis, this means you feel the same way.","ipa":["miːn"],
+      "choices":[
+        {"line":["Totally. I got soaked yesterday.","太懂了，我昨天淋透了。"],"reply":["Me too.","我也是。"],"match":["totally","got","soaked","yesterday","totally i got soaked yesterday"]},
+        {"line":["For sure.","还真是。"],"reply":["Right?","对吧？"],"match":["sure","for sure"]},
+        {"line":["I'm just glad it's over.","好在现在过去了。"],"reply":["Same.","我也这么想。"],"match":["i'm","glad","over","i'm just glad it's over"]}
+      ]}},
+    {"stage":["Turn","让位"],"pins":[50,54,57],"ask":["Are you next?","轮到你了吗？"],"word":"next","meaning":"下一位","phrase":"after you","note":"让对方先走，不用反复推让。","noteEn":"Let the other person go first.","ipa":["nekst"],
+      "choices":[
+        {"line":["I think you were ahead of me.","你好像排我前面。"],"reply":["Thanks for checking.","谢谢你确认。"],"match":["think","were","ahead","i think you were ahead of me"]},
+        {"line":["Yes, thanks.","对，谢谢。"],"reply":["Go ahead.","请吧。"],"match":["yes","yes thanks"]},
+        {"line":["After you. I'm still looking.","你先，我还在看。"],"reply":["Thanks!","谢谢！"],"match":["after","i'm","still","looking","after you i'm still looking"]}
+      ]},
+    {"stage":["Goodbye","告别"],"pins":[14,12,53],"ask":["Enjoy your coffee! Have a good one.","慢慢喝，祝你今天愉快。"],"word":"one","meaning":"愉快的一天","phrase":"Have a good one","note":"美式口语的轻松告别，回 You too 就够了。","noteEn":"An informal US goodbye. A quick “You too!” works.","ipa":["wʌn"],
+      "choices":[
+        {"line":["You too!","你也是！"],"reply":["Thanks!","谢谢！"],"match":["too","you too"]},
+        {"line":["Thanks, take care.","谢谢，保重。"],"reply":["You too.","你也保重。"],"match":["take","care","thanks take care"]},
+        {"line":["Nice chatting with you.","跟你聊天很愉快。"],"reply":["Likewise.","我也是。"],"match":["nice","chatting","nice chatting with you"]}
+      ]}
+  ]},
+  {"id":"join-in","face":[487,298],"role":["Student","同学"],"title":["Join a group on campus","加入谈话、听不懂时追问、交换联系方式"],"quick":[[0,0],[0,1],[0,2]],"name":["Joining a group","加入陌生人的聊天"],"scale":22,
+    "rounds":[
+    {"stage":["Opening","加入聊天"],"pins":[15,21,62],"ask":["Hey! Are you here for the club fair?","嗨，你也来逛社团招新吗？"],"word":"club","meaning":"社团","phrase":"mind if I join you","note":"先问能否加入，给小圈子决定是否方便的空间。","noteEn":"Give the group a chance to invite you in.","ipa":["klʌb"],
+      "choices":[
+        {"line":["Yeah. Mind if I join you?","对，介意我一起吗？"],"reply":["Not at all. Come on over.","不介意，过来吧。"],"tone":["Ask to join the group","直接询问能否加入"],"match":["yeah","mind","join","yeah mind if i join you"]},
+        {"line":["I am. Is this seat taken?","是啊，这里有人坐吗？"],"reply":["It's free.","没人坐。"],"tone":["Ask about a seat first","从空座位自然切入"],"match":["seat","taken","i am is this seat taken"]},
+        {"line":["Just checking things out. I'm Lin.","随便看看，我叫林。"],"reply":["Hey, Lin. I'm Jo.","嗨，林，我是乔。"],"tone":["Introduce yourself without committing","先介绍自己，暂时不表态"],"match":["checking","things","out","i'm","lin"]}
+      ]},
+    {"stage":["Context","了解话题"],"pins":[15,31,21],"ask":["We were just talking about a pickup game. Interested?","我们刚在聊临时组局打球，有兴趣吗？"],"word":"game","meaning":"球局","phrase":"pickup game","note":"指临时凑人玩的比赛，不是去接人的意思。","noteEn":"An informal game people join on the spot.","ipa":["ɡeɪm"],
+      "choices":[
+        {"line":["I'm down. What are you playing?","我想参加，你们玩什么？"],"reply":["Ultimate Frisbee.","极限飞盘。"],"match":["i'm","down","playing","i'm down what are you playing"]},
+        {"line":["I might just watch.","我可能先看看。"],"reply":["That's cool.","没问题。"],"match":["might","watch","i might just watch"]},
+        {"line":["What's a pickup game?","临时球局是什么意思？"],"reply":["It's a casual game anyone can join.","就是随时能加入的非正式比赛。"],"match":["pickup","game","what's a pickup game"]}
+      ],
+      "variant":{"stage":["Seat","找座位"],"branch":1,"pins":[39,21,59],"ask":["Want me to move my bag?","要我把包挪开吗？"],"word":"bag","meaning":"包","phrase":"You're good.","note":"这里是说不用麻烦，不是评价对方表现好。","noteEn":"Here it means there's no need to move the bag.","ipa":["bæɡ"],
+      "choices":[
+        {"line":["You're good. I'll sit here.","不用啦，我坐这儿。"],"reply":["Great.","好。"],"match":["you're","good","sit","you're good i'll sit here"]},
+        {"line":["If you don't mind.","方便的话就麻烦了。"],"reply":["Sure thing.","当然。"],"match":["don't","mind","if you don't mind"]},
+        {"line":["Thanks, I'll grab another chair.","谢谢，我拿把别的椅子。"],"reply":["There's one behind you.","你身后就有一把。"],"match":["grab","another","chair","thanks i'll grab another chair"]}
+      ]}},
+    {"stage":["Interest","共同兴趣"],"pins":[31,15,13],"ask":["What do you do for fun?","你平时喜欢做什么？"],"word":"fun","meaning":"乐趣","phrase":"into","note":"用来谈兴趣，接名词或动词的 ing 形式。","noteEn":"Follow “into” with a hobby or an activity ending in -ing.","ipa":["fʌn"],
+      "choices":[
+        {"line":["I'm into photography.","我喜欢摄影。"],"reply":["We have a photo club.","我们有摄影社。"],"match":["into","photography","i'm into photography"]},
+        {"line":["I play soccer on weekends.","我周末踢足球。"],"reply":["A few of us play too.","我们也有几个踢球的。"],"match":["play","soccer","weekends","i play soccer on weekends"]},
+        {"line":["I'm trying to pick up a new hobby.","我想培养个新爱好。"],"reply":["This is a good place to start.","这里很适合。"],"match":["trying","pick","up","new","hobby"]}
+      ]},
+    {"stage":["Invite","下次活动"],"pins":[15,53,21],"ask":["Want to come to our next meetup?","下次聚会要来吗？"],"word":"meetup","meaning":"聚会","phrase":"check it out","note":"可以先去看看，不必立刻承诺加入。","noteEn":"You can visit before deciding to join.","ipa":["ˈmiː.tʌp"],
+      "choices":[
+        {"line":["I'd love to check it out.","我想去看看。"],"reply":["It's Wednesday at six.","周三六点。"],"match":["love","out","i'd love to check it out"]},
+        {"line":["Can I bring a friend?","能带朋友吗？"],"reply":["Absolutely.","当然。"],"match":["bring","friend","can i bring a friend"]},
+        {"line":["Let me check my schedule.","我得先看下安排。"],"reply":["No pressure.","不用勉强。"],"match":["let","schedule","let me check my schedule"]}
+      ],
+      "variant":{"stage":["Photo","摄影社"],"branch":0,"pins":[37,15,21],"ask":["Do you want to join our next photo walk?","下次一起边走边拍吗？"],"word":"walk","meaning":"摄影散步活动","phrase":"tag along","note":"跟着大家一起去，语气随意。","noteEn":"Ask if you can come along with a group.","ipa":["wɔːk"],
+      "choices":[
+        {"line":["Can I tag along with just my phone?","我只带手机能跟着去吗？"],"reply":["Of course.","完全可以。"],"match":["tag","along","phone","can i tag along with just my phone"]},
+        {"line":["Is it beginner-friendly?","适合新手吗？"],"reply":["We have lots of beginners.","新手挺多的。"],"match":["beginner","friendly","is it beginner friendly"]},
+        {"line":["Maybe another time.","下次吧。"],"reply":["You're always welcome.","随时欢迎。"],"match":["maybe","another","time","maybe another time"]}
+      ]}},
+    {"stage":["Contact","联系方式"],"pins":[53,57,15],"ask":["How should we send you the details?","怎么把活动信息发给你？"],"word":"details","meaning":"详情","phrase":"group chat","note":"加入群聊前先征求本人同意。","noteEn":"Ask before adding someone to a chat.","ipa":["dɪˈteɪlz"],
+      "choices":[
+        {"line":["Could you add me to the group chat?","能把我拉进群聊吗？"],"reply":["I'll send an invite.","我发邀请。"],"match":["add","group","chat","could you add me to the group chat"]},
+        {"line":["Email would be great.","邮件就好。"],"reply":["Here's our sign-up sheet.","这有登记表。"],"match":["email","great","email would be great"]},
+        {"line":["I'll take a photo of the flyer.","我拍张传单就好。"],"reply":["Go for it.","可以啊。"],"match":["take","photo","flyer","i'll take a photo of the flyer"]}
+      ]},
+    {"stage":["Leave","告辞"],"pins":[13,15,59],"ask":["Heading to class?","要去上课了？"],"word":"class","meaning":"课","phrase":"get going","note":"表示自己该走了，不暗示对方话太多。","noteEn":"Signal that you need to leave without blaming the other person.","ipa":["klæs","klɑːs"],
+      "choices":[
+        {"line":["Yeah, I'd better get going.","对，我得走了。"],"reply":["See you around.","回头见。"],"match":["yeah","better","going","yeah i'd better get going"]},
+        {"line":["I'll check out the other booths.","我再看看其他摊位。"],"reply":["Have fun!","逛得开心！"],"match":["check","out","other","booths","i'll check out the other booths"]},
+        {"line":["Thanks for letting me join you.","谢谢你们让我一起聊。"],"reply":["Glad you stopped by.","很高兴你过来。"],"match":["letting","join","thanks for letting me join you"]}
+      ]}
+  ]},
+  {"id":"compliment","face":[227,125],"role":["Friend","朋友"],"title":["Accept a compliment","接受夸奖、回应追问、自然转话题"],"quick":[[0,0],[0,1],[0,2]],"name":["Taking a compliment","大方接受赞美"],"scale":22,
+    "rounds":[
+    {"stage":["Praise","接受赞美"],"pins":[7,33,53],"ask":["That jacket looks great on you!","这件外套你穿着真好看！"],"word":"great","meaning":"很棒","phrase":"Thank you","note":"直接收下赞美就可以，不必马上自我贬低或回夸。","noteEn":"Accept a compliment without feeling obliged to return one.","ipa":["ɡreɪt"],
+      "choices":[
+        {"line":["Thanks, I really like it too.","谢谢，我也很喜欢。"],"reply":["It's a great color.","颜色真好看。"],"tone":["Accept the compliment directly","大方接受，自己也喜欢"],"match":["really","too","thanks i really like it too"]},
+        {"line":["Aw, thanks! You made my day.","哎呀，谢谢！你让我今天都开心了。"],"reply":["I'm glad!","那太好了！"],"tone":["Show a friend real delight","跟熟人说这句话让你开心了一整天"],"match":["aw","made","day","aw thanks you made my day"]},
+        {"line":["Thank you. That's kind of you to say.","谢谢，你这么说真好。"],"reply":["Of course.","真的呀。"],"tone":["Acknowledge the kind gesture","稍正式，感谢对方的好意"],"match":["thank","kind","say","thank you that's kind of you to say"]}
+      ]},
+    {"stage":["Story","来历"],"pins":[7,71,31],"ask":["Where did you get it?","在哪儿买的？"],"word":"get","meaning":"买到","phrase":"I got it at","note":"日常聊天比 I purchased it 更自然。","noteEn":"“Got” sounds relaxed when talking about clothes.","ipa":["ɡet"],
+      "choices":[
+        {"line":["At a thrift store.","在二手店。"],"reply":["What a find!","真会淘！"],"match":["thrift","store","at a thrift store"]},
+        {"line":["It was a gift.","别人送的。"],"reply":["They picked well.","送的人眼光真好。"],"match":["was","gift","it was a gift"]},
+        {"line":["I picked it up online.","网上买的。"],"reply":["I might look for one.","我也去看看。"],"match":["picked","up","online","i picked it up online"]}
+      ],
+      "variant":{"stage":["Mood","回应热情"],"branch":1,"pins":[29,7,53],"ask":["Were you on the fence about it?","你之前还拿不准要不要穿吗？"],"word":"fence","meaning":"犹豫不决","phrase":"on the fence","note":"对某件事举棋不定。","noteEn":"Use this when you're undecided.","ipa":["fens"],
+      "choices":[
+        {"line":["A little. It's bolder than usual.","有点，比我平时穿的大胆。"],"reply":["It really suits you.","很衬你。"],"match":["little","bolder","than","usual","a little it's bolder than usual"]},
+        {"line":["Honestly, I loved it right away.","说真的，我一眼就喜欢了。"],"reply":["It shows.","看得出来。"],"match":["honestly","loved","away","honestly i loved it right away"]},
+        {"line":["I almost returned it.","我差点就退了。"],"reply":["I'm glad you kept it.","幸好你留着了。"],"match":["almost","returned","i almost returned it"]}
+      ]}},
+    {"stage":["Price","价格问题"],"pins":[31,73,71],"ask":["Was it expensive?","贵不贵？"],"word":"expensive","meaning":"昂贵的","phrase":"not too bad","note":"不想透露具体数字时可以模糊带过。","noteEn":"Give a general answer if you'd rather skip the price.","ipa":["ɪkˈspen.sɪv"],
+      "choices":[
+        {"line":["Not too bad.","还可以。"],"reply":["Good to know.","那挺好。"],"match":["too","bad","not too bad"]},
+        {"line":["I don't remember exactly.","具体不记得了。"],"reply":["No worries.","没事。"],"match":["don't","remember","exactly","i don't remember exactly"]},
+        {"line":["I'd rather not get into prices.","我不太想聊价格。"],"reply":["Fair enough.","理解。"],"match":["rather","into","prices","i'd rather not get into prices"]}
+      ]},
+    {"stage":["Style","风格"],"pins":[15,45,41],"ask":["What would you pair it with?","你会拿什么来搭？"],"word":"pair","meaning":"搭配","phrase":"pair it with","note":"搭配另一件衣服或配饰。","noteEn":"Suggest something to wear with the jacket.","ipa":["per","peə"],
+      "choices":[
+        {"line":["Probably jeans.","大概配牛仔裤。"],"reply":["Classic.","经典。"],"match":["probably","jeans","probably jeans"]},
+        {"line":["Maybe that scarf.","也许那条围巾。"],"reply":["Let's see how it looks.","看看搭起来怎么样。"],"match":["maybe","scarf","maybe that scarf"]},
+        {"line":["What would you suggest?","你会怎么搭？"],"reply":["I'd try a plain shirt.","我会试试素色衬衫。"],"match":["suggest","what would you suggest"]}
+      ],
+      "variant":{"stage":["Change","换话题"],"branch":2,"pins":[15,53,41],"ask":["How about we look at accessories?","我们去看看配饰吧？"],"word":"accessories","meaning":"配饰","phrase":"change the subject","note":"尊重对方边界时直接换话题就好。","noteEn":"If someone declines to discuss money, move on.","ipa":["ækˈses.ə.riz"],
+      "choices":[
+        {"line":["Sounds good.","好啊。"],"reply":["I like these bags.","我喜欢这些包。"],"match":["sounds","good","sounds good"]},
+        {"line":["I'd love to see the scarves.","我想看围巾。"],"reply":["They're over here.","在这边。"],"match":["love","see","scarves","i'd love to see the scarves"]},
+        {"line":["Let's grab coffee instead.","不如去喝咖啡吧。"],"reply":["I'm in.","我去。"],"match":["let's","grab","coffee","instead","let's grab coffee instead"]}
+      ]}},
+    {"stage":["Return","回应朋友"],"pins":[15,45,53],"ask":["I never know what suits me.","我总拿不准自己适合穿什么。"],"word":"suits","meaning":"适合","phrase":"that color suits you","note":"真心回夸可以说具体哪里好看。","noteEn":"A specific, sincere compliment works well here.","ipa":["suːts"],
+      "choices":[
+        {"line":["That green really suits you.","你穿绿色特别好看。"],"reply":["Thanks!","谢谢！"],"match":["green","really","suits","that green really suits you"]},
+        {"line":["I like how you mix colors.","我喜欢你搭配颜色的方式。"],"reply":["That's so nice to hear.","听了真开心。"],"match":["mix","colors","i like how you mix colors"]},
+        {"line":["Want to try a few things together?","要不要一起试几件？"],"reply":["Sure!","好啊！"],"match":["try","few","things","together","want to try a few things together"]}
+      ]},
+    {"stage":["Close","收尾"],"pins":[21,67,41],"ask":["Ready to head out?","准备走了吗？"],"word":"head out","meaning":"离开","phrase":"head out","note":"很口语的离开说法。","noteEn":"A casual way to say you're leaving.","ipa":["ˈhed aʊt"],
+      "choices":[
+        {"line":["Yep, thanks for the confidence boost.","走吧，谢谢你给我信心。"],"reply":["Anytime.","随时给你打气。"],"match":["yep","confidence","boost","yep thanks for the confidence boost"]},
+        {"line":["Give me a sec.","等我一下。"],"reply":["Take your time.","不急。"],"match":["give","sec","give me a sec"]},
+        {"line":["Yes, let's go.","嗯，走吧。"],"reply":["After you.","你先请。"],"match":["yes","let's","yes let's go"]}
+      ]}
+  ]},
+  {"id":"wrap-up","face":[492,166],"role":["Fellow attendee","参会者"],"title":["Exit a long conversation","结束尴尬谈话、留下联系余地"],"quick":[[0,0],[0,1],[0,2]],"name":["Leaving a conversation","自然结束谈话"],"scale":22,
+    "rounds":[
+    {"stage":["Time","时间提示"],"pins":[21,7,61],"ask":["Have you got another minute?","你还有一分钟吗？"],"word":"minute","meaning":"片刻","phrase":"I've got to run","note":"口语里表示得赶紧走了。","noteEn":"A friendly exit when you're in a hurry.","ipa":["ˈmɪn.ɪt"],
+      "choices":[
+        {"line":["Just a minute, then I need to go.","只有一分钟，然后我得走了。"],"reply":["I'll keep it brief.","我长话短说。"],"tone":["Set a one-minute limit","先说还能聊多久"],"match":["minute","then","just a minute then i need to go"]},
+        {"line":["Actually, I've got to run.","其实我得赶紧走了。"],"reply":["I won't keep you.","不耽误你了。"],"tone":["Make a friendly, quick exit","赶时间时简短告辞"],"match":["actually","i've","got","run","actually i've got to run"]},
+        {"line":["Could we pick this up later?","可以晚点接着聊吗？"],"reply":["Sure, let's find a time.","当然，我们找个时间。"],"tone":["Offer to continue another time","确实想继续聊再提改天"],"match":["pick","up","later","could we pick this up later"]}
+      ]},
+    {"stage":["Close","收束内容"],"pins":[7,59,61],"ask":["Is there anything you'd like me to send?","有什么需要我发给你吗？"],"word":"send","meaning":"发送","phrase":"send it over","note":"顺手发过来，语气自然。","noteEn":"Ask for a link so you can leave now and read later.","ipa":["send"],
+      "choices":[
+        {"line":["Just the link would be great.","只发链接就好。"],"reply":["I'll do that.","好的。"],"match":["link","great","just the link would be great"]},
+        {"line":["A short summary, please.","一份简短摘要就好。"],"reply":["I'll keep it short.","我会简明些。"],"match":["short","summary","a short summary please"]},
+        {"line":["I'm all set, thanks.","不用了，谢谢。"],"reply":["No problem.","没问题。"],"match":["i'm","set","i'm all set thanks"]}
+      ],
+      "variant":{"stage":["Later","改天再聊"],"branch":2,"pins":[7,61,65],"ask":["Would the coffee break work?","茶歇时方便吗？"],"word":"break","meaning":"休息时间","phrase":"work","note":"这里指时间合适。","noteEn":"Here “work” means the time suits you.","ipa":["breɪk"],
+      "choices":[
+        {"line":["Yes, by the coffee table.","可以，在咖啡桌旁见。"],"reply":["See you there.","到时见。"],"match":["yes","by","coffee","table","yes by the coffee table"]},
+        {"line":["I'm booked until lunch.","我午饭前都排满了。"],"reply":["Let's try after lunch.","那午饭后吧。"],"match":["i'm","booked","until","lunch","i'm booked until lunch"]},
+        {"line":["Email might be easier.","邮件可能更方便。"],"reply":["Email works.","好，邮件联系。"],"match":["email","might","easier","email might be easier"]}
+      ]}},
+    {"stage":["Contact","交换联系"],"pins":[9,3,5],"ask":["Do you want to exchange cards?","要交换名片吗？"],"word":"cards","meaning":"名片","phrase":"swap contact info","note":"交换联系方式前先问一句。","noteEn":"Check before exchanging contact details.","ipa":["kɑːrdz","kɑːdz"],
+      "choices":[
+        {"line":["Here's mine.","这是我的。"],"reply":["Thanks, here's mine.","谢谢，这是我的。"],"match":["here's","here's mine"]},
+        {"line":["I'm out of cards. Can I email you?","我名片发完了，能发邮件吗？"],"reply":["My email's on the poster.","海报上有邮箱。"],"match":["i'm","out","cards","email","i'm out of cards can i email you"]},
+        {"line":["I'll just take your card, if that's okay.","方便的话我只拿一张你的名片。"],"reply":["Of course.","可以。"],"match":["take","card","okay","i'll just take your card if that's okay"]}
+      ]},
+    {"stage":["Redirect","礼貌转场"],"pins":[45,59,7],"ask":["Are you off to another session?","你要去下一场了吗？"],"word":"session","meaning":"会议场次","phrase":"I'll let you get back to…","note":"给彼此留出结束谈话的理由。","noteEn":"Give the other person a graceful reason to end the chat.","ipa":["ˈseʃ.ən"],
+      "choices":[
+        {"line":["Yes, I don't want to miss the start.","对，我不想错过开场。"],"reply":["Enjoy the talk.","祝你听得开心。"],"match":["yes","don't","miss","start","yes i don't want to miss the start"]},
+        {"line":["I promised to meet a colleague.","我约了同事。"],"reply":["Don't let me hold you up.","别让我耽误你。"],"match":["promised","meet","colleague","i promised to meet a colleague"]},
+        {"line":["I'll let you get back to your poster.","我就不耽误你讲海报了。"],"reply":["Thanks for stopping by.","谢谢你过来。"],"match":["let","back","poster","i'll let you get back to your poster"]}
+      ],
+      "variant":{"stage":["Email","邮件方式"],"branch":1,"pins":[9,21,19],"ask":["Would you like my email address?","要我的邮箱地址吗？"],"word":"address","meaning":"地址","phrase":"jot it down","note":"随手记下，适合简短收尾。","noteEn":"Quickly write down a detail for later.","ipa":["ˈæd.res","əˈdres"],
+      "choices":[
+        {"line":["Yes, I'll jot it down.","好，我记一下。"],"reply":["It's right here.","在这儿。"],"match":["yes","jot","down","yes i'll jot it down"]},
+        {"line":["I see it on the poster.","我在海报上看到了。"],"reply":["Perfect.","好。"],"match":["see","poster","i see it on the poster"]},
+        {"line":["I'll use the conference app.","我用会议应用联系吧。"],"reply":["That works.","行。"],"match":["use","conference","app","i'll use the conference app"]}
+      ]}},
+    {"stage":["Interrupt","再次打断"],"pins":[7,45,59],"ask":["One last thing before you go…","走之前还有一件事……。"],"word":"thing","meaning":"事情","phrase":"sorry to cut in","note":"需要打断对方时先简短示意。","noteEn":"Acknowledge the interruption before you leave.","ipa":["θɪŋ"],
+      "choices":[
+        {"line":["Sorry to cut in, but I really do have to go.","不好意思打断一下，我真的得走了。"],"reply":["Of course, go ahead.","当然，快去吧。"],"match":["sorry","cut","but","really","sorry to cut in but i really do have to go"]},
+        {"line":["Could you send it in an email?","能邮件发给我吗？"],"reply":["I'll do that.","好。"],"match":["send","email","could you send it in an email"]},
+        {"line":["Can we save it for later?","这个能稍后再说吗？"],"reply":["Absolutely.","当然。"],"match":["save","later","can we save it for later"]}
+      ]},
+    {"stage":["Farewell","告别"],"pins":[61,59,7],"ask":["It was great talking with you.","和你聊天很愉快。"],"word":"talking","meaning":"交谈","phrase":"Likewise","note":"对方说很高兴认识你时可以简短回应。","noteEn":"Return the sentiment in one word.","ipa":["ˈtɔː.kɪŋ"],
+      "choices":[
+        {"line":["Likewise.","我也是。"],"reply":["Take care!","保重！"],"match":["likewise"]},
+        {"line":["Thanks for your time.","谢谢你抽时间。"],"reply":["You're welcome.","不客气。"],"match":["time","thanks for your time"]},
+        {"line":["Enjoy the rest of the conference.","祝接下来的会议顺利。"],"reply":["You too!","你也是！"],"match":["enjoy","rest","conference","enjoy the rest of the conference"]}
+      ]}
+  ]},
+  {"id":"make-plans","face":[482,194],"role":["Friend","朋友"],"title":["Turn a casual suggestion into a plan","把改天聚聚落实到时间地点"],"quick":[[0,0],[0,1],[0,2]],"name":["Let's hang out","把“改天约”变成具体计划"],"scale":22,
+    "rounds":[
+    {"stage":["Interest","回应"],"pins":[79,69,1],"ask":["We should hang out sometime!","咱们改天一起玩吧！"],"word":"hang out","meaning":"一起消磨时间","phrase":"sometime","note":"有时只是表达好感，真想约可以试探一个时间。","noteEn":"This may express interest without fixing a date. Suggest a day if you're keen.","ipa":["ˈhæŋ aʊt"],
+      "choices":[
+        {"line":["I'd love that. How about Sunday?","好啊，周日怎么样？"],"reply":["Sunday sounds good.","周日不错。"],"tone":["Suggest a specific day","真想见面，主动提日期"],"match":["love","about","sunday","i'd love that how about sunday"]},
+        {"line":["Yeah, let's see how next week looks.","好啊，看看下周怎么安排吧。"],"reply":["No rush.","不着急。"],"tone":["Stay open without promising","日程未定，保留余地"],"match":["yeah","let's","see","next","week"]},
+        {"line":["I'm down for a walk.","好啊，我想一起散个步。"],"reply":["Sounds fun!","听起来不错！"],"tone":["Say yes to a casual activity","随口答应，顺便提个活动"],"match":["i'm","down","walk","i'm down for a walk"]}
+      ]},
+    {"stage":["Time","时间"],"pins":[79,65,63],"ask":["Are you free Sunday morning?","周日上午有空吗？"],"word":"free","meaning":"有空","phrase":"free","note":"这里是问有没有时间，和花不花钱无关。","noteEn":"Here “free” asks about availability.","ipa":["friː"],
+      "choices":[
+        {"line":["Ten works for me.","十点我可以。"],"reply":["Great, ten it is.","好，就十点。"],"match":["ten","works","ten works for me"]},
+        {"line":["Could we do noon instead?","改成中午行吗？"],"reply":["Noon works.","中午可以。"],"match":["noon","instead","could we do noon instead"]},
+        {"line":["I'm free after eleven.","十一点之后有空。"],"reply":["Let's aim for eleven thirty.","争取十一点半吧。"],"match":["i'm","free","after","eleven","i'm free after eleven"]}
+      ],
+      "variant":{"stage":["Tentative","待定"],"branch":1,"pins":[79,61,63],"ask":["Should we pencil in Sunday?","先暂定周日吗？"],"word":"pencil in","meaning":"暂时排进日程","phrase":"pencil in","note":"用铅笔写下，暗示还可以调整。","noteEn":"Make a tentative plan that may change.","ipa":["ˈpen.səl ɪn"],
+      "choices":[
+        {"line":["Sure, tentatively.","行，先暂定。"],"reply":["I'll keep it open.","我先空出来。"],"match":["sure","tentatively","sure tentatively"]},
+        {"line":["Can I get back to you Friday?","我周五答复你行吗？"],"reply":["Friday's fine.","周五没问题。"],"match":["back","friday","can i get back to you friday"]},
+        {"line":["Let's pick a date once I know my shifts.","等我知道排班再定日子吧。"],"reply":["Works for me.","可以。"],"match":["let's","pick","date","once","know"]}
+      ]}},
+    {"stage":["Place","地点"],"pins":[69,79,21],"ask":["Where should we meet if we go?","要是去的话，在哪儿碰头？"],"word":"meet","meaning":"碰面","phrase":"by","note":"在地标旁碰头，比只说公园更好找。","noteEn":"Name a landmark so you can find each other.","ipa":["miːt"],
+      "choices":[
+        {"line":["By the bridge?","桥边怎么样？"],"reply":["Easy to find.","好找。"],"match":["by","bridge","by the bridge"]},
+        {"line":["At the playground entrance.","游乐场入口。"],"reply":["Perfect.","太好了。"],"match":["playground","entrance","at the playground entrance"]},
+        {"line":["I'll text you a pin.","我给你发个定位。"],"reply":["That helps.","那就好找了。"],"match":["text","pin","i'll text you a pin"]}
+      ]},
+    {"stage":["Company","同行"],"pins":[79,1,29],"ask":["Mind if I bring my roommate?","我能带室友来吗？"],"word":"bring","meaning":"带来","phrase":"Mind if","note":"询问介不介意，直接说欢迎或说明想单独聊更清楚。","noteEn":"Answer clearly. “Not at all” means the roommate is welcome.","ipa":["brɪŋ"],
+      "choices":[
+        {"line":["Not at all. Bring them along!","不介意，一起来吧！"],"reply":["I'll ask them.","我去问问。"],"match":["not","bring","them","along","not at all bring them along"]},
+        {"line":["I was hoping we could catch up one-on-one.","我想咱俩单独叙叙旧。"],"reply":["Just us, then.","那就咱俩。"],"match":["was","hoping","catch","up","one"]},
+        {"line":["Sure, what's their name?","可以啊，叫什么？"],"reply":["Alex.","亚历克斯。"],"match":["sure","their","name","sure what's their name"]}
+      ]},
+    {"stage":["Weather","天气"],"pins":[21,69,79],"ask":["What's our backup if it rains?","下雨的话有什么备选？"],"word":"backup","meaning":"备选方案","phrase":"play it by ear","note":"看情况再决定，最好再约个确认时间。","noteEn":"Decide later based on the weather. Agree when to check.","ipa":["ˈbæk.ʌp"],
+      "choices":[
+        {"line":["Coffee across the street?","去街对面喝咖啡？"],"reply":["I like that place.","我喜欢那家店。"],"match":["coffee","across","street","coffee across the street"]},
+        {"line":["Let's play it by ear.","到时看情况吧。"],"reply":["We'll check the forecast.","到时看看天气预报。"],"match":["let's","play","by","ear","let's play it by ear"]},
+        {"line":["We can always reschedule.","大不了改天。"],"reply":["Sounds reasonable.","可以。"],"match":["always","reschedule","we can always reschedule"]}
+      ],
+      "variant":{"stage":["Group","结伴"],"branch":0,"pins":[79,41,69],"ask":["They're new in town. Any ideas for a first visit?","室友刚来，头一次来这儿有什么推荐吗？"],"word":"ideas","meaning":"想法","phrase":"new in town","note":"刚搬来，可以主动提个容易参与的活动。","noteEn":"Suggest something easy for a newcomer to join.","ipa":["aɪˈdiː.əz"],
+      "choices":[
+        {"line":["Let's show them the lake.","带人家看看湖吧。"],"reply":["They'd love that.","肯定会喜欢。"],"match":["let's","show","them","lake","let's show them the lake"]},
+        {"line":["We could walk the short loop.","可以走小圈。"],"reply":["Good call.","好主意。"],"match":["walk","short","loop","we could walk the short loop"]},
+        {"line":["How about a picnic?","野餐怎么样？"],"reply":["I'll bring a blanket.","我带野餐毯。"],"match":["about","picnic","how about a picnic"]}
+      ]}},
+    {"stage":["Confirm","确认"],"pins":[79,69,1],"ask":["Want me to check in Friday?","要我周五联系你确认一下吗？"],"word":"check in","meaning":"再联系确认","phrase":"check in","note":"在约人时指再碰一下安排，不是酒店入住。","noteEn":"Here it means getting in touch to confirm plans.","ipa":["ˈtʃek ɪn"],
+      "choices":[
+        {"line":["Yes, shoot me a text.","好，发个短信吧。"],"reply":["Will do!","没问题！"],"match":["yes","shoot","text","yes shoot me a text"]},
+        {"line":["I'll reach out first.","我先联系你吧。"],"reply":["I'll watch for your message.","那我等你消息。"],"match":["reach","out","first","i'll reach out first"]},
+        {"line":["Let's touch base Friday night.","周五晚上再联系吧。"],"reply":["Talk then!","到时聊！"],"match":["let's","touch","base","friday","night"]}
+      ]}
+  ]},
+  {"id":"rain-check","face":[556,115],"role":["Friend","朋友"],"title":["Decline a night out without overexplaining","婉拒邀约、应对劝说、说清下次的意愿"],"quick":[[0,0],[0,1],[0,2]],"name":["Turning down an invite","婉拒朋友邀请"],"scale":22,
+    "rounds":[
+    {"stage":["Invite","邀约"],"pins":[69,71,75],"ask":["Are you up for trivia night on Friday?","周五想来玩知识问答吗？"],"word":"up for","meaning":"有兴致参加","phrase":"rain check","note":"想改天再约时用，单纯谢绝可以说这次不去。","noteEn":"Use this when you'd genuinely like another invitation.","ipa":["ˈʌp fɔːr","ˈʌp fɔː"],
+      "choices":[
+        {"line":["Can I take a rain check?","能改天吗？"],"reply":["Sure, another time.","行，下次吧。"],"tone":["Ask for another chance","想改天再约，留下邀请的余地"],"match":["take","rain","check","can i take a rain check"]},
+        {"line":["I'll pass this time, but thanks for asking.","这次不去了，谢谢你叫我。"],"reply":["Thanks for letting me know.","谢谢你跟我说。"],"tone":["Decline just this time","单纯婉拒，不承诺改期"],"match":["pass","time","but","asking","i'll pass this time but thanks for asking"]},
+        {"line":["No thanks. Trivia nights aren't for me.","不用了，谢谢。我对答题活动没兴趣。"],"reply":["Got it. I'll skip the trivia invites.","了解，以后不约你答题了。"],"tone":["Opt out of this kind of event","说明对这类活动都没兴趣"],"match":["no","trivia","nights","aren't","no thanks trivia nights aren't for me"]}
+      ]},
+    {"stage":["Reason","原因"],"pins":[75,77,63],"ask":["What do you usually do on a Friday?","你周五一般怎么安排？"],"word":"Friday","meaning":"时间安排","phrase":"not my thing","note":"说自己不感兴趣，比贬低别人的爱好温和。","noteEn":"Describe your own taste without criticizing the activity.","ipa":["ˈfraɪ.deɪ"],
+      "choices":[
+        {"line":["I usually stay in. Trivia's not my thing.","我一般待在家，不太喜欢答题。"],"reply":["Fair enough.","能理解。"],"match":["usually","stay","trivia's","thing","i usually stay in trivia's not my thing"]},
+        {"line":["I'm keeping my evenings free.","我晚上想留点自己的时间。"],"reply":["I hear you.","理解。"],"match":["i'm","keeping","evenings","free","i'm keeping my evenings free"]},
+        {"line":["I'd rather not get into it.","我不太想细说。"],"reply":["Of course.","当然可以。"],"match":["rather","into","i'd rather not get into it"]}
+      ],
+      "variant":{"stage":["Alternative","改约"],"branch":0,"pins":[75,41,45],"ask":["What would work better for you?","你觉得换成什么更合适？"],"word":"better","meaning":"更合适","phrase":"How about","note":"改约时给个替代选项，能让对方知道你确实有兴趣。","noteEn":"Offer an alternative if you're interested.","ipa":["ˈbet.ɚ","ˈbet.ə"],
+      "choices":[
+        {"line":["How about lunch next week?","下周一起午饭？"],"reply":["Lunch sounds nice.","午饭不错。"],"match":["about","lunch","next","week","how about lunch next week"]},
+        {"line":["Maybe something quieter?","要不找个安静点的活动？"],"reply":["I know a spot.","我知道一个地方。"],"match":["maybe","something","quieter","maybe something quieter"]},
+        {"line":["I'll check my calendar.","我查查日程。"],"reply":["Take your time.","不着急。"],"match":["check","calendar","i'll check my calendar"]}
+      ]}},
+    {"stage":["Pressure","再劝"],"pins":[5,1,65],"ask":["Would you stop by for just one drink before the game?","那开始前来喝一杯呢？"],"word":"one drink","meaning":"喝一杯","phrase":"I'm good","note":"在别人继续劝时可以表示不用了，语气坚定也很自然。","noteEn":"When someone offers a drink, this can politely mean no.","ipa":["ˈwʌn drɪŋk"],
+      "choices":[
+        {"line":["I'm good, thanks.","不用了，谢谢。"],"reply":["Okay, got it.","好，知道了。"],"match":["i'm","good","i'm good thanks"]},
+        {"line":["Still a no for Friday.","周五还是不行。"],"reply":["Understood.","明白。"],"match":["still","no","friday","still a no for friday"]},
+        {"line":["Please don't push it.","真的别再劝了。"],"reply":["Sorry, I'll stop.","抱歉，我不劝了。"],"match":["don't","push","please don't push it"]}
+      ]},
+    {"stage":["Future","以后"],"pins":[69,71,41],"ask":["Should I keep you in the loop for other stuff?","别的活动还要通知你吗？"],"word":"loop","meaning":"知情范围","phrase":"keep me in the loop","note":"只表示希望知道消息，不承诺参加。","noteEn":"Ask for updates without committing to attend.","ipa":["luːp"],
+      "choices":[
+        {"line":["Yeah, especially weekend hikes.","好啊，尤其周末徒步。"],"reply":["I'll remember that.","我记住了。"],"match":["yeah","especially","weekend","hikes","yeah especially weekend hikes"]},
+        {"line":["Only for low-key stuff.","轻松点的活动就行。"],"reply":["Good to know.","了解了。"],"match":["only","low","key","stuff","only for low key stuff"]},
+        {"line":["I'll reach out when I'm ready.","等我想参加了会联系你。"],"reply":["Your call.","听你的。"],"match":["reach","out","when","i'm","ready"]}
+      ],
+      "variant":{"stage":["Repair","缓和"],"branch":2,"pins":[63,65,77],"ask":["Sorry, did I put you on the spot?","抱歉，刚才让你为难了吗？"],"word":"put you on the spot","meaning":"让人当场难做","phrase":"put someone on the spot","note":"当众或突然要求人表态时可以这么说。","noteEn":"Acknowledge that pressing for an answer can feel uncomfortable.","ipa":["ˈpʊt juː ɑːn ðə spɑːt","ˈpʊt juː ɒn ðə spɒt"],
+      "choices":[
+        {"line":["A little. Thanks for hearing me out.","有一点，谢谢你听我说。"],"reply":["Thanks for telling me.","谢谢你告诉我。"],"match":["little","hearing","out","a little thanks for hearing me out"]},
+        {"line":["I'd just like my first no to stick.","我希望说一次不就够了。"],"reply":["I'll respect that.","我会尊重的。"],"match":["first","no","stick","i'd just like my first no to stick"]},
+        {"line":["We're okay. Let's move on.","咱俩没事，翻篇吧。"],"reply":["Okay.","好。"],"match":["we're","okay","let's","move","we're okay let's move on"]}
+      ]}},
+    {"stage":["Group","群聊"],"pins":[63,75,77],"ask":["What should I tell the group?","群里我该怎么说？"],"word":"group","meaning":"大家","phrase":"can't make it","note":"可以只说来不了，不用替别人解释私人原因。","noteEn":"You can decline without sharing a reason.","ipa":["ɡruːp"],
+      "choices":[
+        {"line":["Just say I can't make it.","就说我来不了。"],"reply":["Will do.","好。"],"match":["say","can't","make","just say i can't make it"]},
+        {"line":["I'll reply myself.","我自己回吧。"],"reply":["I'll leave it to you.","那你来回。"],"match":["reply","myself","i'll reply myself"]},
+        {"line":["No need to mention me.","不用提我。"],"reply":["Sure.","没问题。"],"match":["no","mention","no need to mention me"]}
+      ]},
+    {"stage":["Close","收尾"],"pins":[71,69,75],"ask":["We're picking a team name. Any ideas?","我们要起个队名，有想法吗？"],"word":"name","meaning":"名字","phrase":"rooting for you","note":"不参加也能顺口给朋友加油。","noteEn":"Cheer friends on even when you're sitting this one out.","ipa":["neɪm"],
+      "choices":[
+        {"line":["The Wild Guesses!","叫瞎猜队吧！"],"reply":["That's perfect!","太合适了！"],"match":["wild","guesses","the wild guesses"]},
+        {"line":["I'm drawing a blank. Have fun!","一时想不出来，玩得开心！"],"reply":["Thanks!","谢谢！"],"match":["drawing","blank","fun","i'm drawing a blank have fun"]},
+        {"line":["No ideas, but I'm rooting for you.","没想法，不过我给你们加油。"],"reply":["We need it!","正需要呢！"],"match":["no","ideas","but","rooting","no ideas but i'm rooting for you"]}
+      ]}
+  ]},
+  {"id":"running-late","role":["Movie buddy","一起看电影的朋友"],"title":["Give a realistic ETA and make things right","说明迟到多久并给出补救方案"],"quick":[[0,0],[0,1],[0,2]],"name":["Running late","迟到、道歉与改约"],
+    "rounds":[
+    {"stage":["Delay","迟到"],"pins":[9,1,5],"ask":["I'm at the theater. What's your ETA?","我到影院了，你预计几点到？"],"word":"ETA","meaning":"预计到达时间","phrase":"ETA","note":"朋友间发短信也常用，直接说实际还有多久。","noteEn":"Short for estimated time of arrival. Give a realistic estimate.","ipa":["ˌiː.tiːˈeɪ"],
+      "choices":[
+        {"line":["Sorry, I'm running ten minutes late.","抱歉，我要迟到十分钟。"],"reply":["Thanks for the heads-up.","谢谢你告诉我。"],"tone":["Give a realistic delay","道歉并说明要晚多久"],"match":["sorry","running","ten","minutes","late"]},
+        {"line":["I'm stuck in traffic. Go in without me.","我堵车了，你先进去吧。"],"reply":["Okay, I'll head inside.","好，我先进去了。"],"tone":["Let your friend go ahead","别让对方干等"],"match":["stuck","traffic","without","i'm stuck in traffic go in without me"]},
+        {"line":["I missed my bus. Can we switch shows?","没赶上车，能换场吗？"],"reply":["I'll check the times.","我看看场次。"],"tone":["Ask before changing the plan","想换场，先征求同意"],"match":["missed","bus","switch","shows","i missed my bus can we switch shows"]}
+      ]},
+    {"stage":["Tickets","票务"],"pins":[5,13,63],"ask":["Do you have your own ticket?","你手里有自己的票吗？"],"word":"ticket","meaning":"电影票","phrase":"all set","note":"表示已经准备妥当，可以让朋友先走。","noteEn":"Say you've got what you need so your friend can go ahead.","ipa":["ˈtɪk.ɪt"],
+      "choices":[
+        {"line":["Yep, I'm all set.","有，都弄好了。"],"reply":["Great.","太好了。"],"match":["yep","i'm","set","yep i'm all set"]},
+        {"line":["Could you text me mine?","能把我的票发给我吗？"],"reply":["Sending it now.","这就发。"],"match":["text","could you text me mine"]},
+        {"line":["I'll grab mine at the kiosk.","我去自助机取票。"],"reply":["It's by the door.","在门边。"],"match":["grab","kiosk","i'll grab mine at the kiosk"]}
+      ],
+      "variant":{"stage":["Change","换场"],"branch":2,"pins":[1,9,13],"ask":["There's a later show at eight. Does that work?","八点有一场，行吗？"],"word":"later","meaning":"晚一点的","phrase":"on me","note":"主动承担改签产生的费用，不默认朋友会等。","noteEn":"Offer to cover a fee caused by your change of plans.","ipa":["ˈleɪ.tɚ","ˈleɪ.tə"],
+      "choices":[
+        {"line":["Eight works. The fee's on me.","八点可以，手续费我出。"],"reply":["Thanks for covering it.","谢谢你出这笔钱。"],"match":["eight","works","fee's","eight works the fee's on me"]},
+        {"line":["Only if you're okay waiting.","只要你愿意等。"],"reply":["I've got time.","我有时间。"],"match":["only","you're","okay","waiting","only if you're okay waiting"]},
+        {"line":["Let's keep our tickets. You go ahead.","还是原来的票，你先看。"],"reply":["Okay, I'll keep mine.","好，我这张不换了。"],"match":["let's","keep","our","tickets","ahead"]}
+      ]}},
+    {"stage":["Meet","会合"],"pins":[57,37,33],"ask":["Where should I look for you?","我到哪儿找你？"],"word":"look for","meaning":"寻找","phrase":"meet you inside","note":"把碰头地点改到里面，省得对方一直等。","noteEn":"Agree on a meeting point so they can stop waiting.","ipa":["ˈlʊk fɔːr","ˈlʊk fɔː"],
+      "choices":[
+        {"line":["I'll find my seat.","我自己去找座位。"],"reply":["We're in row D.","咱们在第四排。"],"match":["seat","i'll find my seat"]},
+        {"line":["I'll meet you inside.","我进去找你。"],"reply":["I'll be by the usher.","我在引座员旁边。"],"match":["meet","inside","i'll meet you inside"]},
+        {"line":["Don't wait for me. I'll find you after.","别等我了，散场我找你。"],"reply":["See you after the movie.","散场见。"],"match":["don't","wait","after","don't wait for me i'll find you after"]}
+      ]},
+    {"stage":["Snacks","零食"],"pins":[61,29,75],"ask":["Want me to grab anything?","要我顺手买点什么吗？"],"word":"grab","meaning":"顺手拿或买","phrase":"grab","note":"这里指顺手代买东西，想付钱可以直接说明。","noteEn":"Here it means picking something up for a friend.","ipa":["ɡræb"],
+      "choices":[
+        {"line":["A small popcorn, please. I'll pay you back.","一份小爆米花吧，回头给你钱。"],"reply":["Sure thing.","行。"],"match":["small","popcorn","pay","back","a small popcorn please i'll pay you back"]},
+        {"line":["I'm good, thanks.","不用，谢谢。"],"reply":["No problem.","好。"],"match":["i'm","good","i'm good thanks"]},
+        {"line":["Just water, if there's no line.","不排队的话就买水吧。"],"reply":["I'll take a look.","我看看。"],"match":["water","there's","no","line","just water if there's no line"]}
+      ]},
+    {"stage":["Impact","影响"],"pins":[5,9,57],"ask":["I was frustrated when I got here and couldn't find you.","我到了没找到你，当时有点烦。"],"word":"frustrated","meaning":"沮丧或烦躁","phrase":"That's on me","note":"承认责任，再指出给对方造成的具体麻烦。","noteEn":"Own the delay and name its effect on your friend.","ipa":["ˈfrʌs.treɪ.təd"],
+      "choices":[
+        {"line":["That's on me. I'm sorry.","这事怪我，对不起。"],"reply":["Thanks for owning it.","谢谢你肯认。"],"match":["i'm","sorry","that's on me i'm sorry"]},
+        {"line":["I kept you waiting. That wasn't fair.","我让你等了这么久，确实不应该。"],"reply":["I appreciate that.","谢谢你能这么说。"],"match":["kept","waiting","wasn't","fair","i kept you waiting that wasn't fair"]},
+        {"line":["I should've texted sooner.","我本该早点给你发消息。"],"reply":["That would've helped.","早说就好多了。"],"match":["should've","texted","sooner","i should've texted sooner"]}
+      ],
+      "variant":{"stage":["Update","报信"],"branch":1,"pins":[1,9,41],"ask":["Can you text when you're here?","到了能发个短信吗？"],"word":"text","meaning":"发短信","phrase":"heads-up","note":"提前打个招呼能方便别人调整安排。","noteEn":"Give someone advance notice so they can adjust.","ipa":["tekst"],
+      "choices":[
+        {"line":["Will do.","行。"],"reply":["Thanks.","谢谢。"],"match":["will","will do"]},
+        {"line":["I'll text before I go in.","我进场前发。"],"reply":["Perfect.","太好了。"],"match":["text","before","i'll text before i go in"]},
+        {"line":["I'll send you a heads-up from the lobby.","到大厅我就告诉你。"],"reply":["That works.","这样行。"],"match":["send","heads","up","lobby","i'll send you a heads up from the lobby"]}
+      ]}},
+    {"stage":["Next","下次"],"pins":[1,9,63],"ask":["How can we avoid this next time?","下次怎么避免这种情况？"],"word":"next time","meaning":"下一次","phrase":"build in","note":"留出余量，具体承诺比反复道歉有用。","noteEn":"Allow extra time for delays next time.","ipa":["ˈnekst taɪm"],
+      "choices":[
+        {"line":["I'll take an earlier bus.","我会坐早一班车。"],"reply":["Good idea.","好主意。"],"match":["take","earlier","bus","i'll take an earlier bus"]},
+        {"line":["Let's build in a little extra time.","咱们多留点余量。"],"reply":["Sounds good.","好。"],"match":["let's","build","little","extra","time"]},
+        {"line":["I'll confirm before you leave.","我在你出门前就确认。"],"reply":["That would help.","这样就好多了。"],"match":["confirm","before","leave","i'll confirm before you leave"]}
+      ]}
+  ]},
+  {"id":"potluck","face":[245,138],"role":["Host","主人"],"title":["Offer a dish and check house preferences","确认带菜、忌口和做客习惯"],"name":["A potluck dinner","去朋友家聚餐带什么"],"quick":[[0,0],[0,1],[0,2]],"scale":22,
+    "rounds":[
+    {"stage":["RSVP","答复"],"pins":[67,1,13],"ask":["Can you make it to our potluck?","能来参加我们的一人一菜聚餐吗？"],"word":"potluck","meaning":"各带一道菜的聚餐","phrase":"potluck","note":"通常是大家带菜分享，先问缺什么可以避免撞菜。","noteEn":"Guests often bring food to share. Ask what the host still needs.","ipa":["ˈpɑːt.lʌk","ˈpɒt.lʌk"],
+      "choices":[
+        {"line":["I'd love to. What can I bring?","很想去，我带点什么？"],"reply":["We're short on sides.","还缺配菜。"],"tone":["Let the host suggest a dish","请主人协调缺哪道菜"],"match":["love","bring","i'd love to what can i bring"]},
+        {"line":["Count me in! Need a dessert?","算我一个，需要甜点吗？"],"reply":["Dessert would be great.","甜点好啊。"],"tone":["Offer something specific","主动认领一个品类"],"match":["count","dessert","count me in need a dessert"]},
+        {"line":["I'm in. Is store-bought okay?","我去，带店里买的可以吗？"],"reply":["Absolutely.","当然可以。"],"tone":["Check expectations about homemade food","提前问清能不能买现成的"],"match":["i'm","store","bought","okay","i'm in is store bought okay"]}
+      ]},
+    {"stage":["Dish","选菜"],"pins":[13,25,21],"ask":["What are you thinking of bringing?","你打算带什么？"],"word":"thinking","meaning":"考虑","phrase":"thinking of","note":"加动名词，提个想法让主人协调。","noteEn":"Suggest an idea before committing to a dish.","ipa":["ˈθɪŋ.kɪŋ"],
+      "choices":[
+        {"line":["Maybe a fruit salad?","要不带水果沙拉？"],"reply":["That sounds refreshing.","听着很清爽。"],"match":["maybe","fruit","salad","maybe a fruit salad"]},
+        {"line":["I'll bring something seasonal.","我带当季的东西。"],"reply":["Perfect.","很好。"],"match":["bring","something","seasonal","i'll bring something seasonal"]},
+        {"line":["What's still missing?","还缺什么？"],"reply":["Some rolls would be great.","来点小面包就好了。"],"match":["still","missing","what's still missing"]}
+      ],
+      "variant":{"stage":["Dessert","甜点"],"branch":1,"pins":[25,29,33],"ask":["We've got pie. Any other ideas?","已经有派了，还有别的想法吗？"],"word":"other","meaning":"其他的","phrase":"we've got","note":"说明已经有人准备了，换个选择就好。","noteEn":"This signals that someone is already bringing that dish.","ipa":["ˈʌð.ɚ","ˈʌð.ə"],
+      "choices":[
+        {"line":["How about cookies?","曲奇怎么样？"],"reply":["The kids love those.","孩子们爱吃。"],"match":["about","cookies","how about cookies"]},
+        {"line":["I can bring fresh fruit.","我可以带新鲜水果。"],"reply":["Nice and light.","很清爽。"],"match":["bring","fresh","fruit","i can bring fresh fruit"]},
+        {"line":["I'll pick up some ice cream.","我去买点冰激凌。"],"reply":["I'll clear some freezer space.","我腾点冷冻室的地方。"],"match":["pick","up","ice","cream","i'll pick up some ice cream"]}
+      ]}},
+    {"stage":["Food","食材"],"pins":[13,9,25],"ask":["Do you need the list of allergies?","要我把大家的过敏清单发给你吗？"],"word":"allergies","meaning":"过敏情况","phrase":"label","note":"标明配料方便客人自己判断，拿不准时直接说明。","noteEn":"List ingredients and be honest about anything you're unsure of.","ipa":["ˈæl.ɚ.dʒiːz","ˈæl.ə.dʒiːz"],
+      "choices":[
+        {"line":["Yes, please send it over.","需要，麻烦发一下。"],"reply":["I'll send it now.","我这就发。"],"match":["send","over","yes please send it over"]},
+        {"line":["Yes, I'll label the ingredients too.","好，我也会标明配料。"],"reply":["Thanks for doing that.","谢谢你这么细心。"],"match":["label","ingredients","too","yes i'll label the ingredients too"]},
+        {"line":["I've got it from the group chat.","我已经从群里拿到了。"],"reply":["Great.","好。"],"match":["i've","got","group","chat","i've got it from the group chat"]}
+      ]},
+    {"stage":["Guests","同行"],"pins":[67,61,65],"ask":["Are you coming solo?","你是一个人来吗？"],"word":"solo","meaning":"独自","phrase":"plus-one","note":"受邀者带来的同伴。带人赴约前，先确认主人是否方便。","noteEn":"Check with the host before bringing another guest.","ipa":["ˈsoʊ.loʊ","ˈsəʊ.ləʊ"],
+      "choices":[
+        {"line":["Yes, just me.","对，就我一个。"],"reply":["Noted.","记下了。"],"match":["yes","yes just me"]},
+        {"line":["Could I bring my partner?","能带我对象吗？"],"reply":["Sure, there's room.","行，有位置。"],"match":["bring","partner","could i bring my partner"]},
+        {"line":["My sister may be in town. Is a plus-one okay?","我姐姐可能在这儿，能多带一个人吗？"],"reply":["Let me check the head count.","我数数人数。"],"match":["sister","may","town","plus","one"]}
+      ]},
+    {"stage":["Arrival","到达"],"pins":[67,49,79],"ask":["We're eating at six. When can you get here?","六点开饭，你几点能到？"],"word":"get here","meaning":"到这里","phrase":"come early","note":"提前到可能打乱准备，想帮忙先问一句。","noteEn":"Ask before arriving early. The host may still be setting up.","ipa":["ˈɡet hɪr","ˈɡet hɪə"],
+      "choices":[
+        {"line":["Is five forty-five okay?","五点四十五行吗？"],"reply":["That's perfect.","正好。"],"match":["five","forty","okay","is five forty five okay"]},
+        {"line":["Would it help if I came early?","我早点到能帮上忙吗？"],"reply":["Five thirty would be great.","五点半来就好。"],"match":["help","came","early","would it help if i came early"]},
+        {"line":["Right around six.","差不多六点。"],"reply":["See you then.","到时见。"],"match":["around","six","right around six"]}
+      ],
+      "variant":{"stage":["Count","人数"],"branch":1,"pins":[45,71,53],"ask":["Can you confirm for two tonight?","今晚能确认是不是两个人吗？"],"word":"confirm","meaning":"确认","phrase":"head count","note":"指人数，方便安排座位和餐具。","noteEn":"The host needs a total to plan seats and place settings.","ipa":["kənˈfɝːm","kənˈfɜːm"],
+      "choices":[
+        {"line":["Yes, we'll both be there.","可以，我们都来。"],"reply":["I'll set two places.","我放两套餐具。"],"match":["yes","we'll","both","yes we'll both be there"]},
+        {"line":["I'll text by seven.","七点前发消息。"],"reply":["That works.","行。"],"match":["text","by","seven","i'll text by seven"]},
+        {"line":["Actually, it'll just be me.","其实就我来。"],"reply":["Thanks for the update.","谢谢你告诉我。"],"match":["actually","it'll","actually it'll just be me"]}
+      ]}},
+    {"stage":["Home","进门"],"pins":[67,71,79],"ask":["Anything else before I send you the address?","我发地址前你还有想问的吗？"],"word":"address","meaning":"地址","phrase":"shoes off","note":"进屋要不要脱鞋，各家不同，直接问最自然。","noteEn":"Households differ. Ask about shoes at the door.","ipa":["ˈæd.res","əˈdres"],
+      "choices":[
+        {"line":["Do you usually take shoes off inside?","你们进屋一般脱鞋吗？"],"reply":["Yes, by the door.","对，在门口脱。"],"match":["usually","take","shoes","off","inside"]},
+        {"line":["Should I bring a serving spoon?","要我带把公用勺吗？"],"reply":["We've got plenty.","家里有很多。"],"match":["bring","serving","spoon","should i bring a serving spoon"]},
+        {"line":["I'm all set. Thanks for hosting!","都清楚了，谢谢你招待！"],"reply":["Can't wait to see you!","等着见你呢！"],"match":["i'm","set","hosting","i'm all set thanks for hosting"]}
+      ]}
+  ]},
+  {"id":"split-check","face":[107,171],"role":["Friend","朋友"],"title":["Agree on a fair split and handle an offer","商量怎么分账、接受请客或礼貌回请"],"quick":[[0,0],[0,1],[0,2]],"name":["Splitting the check","聚餐分账与回请"],"scale":22,
+    "rounds":[
+    {"stage":["Check","分账"],"pins":[21,63,61],"ask":["How do you want to split the check?","这顿饭想怎么分？"],"word":"split","meaning":"分摊","phrase":"split the check","note":"可能指平分，也可能指各付各的，点明算法更清楚。","noteEn":"Check whether friends mean equal shares or paying by item.","ipa":["splɪt"],
+      "choices":[
+        {"line":["Let's each pay for what we ordered.","各付各点的吧。"],"reply":["That seems fair.","这样公平。"],"tone":["Pay by item","各付各自点的部分"],"match":["let's","each","pay","ordered","let's each pay for what we ordered"]},
+        {"line":["Fifty-fifty works for me.","我平分没问题。"],"reply":["Easy enough.","那就简单了。"],"tone":["Split the total equally","两人平分，先确认双方都愿意"],"match":["fifty","works","fifty fifty works for me"]},
+        {"line":["Can we ask for separate checks?","能请服务员分开结账吗？"],"reply":["I'll ask.","我来问。"],"tone":["Ask for individual checks","希望店员分开出账单"],"match":["ask","separate","checks","can we ask for separate checks"]}
+      ]},
+    {"stage":["Share","共享"],"pins":[1,45,21],"ask":["What about the pie we shared?","一起吃的派怎么算？"],"word":"shared","meaning":"一起分享的","phrase":"go halves","note":"指两人各出一半，可以只针对一道菜。","noteEn":"Two people can divide just the shared dish equally.","ipa":["ʃerd","ʃeəd"],
+      "choices":[
+        {"line":["Let's go halves on that.","那份咱俩对半分。"],"reply":["Deal.","行。"],"match":["let's","halves","let's go halves on that"]},
+        {"line":["Put that on mine.","算我的吧。"],"reply":["Thanks, that's sweet.","谢谢，真好。"],"match":["put","put that on mine"]},
+        {"line":["You got it last time. I'll take it.","上次是你付的，这次我来。"],"reply":["Good memory!","记性真好！"],"match":["got","last","time","take","you got it last time i'll take it"]}
+      ],
+      "variant":{"stage":["Adjust","调整"],"branch":1,"pins":[1,21,45],"ask":["Wait, my meal cost more. Are you sure?","等等，我这份贵些，你确定吗？"],"word":"sure","meaning":"确定","phrase":"even split","note":"差价大时可以重新商量，不用硬撑。","noteEn":"It's fine to revisit a split if prices differ.","ipa":["ʃʊr","ʃʊə"],
+      "choices":[
+        {"line":["Yeah, it's close enough.","嗯，差不多。"],"reply":["Okay, halves it is.","那好，一人一半。"],"match":["yeah","close","enough","yeah it's close enough"]},
+        {"line":["Good point. Let's pay by item.","确实，那按各自点的算吧。"],"reply":["Works for me.","没问题。"],"match":["good","point","let's","pay","by"]},
+        {"line":["Could you cover the difference?","差的部分你能补上吗？"],"reply":["Of course.","当然。"],"match":["cover","difference","could you cover the difference"]}
+      ]}},
+    {"stage":["Tip","小费"],"pins":[21,63,41],"ask":["Is the tip already on there?","小费已经算进去了吗？"],"word":"tip","meaning":"小费","phrase":"tip","note":"先看账单有没有列出小费。有拿不准的收费项目，可以问服务员。","noteEn":"Check the bill and ask the server about unfamiliar charges.","ipa":["tɪp"],
+      "choices":[
+        {"line":["Let's check the bottom.","看看账单底下。"],"reply":["Good idea.","好主意。"],"match":["let's","bottom","let's check the bottom"]},
+        {"line":["I don't see one.","我没看见。"],"reply":["Let's double-check.","咱们再确认一下。"],"match":["don't","see","one","i don't see one"]},
+        {"line":["I'll check with our server.","我问下服务员。"],"reply":["Thanks.","谢谢。"],"match":["our","server","i'll check with our server"]}
+      ]},
+    {"stage":["Offer","请客"],"pins":[21,45,63],"ask":["Actually, I'd love to treat you today.","其实今天我想请你。"],"word":"treat","meaning":"请客","phrase":"my treat","note":"熟人间表示我请，真想接受时直接道谢就好。","noteEn":"This is an offer to pay. A simple thank-you is enough.","ipa":["triːt"],
+      "choices":[
+        {"line":["That's so kind. Thank you!","你真好，谢谢！"],"reply":["My pleasure.","不客气。"],"match":["kind","thank","that's so kind thank you"]},
+        {"line":["Are you sure? I'll get the next one.","真的？下次我来。"],"reply":["It's a deal.","说定了。"],"match":["sure","next","one","are you sure i'll get the next one"]},
+        {"line":["Thanks, but I'd rather stick to our split.","谢谢，我还是想照原来说的分。"],"reply":["Absolutely.","当然可以。"],"match":["but","rather","stick","our","split"]}
+      ]},
+    {"stage":["Receipt","小票"],"pins":[21,45,1],"ask":["Do you want a copy of the receipt?","要给你留一份小票吗？"],"word":"receipt","meaning":"付款凭据","phrase":"snap a photo","note":"随手拍张照，分账时方便核对。","noteEn":"Take a quick photo so you can check the numbers later.","ipa":["rɪˈsiːt"],
+      "choices":[
+        {"line":["Can I snap a photo?","我拍张照行吗？"],"reply":["Here you go.","给你。"],"match":["snap","photo","can i snap a photo"]},
+        {"line":["No, you can keep it.","不用，你留着吧。"],"reply":["Okay.","好。"],"match":["no","keep","no you can keep it"]},
+        {"line":["Could you text me a copy?","能拍了发我一份吗？"],"reply":["Sure thing.","没问题。"],"match":["text","copy","could you text me a copy"]}
+      ],
+      "variant":{"stage":["Payment","付款"],"branch":2,"pins":[21,63,61],"ask":["If they take one card, how should we settle up?","要是只能刷一张卡，咱俩怎么结清？"],"word":"settle up","meaning":"结清钱款","phrase":"Venmo","note":"在美国口语里也当转账动词用，先问对方是否方便。","noteEn":"Some people use the app name as a verb. Ask what works for both of you.","ipa":["ˈset.əl ʌp"],
+      "choices":[
+        {"line":["Can I Venmo you my share?","我用 Venmo 把我那份转给你行吗？"],"reply":["Sure, I'll send my handle.","行，我发用户名。"],"match":["venmo","share","can i venmo you my share"]},
+        {"line":["I have cash for my part.","我这份有现金。"],"reply":["That works.","可以。"],"match":["cash","part","i have cash for my part"]},
+        {"line":["I'll pay, and you can send me yours.","我刷卡，你转我你的那份。"],"reply":["Thanks, I'll do it now.","谢谢，现在就转。"],"match":["pay","send","i'll pay and you can send me yours"]}
+      ]}},
+    {"stage":["Next","回请"],"pins":[45,61,67],"ask":["Same place next week?","下周还来这家吗？"],"word":"next week","meaning":"下周","phrase":"on me","note":"只承诺自己愿意请的项目，比如咖啡。","noteEn":"You can offer to cover just coffee next time.","ipa":["ˈnekst wiːk"],
+      "choices":[
+        {"line":["Sure, coffee's on me next time.","好，下回咖啡我请。"],"reply":["I'll take you up on that.","那我就不客气了。"],"match":["sure","coffee's","next","time","sure coffee's on me next time"]},
+        {"line":["Let's try the taco place.","试试那家塔可店吧。"],"reply":["I've been meaning to go.","我早想去了。"],"match":["let's","try","taco","place","let's try the taco place"]},
+        {"line":["I'll check my schedule first.","我先看看安排。"],"reply":["Just let me know.","到时跟我说。"],"match":["check","schedule","first","i'll check my schedule first"]}
+      ]}
+  ]},
+  {"id":"pay-back","face":[240,176],"role":["Friend","朋友"],"title":["Bring up an unpaid dinner share in private","私下提醒朋友补上上次垫付的饭钱"],"quick":[[0,0],[0,1],[0,2]],"name":["Asking to be paid back","提醒朋友还钱"],"scale":22,
+    "rounds":[
+    {"stage":["Reminder","提醒"],"pins":[41,1,29],"ask":["You wanted to talk before everyone gets here?","大家来之前你想跟我说点事？"],"word":"talk","meaning":"聊聊","phrase":"quick reminder","note":"私下先说哪顿饭、多少钱，给对方留出核对的余地。","noteEn":"Mention the meal and amount in private so the other person can check.","ipa":["tɔːk"],
+      "choices":[
+        {"line":["Quick reminder about the $18 from dinner.","提醒一下，上次吃饭还有十八美元。"],"reply":["Oh, right.","哦，对。"],"tone":["Name the meal and amount","私下点明哪顿饭、多少钱"],"match":["quick","reminder","about","18","quick reminder about the 18 from dinner"]},
+        {"line":["Did my payment request for dinner come through?","我那笔饭钱的收款请求收到了吗？"],"reply":["Let me check.","我看看。"],"tone":["Allow for a missed notification","给对方留个漏看消息的台阶"],"match":["did","payment","request","come","through"]},
+        {"line":["Could you send me your share today?","今天能把你那份转我吗？"],"reply":["Let's pull up the total.","咱们看下总额。"],"tone":["Set a clear deadline","有时间要求就说出来"],"match":["send","share","today","could you send me your share today"]}
+      ]},
+    {"stage":["Details","明细"],"pins":[41,29,1],"ask":["Was that for last Friday?","是上周五那顿吗？"],"word":"last Friday","meaning":"上周五","phrase":"spot","note":"在这里指临时帮人垫钱。","noteEn":"To spot someone money is to cover a cost temporarily.","ipa":["ˈlæst ˌfraɪ.deɪ","ˈlɑːst ˌfraɪ.deɪ"],
+      "choices":[
+        {"line":["Yeah, I spotted you eighteen.","对，帮你垫了十八。"],"reply":["Got it.","明白。"],"match":["yeah","spotted","eighteen","yeah i spotted you eighteen"]},
+        {"line":["Right, dinner after work.","对，下班后那顿。"],"reply":["I remember now.","我想起来了。"],"match":["dinner","after","work","right dinner after work"]},
+        {"line":["Yes, want the receipt?","对，要看小票吗？"],"reply":["That'd help.","那就好了。"],"match":["yes","receipt","yes want the receipt"]}
+      ],
+      "variant":{"stage":["Request","请求"],"branch":1,"pins":[41,45,1],"ask":["I don't see a request. What was my share?","没看到收款请求，我那份多少？"],"word":"request","meaning":"请求","phrase":"come through","note":"用来确认消息或款项有没有收到。","noteEn":"Check if the request arrived before assuming they ignored it.","ipa":["rɪˈkwest"],
+      "choices":[
+        {"line":["Eighteen dollars.","十八美元。"],"reply":["Thanks.","谢谢。"],"match":["dollars","eighteen dollars"]},
+        {"line":["Eighteen. I'll resend it.","十八，我重发一下。"],"reply":["There it is.","看到了。"],"match":["resend","eighteen i'll resend it"]},
+        {"line":["I'll show you the breakdown.","我给你看明细。"],"reply":["Right, eighteen.","对，十八。"],"match":["show","breakdown","i'll show you the breakdown"]}
+      ]}},
+    {"stage":["Timing","期限"],"pins":[41,45,29],"ask":["Can it wait until payday?","能等到发工资吗？"],"word":"wait","meaning":"等一等","phrase":"by tomorrow","note":"最迟明天。有期限就直接说清楚，别让对方以为不着急。","noteEn":"Name the latest date that works for you.","ipa":["weɪt"],
+      "choices":[
+        {"line":["Sure, what day is that?","行，哪天发？"],"reply":["This Friday.","这周五。"],"match":["sure","day","sure what day is that"]},
+        {"line":["I need it by tomorrow.","最迟明天得收到。"],"reply":["I can manage that.","我能安排好。"],"match":["by","tomorrow","i need it by tomorrow"]},
+        {"line":["Could you do half today?","今天能先付一半吗？"],"reply":["Nine now, nine Friday.","现在九块，周五九块。"],"match":["half","today","could you do half today"]}
+      ]},
+    {"stage":["Method","方式"],"pins":[41,45,1],"ask":["What works for you, cash or an app?","现金还是转账方便？"],"word":"works","meaning":"合适","phrase":"works for you","note":"问对方方便的方式。","noteEn":"Ask which payment method is convenient.","ipa":["wɝːks","wɜːks"],
+      "choices":[
+        {"line":["Cash is fine.","现金就行。"],"reply":["Okay.","好。"],"match":["cash","fine","cash is fine"]},
+        {"line":["An app's easier.","转账方便点。"],"reply":["Send me your username.","发我用户名。"],"match":["app's","easier","an app's easier"]},
+        {"line":["Either works.","都行。"],"reply":["Let's do cash.","那就现金。"],"match":["either","works","either works"]}
+      ],
+      "variant":{"stage":["Installments","分次"],"branch":2,"pins":[41,45,29],"ask":["Want me to send two separate payments?","要我分两次转吗？"],"word":"send","meaning":"转钱","phrase":"the rest","note":"指还没付的部分。","noteEn":"This refers to the remaining balance.","ipa":["send"],
+      "choices":[
+        {"line":["Yes, nine each time.","嗯，每次九块。"],"reply":["Easy.","没问题。"],"match":["nine","time","yes nine each time"]},
+        {"line":["Yes, with a note on each.","对，每笔写个备注。"],"reply":["Will do.","好。"],"match":["note","yes with a note on each"]},
+        {"line":["Cash now, then send the rest.","现在给现金，剩下的再转。"],"reply":["Sounds good.","行。"],"match":["cash","now","then","send","rest"]}
+      ]}},
+    {"stage":["Privacy","隐私"],"pins":[45,41,61],"ask":["Should I put this in the group chat?","要发到群聊里吗？"],"word":"group chat","meaning":"群聊","phrase":"between us","note":"涉及欠款可以只在两人之间说。","noteEn":"Keep a personal debt out of the group chat.","ipa":["ˈɡruːp tʃæt"],
+      "choices":[
+        {"line":["Let's keep it between us.","咱俩说就好。"],"reply":["Absolutely.","当然。"],"match":["let's","keep","between","us","let's keep it between us"]},
+        {"line":["Just text me directly.","直接给我发消息吧。"],"reply":["Sure.","好。"],"match":["text","directly","just text me directly"]},
+        {"line":["There's no need.","没必要。"],"reply":["Got it.","懂了。"],"match":["there's","no","there's no need"]}
+      ]},
+    {"stage":["Repair","收尾"],"pins":[41,45,1],"ask":["Sorry, it totally slipped my mind.","抱歉，我完全忘了。"],"word":"slipped","meaning":"忘记了","phrase":"slipped my mind","note":"一时忘了，可以接一句感谢对方处理。","noteEn":"A casual way to say you forgot. Follow up with a plan.","ipa":["slɪpt"],
+      "choices":[
+        {"line":["Thanks for sorting it out.","谢谢你把这事处理好。"],"reply":["Of course.","应该的。"],"match":["sorting","out","thanks for sorting it out"]},
+        {"line":["I appreciate you taking care of it.","谢谢你愿意处理。"],"reply":["Thanks for reminding me.","谢谢提醒。"],"match":["appreciate","taking","care","i appreciate you taking care of it"]},
+        {"line":["Let's get separate checks tonight.","今晚就分开结吧。"],"reply":["Good call.","好主意。"],"match":["let's","separate","checks","tonight","let's get separate checks tonight"]}
+      ]}
+  ]},
+  {"id":"ask-favor","face":[726,206],"role":["Neighbor","邻居"],"title":["Ask for a specific, time-limited favor","把帮忙的范围、时长和退路说清楚"],"quick":[[0,0],[0,1],[0,2]],"name":["Asking for a favor","开口请人帮忙"],"scale":22,
+    "rounds":[
+    {"stage":["Ask","开口"],"pins":[1,61,13],"ask":["How's the move going?","搬家怎么样了？"],"word":"move","meaning":"搬家","phrase":"a hand","note":"搭把手，先说具体要做什么，方便别人决定。","noteEn":"Name the task so your neighbor can decide.","ipa":["muːv"],
+      "choices":[
+        {"line":["Could you give me a hand with two boxes?","能帮我搬两箱吗？"],"reply":["I might have a minute.","我应该有点时间。"],"tone":["Specify the task","说明只搬两箱，方便对方判断"],"match":["give","hand","two","boxes","could you give me a hand with two boxes"]},
+        {"line":["Do you have ten minutes to help?","有十分钟帮个忙吗？"],"reply":["Possibly.","应该有。"],"tone":["Check how much time they have","先问时间，不预设对方有空"],"match":["ten","minutes","help","do you have ten minutes to help"]},
+        {"line":["No pressure, but could I borrow your cart?","方便的话能借一下你的小推车吗？"],"reply":["It's in my garage.","在我车库里。"],"tone":["Make it easy to decline","借东西时给对方拒绝的余地"],"match":["no","pressure","but","borrow","cart"]}
+      ]},
+    {"stage":["Scope","范围"],"pins":[61,63,67],"ask":["What needs moving?","要搬什么？"],"word":"moving","meaning":"需要搬动","phrase":"just these two","note":"说好只搬两箱就照办，别临时加活。","noteEn":"Stick to the amount of work you agreed on.","ipa":["ˈmuː.vɪŋ"],
+      "choices":[
+        {"line":["Just these two by the door.","就门边这两箱。"],"reply":["I see them.","看见了。"],"match":["by","door","just these two by the door"]},
+        {"line":["The boxes marked books.","标着书的箱子。"],"reply":["Okay.","好。"],"match":["boxes","marked","books","the boxes marked books"]},
+        {"line":["Two light ones, not the dishes.","两个轻的，盘子不用。"],"reply":["Gotcha.","明白。"],"match":["light","ones","not","dishes","two light ones not the dishes"]}
+      ],
+      "variant":{"stage":["Loan","归还"],"branch":2,"pins":[1,61,57],"ask":["When could you return it?","你什么时候能还？"],"word":"return","meaning":"归还","phrase":"have it back","note":"说清楚归还时间和地点。","noteEn":"Say when you'll return what you borrow.","ipa":["rɪˈtɝːn","rɪˈtɜːn"],
+      "choices":[
+        {"line":["I'll have it back by noon.","中午前还你。"],"reply":["Great.","好。"],"match":["back","by","noon","i'll have it back by noon"]},
+        {"line":["In about ten minutes.","大概十分钟。"],"reply":["That works.","可以。"],"match":["about","ten","minutes","in about ten minutes"]},
+        {"line":["As soon as I unload these two.","卸完这两箱就还。"],"reply":["I'll be home.","我会在家。"],"match":["soon","unload","two","as soon as i unload these two"]}
+      ]}},
+    {"stage":["Limit","时间"],"pins":[57,1,13],"ask":["I've got to leave in fifteen minutes.","我十五分钟后就得走。"],"word":"leave","meaning":"离开","phrase":"No worries if you're busy","note":"开口请人临时帮忙时，顺便让对方知道不方便也能拒绝。","noteEn":"Give the other person an easy way to decline.","ipa":["liːv"],
+      "choices":[
+        {"line":["No worries if you're busy.","你忙的话没关系。"],"reply":["Thanks.","谢谢。"],"match":["no","worries","you're","busy","no worries if you're busy"]},
+        {"line":["We'll be done in five.","五分钟就能好。"],"reply":["Okay.","行。"],"match":["we'll","done","five","we'll be done in five"]},
+        {"line":["I can ask someone else.","我也可以问问别人。"],"reply":["Let's see what we can do.","先看看能帮上什么。"],"match":["ask","someone","else","i can ask someone else"]}
+      ]},
+    {"stage":["Plan","安排"],"pins":[13,61,1],"ask":["Can you handle the lifting?","抬东西你能搞定吗？"],"word":"handle","meaning":"应付","phrase":"handle","note":"说明自己负责哪部分，别替对方决定能搬多重。","noteEn":"Be explicit about who will do the lifting.","ipa":["ˈhæn.dəl"],
+      "choices":[
+        {"line":["Yes, just hold the door.","能，帮我扶着门就好。"],"reply":["I can do that.","这个可以。"],"match":["yes","hold","door","yes just hold the door"]},
+        {"line":["I'll get another helper.","我再找个人。"],"reply":["Sounds good.","好。"],"match":["another","helper","i'll get another helper"]},
+        {"line":["I'll leave the heavy stuff for the movers.","重的留给搬家工人。"],"reply":["Smart.","明智。"],"match":["leave","heavy","stuff","movers","i'll leave the heavy stuff for the movers"]}
+      ]},
+    {"stage":["Thanks","感谢"],"pins":[13,1,61],"ask":["Is that everything?","就这些了吗？"],"word":"everything","meaning":"全部","phrase":"lifesaver","note":"朋友帮了大忙时的夸张感谢。","noteEn":"A warm, informal thank-you for a big help.","ipa":["ˈev.ri.θɪŋ"],
+      "choices":[
+        {"line":["That's it. You're a lifesaver!","就这些，你真帮了大忙！"],"reply":["Happy to help.","乐意帮忙。"],"match":["you're","lifesaver","that's it you're a lifesaver"]},
+        {"line":["Yep, thanks for making time.","对，谢谢你抽时间。"],"reply":["Anytime.","别客气。"],"match":["yep","making","time","yep thanks for making time"]},
+        {"line":["All done. I owe you one.","好了，欠你个人情。"],"reply":["Don't mention it.","举手之劳。"],"match":["done","owe","one","all done i owe you one"]}
+      ],
+      "variant":{"stage":["Door","扶门"],"branch":0,"pins":[1,13,61],"ask":["Which door do you mean?","你说哪扇门？"],"word":"door","meaning":"门","phrase":"the one","note":"指代前面说过的门。","noteEn":"Use “the one” to avoid repeating the word “door.”","ipa":["dɔːr","dɔː"],
+      "choices":[
+        {"line":["The one by the truck.","货车旁边那扇。"],"reply":["On it.","我来。"],"match":["by","truck","the one by the truck"]},
+        {"line":["The front door, please.","麻烦扶一下正门。"],"reply":["Got it.","明白。"],"match":["front","door","the front door please"]},
+        {"line":["This one right here.","就是这扇。"],"reply":["Okay.","行。"],"match":["this one right here"]}
+      ]}},
+    {"stage":["Return","回礼"],"pins":[57,49,13],"ask":["Could I ask you for a favor next week?","下周我也能请你帮个忙吗？"],"word":"favor","meaning":"帮忙","phrase":"ask for a favor","note":"回请别人帮忙也可以先问时间，再商量具体的事。","noteEn":"Check availability before counting on a favor in return.","ipa":["ˈfeɪ.vɚ","ˈfeɪ.və"],
+      "choices":[
+        {"line":["Sure, what do you need?","行，需要什么？"],"reply":["A ride to the store.","搭车去商店。"],"match":["sure","sure what do you need"]},
+        {"line":["Let me check my schedule.","我看看时间。"],"reply":["No rush.","不急。"],"match":["let","check","schedule","let me check my schedule"]},
+        {"line":["I'm around on Saturday.","我周六在家。"],"reply":["Saturday's perfect.","周六正好。"],"match":["i'm","around","saturday","i'm around on saturday"]}
+      ]}
+  ]},
+  {"id":"say-no","face":[721,189],"role":["Coworker","同事"],"title":["Decline a shift without giving personal details","不透露私事也能拒绝临时顶班"],"quick":[[0,0],[0,1],[0,2]],"name":["Saying no to a favor","拒绝临时帮忙"],"scale":22,
+    "rounds":[
+    {"stage":["Request","请求"],"pins":[21,29,61],"ask":["Can you cover my shift tonight?","今晚能替我顶班吗？"],"word":"cover","meaning":"顶班","phrase":"cover a shift","note":"代班，明确说不能比模糊说也许更方便对方另找人。","noteEn":"Ask someone to work in your place. A clear no gives them time to ask others.","ipa":["ˈkʌv.ɚ","ˈkʌv.ə"],
+      "choices":[
+        {"line":["Sorry, I can't tonight.","抱歉，今晚不行。"],"reply":["Okay, thanks for answering.","好，谢谢你回复。"],"tone":["Give a clear, brief no","简短拒绝，无需详细解释"],"match":["sorry","tonight","sorry i can't tonight"]},
+        {"line":["I'm booked, but I can ask around.","有安排了，不过我可以帮你问问。"],"reply":["That'd help.","那就好了。"],"tone":["Offer a smaller favor","不能代班，但愿意帮忙问问"],"match":["i'm","booked","but","ask","around"]},
+        {"line":["I can't take extra shifts this month.","我这个月都不能加班。"],"reply":["Thanks for being clear.","谢谢你直接说。"],"tone":["Set a longer-term limit","说清整个月都不接额外班次"],"match":["take","extra","shifts","month","i can't take extra shifts this month"]}
+      ]},
+    {"stage":["Boundary","界限"],"pins":[21,25,29],"ask":["Would even an hour be possible?","哪怕一小时也行吗？"],"word":"hour","meaning":"小时","phrase":"I'm unavailable","note":"说明没空，不必交代私人安排。","noteEn":"You can decline without explaining your evening.","ipa":["aʊr","aʊə"],
+      "choices":[
+        {"line":["I can't do any of it.","一小时也不行。"],"reply":["Understood.","明白。"],"match":["can't","i can't do any of it"]},
+        {"line":["I'm unavailable all evening.","我整个晚上都没空。"],"reply":["Okay.","好。"],"match":["unavailable","evening","i'm unavailable all evening"]},
+        {"line":["I'm afraid my answer's still no.","恐怕还是不行。"],"reply":["I hear you.","我明白了。"],"match":["afraid","answer's","still","no","i'm afraid my answer's still no"]}
+      ],
+      "variant":{"stage":["Help","帮问"],"branch":1,"pins":[29,21,65],"ask":["Who could you ask?","你能问问谁？"],"word":"ask","meaning":"询问","phrase":"check with","note":"先征求当事人意见，别替同事承诺。","noteEn":"Check first so you don't commit someone else.","ipa":["æsk","ɑːsk"],
+      "choices":[
+        {"line":["I can check with Jo.","我可以问问乔。"],"reply":["Thanks.","谢谢。"],"match":["check","jo","i can check with jo"]},
+        {"line":["I'll post in the shift chat.","我发到排班群里。"],"reply":["Good idea.","好主意。"],"match":["post","shift","chat","i'll post in the shift chat"]},
+        {"line":["I'll ask at the front desk.","我问问前台。"],"reply":["Let me know.","等你消息。"],"match":["ask","front","desk","i'll ask at the front desk"]}
+      ]}},
+    {"stage":["Privacy","隐私"],"pins":[21,29,17],"ask":["Big plans tonight?","今晚有什么大安排吗？"],"word":"plans","meaning":"安排","phrase":"prior commitment","note":"已有安排，可以不具体说原因。","noteEn":"Say you've made plans without giving private details.","ipa":["plænz"],
+      "choices":[
+        {"line":["Just a prior commitment.","之前有约了。"],"reply":["Fair enough.","理解。"],"match":["prior","commitment","just a prior commitment"]},
+        {"line":["It's personal.","是私事。"],"reply":["Of course.","明白。"],"match":["personal","it's personal"]},
+        {"line":["Nothing I can move.","有个改不了的安排。"],"reply":["Got it.","知道了。"],"match":["nothing","move","nothing i can move"]}
+      ]},
+    {"stage":["Support","支援"],"pins":[61,29,65],"ask":["Could you help before you leave?","走之前能帮个忙吗？"],"word":"help","meaning":"帮助","phrase":"I can finish the log","note":"说清自己能做的那件小事，和已经拒绝的代班分开。","noteEn":"Offer a smaller task if you have time.","ipa":["help"],
+      "choices":[
+        {"line":["I can finish the log.","我可以填完记录。"],"reply":["That saves time.","省了时间。"],"match":["finish","log","i can finish the log"]},
+        {"line":["I have five minutes.","我还有五分钟。"],"reply":["That helps.","有帮助。"],"match":["five","minutes","i have five minutes"]},
+        {"line":["I need to head out now.","我现在得走。"],"reply":["That's fine.","没关系。"],"match":["head","out","now","i need to head out now"]}
+      ]},
+    {"stage":["Future","以后"],"pins":[29,21,61],"ask":["How much notice would you need for a future shift?","以后换班我该提前多久问？"],"word":"notice","meaning":"提前通知","phrase":"notice","note":"这里指提前量，提前问也不代表一定答应。","noteEn":"Discuss how far ahead to ask without promising to say yes.","ipa":["ˈnoʊ.tɪs","ˈnəʊ.tɪs"],
+      "choices":[
+        {"line":["A week would help.","提前一周好些。"],"reply":["I'll try.","我尽量。"],"match":["week","help","a week would help"]},
+        {"line":["Please ask the team first.","请先问问团队。"],"reply":["Will do.","好。"],"match":["ask","team","first","please ask the team first"]},
+        {"line":["Let's revisit it next month.","下个月再说吧。"],"reply":["Sure.","行。"],"match":["let's","revisit","next","month","let's revisit it next month"]}
+      ],
+      "variant":{"stage":["Task","任务"],"branch":1,"pins":[61,63,65],"ask":["Can you update the visitor list?","能更新访客名单吗？"],"word":"update","meaning":"更新","phrase":"as much as I can","note":"只答应力所能及的部分。","noteEn":"Be honest about how much you can finish.","ipa":["ˈʌp.deɪt"],
+      "choices":[
+        {"line":["Yes, I'll do it now.","行，现在就做。"],"reply":["Great.","太好了。"],"match":["yes","now","yes i'll do it now"]},
+        {"line":["I'll do as much as I can.","能做多少做多少。"],"reply":["Thanks.","谢谢。"],"match":["much","i'll do as much as i can"]},
+        {"line":["I can flag the changes.","我可以标出改动。"],"reply":["That's enough.","够了。"],"match":["flag","changes","i can flag the changes"]}
+      ]}},
+    {"stage":["Close","收尾"],"pins":[21,29,25],"ask":["Sorry for the short notice.","抱歉这么临时才问。"],"word":"short notice","meaning":"临时通知","phrase":"on short notice","note":"临时提出请求，接受道歉也能保留边界。","noteEn":"Acknowledge a last-minute request without changing your answer.","ipa":["ˌʃɔːrt ˈnoʊ.tɪs","ˌʃɔːt ˈnəʊ.tɪs"],
+      "choices":[
+        {"line":["Thanks for understanding.","谢谢你理解。"],"reply":["Of course.","当然。"],"match":["understanding","thanks for understanding"]},
+        {"line":["I hope you find someone.","希望你找到人。"],"reply":["Me too.","我也希望。"],"match":["hope","find","someone","i hope you find someone"]},
+        {"line":["Good luck tonight.","祝你今晚顺利。"],"reply":["Thanks.","谢谢。"],"match":["good","luck","tonight","good luck tonight"]}
+      ]}
+  ]},
+  {"id":"roommate-rules","face":[245,199],"role":["Roommate","室友"],"title":["Agree on overnight guests in a shared room","协商留宿、安静时间和提前通知"],"quick":[[0,0],[0,1],[0,2]],"name":["Overnight guests","和室友谈留宿边界"],"scale":22,
+    "rounds":[
+    {"stage":["Guest","留宿"],"pins":[1,33,41],"ask":["Can my friend crash here Saturday?","我朋友周六能在这儿借宿吗？"],"word":"crash","meaning":"临时借宿","phrase":"crash","note":"在朋友间指凑合睡一晚，住同一间房时要给室友拒绝的余地。","noteEn":"A casual way to ask to sleep somewhere for a night.","ipa":["kræʃ"],
+      "choices":[
+        {"line":["One night's okay with me.","住一晚我可以。"],"reply":["Thanks.","谢谢。"],"tone":["Agree to one night only","同意一晚，不代表以后都行"],"match":["one","night's","okay","one night's okay with me"]},
+        {"line":["Can we talk through the details first?","能先聊聊细节吗？"],"reply":["Of course.","当然。"],"tone":["Ask for details before deciding","先聊清细节再决定"],"match":["talk","through","details","first","can we talk through the details first"]},
+        {"line":["I'm not comfortable with overnight guests.","我不太能接受有人留宿。"],"reply":["I'll find another option.","我另想办法。"],"tone":["State a personal boundary","用自身感受表达不同意"],"match":["i'm","not","comfortable","overnight","guests"]}
+      ]},
+    {"stage":["Hours","时间"],"pins":[13,1,57],"ask":["We'd arrive around ten. Is that too late?","我们十点左右到，会太晚吗？"],"word":"late","meaning":"太晚","phrase":"around","note":"是大约，涉及休息时间可以说出明确上限。","noteEn":"An approximate time. Set a clear limit if sleep matters.","ipa":["leɪt"],
+      "choices":[
+        {"line":["Ten's fine if it's quiet.","安静的话十点可以。"],"reply":["We'll keep it down.","我们会小声点。"],"match":["ten's","fine","quiet","ten's fine if it's quiet"]},
+        {"line":["Could you come by nine?","九点前能来吗？"],"reply":["We'll aim for eight thirty.","我们争取八点半。"],"match":["come","nine","could you come by nine"]},
+        {"line":["I need to sleep by ten.","我十点得睡。"],"reply":["We'll meet elsewhere.","我们去别处见。"],"match":["sleep","ten","i need to sleep by ten"]}
+      ],
+      "variant":{"stage":["Visit","探访"],"branch":2,"pins":[41,45,13],"ask":["Could we hang out here during the day instead?","那白天能在这儿待会儿吗？"],"word":"hang out","meaning":"一起待会儿","phrase":"instead","note":"被拒后可以另提选择，再问一次是否合适。","noteEn":"Propose another option and check it's welcome.","ipa":["ˈhæŋ aʊt"],
+      "choices":[
+        {"line":["An hour in the afternoon is fine.","下午一小时可以。"],"reply":["Great.","太好了。"],"match":["hour","afternoon","fine","an hour in the afternoon is fine"]},
+        {"line":["Could you use the lounge?","能去公共休息室吗？"],"reply":["We'll do that.","我们去那里。"],"match":["use","lounge","could you use the lounge"]},
+        {"line":["I'd prefer a quiet weekend.","我想周末清静点。"],"reply":["We'll go out.","我们出去。"],"match":["prefer","quiet","weekend","i'd prefer a quiet weekend"]}
+      ]}},
+    {"stage":["Study","学习"],"pins":[57,41,13],"ask":["What are your quiet hours this weekend?","周末你什么时候需要安静？"],"word":"quiet hours","meaning":"安静时段","phrase":"quiet hours","note":"可能指楼里的规定，也可以问室友个人需要。","noteEn":"Discuss personal needs as well as any building rules.","ipa":["ˈkwaɪ.ət ˌaʊ.ɚz","ˈkwaɪ.ət ˌaʊ.əz"],
+      "choices":[
+        {"line":["After nine both nights.","两晚九点以后。"],"reply":["Noted.","记住了。"],"match":["after","nine","both","nights","after nine both nights"]},
+        {"line":["Saturday morning until noon.","周六上午到中午。"],"reply":["We'll plan around that.","我们会错开。"],"match":["saturday","morning","until","noon","saturday morning until noon"]},
+        {"line":["I need Sunday to study.","周日我要学习。"],"reply":["I'll keep Sunday clear.","周日我不安排人来。"],"match":["sunday","study","i need sunday to study"]}
+      ]},
+    {"stage":["Notice","通知"],"pins":[53,13,41],"ask":["How far ahead should I ask next time?","下次该提前多久问你？"],"word":"ahead","meaning":"提前","phrase":"ask first","note":"提前询问和临时通知是两回事。","noteEn":"Get agreement before inviting guests.","ipa":["əˈhed"],
+      "choices":[
+        {"line":["A day or two would help.","提前一两天就好。"],"reply":["Okay.","行。"],"match":["day","two","help","a day or two would help"]},
+        {"line":["Before you make plans, please.","请先问再约。"],"reply":["That's fair.","合理。"],"match":["before","make","plans","before you make plans please"]},
+        {"line":["Can we agree on a week?","咱们定成一周行吗？"],"reply":["A week works.","一周可以。"],"match":["agree","week","can we agree on a week"]}
+      ]},
+    {"stage":["Space","空间"],"pins":[41,1,45],"ask":["Anything that's off limits to visitors?","有什么不能让客人碰的吗？"],"word":"off limits","meaning":"不能碰的","phrase":"off limits","note":"说出具体物品，避免对方猜测。","noteEn":"Be specific about which things guests shouldn't use.","ipa":["ˈɔːf ˌlɪm.əts","ˈɒf ˌlɪm.əts"],
+      "choices":[
+        {"line":["Please keep my bed clear.","请别让人坐我的床。"],"reply":["Sure thing.","没问题。"],"match":["keep","bed","clear","please keep my bed clear"]},
+        {"line":["I'd rather nobody used my desk.","我不希望别人用我的书桌。"],"reply":["I'll mention it.","我会跟客人说。"],"match":["rather","nobody","used","desk","i'd rather nobody used my desk"]},
+        {"line":["Just ask before borrowing anything.","借东西之前问一声就好。"],"reply":["Absolutely.","当然。"],"match":["ask","before","borrowing","anything","just ask before borrowing anything"]}
+      ],
+      "variant":{"stage":["Consent","同意"],"branch":1,"pins":[53,41,13],"ask":["Should I wait for a yes before inviting anyone?","要等你明确答应再邀请人吗？"],"word":"wait","meaning":"等待","phrase":"wait for a yes","note":"没回消息不代表同意。","noteEn":"No reply doesn't mean your roommate has agreed.","ipa":["weɪt"],
+      "choices":[
+        {"line":["Yes, especially overnight.","对，尤其是留宿。"],"reply":["Makes sense.","有道理。"],"match":["especially","overnight","yes especially overnight"]},
+        {"line":["For long visits, yes.","待得久的话是的。"],"reply":["Got it.","明白。"],"match":["long","visits","for long visits yes"]},
+        {"line":["Let's both do that.","咱俩都这样吧。"],"reply":["Deal.","说定了。"],"match":["let's","both","let's both do that"]}
+      ]}},
+    {"stage":["Agreement","约定"],"pins":[53,41,57],"ask":["Want to write this down?","要把这些记下来吗？"],"word":"write","meaning":"写下","phrase":"on the same page","note":"表示理解一致，约定也应双方遵守。","noteEn":"Write down a mutual agreement so both people understand it.","ipa":["raɪt"],
+      "choices":[
+        {"line":["Yes, so we're on the same page.","好，这样咱俩理解一致。"],"reply":["I'll text you a summary.","我发个总结。"],"match":["yes","we're","same","page","yes so we're on the same page"]},
+        {"line":["Let's check the dorm rules too.","咱们也看看宿舍规定。"],"reply":["Good call.","好主意。"],"match":["check","dorm","rules","too","let's check the dorm rules too"]},
+        {"line":["Let's try it for a month.","咱们先试一个月。"],"reply":["Then we'll check in.","到时再聊。"],"match":["try","month","let's try it for a month"]}
+      ]}
+  ]},
+  {"id":"private-question","face":[400,79],"role":["Stylist","发型师"],"title":["Deflect a salary question and change the subject","被问工资时婉拒、反问或转移话题"],"quick":[[0,0],[0,1],[0,2]],"name":["Personal questions","被问收入和隐私"],"scale":22,
+    "rounds":[
+    {"stage":["Salary","收入"],"pins":[21,13,29],"ask":["If you don't mind me asking, how much do you make?","方便问一下你挣多少吗？"],"word":"make","meaning":"赚多少钱","phrase":"if you don't mind","note":"只是缓和语气，你仍然可以不答。","noteEn":"This softens a personal question. You can still decline.","ipa":["meɪk"],
+      "choices":[
+        {"line":["I'd rather keep that private.","我想保密。"],"reply":["Of course.","当然可以。"],"tone":["Keep your salary private","直接划清隐私界限"],"match":["rather","private","i'd rather keep that private"]},
+        {"line":["Enough to keep coming back here!","够我常来这儿剪头发！"],"reply":["Ha, glad to hear it!","哈哈，听了真高兴！"],"tone":["Deflect with a joke","气氛轻松时用幽默绕开"],"match":["enough","coming","back","enough to keep coming back here"]},
+        {"line":["Are you thinking of changing careers?","你在考虑转行吗？"],"reply":["Actually, yes.","其实是的。"],"tone":["Ask what prompted the question","先了解对方为什么想知道"],"match":["thinking","changing","careers","are you thinking of changing careers"]}
+      ]},
+    {"stage":["Range","范围"],"pins":[21,29,13],"ask":["Is even a range too personal?","大概范围也不方便说吗？"],"word":"range","meaning":"范围","phrase":"rather not","note":"礼貌但明确，没必要因为对方追问就给数字。","noteEn":"A polite way to hold a boundary when someone asks again.","ipa":["reɪndʒ"],
+      "choices":[
+        {"line":["I'd still rather not say.","我还是不太想说。"],"reply":["Understood.","理解。"],"match":["still","rather","not","say","i'd still rather not say"]},
+        {"line":["I'd stick to public job listings.","我只想聊公开招聘信息。"],"reply":["That's fair.","合理。"],"match":["stick","public","job","listings","i'd stick to public job listings"]},
+        {"line":["Let's talk about something else.","聊点别的吧。"],"reply":["Sure.","好。"],"match":["let's","talk","about","something","else"]}
+      ],
+      "variant":{"stage":["Career","转行"],"branch":2,"pins":[21,29,13],"ask":["Any tips on researching pay?","查薪资有什么建议吗？"],"word":"tips","meaning":"小建议","phrase":"tips","note":"这里指建议，愿意分享资料也不必透露自己的工资。","noteEn":"Here “tips” means practical suggestions.","ipa":["tɪps"],
+      "choices":[
+        {"line":["Look for ranges in job posts.","看看招聘里的薪资范围。"],"reply":["Good idea.","好办法。"],"match":["look","ranges","job","posts","look for ranges in job posts"]},
+        {"line":["Ask people about starting pay.","可以问问大家起薪多少。"],"reply":["That helps.","有帮助。"],"match":["ask","people","about","starting","pay"]},
+        {"line":["I can send you a few links.","我可以发几个链接。"],"reply":["Thanks.","谢谢。"],"match":["send","few","links","i can send you a few links"]}
+      ]}},
+    {"stage":["Repair","缓和"],"pins":[21,29,13],"ask":["Sorry, was that out of line?","抱歉，刚才问得有点过了吗？"],"word":"out of line","meaning":"越界","phrase":"out of line","note":"指言行不合适，可以接受道歉也可以说出不适。","noteEn":"Ask if a question went too far.","ipa":["ˈaʊt əv laɪn"],
+      "choices":[
+        {"line":["A little. Thanks for checking.","有点，谢谢你问。"],"reply":["I'll be more mindful.","我会注意。"],"match":["little","checking","a little thanks for checking"]},
+        {"line":["We're good.","咱们没事。"],"reply":["Glad to hear that.","那就好。"],"match":["we're","good","we're good"]},
+        {"line":["I just keep work stuff private.","我就是不太聊工作私事。"],"reply":["I get it.","我懂。"],"match":["keep","work","stuff","private","i just keep work stuff private"]}
+      ]},
+    {"stage":["Pivot","转移"],"pins":[21,25,29],"ask":["Back to your hair, then?","那说回发型吧？"],"word":"hair","meaning":"头发","phrase":"back to","note":"自然地把话题拉回正在做的事。","noteEn":"Return to the purpose of the appointment.","ipa":["her","heə"],
+      "choices":[
+        {"line":["Yes, just a trim today.","好，今天稍微修一下。"],"reply":["You got it.","行。"],"match":["yes","trim","yes just a trim today"]},
+        {"line":["Can we talk about layers?","能说说层次吗？"],"reply":["Absolutely.","当然。"],"match":["talk","about","layers","can we talk about layers"]},
+        {"line":["Could I have a quiet cut today?","今天能让我安静地剪个头吗？"],"reply":["Of course.","当然可以。"],"match":["quiet","cut","could i have a quiet cut today"]}
+      ]},
+    {"stage":["Length","长度"],"pins":[25,29,21],"ask":["Is this length good?","这个长度好吗？"],"word":"length","meaning":"长度","phrase":"a touch","note":"指一点点，提小要求时很常用。","noteEn":"Use this to request a small change.","ipa":["leŋθ"],
+      "choices":[
+        {"line":["That's just right.","这样刚刚好。"],"reply":["Great.","太好了。"],"match":["that's just right"]},
+        {"line":["A touch shorter, please.","请再短一点点。"],"reply":["No problem.","没问题。"],"match":["touch","shorter","a touch shorter please"]},
+        {"line":["Let's leave it there.","就这样吧。"],"reply":["All done.","剪好了。"],"match":["let's","leave","let's leave it there"]}
+      ],
+      "variant":{"stage":["Quiet","安静"],"branch":2,"pins":[21,13,29],"ask":["Okay if I check the length with you?","剪的时候跟你确认长度可以吗？"],"word":"check","meaning":"确认","phrase":"quiet cut","note":"想安静一点时可以说明只聊必要的事。","noteEn":"Ask for a quiet appointment and clarify when you'd like to be consulted.","ipa":["tʃek"],
+      "choices":[
+        {"line":["Yes, that's perfect.","好，这样正好。"],"reply":["Will do.","没问题。"],"match":["yes","perfect","yes that's perfect"]},
+        {"line":["Sure, just show me in the mirror.","可以，照镜子给我看就好。"],"reply":["Okay.","好。"],"match":["sure","show","mirror","sure just show me in the mirror"]},
+        {"line":["Please ask before going shorter.","再剪短前请先问我。"],"reply":["Definitely.","一定。"],"match":["ask","before","going","shorter","please ask before going shorter"]}
+      ]}},
+    {"stage":["Close","告别"],"pins":[61,67,63],"ask":["Want to book your next visit?","想约下次吗？"],"word":"book","meaning":"预约","phrase":"I'll call","note":"是一种把决定留到以后再做的说法。","noteEn":"Leave the decision about the next visit until later.","ipa":["bʊk"],
+      "choices":[
+        {"line":["I'll call when I'm ready.","到时我来电话。"],"reply":["Sounds good.","好。"],"match":["call","when","i'm","ready","i'll call when i'm ready"]},
+        {"line":["Not today, thanks.","今天先不约了，谢谢。"],"reply":["Anytime.","随时都行。"],"match":["not","today","not today thanks"]},
+        {"line":["Sure, same time next month.","好，下个月同一时间。"],"reply":["Let's check the calendar.","我们看下日程。"],"match":["sure","same","time","next","month"]}
+      ]}
+  ]},
+  {"id":"push-back","face":[556,99],"role":["Team lead","团队负责人"],"title":["Challenge a launch date and propose an alternative","会议上表达异议并提出可行替代"],"quick":[[0,0],[0,1],[0,2]],"name":["Disagreeing at work","开会表达不同意见"],"scale":22,
+    "rounds":[
+    {"stage":["Concern","异议"],"pins":[1,13,57],"ask":["Can we launch on Friday?","我们周五能上线吗？"],"word":"launch","meaning":"推出或上线","phrase":"push back","note":"在会上可指提出不同意见，点明反对的是哪件事。","noteEn":"Question the timing of a plan without attacking the person proposing it.","ipa":["lɔːntʃ"],
+      "choices":[
+        {"line":["Can I push back on the timing?","我能对时间提点不同意见吗？"],"reply":["Go ahead.","请说。"],"tone":["Signal disagreement gently","先打个招呼再表达异议"],"match":["push","back","timing","can i push back on the timing"]},
+        {"line":["I see the appeal, but I'm worried about testing.","我明白好处，但担心测试。"],"reply":["Tell me more.","具体说说。"],"tone":["Acknowledge the idea before raising a risk","先肯定好处，再指出顾虑"],"match":["see","appeal","but","i'm","worried"]},
+        {"line":["I don't think Friday is realistic.","我觉得周五不现实。"],"reply":["Let's look at why.","看看原因。"],"tone":["Give a direct assessment","直接判断可行性，准备说明理由"],"match":["don't","think","friday","realistic","i don't think friday is realistic"]}
+      ]},
+    {"stage":["Risk","风险"],"pins":[13,69,57],"ask":["What's the biggest risk?","最大的风险是什么？"],"word":"risk","meaning":"风险","phrase":"flag","note":"提醒大家注意，用事实说明顾虑。","noteEn":"Point out a risk and be ready with evidence.","ipa":["rɪsk"],
+      "choices":[
+        {"line":["We haven't tested payments yet.","支付还没测。"],"reply":["That's important.","这很重要。"],"match":["haven't","tested","payments","yet","we haven't tested payments yet"]},
+        {"line":["I'd flag the open bugs.","我想提醒一下还没修的问题。"],"reply":["Let's review those.","咱们看看。"],"match":["flag","open","bugs","i'd flag the open bugs"]},
+        {"line":["We'd have no support on Saturday.","周六没人提供支持。"],"reply":["Good point.","有道理。"],"match":["we'd","no","support","saturday","we'd have no support on saturday"]}
+      ],
+      "variant":{"stage":["Tests","测试"],"branch":1,"pins":[13,69,21],"ask":["Which tests are left?","还剩哪些测试？"],"word":"tests","meaning":"测试","phrase":"still waiting on","note":"指还在等某项工作，没必要公开指责个人。","noteEn":"Name the missing step without blaming a colleague.","ipa":["tests"],
+      "choices":[
+        {"line":["Payments and refunds.","付款和退款。"],"reply":["Those are key.","这两项很关键。"],"match":["payments","refunds","payments and refunds"]},
+        {"line":["We're still waiting on mobile results.","还在等手机端结果。"],"reply":["Thanks for flagging that.","谢谢提醒。"],"match":["we're","still","waiting","mobile","results"]},
+        {"line":["I can pull up the list.","我可以调出清单。"],"reply":["Please do.","好，请调出来。"],"match":["pull","up","list","i can pull up the list"]}
+      ]}},
+    {"stage":["Option","替代"],"pins":[13,57,67],"ask":["What's your proposal?","你的建议是？"],"word":"proposal","meaning":"提议","phrase":"push back a date","note":"指推迟日期，和反对某个观点不同。","noteEn":"With a date, “push back” means postpone.","ipa":["prəˈpoʊ.zəl","prəˈpəʊ.zəl"],
+      "choices":[
+        {"line":["Let's push it back to Tuesday.","推迟到周二吧。"],"reply":["That buys us time.","这样能多些时间。"],"match":["push","back","tuesday","let's push it back to tuesday"]},
+        {"line":["How about a small pilot?","先小范围试试呢？"],"reply":["Interesting.","值得考虑。"],"match":["about","small","pilot","how about a small pilot"]},
+        {"line":["Let's wait for the test results.","等测试结果吧。"],"reply":["That makes sense.","有道理。"],"match":["wait","test","results","let's wait for the test results"]}
+      ]},
+    {"stage":["Deadline","期限"],"pins":[1,13,69],"ask":["What if Friday's a hard deadline?","如果周五是硬性截止日期呢？"],"word":"hard deadline","meaning":"不能推迟的期限","phrase":"what if","note":"用假设来探讨限制，不必立刻让步。","noteEn":"Test an assumption before agreeing to a change.","ipa":["ˌhɑːrd ˈded.laɪn","ˌhɑːd ˈded.laɪn"],
+      "choices":[
+        {"line":["Could we narrow the scope?","能缩小范围吗？"],"reply":["Possibly.","有可能。"],"match":["narrow","scope","could we narrow the scope"]},
+        {"line":["We'd need extra help.","那需要额外人手。"],"reply":["I can ask.","我可以去问。"],"match":["we'd","extra","help","we'd need extra help"]},
+        {"line":["I'd still recommend waiting.","我还是建议等一等。"],"reply":["I hear you.","我理解。"],"match":["still","recommend","waiting","i'd still recommend waiting"]}
+      ]},
+    {"stage":["Process","会后"],"pins":[9,67,69],"ask":["Can we take the details offline?","细节会后再谈可以吗？"],"word":"offline","meaning":"另找时间讨论","phrase":"take it offline","note":"多人会上常指会后单聊，顺手约好时间。","noteEn":"In a group meeting, this often means discussing details separately later.","ipa":["ˈɔː.flaɪn"],
+      "choices":[
+        {"line":["Sure, right after this?","行，散会后马上聊？"],"reply":["Works for me.","行。"],"match":["sure","after","sure right after this"]},
+        {"line":["Yes, I'll send a summary.","好，我会发个摘要。"],"reply":["Thanks.","谢谢。"],"match":["yes","send","summary","yes i'll send a summary"]},
+        {"line":["Can we agree on a decision time first?","能先定个拍板时间吗？"],"reply":["Let's decide by four.","四点前决定。"],"match":["agree","decision","time","first","can we agree on a decision time first"]}
+      ],
+      "variant":{"stage":["Staff","人手"],"branch":1,"pins":[1,9,13],"ask":["Who do we need?","需要谁？"],"word":"need","meaning":"需要","phrase":"loop in","note":"请相关人员加入讨论，别替对方承诺时间。","noteEn":"Invite someone into the discussion before promising their time.","ipa":["niːd"],
+      "choices":[
+        {"line":["Can we loop in support?","能请客服加入吗？"],"reply":["I'll invite them.","我来邀请。"],"match":["loop","support","can we loop in support"]},
+        {"line":["Someone from the test team.","测试组来个人。"],"reply":["I'll check.","我去确认。"],"match":["someone","test","team","someone from the test team"]},
+        {"line":["Let's ask who's available.","先问问谁有空。"],"reply":["Good idea.","好主意。"],"match":["let's","ask","who's","available","let's ask who's available"]}
+      ]}},
+    {"stage":["Close","收尾"],"pins":[1,9,13],"ask":["Any last thoughts?","最后还有要补充的吗？"],"word":"last","meaning":"最后的","phrase":"speak up","note":"把顾虑说出来，收尾时可以重申共同目标。","noteEn":"Thank someone for raising a concern.","ipa":["læst","lɑːst"],
+      "choices":[
+        {"line":["We all want a smooth launch.","大家都想顺利上线。"],"reply":["Exactly.","对。"],"match":["smooth","launch","we all want a smooth launch"]},
+        {"line":["Thanks for hearing me out.","谢谢大家听我说完。"],"reply":["Thanks for speaking up.","谢谢你提出来。"],"match":["hearing","out","thanks for hearing me out"]},
+        {"line":["That's it from me.","我就这些。"],"reply":["Let's regroup later.","晚些再碰一下。"],"match":["that's it from me"]}
+      ]}
+  ]},
+  {"id":"share-credit","face":[624,105],"role":["Professor","教授"],"title":["Correct an attribution without embarrassing a classmate","课堂上澄清分工并肯定队友"],"quick":[[0,0],[0,1],[0,2]],"name":["Giving credit","澄清贡献与分享功劳"],"scale":22,
+    "rounds":[
+    {"stage":["Praise","表扬"],"pins":[1,21,9],"ask":["Great charts! Did you do the whole project yourself?","图表做得真好，整个项目都是你自己做的吗？"],"word":"project","meaning":"项目","phrase":"team effort","note":"接受表扬的同时点出共同贡献。","noteEn":"Accept praise while making shared work visible.","ipa":["ˈprɑː.dʒekt","ˈprɒdʒ.ekt"],
+      "choices":[
+        {"line":["Thanks! It was a team effort.","谢谢，是团队合作的成果。"],"reply":["I'd love to hear more.","我想听听细节。"],"tone":["Thank them and credit the team","接受表扬，强调共同成果"],"match":["was","team","effort","thanks it was a team effort"]},
+        {"line":["I made the charts. Jess did the interviews.","图表是我做的，杰丝做了访谈。"],"reply":["That's helpful context.","谢谢说明。"],"tone":["Name each person's contribution","讲清各自做了什么"],"match":["made","charts","did","interviews","i made the charts jess did the interviews"]},
+        {"line":["Jess deserves a shout-out here.","这里得特别表扬杰丝。"],"reply":["Tell us about Jess.","说说杰丝吧。"],"tone":["Give a teammate a public thank-you","气氛轻松时点名感谢队友"],"match":["deserves","shout","out","jess deserves a shout out here"]}
+      ]},
+    {"stage":["Credit","分工"],"pins":[1,9,33],"ask":["How did you divide the work?","你们怎么分工的？"],"word":"divide","meaning":"分配","phrase":"took the lead","note":"负责牵头，和一个人全做了有区别。","noteEn":"Name who led each part of the project.","ipa":["dɪˈvaɪd"],
+      "choices":[
+        {"line":["I led design. Jess led research.","我负责设计，杰丝负责研究。"],"reply":["Good division.","分工不错。"],"match":["led","design","research","i led design jess led research"]},
+        {"line":["Jess collected the data. I made the slides.","杰丝收集数据，我做幻灯片。"],"reply":["I see.","明白。"],"match":["collected","made","slides","jess collected the data i made the slides"]},
+        {"line":["I did the visuals and Jess handled the data.","我负责图表，杰丝负责数据。"],"reply":["Sounds collaborative.","合作得挺好。"],"match":["did","visuals","handled","i did the visuals and jess handled the data"]}
+      ],
+      "variant":{"stage":["Thanks","感谢"],"branch":2,"pins":[1,21,33],"ask":["What was Jess's biggest contribution?","杰丝最大的贡献是什么？"],"word":"contribution","meaning":"贡献","phrase":"shout-out","note":"比较随意的公开感谢，最好跟上具体事例。","noteEn":"Informally thank someone in public. Mention what they did.","ipa":["ˌkɑːn.trəˈbjuː.ʃən","ˌkɒn.trəˈbjuː.ʃən"],
+      "choices":[
+        {"line":["She caught a gap in our data.","她发现数据里有缺漏。"],"reply":["Good catch.","发现得好。"],"match":["caught","gap","our","data","she caught a gap in our data"]},
+        {"line":["She lined up all the interviews.","她安排了所有访谈。"],"reply":["That's a lot of work.","工作量很大。"],"match":["lined","up","interviews","she lined up all the interviews"]},
+        {"line":["She interviewed everyone for the survey.","问卷访谈全是她做的。"],"reply":["That matters.","这很重要。"],"match":["interviewed","everyone","survey","she interviewed everyone for the survey"]}
+      ]}},
+    {"stage":["Correction","纠正"],"pins":[21,9,1],"ask":["So Jess designed this chart?","所以这张图是杰丝设计的？"],"word":"chart","meaning":"图表","phrase":"just to clarify","note":"先说明要澄清，再陈述自己的贡献。","noteEn":"Correct a misunderstanding with a specific fact.","ipa":["tʃɑːrt","tʃɑːt"],
+      "choices":[
+        {"line":["Just to clarify, I designed this one.","澄清一下，这张是我设计的。"],"reply":["Thanks for clarifying.","谢谢澄清。"],"match":["clarify","designed","one","just to clarify i designed this one"]},
+        {"line":["This one's mine, based on her data.","这张是我用她的数据做的。"],"reply":["Understood.","了解。"],"match":["one's","based","her","data","this one's mine based on her data"]},
+        {"line":["I put it together. She reviewed it.","我做的，她审的。"],"reply":["Got it.","明白。"],"match":["put","together","reviewed","i put it together she reviewed it"]}
+      ]},
+    {"stage":["Floor","发言"],"pins":[1,61,63],"ask":["Who should walk us through the results?","谁来给大家讲讲结果？"],"word":"walk","meaning":"引导讲解","phrase":"walk us through","note":"带着大家一步步看，转交发言时说清讲哪部分。","noteEn":"Guide listeners through results one step at a time.","ipa":["wɔːk"],
+      "choices":[
+        {"line":["I'll start with the chart.","我先讲图表。"],"reply":["Go ahead.","请讲。"],"match":["start","chart","i'll start with the chart"]},
+        {"line":["Can Jess go first?","能请杰丝先来吗？"],"reply":["If she's ready.","如果她准备好了就行。"],"match":["jess","first","can jess go first"]},
+        {"line":["Could we take turns?","我们能轮流讲吗？"],"reply":["Sure.","当然。"],"match":["take","turns","could we take turns"]}
+      ]},
+    {"stage":["Record","署名"],"pins":[9,45,1],"ask":["Is everyone listed on the slides?","幻灯片上都署名了吗？"],"word":"listed","meaning":"列出","phrase":"credit","note":"作动词指注明贡献，别忘了核对拼写。","noteEn":"Make contributors visible and check the spelling of names.","ipa":["ˈlɪs.təd"],
+      "choices":[
+        {"line":["Yes, on the first slide.","有，在第一页。"],"reply":["Great.","很好。"],"match":["yes","first","yes on the first slide"]},
+        {"line":["I'll double-check the spelling.","我再核对一下拼写。"],"reply":["Thanks.","谢谢。"],"match":["double","check","spelling","i'll double check the spelling"]},
+        {"line":["We'll add a credit slide.","我们会加一页致谢。"],"reply":["Please do.","好，麻烦了。"],"match":["we'll","add","credit","we'll add a credit slide"]}
+      ],
+      "variant":{"stage":["Chart","图表"],"branch":0,"pins":[21,25,33],"ask":["What should we notice first?","我们先看什么？"],"word":"notice","meaning":"注意","phrase":"start with","note":"提示听众先看哪儿。","noteEn":"Direct the audience to one part of the chart.","ipa":["ˈnoʊ.tɪs","ˈnəʊ.tɪs"],
+      "choices":[
+        {"line":["Start with the tallest bar.","先看最高的柱子。"],"reply":["I see it.","看到了。"],"match":["start","tallest","bar","start with the tallest bar"]},
+        {"line":["Look at the labels first.","先看看标签。"],"reply":["Okay.","好。"],"match":["look","labels","first","look at the labels first"]},
+        {"line":["Let's compare the two groups.","来比较这两组。"],"reply":["Sounds good.","好。"],"match":["let's","compare","two","groups","let's compare the two groups"]}
+      ]}},
+    {"stage":["Future","后续"],"pins":[1,63,9],"ask":["Can I share this with next year's class?","能跟下一届分享这个吗？"],"word":"share","meaning":"分享","phrase":"check with","note":"先问队友意见，别把集体作品当个人决定。","noteEn":"Ask teammates before agreeing to share joint work.","ipa":["ʃer","ʃeə"],
+      "choices":[
+        {"line":["Let me check with Jess first.","我先问问杰丝。"],"reply":["Of course.","当然。"],"match":["let","check","jess","let me check with jess first"]},
+        {"line":["Could we remove our names first?","我们能先去掉姓名吗？"],"reply":["That's fine.","没问题。"],"match":["remove","our","names","could we remove our names first"]},
+        {"line":["I'll ask the team and email you.","我问过团队再发邮件给您。"],"reply":["Thank you.","谢谢。"],"match":["ask","team","email","i'll ask the team and email you"]}
+      ]}
+  ]},
+  {"id":"my-bad","face":[339,138],"role":["Friend","朋友"],"title":["Apologize for a hurtful joke and make amends","玩笑伤人后道歉并补救"],"quick":[[0,0],[0,1],[0,2]],"name":["Owning a mistake","说错话后认真道歉"],"scale":22,
+    "rounds":[
+    {"stage":["Impact","感受"],"pins":[1,5,77],"ask":["That joke about my accent really hurt.","那个拿我口音开的玩笑真的让我很受伤。"],"word":"hurt","meaning":"伤人","phrase":"my bad","note":"适合小失误，真的伤到人时要说清自己做错了什么。","noteEn":"This can sound too casual for real harm. Name what you did and apologize.","ipa":["hɝːt","hɜːt"],
+      "choices":[
+        {"line":["I'm sorry I made fun of your accent.","对不起，我不该拿你的口音开玩笑。"],"reply":["Thanks for saying that.","谢谢你这么说。"],"tone":["Name what you did wrong","具体承认哪句话伤了人"],"match":["made","fun","accent","i'm sorry i made fun of your accent"]},
+        {"line":["I crossed a line. I'm sorry.","我越界了，对不起。"],"reply":["I appreciate you saying that.","谢谢你能这么说。"],"tone":["Acknowledge a boundary","承认自己越界，不找借口"],"match":["crossed","line","i crossed a line i'm sorry"]},
+        {"line":["I'm sorry I hurt you. I'm listening.","对不起，我伤到你了。你说，我在听。"],"reply":["I need you to hear this.","我希望你能听进去。"],"tone":["Make room for their feelings","道歉后让对方说完"],"match":["hurt","listening","i'm sorry i hurt you i'm listening"]}
+      ]},
+    {"stage":["Context","当时"],"pins":[1,77,61],"ask":["Everyone laughed. I felt so small.","大家都笑了，我感觉特别难堪。"],"word":"laughed","meaning":"笑了","phrase":"felt small","note":"指难堪或自卑，别用只是开玩笑来否认感受。","noteEn":"Describe embarrassment without dismissing it as a joke.","ipa":["læft","lɑːft"],
+      "choices":[
+        {"line":["I put you on the spot.","我让你当众难堪了。"],"reply":["Exactly.","是的。"],"match":["put","spot","i put you on the spot"]},
+        {"line":["I shouldn't have done that.","我不该那样。"],"reply":["It was embarrassing.","当时很尴尬。"],"match":["shouldn't","done","i shouldn't have done that"]},
+        {"line":["That must've felt awful.","那一定很不好受。"],"reply":["It did.","确实。"],"match":["must've","felt","awful","that must've felt awful"]}
+      ],
+      "variant":{"stage":["Listen","倾听"],"branch":2,"pins":[1,5,73],"ask":["Can I finish before you respond?","我能先把话说完你再回应吗？"],"word":"finish","meaning":"说完","phrase":"go ahead","note":"让出话头，说完就给对方时间。","noteEn":"Let them finish. Give them time to speak.","ipa":["ˈfɪn.ɪʃ"],
+      "choices":[
+        {"line":["Of course. Go ahead.","当然，你说。"],"reply":["I felt singled out.","我觉得被单独拿出来嘲笑。"],"match":["course","ahead","of course go ahead"]},
+        {"line":["I'm listening.","我在听。"],"reply":["Everyone was staring.","大家都看着我。"],"match":["i'm","listening","i'm listening"]},
+        {"line":["Yes, take your time.","好，慢慢说。"],"reply":["I didn't know where to look.","我当时都不知道该看哪里。"],"match":["yes","take","time","yes take your time"]}
+      ]}},
+    {"stage":["Intent","本意"],"pins":[1,5,77],"ask":["Did you think I'd laugh too?","你以为我也会笑吗？"],"word":"laugh","meaning":"发笑","phrase":"misread the room","note":"没看懂当时气氛，承认误判后别推卸责任。","noteEn":"Admit you misjudged the mood and take responsibility.","ipa":["læf","lɑːf"],
+      "choices":[
+        {"line":["I did. I was wrong.","我确实这么想，我错了。"],"reply":["Yeah.","嗯。"],"match":["did","was","wrong","i did i was wrong"]},
+        {"line":["I wasn't thinking about you. I should've been.","我没顾及你的感受，本该顾及的。"],"reply":["That was the problem.","问题就在这儿。"],"match":["wasn't","thinking","about","should've","been"]},
+        {"line":["I misread the room. That's on me.","我看错气氛了，怪我。"],"reply":["Thanks for owning it.","谢谢你愿意负责。"],"match":["misread","room","i misread the room that's on me"]}
+      ]},
+    {"stage":["Repair","补救"],"pins":[1,5,73],"ask":["What will you do differently?","以后怎么做？"],"word":"differently","meaning":"换个做法","phrase":"won't happen again","note":"最好加上一个能做到的具体改变。","noteEn":"Promise a specific change you can keep.","ipa":["ˈdɪf.rənt.li"],
+      "choices":[
+        {"line":["I won't imitate your accent again.","我不会再模仿你的口音。"],"reply":["Good.","好。"],"match":["won't","imitate","accent","i won't imitate your accent again"]},
+        {"line":["I'll stop making jokes about how people talk.","我不再拿别人说话的方式开玩笑。"],"reply":["That matters.","这很重要。"],"match":["stop","making","jokes","about","people"]},
+        {"line":["I'll speak up if it comes up again.","再有人提起我会出声制止。"],"reply":["I'd appreciate that.","那就好了。"],"match":["speak","up","comes","i'll speak up if it comes up again"]}
+      ]},
+    {"stage":["Space","空间"],"pins":[1,5,73],"ask":["I need a little space.","我想自己待一会儿。"],"word":"space","meaning":"独处空间","phrase":"space","note":"在这里指暂时别追着聊，也别催着对方原谅。","noteEn":"Let them step away without pressing for forgiveness.","ipa":["speɪs"],
+      "choices":[
+        {"line":["Of course. I'll head out.","当然，我这就走。"],"reply":["Thanks.","谢谢。"],"match":["course","head","out","of course i'll head out"]},
+        {"line":["I'll give you some room.","我让你静一静。"],"reply":["I appreciate it.","谢谢体谅。"],"match":["give","room","i'll give you some room"]},
+        {"line":["Take all the time you need.","慢慢来，不着急。"],"reply":["Okay.","好。"],"match":["take","time","take all the time you need"]}
+      ],
+      "variant":{"stage":["Group","朋友"],"branch":2,"pins":[1,77,61],"ask":["What would you say to them?","你会怎么跟他们说？"],"word":"say","meaning":"说","phrase":"not cool","note":"在熟人间表示某事不合适，也可以用来纠正自己。","noteEn":"A casual way to call out inappropriate behavior, including your own.","ipa":["seɪ"],
+      "choices":[
+        {"line":["I'd say my joke wasn't cool.","我会说我开的玩笑不合适。"],"reply":["Okay.","好。"],"match":["say","joke","wasn't","cool","i'd say my joke wasn't cool"]},
+        {"line":["I'd tell them I was wrong.","我会告诉他们是我错了。"],"reply":["That helps.","有帮助。"],"match":["tell","was","wrong","i'd tell them i was wrong"]},
+        {"line":["I'd ask them to drop it.","我会请他们别再提了。"],"reply":["Thank you.","谢谢。"],"match":["ask","drop","i'd ask them to drop it"]}
+      ]}},
+    {"stage":["Boundary","边界"],"pins":[1,5,77],"ask":["Can we keep this conversation private?","这段谈话能保密吗？"],"word":"keep","meaning":"保持","phrase":"between us","note":"答应保密后不要转述对方说的话。","noteEn":"Respect the request by keeping their words private.","ipa":["kiːp"],
+      "choices":[
+        {"line":["Yes, this stays between us.","可以，就咱俩知道。"],"reply":["Thank you.","谢谢。"],"match":["yes","stays","between","us","yes this stays between us"]},
+        {"line":["I won't repeat what you said.","我不会转述你说的话。"],"reply":["That means a lot.","这对我很重要。"],"match":["won't","repeat","said","i won't repeat what you said"]},
+        {"line":["Absolutely. I'll respect that.","当然，我会尊重你的要求。"],"reply":["Okay.","好。"],"match":["absolutely","respect","absolutely i'll respect that"]}
+      ]}
+  ]},
+  {"id":"bad-news","face":[110,166],"role":["Friend","朋友"],"title":["Offer comfort without jumping straight to advice","朋友求职受挫，先倾听再问需要什么"],"quick":[[0,0],[0,1],[0,2]],"name":["When a friend is hurting","安慰失意的朋友"],"scale":22,
+    "rounds":[
+    {"stage":["News","消息"],"pins":[9,21,13],"ask":["I didn't get the job.","那份工作我没拿到。"],"word":"job","meaning":"工作","phrase":"that sucks","note":"熟人间表示这真糟心，关系不熟时用更温和的表达。","noteEn":"An informal way to share a close friend's frustration. Use gentler wording with acquaintances.","ipa":["dʒɑːb","dʒɒb"],
+      "choices":[
+        {"line":["I'm so sorry. I know you wanted it.","真遗憾，我知道你很想要这份工作。"],"reply":["I really did.","是啊，特别想。"],"tone":["Recognize how much it mattered","承认对方投入了很多期待"],"match":["i'm","sorry","know","wanted","i'm so sorry i know you wanted it"]},
+        {"line":["Oh man, that sucks.","哎，这也太糟心了。"],"reply":["Yeah, it does.","是啊。"],"tone":["Use casual language with a close friend","熟人间一起感叹，正式场合慎用"],"match":["oh","man","sucks","oh man that sucks"]},
+        {"line":["Want to talk about it or just sit here?","想聊聊，还是咱俩就坐一会儿？"],"reply":["Let's sit for a minute.","先坐会儿吧。"],"tone":["Offer company without pressure","给对方倾诉或沉默的选择"],"match":["talk","about","sit","want to talk about it or just sit here"]}
+      ]},
+    {"stage":["Feeling","情绪"],"pins":[9,21,5],"ask":["I thought the interview went well.","我以为面试挺顺利的。"],"word":"well","meaning":"顺利","phrase":"letdown","note":"指期待落空，回应感受比急着找原因更贴切。","noteEn":"Acknowledge how disappointing the news is.","ipa":["wel"],
+      "choices":[
+        {"line":["What a letdown.","真让人失望。"],"reply":["It really is.","确实。"],"match":["letdown","what a letdown"]},
+        {"line":["That must be confusing.","那你肯定挺困惑的。"],"reply":["I keep replaying it.","我一直在回想。"],"match":["must","confusing","that must be confusing"]},
+        {"line":["I'm here if you want to vent.","你想吐槽的话我听着。"],"reply":["Thanks.","谢谢。"],"match":["i'm","vent","i'm here if you want to vent"]}
+      ],
+      "variant":{"stage":["Silence","陪伴"],"branch":2,"pins":[9,21,13],"ask":["Thanks for just sitting with me.","谢谢你就这样陪我坐着。"],"word":"sitting","meaning":"坐着","phrase":"no rush","note":"允许沉默，对方想说时再说。","noteEn":"Allow a pause without trying to fill it.","ipa":["ˈsɪt.ɪŋ"],
+      "choices":[
+        {"line":["Of course. No rush.","当然，不急。"],"reply":["That helps.","这样挺好。"],"match":["course","no","rush","of course no rush"]},
+        {"line":["I'm here.","我在呢。"],"reply":["I know.","我知道。"],"match":["i'm","i'm here"]},
+        {"line":["Want some water?","喝点水吗？"],"reply":["I'm okay, thanks.","不用，谢谢。"],"match":["water","want some water"]}
+      ]}},
+    {"stage":["Support","需求"],"pins":[9,21,5],"ask":["I don't even know what I need.","我都不知道自己需要什么。"],"word":"need","meaning":"需要","phrase":"vent","note":"指发泄情绪，brainstorm指一起想办法，先问对方需要哪种。","noteEn":"Ask if they want to express feelings or think of solutions.","ipa":["niːd"],
+      "choices":[
+        {"line":["Want to vent or brainstorm?","想吐槽还是一起想办法？"],"reply":["Just vent for now.","现在只想吐槽。"],"match":["vent","brainstorm","want to vent or brainstorm"]},
+        {"line":["We don't have to fix it today.","不用今天就想出办法。"],"reply":["That's a relief.","那我就松口气了。"],"match":["don't","fix","today","we don't have to fix it today"]},
+        {"line":["We can take it slow.","咱们慢慢来。"],"reply":["Thanks.","谢谢。"],"match":["take","slow","we can take it slow"]}
+      ]},
+    {"stage":["Listening","倾听"],"pins":[9,21,13],"ask":["I'm so tired of starting over.","我真的厌倦了一次次重新开始。"],"word":"tired","meaning":"厌倦","phrase":"I hear you","note":"表示理解，接一句具体回应会更真诚。","noteEn":"Reflect a specific feeling to show you've listened.","ipa":["taɪrd","taɪəd"],
+      "choices":[
+        {"line":["I hear you. It's exhausting.","我懂，真的很累。"],"reply":["Exactly.","就是。"],"match":["hear","exhausting","i hear you it's exhausting"]},
+        {"line":["You've put so much into this.","你在这件事上花了太多心力。"],"reply":["I have.","是啊。"],"match":["you've","put","much","into","you've put so much into this"]},
+        {"line":["Would a distraction help?","要不要转移一下注意力？"],"reply":["That might help.","可能会有帮助。"],"match":["distraction","help","would a distraction help"]}
+      ]},
+    {"stage":["Privacy","保密"],"pins":[9,21,5],"ask":["I haven't told the others yet.","我还没告诉其他人。"],"word":"others","meaning":"其他人","phrase":"your news to share","note":"让当事人决定何时告诉谁。","noteEn":"Let the person decide who hears the news and when.","ipa":["ˈʌð.ɚz","ˈʌð.əz"],
+      "choices":[
+        {"line":["I won't say anything.","我不会说的。"],"reply":["Thanks.","谢谢。"],"match":["won't","say","anything","i won't say anything"]},
+        {"line":["It's your news to share.","什么时候说由你决定。"],"reply":["I appreciate that.","谢谢体谅。"],"match":["news","share","it's your news to share"]},
+        {"line":["I'll let you tell them.","你自己跟他们说吧。"],"reply":["That helps.","那就好。"],"match":["let","tell","them","i'll let you tell them"]}
+      ],
+      "variant":{"stage":["Break","散心"],"branch":2,"pins":[9,5,13],"ask":["What did you have in mind?","你想到什么了？"],"word":"mind","meaning":"想法","phrase":"low-key","note":"轻松、不费力，提供简单选择。","noteEn":"Suggest a relaxed activity that takes little effort.","ipa":["maɪnd"],
+      "choices":[
+        {"line":["A low-key walk?","随便走走？"],"reply":["That sounds nice.","听起来不错。"],"match":["low","key","walk","a low key walk"]},
+        {"line":["We could watch something silly.","可以看点搞笑的。"],"reply":["I'd like that.","我喜欢。"],"match":["watch","something","silly","we could watch something silly"]},
+        {"line":["Tea out here?","在这儿喝茶？"],"reply":["Perfect.","正好。"],"match":["tea","out","tea out here"]}
+      ]}},
+    {"stage":["Care","关心"],"pins":[9,21,13],"ask":["Can we catch up tomorrow?","明天还能聊聊吗？"],"word":"catch up","meaning":"聊聊近况","phrase":"check in","note":"主动问候。答应再聊时，约一个确实能做到的时间。","noteEn":"Offer a specific time when you can follow through.","ipa":["ˈkætʃ ʌp"],
+      "choices":[
+        {"line":["I'll check in after lunch.","我午饭后联系你。"],"reply":["That'd be great.","太好了。"],"match":["check","lunch","i'll check in after lunch"]},
+        {"line":["I'm free after six.","我六点后有空。"],"reply":["Let's talk then.","到时聊。"],"match":["i'm","free","six","i'm free after six"]},
+        {"line":["Can we do Saturday instead?","改周六可以吗？"],"reply":["Saturday works.","周六行。"],"match":["saturday","instead","can we do saturday instead"]}
+      ]}
+  ]},
+  {"id":"follow-up","face":[229,140],"role":["Coworker","同事"],"title":["Follow up on a missing report and agree on a deadline","跟进迟交的报告，约定具体时间和备选方案"],"quick":[[0,0],[0,1],[0,2]],"name":["Following up politely","礼貌催进度"],"scale":22,
+    "rounds":[
+    {"stage":["Nudge","跟进"],"pins":[25,37,1],"ask":["Hey, got your message. What's up?","嗨，收到你消息了，怎么了？"],"word":"message","meaning":"消息","phrase":"nudge","note":"熟悉的同事间常用来轻轻提醒。时间紧就把要什么、几点要说清楚。","noteEn":"A light reminder between colleagues. State the deadline if it's urgent.","ipa":["ˈmes.ɪdʒ"],
+      "choices":[
+        {"line":["Just a quick nudge about the report.","提醒一下报告的事。"],"reply":["Right, the report.","哦对，报告。"],"tone":["Give a light reminder","熟悉的同事间轻声提醒"],"match":["quick","nudge","about","report","just a quick nudge about the report"]},
+        {"line":["Any update on the draft?","初稿有进展吗？"],"reply":["I'm working on it.","我在写。"],"tone":["Ask for a status update","先了解进度，避免预设原因"],"match":["update","draft","any update on the draft"]},
+        {"line":["I need the numbers by two. Is that doable?","我两点前需要数据，能做到吗？"],"reply":["Let me check.","我看看。"],"tone":["State the deadline and check feasibility","说清期限，确认做不做得到"],"match":["numbers","by","two","doable","i need the numbers by two is that doable"]}
+      ]},
+    {"stage":["Deadline","期限"],"pins":[25,57,37],"ask":["When do you need it?","你什么时候要？"],"word":"need","meaning":"需要","phrase":"by two","note":"是最迟两点，跨时区合作时加上时区。","noteEn":"Give the latest time and specify the time zone when needed.","ipa":["niːd"],
+      "choices":[
+        {"line":["By two Eastern, please.","麻烦东部时间两点前。"],"reply":["Got it.","明白。"],"match":["by","two","eastern","by two eastern please"]},
+        {"line":["Before our three o'clock call.","三点开会前。"],"reply":["Okay.","行。"],"match":["before","our","three","o'clock","call"]},
+        {"line":["Tomorrow morning is fine.","明早就行。"],"reply":["That's helpful.","那就好。"],"match":["tomorrow","morning","fine","tomorrow morning is fine"]}
+      ],
+      "variant":{"stage":["Priority","优先"],"branch":2,"pins":[1,21,37],"ask":["Which numbers do you need first?","你先要哪些数字？"],"word":"numbers","meaning":"数据","phrase":"first","note":"先说最急的部分，对方可以分批交付。","noteEn":"Name the most urgent part so work can be delivered in stages.","ipa":["ˈnʌm.bɚz","ˈnʌm.bəz"],
+      "choices":[
+        {"line":["Just the sales total.","只要销售总额。"],"reply":["That's ready.","这个有了。"],"match":["sales","total","just the sales total"]},
+        {"line":["The last quarter's figures.","上季度的数据。"],"reply":["I'll pull those.","我去调出来。"],"match":["last","quarter's","figures","the last quarter's figures"]},
+        {"line":["The top three rows.","最上面三行。"],"reply":["Okay.","好。"],"match":["top","three","rows","the top three rows"]}
+      ]}},
+    {"stage":["Blocker","障碍"],"pins":[1,21,45],"ask":["I'm waiting on a file from Sam.","我还在等萨姆的文件。"],"word":"waiting on","meaning":"等着拿到","phrase":"waiting on","note":"描述卡在哪里，问能帮什么比追问谁的错更有用。","noteEn":"Identify what's holding up the work and offer help.","ipa":["ˈweɪ.tɪŋ ɑːn","ˈweɪ.tɪŋ ɒn"],
+      "choices":[
+        {"line":["Can I help track it down?","要我帮着找一下吗？"],"reply":["That'd be great.","那就太好了。"],"match":["help","track","down","can i help track it down"]},
+        {"line":["How far along are you?","目前进展如何？"],"reply":["I've finished the first page.","第一页写完了。"],"match":["far","along","how far along are you"]},
+        {"line":["Should we loop Sam in?","要把萨姆拉进来吗？"],"reply":["Yes, please.","好，麻烦了。"],"match":["loop","sam","should we loop sam in"]}
+      ]},
+    {"stage":["Draft","初稿"],"pins":[1,21,33],"ask":["Would a rough draft help?","给你个粗略版本有帮助吗？"],"word":"rough","meaning":"初步的","phrase":"rough draft","note":"说明还有待修改，转发前先确认使用范围。","noteEn":"An early version may change. Check who can see it.","ipa":["rʌf"],
+      "choices":[
+        {"line":["Yes, label it as a draft.","好，标明是草稿。"],"reply":["Will do.","好。"],"match":["yes","label","draft","yes label it as a draft"]},
+        {"line":["Just send the confirmed figures.","只发确认过的数字就行。"],"reply":["Understood.","明白。"],"match":["send","confirmed","figures","just send the confirmed figures"]},
+        {"line":["I need the final version.","我得用最终版。"],"reply":["I'll prioritize it.","我会优先处理。"],"match":["final","version","i need the final version"]}
+      ]},
+    {"stage":["Update","报信"],"pins":[13,25,37],"ask":["What if I run behind?","如果进度落后了呢？"],"word":"run behind","meaning":"落后于进度","phrase":"heads-up","note":"指提前告知，别等截止时间过了再报信。","noteEn":"Ask for advance warning if the deadline is at risk.","ipa":["ˈrʌn bɪˌhaɪnd"],
+      "choices":[
+        {"line":["Give me a heads-up early.","提前跟我说一声。"],"reply":["Absolutely.","当然。"],"match":["give","heads","up","early","give me a heads up early"]},
+        {"line":["Send a revised ETA.","发个新的预计完成时间。"],"reply":["Will do.","好。"],"match":["send","revised","eta","send a revised eta"]},
+        {"line":["Let's check in at noon.","中午碰一下吧。"],"reply":["Noon works.","中午可以。"],"match":["let's","check","noon","let's check in at noon"]}
+      ],
+      "variant":{"stage":["Use","范围"],"branch":0,"pins":[1,45,41],"ask":["Can you keep it within the team?","能只在团队内部用吗？"],"word":"keep","meaning":"限制在","phrase":"internal only","note":"仅供内部用，转发范围先说好。","noteEn":"Agree on who can see unfinished work.","ipa":["kiːp"],
+      "choices":[
+        {"line":["Yes, internal only.","行，只限内部。"],"reply":["Thanks.","谢谢。"],"match":["yes","internal","only","yes internal only"]},
+        {"line":["I'll use it just for my notes.","我只用来自己做笔记。"],"reply":["Great.","很好。"],"match":["use","notes","i'll use it just for my notes"]},
+        {"line":["I'll wait for approval before sharing.","我等批准后再分享。"],"reply":["Perfect.","太好了。"],"match":["wait","approval","before","sharing","i'll wait for approval before sharing"]}
+      ]}},
+    {"stage":["Close","确认"],"pins":[1,13,45],"ask":["Where should I send it?","发到哪儿？"],"word":"send","meaning":"发送","phrase":"same thread","note":"沿用同一串邮件，方便保留上下文。","noteEn":"Reply to the existing email so everyone can see the context.","ipa":["send"],
+      "choices":[
+        {"line":["Reply in the same thread, please.","麻烦在原邮件里回复。"],"reply":["You got it.","没问题。"],"match":["reply","same","thread","reply in the same thread please"]},
+        {"line":["Drop it in the shared folder.","放共享文件夹吧。"],"reply":["Okay.","好。"],"match":["drop","shared","folder","drop it in the shared folder"]},
+        {"line":["Email me directly. Thanks for the help.","直接发我邮箱，谢谢帮忙。"],"reply":["Happy to help.","乐意帮忙。"],"match":["email","directly","help","email me directly thanks for the help"]}
+      ]}
   ]}
 ];
