@@ -123,7 +123,21 @@ const groups = [
   [
     "errands",
     t("社区办事", "Errands"),
-    ["homes", "bank", "post"],
+    [
+      "immigration",
+      "dmv",
+      "police",
+      "cityhall",
+      "community",
+      "realty",
+      "moving",
+      "rental",
+      "parcels",
+      "publiclibrary",
+      "homes",
+      "bank",
+      "post",
+    ],
   ],
   [
     "food",

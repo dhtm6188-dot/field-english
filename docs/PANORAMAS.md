@@ -64,15 +64,27 @@ The gym and park join ten new panoramas for 1,200 learning points. Try [asking f
 
 加上原有的健身房和公园午后，专题共 1,200 个学习点。徒步走累了，可以说 [Can we take a breather?](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=zh&group=daily#trail/83) 在游泳馆，试试 [Mind if we share a lane?](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=zh&group=daily#pool/92) 切到全部场景搜索 **calf**，对比[动物园的幼象](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=zh&group=daily#zoo/8)、[农场的小牛](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=zh#farm/23)和[康复中心的小腿肚](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=zh#rehab/36)。
 
+## Errands · 社区办事
+
+[Explore 13 scenes](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=en&group=errands) · [进入社区办事专题](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=zh&group=errands)
+
+Ten new scenes join the neighborhood, bank and post office for 1,300 points. Practice [getting a report number](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=en&group=errands#police/98), [asking about a charge on a bill](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=en&group=errands#cityhall/89) or [joining a waiting list](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=en&group=errands#community/85). For a moving-day sequence, [schedule a showing](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=en&group=errands#realty/86), [ask whether the couch will fit](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=en&group=errands#moving/87) and [point out a scratch on a rental car](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=en&group=errands#rental/94).
+
+社区办事专题共 1,300 个点。在[房产中介预约看房](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=zh&group=errands#realty/86)，搬家时[问沙发能不能搬过门](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=zh&group=errands#moving/87)，取车时[指出原有划痕](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=zh&group=errands#rental/94)。搜索 **hold** 可以比较[租车时预授权冻结的金额](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=zh&group=errands#rental/89)和[图书馆的预约借阅](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=zh&group=errands#publiclibrary/87)。
+
+Use the conversations for language practice. Check procedures, required documents and fees with the relevant office or provider.
+
+对话用于语言练习。办事流程、材料要求及收费请以当地机构或服务商的说明为准。
+
 ## Find a word · 搜索与定位
 
-Search across all 90 scenes in the picker. Selecting a result opens its category and zooms to the marker. For example, [a tablet on campus](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=en#campus/52) and [a tablet at the pharmacy](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=en#pharmacy/43) have different meanings. Direct links use the scene ID and the one-based row number.
+Search across all 100 scenes in the picker. Selecting a result opens its category and zooms to the marker. For example, [a tablet on campus](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=en#campus/52) and [a tablet at the pharmacy](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=en#pharmacy/43) have different meanings. Direct links use the scene ID and the one-based row number.
 
 全景目录可以按中英文场景名、词语或中文释义搜索。选中结果会放大对应位置。例如 [机场值机](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=zh#airport/81) 和 [酒店入住](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=zh#hotel/81) 都可以说 **check in**。场景内的「词表」还能检索本图的双语例句。
 
 ## Sources and editing · 素材与维护
 
-The 90 illustrations were generated for this project with OpenAI image generation. They depict fictional settings. Signs, building layouts and depicted activities are illustrative. Voice playback uses the browser’s speech engine. Broad US and UK IPA follows the [pronunciation notes](PRONUNCIATION.md). Phrasing and stress can vary in connected speech.
+The 100 illustrations were generated for this project with OpenAI image generation. They depict fictional settings. Signs, building layouts and depicted activities are illustrative. Voice playback uses the browser’s speech engine. Broad US and UK IPA follows the [pronunciation notes](PRONUNCIATION.md). Phrasing and stress can vary in connected speech.
 
 插画由 OpenAI 图像生成工具为项目生成，画面为虚构场景。标牌、平面布局和人物动作只用于语言练习。音标由词典转写、规则和人工补充得到，尚未逐条人工审音。设备语音可能与标注有差异。
 

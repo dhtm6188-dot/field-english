@@ -420,10 +420,13 @@ console.log('IPA:',ipaLexicon.size,'word forms,',splitCards,'multiword cards,',s
   const shoppingScenes = 'mall clothing shoes furniture hardware electronics convenience farmers salon laundromat'.split(' ');
   const foodScenes = 'chinese bistro fastfood pizza bakery dessert pub buffet kitchenpro familymeal'.split(' ');
   const leisureScenes = 'beach camping trail ski pool cinema museum zoo fair concert'.split(' ');
+  const civicScenes = 'immigration dmv police cityhall community realty moving rental parcels publiclibrary'.split(' ');
   const workScenes = 'reception meeting interview factory construction mechanic warehouse studio farm firehouse'.split(' ');
   const expected='street market airport kitchen diner campus clinic office gym park subway station fuel bank post hotel pharmacy cafe parking homes';
-  for(const id of [...expected.split(' '),...homeScenes,...academicScenes, ...healthScenes, ...shoppingScenes, ...foodScenes, ...workScenes, ...leisureScenes])assert.ok(seen.has(id),id);
-  for(const id of [...homeScenes, ...academicScenes, ...healthScenes, ...shoppingScenes, ...foodScenes, ...workScenes, ...leisureScenes]){
+  const themedScenes=[...homeScenes, ...academicScenes, ...healthScenes, ...shoppingScenes,
+    ...foodScenes, ...workScenes, ...leisureScenes, ...civicScenes];
+  for(const id of [...expected.split(' '), ...themedScenes])assert.ok(seen.has(id),id);
+  for(const id of themedScenes){
     const s=scenes.find(s=>s.id===id);
     assert.equal(s.categories[4][0],'Actions',id);
     for(let i=0;i<5;i++)assert.ok(s.rows.filter(row=>row[2]===i).length>=20,id);
@@ -466,14 +469,22 @@ console.log('IPA:',ipaLexicon.size,'word forms,',splitCards,'multiword cards,',s
     ['ski','basket','雪杖挡雪圈'],['pool','lane','泳道'],['pool','shower','淋浴'],
     ['cinema','wrapper','包装袋'],['cinema','self-service kiosk','自助售票机'],
     ['museum','spine','脊柱'],['zoo','trunk','象鼻'],['zoo','calf','幼象'],
-    ['fair','carousel','旋转木马'],['concert','keyboard','电子键盘'],['concert','beam','光束']
+    ['fair','carousel','旋转木马'],['concert','keyboard','电子键盘'],['concert','beam','光束'],
+    ['immigration','wing','机翼'],['immigration','tail','飞机尾部'],
+    ['dmv','license photo','驾照照片'],['police','two-way radio','对讲机'],
+    ['cityhall','permit application','许可申请表'],['community','paddle','乒乓球拍'],
+    ['community','senior','老年人'],['realty','roof','屋顶'],
+    ['moving','cab','驾驶室'],['rental','hood','引擎盖'],
+    ['rental','ask about a hold','询问预授权金额'],['parcels','return slip','退货单'],
+    ['publiclibrary','place a hold','预约借阅'],['publiclibrary','self-checkout kiosk','自助借书机']
   ]){
     const target=scenes.find(s=>s.id===id).rows.find(row=>row[3]===term);
     assert.equal(target?.[4],meaning,id+' '+term);
   }
   for(const [id,term,reading] of [
     ['imaging','CT scan','ˌsiːˈtiː skæn'],['ward','IV bag','ˌaɪˈviː bæɡ'],
-    ['vet','X-ray','ˈeks.reɪ'],['concert','play bass','pleɪ beɪs']
+    ['vet','X-ray','ˈeks.reɪ'],['concert','play bass','pleɪ beɪs'],
+    ['dmv','DMV','ˌdiː.emˈviː'],['publiclibrary','DVDs','ˌdiː.viːˈdiːz']
   ]){
     const row=scenes.find(s=>s.id===id).rows.find(r=>r[3]===term);
     assert.equal(row[7],reading,term);
