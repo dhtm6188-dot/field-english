@@ -1,0 +1,74 @@
+// Shared by the panorama picker and the conversation directory.
+const dialogueTopics = [
+  {
+    "key": "food",
+    "zh": "餐饮与美食",
+    "en": "Food & drink",
+    "ids": [
+      "diner",
+      "chinese",
+      "bistro",
+      "fastfood",
+      "pizza",
+      "bakery",
+      "dessert",
+      "cafe",
+      "pub",
+      "buffet",
+      "kitchenpro",
+      "familymeal"
+    ]
+  },
+  {
+    "key": "shopping",
+    "zh": "购物与消费",
+    "en": "Shopping",
+    "ids": [
+      "mall",
+      "clothing",
+      "shoes",
+      "furniture",
+      "hardware",
+      "electronics",
+      "convenience",
+      "market",
+      "farmers",
+      "salon",
+      "laundromat"
+    ]
+  },
+  {
+    "key": "travel",
+    "zh": "交通出行",
+    "en": "Travel",
+    "ids": [
+      "street",
+      "airport",
+      "subway",
+      "station",
+      "hotel",
+      "fuel",
+      "parking"
+    ]
+  },
+  {
+    "key": "errands",
+    "zh": "社区办事",
+    "en": "Errands",
+    "ids": [
+      "immigration",
+      "dmv",
+      "police",
+      "cityhall",
+      "community",
+      "realty",
+      "moving",
+      "rental",
+      "parcels",
+      "publiclibrary",
+      "homes",
+      "bank",
+      "post"
+    ]
+  }
+];

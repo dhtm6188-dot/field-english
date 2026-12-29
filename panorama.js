@@ -27,6 +27,10 @@ const english = new URLSearchParams(location.search).get("lang") !== "zh";
 document.documentElement.lang = english ? "en" : "zh-CN";
 const t = (zh, en) => (english ? en : zh);
 const scenes = $("#scenes");
+function dialogueGroup(key) {
+  const {zh, en, ids} = dialogueTopics.find(topic => topic.key === key);
+  return [key, t(zh,en), ids];
+}
 const groups = [
   ["all", t("全部", "All"), panoramas.map((s) => s.id)],
   [
@@ -81,23 +85,7 @@ const groups = [
       "vet",
     ],
   ],
-  [
-    "shopping",
-    t("购物与消费", "Shopping"),
-    [
-      "mall",
-      "clothing",
-      "shoes",
-      "furniture",
-      "hardware",
-      "electronics",
-      "convenience",
-      "market",
-      "farmers",
-      "salon",
-      "laundromat",
-    ],
-  ],
+  dialogueGroup("shopping"),
   [
     "work",
     t("职业与工作", "Workplaces"),
@@ -115,48 +103,9 @@ const groups = [
       "firehouse",
     ],
   ],
-  [
-    "travel",
-    t("交通出行", "Travel"),
-    ["street", "airport", "subway", "station", "hotel", "fuel", "parking"],
-  ],
-  [
-    "errands",
-    t("社区办事", "Errands"),
-    [
-      "immigration",
-      "dmv",
-      "police",
-      "cityhall",
-      "community",
-      "realty",
-      "moving",
-      "rental",
-      "parcels",
-      "publiclibrary",
-      "homes",
-      "bank",
-      "post",
-    ],
-  ],
-  [
-    "food",
-    t("餐饮与美食", "Food & drink"),
-    [
-      "diner",
-      "chinese",
-      "bistro",
-      "fastfood",
-      "pizza",
-      "bakery",
-      "dessert",
-      "cafe",
-      "pub",
-      "buffet",
-      "kitchenpro",
-      "familymeal",
-    ],
-  ],
+  dialogueGroup("travel"),
+  dialogueGroup("errands"),
+  dialogueGroup("food"),
   [
     "daily",
     t("运动与休闲", "Leisure"),
@@ -222,10 +171,11 @@ if (!english) {
   $("#city").append(small);
 }
 $("#switch").title = t("切换全景", "Switch panorama");
-if (groups.find(g => g[0] === "errands")[2].includes(id)) {
+const practiceTopic = dialogueTopics.find(topic => topic.ids.includes(id));
+if (practiceTopic) {
   const link = document.createElement("a");
   link.className = "practice";
-  link.href = "dialogue.html?lang=" + t("zh","en") + "#" + id;
+  link.href = "dialogue.html?lang=" + t("zh","en") + "&group=" + practiceTopic.key + "#" + id;
   link.title = t("沉浸式对话", "Role-play");
   link.setAttribute("aria-label",link.title);
   link.innerHTML = '<svg aria-hidden="true" viewBox="0 0 24 24"><path d="M20 5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v16l5-4h10a2 2 0 0 0 2-2zM7 8h9M7 12h6"/></svg><span>'+t("练对话","Role-play")+'</span>';

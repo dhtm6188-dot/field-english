@@ -4,19 +4,28 @@ const path = require("node:path");
 const vm = require("node:vm");
 const source = (filename) =>
   fs.readFileSync(path.join(__dirname, "..", filename), "utf8");
-const { panoramas, dialogueScenes, dialogueModel } = vm.runInNewContext(
-  ["data/panoramas.js", "data/dialogues.js", "dialogue-model.js"]
-    .map(source)
-    .join("\n") + "\n;({panoramas,dialogueScenes,dialogueModel})",
-);
-const { round, match } = dialogueModel;
-const expected =
-  "immigration dmv police cityhall community realty moving rental parcels publiclibrary homes bank post".split(
-    " ",
+const { panoramas, dialogueScenes, dialogueTopics, dialogueModel } =
+  vm.runInNewContext(
+    [
+      "data/dialogue-topics.js",
+      "data/panoramas.js",
+      "data/dialogues.js",
+      "dialogue-model.js",
+    ]
+      .map(source)
+      .join("\n") +
+      "\n;({panoramas,dialogueScenes,dialogueTopics,dialogueModel})",
   );
+const { round, match } = dialogueModel;
+const expected = dialogueTopics.flatMap((g) => g.ids);
+assert.deepEqual(
+  Object.fromEntries(dialogueTopics.map((g) => [g.key, g.ids.length])),
+  { food: 12, shopping: 11, travel: 7, errands: 13 },
+);
+assert.equal(new Set(expected).size, 43);
 assert.deepEqual(
   Array.from(dialogueScenes, (s) => s.id).sort(),
-  expected.sort(),
+  Array.from(expected).sort(),
 );
 function bilingual(pair) {
   assert.equal(pair.length, 2);
@@ -50,6 +59,9 @@ for (const s of dialogueScenes) {
       for (const p of [r.stage, r.ask]) bilingual(p);
       if (r.role) bilingual(r.role);
       assert.ok(r.ask[0].includes(r.word), r.word);
+      assert.ok(r.stage[0].length && r.stage[1].length);
+      if (r.variant) assert.ok([0, 1, 2].includes(r.variant.branch), s.id);
+
       assert.ok(
         r.ipa.length >= 1 && r.ipa.length <= 2 && r.ipa.every((i) => i.trim()),
         r.word,
@@ -80,6 +92,21 @@ for (const s of dialogueScenes) {
     if (r.variant)
       assert.ok(seen.has(r.variant), s.id + " unreachable variant");
   }
+}
+// These routes should respond to what the learner actually said.
+for (const [id, turn, choice, topic] of [
+  ["bistro", 2, 0, "Steak"],
+  ["cafe", 0, 0, "Milk"],
+  ["shoes", 2, 0, "Width"],
+  ["clothing", 3, 1, "Alterations"],
+  ["airport", 2, 2, "Cabin"],
+  ["parking", 2, 1, "Locate"],
+]) {
+  const s = dialogueScenes.find((s) => s.id === id);
+  const log = Array.from({ length: turn + 1 }, () => ({ key: choice }));
+  assert.equal(round(s, log).stage[0], topic, id);
+  log.at(-1).key = (choice + 1) % 3;
+  assert.notEqual(round(s, log).stage[0], topic, id);
 }
 const rental = dialogueScenes.find((s) => s.id === "rental");
 assert.equal(match(rental.rounds[0], "I have it under Chen."), 0);

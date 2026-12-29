@@ -6,6 +6,14 @@ Each image supports five groups of words or actions. Only a selection of dots ap
 
 每张图都能放大和拖动。点标题旁的箭头换场景，点眼睛图标隐藏标记。画面拥挤时只显示部分标记，从「词表」选择任意词都能直接定位。已点过的词和听力答对的词都计入探索进度，进度按图保存在当前浏览器中。
 
+## Role-play · 沉浸式对话
+
+Use **Role-play** on any of the 43 panoramas in [Food & drink](https://dhtm6188-dot.github.io/field-english/dialogue.html?lang=en&group=food), [Shopping](https://dhtm6188-dot.github.io/field-english/dialogue.html?lang=en&group=shopping), [Travel](https://dhtm6188-dot.github.io/field-english/dialogue.html?lang=en&group=travel) and [Errands](https://dhtm6188-dot.github.io/field-english/dialogue.html?lang=en&group=errands). Select **Explore panorama** to return to the same picture.
+
+[餐饮与美食](https://dhtm6188-dot.github.io/field-english/dialogue.html?lang=zh&group=food)、[购物与消费](https://dhtm6188-dot.github.io/field-english/dialogue.html?lang=zh&group=shopping)、[交通出行](https://dhtm6188-dot.github.io/field-english/dialogue.html?lang=zh&group=travel)和[社区办事](https://dhtm6188-dot.github.io/field-english/dialogue.html?lang=zh&group=errands)共 43 张全景图可以点「练对话」。手机上点右上角的对话气泡。练习中点「探索全景」可以回到对应插画。
+
+For contributors, the two views share topic membership in `data/dialogue-topics.js`. Edit prompts in `data/dialogues.js`. Each variant replaces its parent turn when the preceding answer matches its zero-based branch index. Point numbers start at 1. Run `node tests/dialogue.cjs` to check every path.
+
 ## At home · 家庭生活
 
 [Explore 11 spaces at home](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=en&group=home) · [从玄关到后院](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=zh&group=home)
@@ -67,10 +75,6 @@ The gym and park join ten new panoramas for 1,200 learning points. Try [asking f
 ## Errands · 社区办事
 
 [Explore 13 scenes](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=en&group=errands) · [进入社区办事专题](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=zh&group=errands)
-
-Each of these 13 panoramas links to [a six-turn role-play](https://dhtm6188-dot.github.io/field-english/dialogue.html?lang=en). Use **Role-play** to enter the conversation or **Explore panorama** to return to the same illustration.
-
-这 13 张全景均可点「练对话」进入[沉浸式对话](https://dhtm6188-dot.github.io/field-english/dialogue.html?lang=zh)。手机上点右上角的对话气泡。练习中点「探索全景」可以回到对应插画。
 
 Ten new scenes join the neighborhood, bank and post office for 1,300 points. Practice [getting a report number](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=en&group=errands#police/98), [asking about a charge on a bill](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=en&group=errands#cityhall/89) or [joining a waiting list](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=en&group=errands#community/85). For a moving-day sequence, [schedule a showing](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=en&group=errands#realty/86), [ask whether the couch will fit](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=en&group=errands#moving/87) and [point out a scratch on a rental car](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=en&group=errands#rental/94).
 
