@@ -417,9 +417,10 @@ console.log('IPA:',ipaLexicon.size,'word forms,',splitCards,'multiword cards,',s
   const homeScenes = 'entryway living bedroom bathroom laundry kids study balcony garage backyard'.split(' ');
   const academicScenes = 'classroom library dorm dininghall professor lab conference defense bookstore stadium'.split(' ');
   const healthScenes = 'hospital emergency ward dental vision checkup imaging rehab baby vet'.split(' ');
+  const shoppingScenes = 'mall clothing shoes furniture hardware electronics convenience farmers salon laundromat'.split(' ');
   const expected='street market airport kitchen diner campus clinic office gym park subway station fuel bank post hotel pharmacy cafe parking homes';
-  for(const id of [...expected.split(' '),...homeScenes,...academicScenes, ...healthScenes])assert.ok(seen.has(id),id);
-  for(const id of [...homeScenes, ...academicScenes, ...healthScenes]){
+  for(const id of [...expected.split(' '),...homeScenes,...academicScenes, ...healthScenes, ...shoppingScenes])assert.ok(seen.has(id),id);
+  for(const id of [...homeScenes, ...academicScenes, ...healthScenes, ...shoppingScenes]){
     const s=scenes.find(s=>s.id===id);
     assert.equal(s.categories[4][0],'Actions',id);
     for(let i=0;i<5;i++)assert.ok(s.rows.filter(row=>row[2]===i).length>=20,id);
@@ -440,7 +441,12 @@ console.log('IPA:',ipaLexicon.size,'word forms,',splitCards,'multiword cards,',s
     ['dental','bracket','牙套托槽'],['dental','hose','软管'],
     ['vet','tongue','舌头'],['imaging','button','按钮'],
     ['imaging','opening','扫描孔'],['checkup','spine','脊柱'],
-    ['checkup','weight','体重'],['vision','lens','晶状体']
+    ['checkup','weight','体重'],['vision','lens','晶状体'],
+    ['salon','pump','按压泵头'],['clothing','collar','衣领'],
+    ['electronics','key','按键'],['shoes','tongue','鞋舌'],
+    ['hardware','shade','色调'],['furniture','catalog','商品目录'],
+    ['laundromat','change','零钱'],['convenience','change','找零'],
+    ['farmers','zucchini','西葫芦'],['farmers','broccoli','西兰花']
   ]){
     const target=scenes.find(s=>s.id===id).rows.find(row=>row[3]===term);
     assert.equal(target?.[4],meaning,id+' '+term);

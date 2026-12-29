@@ -82,6 +82,23 @@ const groups = [
     ],
   ],
   [
+    "shopping",
+    t("购物与消费", "Shopping"),
+    [
+      "mall",
+      "clothing",
+      "shoes",
+      "furniture",
+      "hardware",
+      "electronics",
+      "convenience",
+      "market",
+      "farmers",
+      "salon",
+      "laundromat",
+    ],
+  ],
+  [
     "travel",
     t("交通出行", "Travel"),
     ["street", "airport", "subway", "station", "hotel", "fuel", "parking"],
@@ -91,7 +108,7 @@ const groups = [
     t("社区办事", "Errands"),
     ["homes", "bank", "post"],
   ],
-  ["food", t("购物餐饮", "Food & shopping"), ["market", "diner", "cafe"]],
+  ["food", t("餐饮", "Food & drink"), ["diner", "cafe"]],
   [
     "daily",
     t("工作与休闲", "Work & leisure"),
