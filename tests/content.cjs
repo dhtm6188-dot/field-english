@@ -416,9 +416,10 @@ console.log('IPA:',ipaLexicon.size,'word forms,',splitCards,'multiword cards,',s
   }
   const homeScenes = 'entryway living bedroom bathroom laundry kids study balcony garage backyard'.split(' ');
   const academicScenes = 'classroom library dorm dininghall professor lab conference defense bookstore stadium'.split(' ');
+  const healthScenes = 'hospital emergency ward dental vision checkup imaging rehab baby vet'.split(' ');
   const expected='street market airport kitchen diner campus clinic office gym park subway station fuel bank post hotel pharmacy cafe parking homes';
-  for(const id of [...expected.split(' '),...homeScenes,...academicScenes])assert.ok(seen.has(id),id);
-  for(const id of [...homeScenes, ...academicScenes]){
+  for(const id of [...expected.split(' '),...homeScenes,...academicScenes, ...healthScenes])assert.ok(seen.has(id),id);
+  for(const id of [...homeScenes, ...academicScenes, ...healthScenes]){
     const s=scenes.find(s=>s.id===id);
     assert.equal(s.categories[4][0],'Actions',id);
     for(let i=0;i<5;i++)assert.ok(s.rows.filter(row=>row[2]===i).length>=20,id);
@@ -435,10 +436,22 @@ console.log('IPA:',ipaLexicon.size,'word forms,',splitCards,'multiword cards,',s
     ['stadium','fan','球迷，支持者'],['dorm','fan','电扇'],
     ['lab','terminal','接线端子'],['library','volume','卷，册'],
     ['library','return a book','还书'],['bookstore','return a book','退书'],
-    ['conference','check in','会议签到'],['professor','triangle','三角形']
+    ['conference','check in','会议签到'],['professor','triangle','三角形'],
+    ['dental','bracket','牙套托槽'],['dental','hose','软管'],
+    ['vet','tongue','舌头'],['imaging','button','按钮'],
+    ['imaging','opening','扫描孔'],['checkup','spine','脊柱'],
+    ['checkup','weight','体重'],['vision','lens','晶状体']
   ]){
     const target=scenes.find(s=>s.id===id).rows.find(row=>row[3]===term);
     assert.equal(target?.[4],meaning,id+' '+term);
+  }
+  for(const [id,term,reading] of [
+    ['imaging','CT scan','ˌsiːˈtiː skæn'],['ward','IV bag','ˌaɪˈviː bæɡ'],
+    ['vet','X-ray','ˈeks.reɪ']
+  ]){
+    const row=scenes.find(s=>s.id===id).rows.find(r=>r[3]===term);
+    assert.equal(row[7],reading,term);
+    assert.equal(row[8]||row[7],reading,term);
   }
   console.log('Panoramas:',scenes.length,'scenes,',points,'points,',terms.size,'distinct labels');
 }

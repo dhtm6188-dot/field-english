@@ -64,6 +64,24 @@ const groups = [
     ],
   ],
   [
+    "health",
+    t("医疗与健康", "Health & care"),
+    [
+      "hospital",
+      "clinic",
+      "emergency",
+      "ward",
+      "dental",
+      "vision",
+      "checkup",
+      "imaging",
+      "pharmacy",
+      "rehab",
+      "baby",
+      "vet",
+    ],
+  ],
+  [
     "travel",
     t("交通出行", "Travel"),
     ["street", "airport", "subway", "station", "hotel", "fuel", "parking"],
@@ -71,7 +89,7 @@ const groups = [
   [
     "errands",
     t("社区办事", "Errands"),
-    ["homes", "bank", "post", "clinic", "pharmacy"],
+    ["homes", "bank", "post"],
   ],
   ["food", t("购物餐饮", "Food & shopping"), ["market", "diner", "cafe"]],
   [
@@ -354,7 +372,9 @@ function say(txt) {
   speechSynthesis.cancel();
   // Standalone "bow" is the ribbon on the parcel.
   const spoken =
-    txt === "bow" ? "beau" : txt.replace(/\bPO box\b/gi, "P O box");
+    txt === "bow" ? "beau" : txt.replace(/\bPO box\b/gi, "P O box")
+      .replace(/\bCT\b/g, "C T")
+      .replace(/\bIV\b/g, "I V");
   const u = new SpeechSynthesisUtterance(spoken);
   u.lang = accent ? "en-GB" : "en-US";
   u.rate = 0.9;

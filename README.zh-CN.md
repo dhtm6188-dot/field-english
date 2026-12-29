@@ -17,11 +17,15 @@
 
 日语、法语、西班牙语目前仅在[多语对照试用版](https://dhtm6188-dot.github.io/field-english/compare.html?ui=zh)中提供，共 8 个场景、32 句对话。
 
-## 逛 40 张互动全景图
+## 逛 50 张互动全景图
 
 [进入全景学英语](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=zh)，或直接去 [美国街头](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=zh#street)、[机场](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=zh#airport)、[超市](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=zh#market)、[餐厅](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=zh#diner)。另外还有家庭厨房、大学校园、社区诊所、办公室、健身房和公园。
 
 [地铁站](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=zh#subway) · [火车站](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=zh#station) · [加油站](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=zh#fuel) · [银行](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=zh#bank) · [邮局](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=zh#post) · [酒店](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=zh#hotel) · [药店](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=zh#pharmacy) · [咖啡馆](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=zh#cafe) · [停车场](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=zh#parking) · [居民区](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=zh#homes)
+
+**[医疗与健康 · 12 个场景](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=zh&group=health)**  从[请求普通话口译](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=zh&group=health#hospital/89)开始，练习[向分诊护士描述疼痛](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=zh&group=health#emergency/85)、[看牙时请求暂停](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=zh&group=health#dental/86)或[询问检查结果](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=zh&group=health#checkup/100)。
+
+[医院大厅](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=zh&group=health#hospital) · [社区诊所](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=zh&group=health#clinic) · [急诊室](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=zh&group=health#emergency) · [住院病房](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=zh&group=health#ward) · [牙科诊所](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=zh&group=health#dental) · [眼科诊所](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=zh&group=health#vision) · [体检中心](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=zh&group=health#checkup) · [医学影像科](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=zh&group=health#imaging) · [药店](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=zh&group=health#pharmacy) · [康复中心](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=zh&group=health#rehab) · [母婴护理](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=zh&group=health#baby) · [宠物医院](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=zh&group=health#vet)
 
 **[校园与学术 · 11 个场景](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=zh&group=academic)**  从校园总览进入课堂和校园生活，再练习[向教授申请延期](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=zh&group=academic#professor/92)、[在会议上展示海报](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=zh&group=academic#conference/87)和[在答辩时解读结果](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=zh&group=academic#defense/84)。
 
@@ -35,7 +39,7 @@
 
 点黄色出租车听 **taxi**，点路边举手的人听 **hail a cab**。点标题切换场景，拖动或放大找细节，用「词表」定位中英文词条，再试试「听词找图」。切换 US 和 UK 可查看参考音标并试听词语和例句。
 
-每张全景有 100 个学习点，合计 4,000 个，按英文名称去重后为 2,195 个单词和短语。相同物品会在不同场景再次出现。原有 84 张课程场景图单独统计。[插画和读音说明](docs/PANORAMAS.md)
+每张全景有 100 个学习点，合计 5,000 个，按英文名称去重后为 2,588 个单词和短语。相同物品会在不同场景再次出现。原有 84 张课程场景图单独统计。[插画和读音说明](docs/PANORAMAS.md)
 
 [![美国街头](assets/panorama/street-sm.webp)](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=zh#street) [![机场出发大厅](assets/panorama/airport-sm.webp)](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=zh#airport)
 
