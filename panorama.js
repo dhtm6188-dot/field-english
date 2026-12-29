@@ -93,7 +93,10 @@ const practiceTopic = dialogueTopics.find(topic => topic.ids.includes(id));
 if (practiceTopic) {
   const link = document.createElement("a");
   link.className = "practice";
-  link.href = "dialogue.html?lang=" + t("zh","en") + "&group=" + practiceTopic.key + "#" + id;
+  const level = new URLSearchParams(location.search).get("level");
+  link.href = "dialogue.html?lang=" + t("zh","en") +
+    (level ? "&level=" + encodeURIComponent(level) : "") +
+    "&group=" + practiceTopic.key + "#" + id;
   link.title = t("沉浸式对话", "Role-play");
   link.setAttribute("aria-label",link.title);
   link.innerHTML = '<svg aria-hidden="true" viewBox="0 0 24 24"><path d="M20 5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v16l5-4h10a2 2 0 0 0 2-2zM7 8h9M7 12h6"/></svg><span>'+t("练对话","Role-play")+'</span>';
@@ -130,7 +133,7 @@ if (english) {
       if (strings[el.getAttribute(key)])
         el.setAttribute(key, strings[el.getAttribute(key)]);
   for (const el of document.querySelectorAll(".tools span"))
-    el.textContent = strings[el.textContent];
+    el.textContent = strings[el.textContent] ?? el.textContent;
 }
 const search = $("#sceneSearch");
 $("#sceneGroups").setAttribute("aria-label", t("场景分类", "Scene groups"));

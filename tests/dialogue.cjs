@@ -16,7 +16,31 @@ const { panoramas, dialogueScenes, dialogueTopics, dialogueModel } =
       .join("\n") +
       "\n;({panoramas,dialogueScenes,dialogueTopics,dialogueModel})",
   );
-const { round, match } = dialogueModel;
+const { round, match, levels, progressKey, resolveLevel, presentation } =
+  dialogueModel;
+assert.deepEqual([...levels], ["beginner", "intermediate", "advanced"]);
+assert.equal(resolveLevel("invalid", null), "beginner");
+assert.equal(resolveLevel(null, "advanced"), "advanced");
+assert.equal(resolveLevel("intermediate", "advanced"), "intermediate");
+const keys = new Set();
+for (const scene of dialogueScenes) {
+  assert.equal(progressKey("beginner", scene.id), scene.id);
+  for (const level of levels) keys.add(progressKey(level, scene.id));
+}
+assert.equal(keys.size, dialogueScenes.length * levels.length);
+for (const level of levels) {
+  for (const done of [true, false])
+    for (const zh of [true, false])
+      for (const reveal of [true, false]) {
+        const view = presentation(level, done, zh, reveal);
+        assert.equal(view.listening, !done && level !== "beginner");
+        assert.equal(view.captions, done || reveal || level === "beginner");
+        assert.equal(view.translate, zh && (done || level === "beginner"));
+        assert.equal(view.choices, !done && level !== "advanced");
+        assert.equal(view.independent, !done && level === "advanced");
+        assert.equal(view.review, done);
+      }
+}
 const expected = dialogueTopics.flatMap((g) => g.ids);
 assert.deepEqual(
   Object.fromEntries(dialogueTopics.map((g) => [g.key, g.ids.length])),
@@ -88,6 +112,8 @@ for (const s of dialogueScenes) {
       for (const n of r.pins)
         assert.ok(Number.isInteger(n) && image.rows[n - 1], s.id + " " + n);
       assert.equal(r.choices.length, 3);
+      // The advanced fallback branches on the other speaker's reply.
+      assert.equal(new Set(r.choices.map((c) => c.reply[0])).size, 3, r.ask[0]);
       assert.equal(new Set(r.choices.map((c) => c.line[0])).size, 3);
       for (const [i, c] of r.choices.entries()) {
         bilingual(c.line);

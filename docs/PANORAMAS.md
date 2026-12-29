@@ -16,6 +16,10 @@ Use **Role-play** on any of the 100 panoramas. Select **Explore panorama** to re
 
 [餐饮与美食](https://dhtm6188-dot.github.io/field-english/dialogue.html?lang=zh&group=food)、[购物与消费](https://dhtm6188-dot.github.io/field-english/dialogue.html?lang=zh&group=shopping)、[交通出行](https://dhtm6188-dot.github.io/field-english/dialogue.html?lang=zh&group=travel)、[社区办事](https://dhtm6188-dot.github.io/field-english/dialogue.html?lang=zh&group=errands)、[医疗与健康](https://dhtm6188-dot.github.io/field-english/dialogue.html?lang=zh&group=health)、[校园与学术](https://dhtm6188-dot.github.io/field-english/dialogue.html?lang=zh&group=academic)、[职业与工作](https://dhtm6188-dot.github.io/field-english/dialogue.html?lang=zh&group=work)、[家庭生活](https://dhtm6188-dot.github.io/field-english/dialogue.html?lang=zh&group=home)、[运动与休闲](https://dhtm6188-dot.github.io/field-english/dialogue.html?lang=zh&group=daily)
 
+Use `level=beginner`, `level=intermediate` or `level=advanced` in a conversation link before the scene hash. The level travels with the link when switching between the conversation and its panorama.
+
+分享指定难度时，把难度参数放在场景编号之前，例如[听音练机场值机](https://dhtm6188-dot.github.io/field-english/dialogue.html?lang=zh&level=intermediate#airport)或[独立回答面试问题](https://dhtm6188-dot.github.io/field-english/dialogue.html?lang=zh&level=advanced#interview)。
+
 For contributors, the two views share topic membership in `data/dialogue-topics.js`. Edit prompts in `data/dialogues.js`. Each variant replaces its parent turn when the preceding answer matches its zero-based branch index. Point numbers start at 1. Run `node tests/dialogue.cjs` to check every path.
 
 ## At home · 家庭生活

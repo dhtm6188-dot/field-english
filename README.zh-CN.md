@@ -19,9 +19,17 @@
 
 ## 沉浸式对话 · 100 个场景
 
-[进入对话目录](https://dhtm6188-dot.github.io/field-english/dialogue.html?lang=zh)，选一句、输入英文，或开口回答。每次练习 6 轮，每轮有 3 种参考回答。对方会根据你的回答追问。在[机场值机](https://dhtm6188-dot.github.io/field-english/dialogue.html?lang=zh&group=travel#airport)时，说只有随身行李，工作人员就会问包能不能放进座椅下；要托运则会请你称重。
+[进入对话目录](https://dhtm6188-dot.github.io/field-english/dialogue.html?lang=zh)，同一个场景可以分三次练习。试试在租车柜台用不同的方式回答 “Do you have a reservation?”
 
-按专题筛选，或搜索「少冰」「半码」「异地还车」等说法。结果会显示例句、所在轮次，以及触发这段对话的上一轮选项。
+| 难度 | 怎样练习 |
+| --- | --- |
+| [初级 · 双语选答](https://dhtm6188-dot.github.io/field-english/dialogue.html?lang=zh&level=beginner#rental) | 看中英对照，听三个回答，选一句继续。也可以自己说或打字。 |
+| [中级 · 听音选答](https://dhtm6188-dot.github.io/field-english/dialogue.html?lang=zh&level=intermediate#rental) | 先听对方说话，再选英文回答。默认隐藏原句和中文，支持重听、慢放和按需查看英文原文。 |
+| [高级 · 自主开口](https://dhtm6188-dot.github.io/field-english/dialogue.html?lang=zh&level=advanced#rental) | 听完直接说英语或打字，不显示参考回答。系统按关键词接话。如果意思不明确，可以修改回答或选择对方怎样接话。 |
+
+每次练习六轮。完成后点「对话复盘」，可以回听自己的回答文本，对照参考表达，展开另外两种说法，也能从任一轮重练。参考表达来自当前分支，不评判语法或发音。各难度分别记录完成情况，旧记录计入初级。切换难度后可以在本页继续刚才的进度，刷新页面会清除本次对话和草稿。
+
+按专题筛选，或搜索「少冰」「半码」「异地还车」等说法。初级会显示匹配的例句、所在轮次和触发分支的上一轮选项。中级和高级只显示场景，方便先听后答。
 
 | 专题 | 练习场景 |
 | --- | --- |
@@ -39,7 +47,7 @@
 
 在[诊所](https://dhtm6188-dot.github.io/field-english/dialogue.html?lang=zh&group=health#clinic)说自己咳嗽，练习区分干咳和有痰。在[论文答辩](https://dhtm6188-dot.github.io/field-english/dialogue.html?lang=zh&group=academic#defense)中报告相关性，试着回应因果关系的追问。在[求职面试](https://dhtm6188-dot.github.io/field-english/dialogue.html?lang=zh&group=work#interview)里谈转行经历、说明个人贡献，再问薪资范围。医疗情境仅用于语言练习。
 
-点图上红点或提问里的下画线词，查看释义、音标和例句。可切换美音、英音、慢速和中文翻译。在「对话记录」中可以从任一轮重练。自由回答会按关键词推荐接近的意思，由你确认后继续。请使用虚构资料，具体手续和收费以当地机构为准。
+点图上红点查词，切换美音、英音听发音。初级和复盘时还可查看翻译与例句。请用虚构信息练习，实际手续和费用以当地机构为准。
 
 ## 逛 100 张互动全景图
 

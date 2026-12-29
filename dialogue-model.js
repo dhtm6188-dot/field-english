@@ -1,6 +1,26 @@
 // Dialogue content is authored in data/dialogues.js. Only completion flags and
 // display preferences are persisted. Personal replies stay in this page's memory.
 const dialogueModel = (() => {
+  const levels = ["beginner", "intermediate", "advanced"];
+  function resolveLevel(requested, saved) {
+    return [requested, saved].find((id) => levels.includes(id)) || levels[0];
+  }
+  // Preserve all existing completion flags as beginner progress.
+  function progressKey(level, id) {
+    return level === "beginner" ? id : level + "." + id;
+  }
+  function presentation(level, done, translations, revealed) {
+    const guided = level === "beginner";
+    return {
+      guided,
+      listening: !guided && !done,
+      independent: level === "advanced" && !done,
+      captions: done || guided || revealed,
+      translate: (done || guided) && translations,
+      choices: !done && level !== "advanced",
+      review: done,
+    };
+  }
   function round(scene, log) {
     const base = scene.rounds[log.length];
     return base?.variant && log.at(-1)?.key === base.variant.branch
@@ -26,5 +46,5 @@ const dialogueModel = (() => {
     );
     return hits.filter(Boolean).length === 1 ? hits.indexOf(true) : -1;
   }
-  return { round, match };
+  return { levels, resolveLevel, progressKey, presentation, round, match };
 })();

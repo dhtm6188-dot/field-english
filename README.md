@@ -19,9 +19,17 @@ The separate [multilingual preview](https://dhtm6188-dot.github.io/field-english
 
 ## Practice a conversation in 100 settings
 
-[Choose a scene](https://dhtm6188-dot.github.io/field-english/dialogue.html?lang=en) and reply by speaking, typing or selecting one of three lines. Each session takes six turns. At [airport check-in](https://dhtm6188-dot.github.io/field-english/dialogue.html?lang=en&group=travel#airport), say you only have a carry-on and the agent asks if it fits under the seat. Check a suitcase instead and the agent asks you to put it on the scale.
+[Choose a scene](https://dhtm6188-dot.github.io/field-english/dialogue.html?lang=en) and try it at three levels. Start at the rental counter and listen for “Do you have a reservation?”
 
-Filter by topic or search for a phrase such as **light ice**, **half a size** or **carry-on**. Matches show the line, turn and any previous choice needed to reach it.
+| Level | How it works |
+| --- | --- |
+| [Beginner · Guided](https://dhtm6188-dot.github.io/field-english/dialogue.html?lang=en&level=beginner#rental) | Read the English and Chinese, listen to the choices and pick a reply. You can also speak or type. |
+| [Intermediate · Listen](https://dhtm6188-dot.github.io/field-english/dialogue.html?lang=en&level=intermediate#rental) | Listen first and choose a reply in English. Replay, slow down or reveal the English question when needed. |
+| [Advanced · Speak](https://dhtm6188-dot.github.io/field-english/dialogue.html?lang=en&level=advanced#rental) | Speak or type without seeing sample answers. Keywords guide the next turn. If the meaning is unclear, edit your reply or choose how the other speaker continues. |
+
+After six turns, open **Review** to hear text-to-speech playback, compare your wording with a suggested reply, explore two alternatives or retry any turn. The examples follow the scripted conversation. They do not grade grammar or pronunciation. Each level tracks completions separately. Earlier completions count toward Beginner. Switching levels preserves your place on this page. Reloading clears in-session replies and drafts.
+
+Filter by topic or search for **light ice**, **half a size** or **carry-on**. Beginner shows the matched line and the choices needed to reach it. The other levels hide example lines until you practice.
 
 | Topic | Practice settings |
 | --- | --- |
@@ -39,7 +47,7 @@ All 100 panoramas now have conversations. Choose pasta in [the kitchen](https://
 
 At [the clinic](https://dhtm6188-dot.github.io/field-english/dialogue.html?lang=en&group=health#clinic), describe a cough. At [a thesis defense](https://dhtm6188-dot.github.io/field-english/dialogue.html?lang=en&group=academic#defense), explain why an association might have other explanations. In [a job interview](https://dhtm6188-dot.github.io/field-english/dialogue.html?lang=en&group=work#interview), describe a career change and ask about the salary range. Health scenarios are fictional language exercises.
 
-Tap a hotspot or an underlined word for pronunciation and an example. Toggle Chinese, switch between US and UK voices, slow down a question or replay a turn from History. For a custom answer, keywords suggest an intent and you choose the closest meaning. Use fictional details. Confirm procedures and fees locally.
+Tap a hotspot to look up a word and hear US or UK pronunciation. Translations and examples are available in Beginner and during review. Use fictional details and confirm actual procedures and fees locally.
 
 ## Explore 100 panoramas
 

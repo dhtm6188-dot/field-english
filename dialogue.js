@@ -83,9 +83,29 @@
       localStorage.setItem(prefix + key, value);
     } catch {}
   }
-  const finished = new Set(
-    lessons.filter((l) => read(l.id) === "done").map((l) => l.id),
+  const levelInfo = {
+    beginner: [t("初级", "Beginner"), t("双语选答", "Guided"), "book"],
+    intermediate: [
+      t("中级", "Intermediate"),
+      t("听音选答", "Listen"),
+      "headset",
+    ],
+    advanced: [t("高级", "Advanced"), t("自主开口", "Speak"), "mic"],
+  };
+  let level = dialogueModel.resolveLevel(
+    new URLSearchParams(location.search).get("level"),
+    read("level"),
   );
+  const sessionKey = (id) => dialogueModel.progressKey(level, id);
+  const finished = new Set();
+  for (const l of lessons)
+    for (const lv of dialogueModel.levels) {
+      const key = dialogueModel.progressKey(lv, l.id);
+      if (read(key) === "done") finished.add(key);
+    }
+  let revealed = false;
+  let view;
+  let zh;
   let lesson,
     vocab,
     items,
@@ -96,10 +116,7 @@
     mic = null,
     speaking = null,
     wordIndex = -1;
-  let zh =
-    read("translate-" + lang) !== null
-      ? read("translate-" + lang) === "true"
-      : !english;
+  let translations = read("translate-" + lang) !== "false";
   let accent = read("accent") === "UK" ? "UK" : "US",
     markers = read("pins") !== "false";
   const sessions = new Map();
@@ -121,6 +138,11 @@
     $('[data-act="' + act + '"]').setAttribute("aria-label", name);
   };
   const icons = {
+    headset:
+      "M3 14v-2a9 9 0 0 1 18 0v2M3 13h4v8H5a2 2 0 0 1-2-2zM21 13h-4v8h2a2 2 0 0 0 2-2z",
+    play: "M7 4l13 8L7 20z",
+    eye: "M2 12s3-7 10-7 10 7 10 7-3 7-10 7S2 12 2 12 M15 12a3 3 0 1 1-6 0 3 3 0 0 1 6 0",
+
     search: "M16 16l5 5M18 10a8 8 0 1 1-16 0 8 8 0 1 1 16 0",
     view: "M8 3H3v5m13-5h5v5M3 16v5h5m8 0h5v-5",
     sound: "M11 4 5 9H2v6h3l6 5z M15 8q4 4 0 8 M18 5q7 7 0 14",
@@ -241,6 +263,65 @@
     speaking = null;
     synth?.cancel();
   }
+  function levelPicker() {
+    return (
+      '<div class="rl-levels" role="group" aria-label="' +
+      t("练习难度", "Practice level") +
+      '">' +
+      dialogueModel.levels
+        .map((id) => {
+          const [name, description, symbol] = levelInfo[id];
+          return (
+            '<button type="button" data-level="' +
+            id +
+            '" aria-pressed="' +
+            (level === id) +
+            '">' +
+            icon(symbol) +
+            "<span>" +
+            name +
+            "<small>" +
+            description +
+            "</small></span></button>"
+          );
+        })
+        .join("") +
+      "</div>"
+    );
+  }
+  function rememberSession() {
+    if (lesson)
+      sessions.set(sessionKey(lesson.id), { history, mode, draft, revealed });
+  }
+  function enterSession(restartDone) {
+    const session = sessions.get(sessionKey(lesson.id));
+    if (session && (!restartDone || session.history.length < count())) {
+      ({ history, mode, draft, revealed } = session);
+    } else history = [];
+    rememberSession();
+  }
+  function switchLevel(id) {
+    if (!dialogueModel.levels.includes(id) || id === level) return;
+    rememberSession();
+    clearInput();
+    level = id;
+    save("level", level);
+    const url = new URL(location.href);
+    url.searchParams.set("level", level);
+    try {
+      window.history.replaceState(null, "", url);
+    } catch {}
+    if (lesson) {
+      enterSession(false);
+      render();
+      if (view.listening) playPrompt();
+    } else {
+      directory();
+    }
+    $('[data-level="' + id + '"][aria-pressed="true"]')?.focus({
+      preventScroll: true,
+    });
+  }
   function directory() {
     const title = t("沉浸式对话", "Conversations");
     document.title = title + " · How Do You Say It?";
@@ -260,11 +341,23 @@
       t("搜场景或说法，如换鞋、半码", "Search for a scene or phrase") +
       '"></label></div>' +
       '<div class="rl-intro"><p>' +
-      t(
-        "听对方提问，选一句或自己开口回答。",
-        "Listen and choose a reply, or speak for yourself.",
-      ) +
-      '</p><b id="rl-count"></b></div><div class="rl-filters"><div class="rl-topic-list" role="group" aria-label="' +
+      {
+        beginner: t(
+          "看中英对照，选一句回答。也可以自己说。",
+          "Read along, then choose a reply or speak.",
+        ),
+        intermediate: t(
+          "先听提问，再用英文回答。需要时可重听或看原文。",
+          "Listen first. Reply in English, replay or reveal the prompt.",
+        ),
+        advanced: t(
+          "不看参考答案，独立说完六轮，再对照复盘。",
+          "Give six replies in your own words, then compare them with examples.",
+        ),
+      }[level] +
+      '</p><b id="rl-count"></b></div>' +
+      levelPicker() +
+      '<div class="rl-filters"><div class="rl-topic-list" role="group" aria-label="' +
       t("话题", "Topics") +
       '">' +
       options
@@ -314,8 +407,9 @@
         ].some((value) => searchKey(value).includes(phrase)),
     );
     $("#rl-count").textContent =
-      t("已完成 ", "Completed ") +
-      available.filter((l) => finished.has(l.id)).length +
+      levelInfo[level][0] +
+      t("已完成 ", " completed ") +
+      available.filter((l) => finished.has(sessionKey(l.id))).length +
       " / " +
       available.length;
     for (const b of gallery.querySelectorAll("[data-topic]"))
@@ -333,7 +427,7 @@
       : "";
     $(".rl-gallery").innerHTML = matches
       .map((l) => {
-        const n = sessions.get(l.id)?.length || 0;
+        const n = sessions.get(sessionKey(l.id))?.history.length || 0;
         return (
           '<a class="rl-tile" href="#' +
           l.id +
@@ -345,18 +439,18 @@
           (english ? "" : l.scene.zh + " · ") +
           show(l.title) +
           "</small>" +
-          (examples.get(l.id) || "") +
+          (level === "beginner" ? examples.get(l.id) || "" : "") +
           '<span class="' +
-          (finished.has(l.id) ? "complete" : "") +
+          (finished.has(sessionKey(l.id)) ? "complete" : "") +
           '">' +
-          (finished.has(l.id) ? icon("check") : "") +
+          (finished.has(sessionKey(l.id)) ? icon("check") : "") +
           (n && n < l.rounds.length
             ? t("继续练习", "Continue") +
               " " +
               (n + 1) +
               " / " +
               l.rounds.length
-            : finished.has(l.id)
+            : finished.has(sessionKey(l.id))
               ? t("再练一次", "Practice again")
               : l.rounds.length + t(" 轮对话", " turns")) +
           icon("arrow") +
@@ -423,7 +517,10 @@
 
   let galleryScroll = 0;
   function route() {
-    if (!gallery.hidden) galleryScroll = window.scrollY;
+    const fromGallery = !gallery.hidden;
+    const shouldPlay = fromGallery || !!lesson;
+    if (fromGallery) galleryScroll = window.scrollY;
+    rememberSession();
     clearInput();
     if (modal.open) modal.close();
     lesson = lessons.find((l) => l.id === location.hash.slice(1));
@@ -436,28 +533,28 @@
     $(".rl-tools").hidden = !lesson;
     window.scrollTo(0, 0);
     if (!lesson) {
+      $("#lesson-levels").replaceChildren();
+      turn.replaceChildren();
+      question.replaceChildren();
+      $("#rl-recap").replaceChildren();
+      history = [];
+      $("#rl-note").replaceChildren();
       directory();
       window.scrollTo(0, galleryScroll);
       return;
     }
     const scene = lesson.scene;
-    history = sessions.get(lesson.id) || [];
-    if (history.length === count()) history = [];
-    sessions.set(lesson.id, history);
+    gallery.replaceChildren();
+    enterSession(true);
     document.title = scene.en + " · " + t("沉浸式对话", "Conversation");
     loadSceneArt(scene);
     $(".rl-art").setAttribute("aria-label", t(scene.zh, scene.en));
-    $("#explore").href =
-      "panorama.html?lang=" +
-      lang +
-      "&group=" +
-      lesson.topic.key +
-      "#" +
-      lesson.id;
+
     $("#practice h1").innerHTML =
       scene.en +
       (english ? "" : '<small lang="zh-CN">' + scene.zh + "</small>");
     render();
+    if (shouldPlay && view.listening) playPrompt();
   }
   function drawPins() {
     if (!lesson) return;
@@ -547,6 +644,48 @@
       ? t("点图查词", "Tap to learn")
       : t("显示词点", "Show pins");
   }
+  function promptAudio() {
+    const extra = getPrompt()?.role ? history.at(-1).choice.reply[0] + " " : "";
+    return extra + dialogueLine()[0];
+  }
+  function playPrompt(slow = false) {
+    stopMic();
+    speak(
+      promptAudio(),
+      slow,
+      $(slow ? "[data-act=slow]" : "[data-act=listen]"),
+    );
+  }
+  function listenPanel() {
+    const wave = [
+      8, 13, 19, 11, 24, 32, 17, 24, 11, 19, 29, 16, 8, 15, 25, 34, 18, 28, 11,
+      18, 9,
+    ];
+    return (
+      '<div class="rl-playback">' +
+      button(
+        "listen",
+        t("播放提问", "Play question"),
+        "rl-replay",
+        icon("play") +
+          '<span class="rl-wave" aria-hidden="true">' +
+          wave
+            .map(
+              (h, i) =>
+                '<i style="height:' +
+                h +
+                "px;animation-delay:-" +
+                (i % 7) * 90 +
+                'ms"></i>',
+            )
+            .join("") +
+          "</span>" +
+          t("听提问", "Listen"),
+      ) +
+      button("slow", t("慢速播放", "Play slowly"), "rl-small", icon("slow")) +
+      "</div>"
+    );
+  }
   function agent(text, cn, r, done) {
     const portrait = r.role ? [556, 185] : lesson.face;
     const [x, y] = portrait ?? [0, 0];
@@ -568,7 +707,7 @@
       esc(r.word),
     );
     // Highlight the new question, even when the acknowledgement repeats the word.
-    const start = done ? -1 : text.lastIndexOf(r.word);
+    const start = done || view.listening ? -1 : text.lastIndexOf(r.word);
     const quote =
       start < 0
         ? esc(text)
@@ -584,16 +723,33 @@
           "</span>") +
       "<span>" +
       role[0] +
-      (english ? "" : "<small>" + role[1] + "</small>") +
-      '</span></div><div class="rl-actions">' +
-      audio(text, "rl-small", true) +
-      audio(text, "rl-audio") +
-      "</div></div>" +
-      '<p lang="en" class="rl-quote ' +
-      (text.length > 62 ? "rl-long" : "") +
-      '">' +
-      quote +
-      "</p>" +
+      (english || view.listening ? "" : "<small>" + role[1] + "</small>") +
+      "</span></div>" +
+      (view.listening
+        ? button(
+            "reveal",
+            view.captions
+              ? t("隐藏原文", "Hide transcript")
+              : t("看原文", "Show transcript"),
+            "rl-link",
+            icon("eye") +
+              (view.captions
+                ? t("隐藏原文", "Hide text")
+                : t("看原文", "Transcript")),
+          )
+        : '<div class="rl-actions">' +
+          audio(text, "rl-small", true) +
+          audio(text, "rl-audio") +
+          "</div>") +
+      "</div>" +
+      (view.listening ? listenPanel() : "") +
+      (view.captions
+        ? '<p lang="en" class="rl-quote ' +
+          (text.length > 62 ? "rl-long" : "") +
+          '">' +
+          quote +
+          "</p>"
+        : "") +
       (zh ? '<p class="rl-zh">' + cn + "</p>" : "")
     );
   }
@@ -605,10 +761,47 @@
       ? r.ask
       : r.ask.map((s, i) => reply[i] + (i ? "" : " ") + s);
   }
+  function renderQuestion() {
+    const n = history.length,
+      r = current(),
+      done = n === count();
+    const line = dialogueLine();
+    question.innerHTML = agent(...line, r, done);
+    if (!done && r.role && n && view.captions) {
+      const prior = history[n - 1].choice.reply;
+      question.insertAdjacentHTML(
+        "afterbegin",
+        '<div class="rl-help"><div class="rl-flex"><b>' +
+          show(lesson.role) +
+          "</b>" +
+          (view.listening ? "" : audio(prior[0], "rl-small")) +
+          "</div>" +
+          prior[0] +
+          (zh ? '<div class="rl-answer-note">' + prior[1] + "</div>" : "") +
+          "</div>",
+      );
+    }
+  }
   function render() {
     const n = history.length,
       r = current(),
       done = n === count();
+    view = dialogueModel.presentation(level, done, translations, revealed);
+    zh = view.translate;
+    $("#explore").href =
+      "panorama.html?lang=" +
+      lang +
+      (level === "beginner" &&
+      !new URLSearchParams(location.search).has("level")
+        ? ""
+        : "&level=" + level) +
+      "&group=" +
+      lesson.topic.key +
+      "#" +
+      lesson.id;
+
+    $("#lesson-levels").innerHTML = levelPicker();
+    $('[data-act="translate"]').hidden = view.listening;
     const back = button(
       "undo",
       t("返回上一轮", "Previous turn"),
@@ -619,7 +812,11 @@
     $('[data-act="translate"]').setAttribute("aria-pressed", String(zh));
     $("#rl-progress").innerHTML =
       "<b>" +
-      (done ? t("完成", "Done") : show(r.stage)) +
+      (done
+        ? t("完成", "Done")
+        : view.listening
+          ? levelInfo[level][0]
+          : show(r.stage)) +
       '</b><div class="rl-bar" aria-hidden="true">' +
       lesson.rounds
         .map((_, i) => '<i class="' + (i <= n ? "rl-now" : "") + '"></i>')
@@ -635,22 +832,7 @@
     ];
     items = r.pins;
     drawPins();
-    const line = dialogueLine();
-    question.innerHTML = agent(...line, r, done);
-    if (!done && r.role && n) {
-      const prior = history[n - 1].choice.reply;
-      question.insertAdjacentHTML(
-        "afterbegin",
-        '<div class="rl-help"><div class="rl-flex"><b>' +
-          show(lesson.role) +
-          "</b>" +
-          audio(prior[0], "rl-small") +
-          "</div>" +
-          prior[0] +
-          (zh ? '<div class="rl-answer-note">' + prior[1] + "</div>" : "") +
-          "</div>",
-      );
-    }
+    renderQuestion();
     if (done) {
       const topicLessons = lessons.filter((l) => l.topic === lesson.topic);
       const next =
@@ -676,10 +858,10 @@
           .join("") +
         '</div><div class="rl-actions">' +
         button(
-          "history",
-          t("回顾对话", "Review"),
+          "recap",
+          t("对话复盘", "Review"),
           "rl-fill",
-          icon("history") + t("回顾对话", "Review"),
+          icon("history") + t("对话复盘", "Review"),
         ) +
         button(
           "restart",
@@ -693,17 +875,19 @@
         t("下一场 · " + next.scene.zh, "Next · " + next.scene.en) +
         icon("arrow") +
         "</a>";
-    } else if (mode === "choice") {
+    } else if (view.choices && mode === "choice") {
       turn.innerHTML =
         '<div class="rl-flex"><h2>Your turn' +
         (english ? "" : '<span class="rl-kicker">轮到你了</span>') +
         "</h2>" +
-        button(
-          "words",
-          t("本轮词汇", "Vocabulary"),
-          "rl-link",
-          icon("book") + t("本轮词汇", "Vocabulary"),
-        ) +
+        (view.guided
+          ? button(
+              "words",
+              t("本轮词汇", "Vocabulary"),
+              "rl-link",
+              icon("book") + t("本轮词汇", "Vocabulary"),
+            )
+          : "") +
         "</div>" +
         '<div class="rl-options">' +
         r.choices
@@ -740,31 +924,44 @@
         ) +
         "</div>";
     } else {
-      const message = t(
-        "用虚构信息练习。按关键词匹配意思，不评发音。",
-        "Use made-up details. Keyword matching only, no pronunciation score.",
-      );
+      const useVoice = view.independent || mode === "voice";
+      const message = view.independent
+        ? t(
+            "系统按关键词接话，不评发音。请勿填写真实个人信息。",
+            "Keyword matching only. Use fictional details. No pronunciation score.",
+          )
+        : t(
+            "用虚构信息练习。按关键词匹配意思，不评发音。",
+            "Use made-up details. Keyword matching only, no pronunciation score.",
+          );
       turn.innerHTML =
         '<div class="rl-flex"><h2>' +
-        (mode === "voice"
+        (useVoice
           ? t("自己说一句", "Speak")
           : t("用英语回答", "Reply in English")) +
         "</h2>" +
-        button(
-          "choice",
-          t("返回选句", "Choices"),
-          "rl-link",
-          icon("back") + t("返回选句", "Choices"),
-        ) +
-        '</div><div class="rl-help">' +
-        t(
-          "试试用自己的话表达「" + r.choices[0].line[1] + "」或另一种回答。",
-          "Try a reply in your own words. For example, “" +
-            r.choices[0].line[0] +
-            "”",
-        ) +
+        (view.independent
+          ? ""
+          : button(
+              "choice",
+              t("返回选句", "Choices"),
+              "rl-link",
+              icon("back") + t("返回选句", "Choices"),
+            )) +
         "</div>" +
-        (mode === "voice"
+        (view.guided
+          ? '<div class="rl-help">' +
+            t(
+              "试试用自己的话表达「" +
+                r.choices[0].line[1] +
+                "」或另一种回答。",
+              "Try a reply in your own words. For example, “" +
+                r.choices[0].line[0] +
+                "”",
+            ) +
+            "</div>"
+          : "") +
+        (useVoice
           ? Recognition
             ? '<div class="rl-muted">' +
               t(
@@ -775,7 +972,7 @@
               button(
                 "record",
                 t("开始说话", "Record"),
-                "rl-fill",
+                view.independent ? "rl-primary rl-record" : "rl-fill",
                 icon("mic") + t("开始说话", "Record"),
               )
             : '<div class="rl-muted">' +
@@ -785,7 +982,15 @@
               ) +
               "</div>"
           : "") +
-        '<textarea lang="en" maxlength="180" rows="3" aria-label="Your reply" placeholder="Your reply…">' +
+        (view.independent
+          ? '<label class="rl-muted" for="ownReply">' +
+            t(
+              "核对听写，或直接输入英文",
+              "Check your transcript or type in English",
+            ) +
+            "</label>"
+          : "") +
+        '<textarea id="ownReply" lang="en" maxlength="180" rows="3" aria-label="Your reply" placeholder="Your reply…">' +
         esc(draft) +
         '</textarea><div id="rl-feedback" class="rl-muted" role="status">' +
         message +
@@ -793,7 +998,7 @@
         button(
           "submit",
           t("确认回答", "Continue"),
-          "rl-primary",
+          view.independent && Recognition ? "rl-send" : "rl-primary",
           t("确认回答", "Continue") + icon("arrow"),
         ) +
         "</div>";
@@ -803,16 +1008,26 @@
           "可以返回任意一轮，尝试不同的说法。",
           "Replay any turn and try another response.",
         )
-      : "<strong>" +
-        esc(r.phrase) +
-        "</strong>　" +
-        (zh
-          ? r.note
-          : esc(
-              r.choices.find((c) =>
-                c.line[0].toLowerCase().includes(r.phrase.toLowerCase()),
-              )?.line[0] || r.ask[0],
-            ));
+      : view.independent
+        ? t(
+            "按自己的意思回答。完成后再看六轮参考表达。",
+            "Use your own words. Review the six turns at the end.",
+          )
+        : view.listening
+          ? t(
+              "只听对方的英语，选一句回应。需要时可慢放或看原文。",
+              "Listen and reply in English. Slow down or reveal the question if needed.",
+            )
+          : "<strong>" +
+            esc(r.phrase) +
+            "</strong>　" +
+            (zh
+              ? r.note
+              : esc(
+                  r.choices.find((c) =>
+                    c.line[0].toLowerCase().includes(r.phrase.toLowerCase()),
+                  )?.line[0] || r.ask[0],
+                ));
     $("#rl-note").innerHTML =
       '<div class="rl-foot"><span class="rl-chip">' +
       icon("bulb") +
@@ -821,6 +1036,97 @@
       "</div>" +
       (n ? back : "") +
       "</div>";
+    renderRecap(view.review);
+  }
+  function renderRecap(done) {
+    const panel = $("#rl-recap");
+    panel.hidden = !done;
+    if (!done) {
+      panel.replaceChildren();
+      return;
+    }
+    const sayLine = ([en, cn], cls = "") =>
+      '<div class="rl-pair ' +
+      cls +
+      '"><div><span lang="en">' +
+      esc(en) +
+      "</span>" +
+      (zh && cn ? '<div class="rl-muted">' + esc(cn) + "</div>" : "") +
+      "</div>" +
+      audio(en, "rl-small") +
+      "</div>";
+    const rows = history
+      .map(({ round: r, choice, answer, custom }, i) => {
+        const role = show(r.role || lesson.role);
+        return (
+          '<article class="rl-review-turn">' +
+          '<div class="rl-flex"><h3>' +
+          String(i + 1).padStart(2, "0") +
+          " · " +
+          show(r.stage) +
+          "</h3>" +
+          button(
+            "retry:" + i,
+            t("从这里重练", "Retry from here"),
+            "rl-link",
+            icon("repeat") + t("重练这轮", "Retry here"),
+          ) +
+          "</div>" +
+          '<div class="rl-label">' +
+          role +
+          "</div>" +
+          sayLine(r.ask) +
+          '<div class="rl-compare"><div><div class="rl-label">' +
+          t("我的回答", "My reply") +
+          "</div>" +
+          sayLine([answer, custom ? "" : choice.line[1]]) +
+          "</div>" +
+          (custom
+            ? '<div class="rl-reference"><div class="rl-label">' +
+              t("参考说法", "Suggested phrasing") +
+              "</div>" +
+              sayLine(choice.line) +
+              "</div>"
+            : "") +
+          "</div>" +
+          '<div class="rl-label">' +
+          t("对方接话", "Response") +
+          "</div>" +
+          sayLine(choice.reply) +
+          "<details><summary>" +
+          t("再学两种说法", "Two more ways to reply") +
+          "</summary>" +
+          r.choices
+            .filter((c) => c !== choice)
+            .map((c) => sayLine(c.line))
+            .join("") +
+          "</details>" +
+          '<div class="rl-tipline">' +
+          icon("bulb") +
+          "<span><strong>" +
+          esc(r.phrase) +
+          "</strong>" +
+          (zh ? " · " + esc(r.note) : "") +
+          "</span></div></article>"
+        );
+      })
+      .join("");
+    panel.innerHTML =
+      '<div class="rl-flex"><h2>' +
+      t("对话复盘", "Review your conversation") +
+      '</h2><b class="rl-muted">' +
+      levelInfo[level][0] +
+      " · " +
+      count() +
+      t(" 轮", " turns") +
+      "</b></div>" +
+      '<p class="rl-muted">' +
+      t(
+        "听一听自己的表达和参考说法，或从任一轮重新练习。参考说法来自当前分支，不是语法评分。",
+        "Replay your words and the scripted examples or retry any turn. These examples are not a grammar score.",
+      ) +
+      "</p>" +
+      rows;
   }
   function clearInput() {
     overview = false;
@@ -828,11 +1134,13 @@
     stopSpeech();
     mode = "choice";
     draft = "";
+    revealed = false;
     status("");
   }
   function choose(key, said = "") {
     const r = getPrompt();
-    if (!r) return;
+    if (!r || !r.choices[key] || (view.independent && !said)) return;
+
     clearInput();
     history.push({
       key,
@@ -842,12 +1150,12 @@
       custom: !!said,
     });
     if (history.length === count()) {
-      finished.add(lesson.id);
-      save(lesson.id, "done");
+      finished.add(sessionKey(lesson.id));
+      save(sessionKey(lesson.id), "done");
     }
     render();
-    const extra = getPrompt()?.role ? history.at(-1).choice.reply[0] + " " : "";
-    speak(extra + dialogueLine()[0]);
+    if (view.listening) playPrompt();
+    else speak(dialogueLine()[0]);
     if (window.innerWidth <= 720)
       root.scrollIntoView({ block: "start", behavior: "instant" });
   }
@@ -867,8 +1175,33 @@
     const exact = r.choices.findIndex(
       (c) => c.line[0].toLowerCase() === value.toLowerCase(),
     );
+    if (view.independent && key >= 0) {
+      choose(key, value);
+      return;
+    }
     if (exact >= 0) {
       choose(exact);
+      return;
+    }
+    if (view.independent) {
+      // An unmatched answer must not expose the learner's model lines.
+      msg.innerHTML =
+        '<div class="rl-tips">' +
+        t(
+          "没能确定你的意思。可修改原话，或选择对方接下来会说的话。",
+          "No clear match. Edit your reply or choose what the other speaker might say next.",
+        ) +
+        r.choices
+          .map((c, i) =>
+            button(
+              "confirm:" + i,
+              c.reply[0],
+              "rl-hint",
+              icon("chat") + esc(c.reply[0]),
+            ),
+          )
+          .join("") +
+        "</div>";
       return;
     }
     // The learner confirms the intended meaning before a custom reply branches.
@@ -1002,15 +1335,24 @@
             t("重练这轮", "Retry here"),
           ) +
           "</div>" +
-          line(...a.round.ask) +
+          (view.listening
+            ? button(
+                "hear:" + i,
+                t("重听提问", "Replay question"),
+                "rl-fill",
+                icon("sound") + t("重听提问", "Replay question"),
+              )
+            : line(...a.round.ask)) +
           "<b>" +
           t("你", "You") +
           "</b>" +
           line(a.answer, a.custom ? "" : a.choice.line[1]) +
-          "<b>" +
-          show(a.round.role || lesson.role) +
-          "</b>" +
-          line(...a.choice.reply) +
+          (view.listening
+            ? ""
+            : "<b>" +
+              show(a.round.role || lesson.role) +
+              "</b>" +
+              line(...a.choice.reply)) +
           "</div>"
         );
       })
@@ -1024,9 +1366,12 @@
     );
   }
   function word(i) {
+    if (view.listening && i === vocab.length) return;
     wordIndex = i;
     const [, , , en, cn, ex, tr, us, gb] = vocab[i - 1];
-    const list = [...new Set([vocab.length, ...items, i])];
+    const list = [
+      ...new Set(view.listening ? [...items, i] : [vocab.length, ...items, i]),
+    ];
     const tags = list
       .map((j) =>
         button("word:" + j, vocab[j - 1][3], "", esc(vocab[j - 1][3])).replace(
@@ -1049,13 +1394,17 @@
         (accent === "UK" && gb ? gb : us) +
         "/" +
         (zh ? " · " + cn : "") +
-        '</div><div class="rl-sample"><div class="rl-flex"><strong>' +
-        esc(ex) +
-        "</strong>" +
-        audio(ex, "rl-small") +
         "</div>" +
-        (zh ? '<div class="rl-translation">' + tr + "</div>" : "") +
-        '</div><div class="rl-back">' +
+        (view.listening
+          ? ""
+          : '<div class="rl-sample"><div class="rl-flex"><strong>' +
+            esc(ex) +
+            "</strong>" +
+            audio(ex, "rl-small") +
+            "</div>" +
+            (zh ? '<div class="rl-translation">' + tr + "</div>" : "") +
+            "</div>") +
+        '<div class="rl-back">' +
         button(
           "wordAccent",
           t("切换口音", "Switch accent"),
@@ -1097,6 +1446,7 @@
       if (Math.min(...d) < 112) word(1 + d.indexOf(Math.min(...d)));
       return;
     }
+    if (el?.dataset.level) return switchLevel(el.dataset.level);
     if (!el || !lesson) return;
     if (el.hasAttribute("data-speak")) {
       stopMic();
@@ -1104,9 +1454,27 @@
       return;
     }
     const [act, arg] = (el.dataset.act || "").split(":");
+    if (act === "listen" || act === "slow") return playPrompt(act === "slow");
+    if (act === "reveal") {
+      stopMic();
+      stopSpeech();
+      revealed = !revealed;
+      view.captions = revealed;
+      // Keep any draft or pending intent confirmation while toggling captions.
+      renderQuestion();
+      $('[data-act="reveal"]').focus({ preventScroll: true });
+      return;
+    }
     if (act === "choose") return choose(Number(arg));
     if (act === "confirm") return choose(Number(arg), draft.trim());
+    if (act === "recap") {
+      $("#rl-recap").scrollIntoView({ block: "start" });
+      $("#rl-recap button")?.focus({ preventScroll: true });
+      return;
+    }
     if (act === "history") return showHistory();
+    if (act === "hear")
+      return speak(history[Number(arg)].round.ask[0], false, el);
     if (act === "close") return modal.close();
     if (act === "word") return word(Number(arg));
     if (act === "words") return word(vocab.length);
@@ -1124,8 +1492,9 @@
       save("accent", accent);
     }
     if (act === "translate") {
-      zh = !zh;
-      save("translate-" + lang, zh);
+      if (view.listening) return;
+      translations = !translations;
+      save("translate-" + lang, translations);
     }
     if (act === "view") {
       overview = !overview;
@@ -1143,8 +1512,11 @@
       if (modal.open) modal.close();
       clearInput();
       history.splice(act === "undo" ? -1 : act === "restart" ? 0 : Number(arg));
+      window.scrollTo(0, 0);
     }
     render();
+    if (view.listening && ["undo", "restart", "retry", "accent"].includes(act))
+      playPrompt();
     if (act === "wordAccent") {
       word(wordIndex);
       speak(vocab[wordIndex - 1][3]);
@@ -1152,8 +1524,10 @@
     if (act === "write") $("textarea").focus();
   });
   modal.addEventListener("close", () => {
-    stopSpeech();
+    if (modal.open) return;
+    if (speaking?.el && modal.contains(speaking.el)) stopSpeech();
     wordIndex = -1;
+    pop.replaceChildren();
   });
   document.addEventListener("visibilitychange", () => {
     if (document.hidden) {
@@ -1176,6 +1550,7 @@
     if (
       !lesson ||
       modal.open ||
+      !view.choices ||
       mode !== "choice" ||
       history.length === count() ||
       e.metaKey ||
