@@ -146,7 +146,20 @@ const groups = [
   [
     "daily",
     t("运动与休闲", "Leisure"),
-    ["gym", "park"],
+    [
+      "beach",
+      "camping",
+      "trail",
+      "ski",
+      "pool",
+      "gym",
+      "park",
+      "cinema",
+      "museum",
+      "zoo",
+      "fair",
+      "concert",
+    ],
   ],
 ];
 let group =

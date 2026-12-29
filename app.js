@@ -118,8 +118,8 @@ function cards(list){
 function panoramaLink(){
   return `<a class="panoramaLink" href="panorama.html?lang=${english?'en':'zh'}">
     <img src="assets/panorama/street-sm.webp" alt="" width="160" height="80">
-    <span><strong>${ui('全景学英语 · 80 个场景','Explore 80 panoramas')}</strong>
-    <small>${ui('从日常生活到求职和工作，点图练习 8,000 处词汇和表达','Tap 8,000 spots to hear everyday English at home, on campus, around town and at work.')}</small></span>
+    <span><strong>${ui('全景学英语 · 90 个场景','Explore 90 panoramas')}</strong>
+    <small>${ui('从日常生活、求职到户外休闲，点图练习 9,000 处词汇和表达','Tap 9,000 spots to hear everyday English at home, on campus, at work and outdoors.')}</small></span>
     ${icon('arrow',22)}</a>`;
 }
 function home(){
