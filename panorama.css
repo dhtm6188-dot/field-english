@@ -921,3 +921,19 @@ input {
     grid-template-columns: repeat(4, 1fr);
   }
 }
+.practice {
+  display:flex; align-items:center; gap:6px; border-radius:11px;
+  color:#126050; background:#e3f2ea; padding:0 11px; min-height:37px;
+  text-decoration:none; font-size:14px; font-weight:600;
+}
+.practice:hover {background:#cfe8db}
+@media(max-width:830px){
+  .tools:has(.practice) span {display:none}
+  .practice {padding:0 7px; min-height:32px}
+}
+@media(max-width:465px){
+  .tools:has(.practice) .progress {display:none}
+}
+@media(max-width:360px){
+  .tools:has(.practice) button,.practice {padding:0 4px}
+}

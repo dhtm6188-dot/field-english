@@ -1,0 +1,1124 @@
+#dialogue {
+  color-scheme: light dark;
+  --rl-paper: light-dark(#fbfaf5, #141e28);
+  --rl-base: light-dark(#fff, #1c2936);
+  --rl-ink: light-dark(#172e44, #eef4fc);
+  --rl-dim: light-dark(#536779, #b7c8d8);
+  --rl-edge: light-dark(#e4e0d7, #3a4959);
+  --rl-fill: light-dark(#f5f3ed, #253647);
+  --rl-red: light-dark(#aa3019, #ff997f);
+  --rl-cta: light-dark(#ae321b, #ff967b);
+  --rl-on: light-dark(#fff, #301508);
+  --rl-pale: light-dark(#fbefe9, #4a302d);
+  --rl-yellow: light-dark(#f9e9c2, #554728);
+  --rl-tip: light-dark(#865713, #ffd792);
+  --rl-shade: light-dark(#45311209, #02091424);
+  --rl-ok: light-dark(#186b56, #7cdec0);
+  --rl-size: 16px;
+  margin: 0;
+  font:
+    400 var(--rl-size) / 1.48 -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    "PingFang SC",
+    "Microsoft YaHei",
+    sans-serif;
+  color: var(--rl-ink);
+  background: var(--rl-paper);
+  text-align: left;
+  container-type: inline-size;
+  -webkit-font-smoothing: antialiased;
+  isolation: isolate;
+}
+#dialogue * {
+  box-sizing: border-box;
+}
+#dialogue [hidden] {
+  display: none !important;
+}
+#dialogue h1,
+#dialogue h2,
+#dialogue p,
+#dialogue form {
+  margin: 0;
+  color: inherit;
+  padding: 0;
+}
+#dialogue button,
+#dialogue input,
+#dialogue textarea {
+  font: inherit;
+  color: inherit;
+  letter-spacing: normal;
+  box-shadow: none;
+}
+#dialogue button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  border: none;
+  background: transparent;
+  padding: 0;
+  margin: 0;
+  font-weight: 600;
+  font-size: 14px;
+  min-width: 0;
+  line-height: 1.35;
+  cursor: pointer;
+  transition:
+    background 0.15s,
+    color 0.15s,
+    border-color 0.15s;
+  touch-action: manipulation;
+  white-space: normal;
+  border-radius: 10px;
+}
+#dialogue button:disabled {
+  opacity: 0.48;
+  cursor: default;
+}
+#dialogue svg {
+  width: 19px;
+  height: 19px;
+  stroke: currentColor;
+  stroke-width: 1.85;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  fill: none;
+  flex-shrink: 0;
+}
+#dialogue .rl-shell {
+  max-width: 1260px;
+  margin: auto;
+}
+#dialogue .rl-toolbar,
+#dialogue .rl-tools,
+#dialogue .rl-logo,
+#dialogue .rl-heading,
+#dialogue .rl-flex,
+#dialogue .rl-ident,
+#dialogue .rl-bar,
+#dialogue .rl-foot,
+#dialogue .rl-actions,
+#dialogue .rl-pophead,
+#dialogue .rl-next {
+  display: flex;
+  align-items: center;
+}
+#dialogue .rl-toolbar {
+  padding: 0 3.4%;
+  min-height: 68px;
+  border-bottom: 1px solid var(--rl-edge);
+  gap: 17px;
+}
+#dialogue .rl-logo {
+  font-size: 21px;
+  font-weight: 800;
+  letter-spacing: -1px;
+  gap: 10px;
+  white-space: nowrap;
+}
+#dialogue .rl-logo img {
+  border-radius: 9px;
+}
+#dialogue .rl-mode {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--rl-dim);
+  padding-left: 16px;
+  border-left: 1px solid var(--rl-edge);
+}
+#dialogue .rl-tools {
+  margin-left: auto;
+  gap: 6px;
+}
+#dialogue .rl-tools button,
+#dialogue .rl-light {
+  min-height: 36px;
+  padding: 0 11px;
+  font-size: 13px;
+}
+#dialogue .rl-tools button[aria-pressed="true"],
+#dialogue .rl-tools button:hover,
+#dialogue .rl-audio,
+#dialogue .rl-light:hover {
+  color: var(--rl-red);
+  background: var(--rl-pale);
+}
+#dialogue .rl-body {
+  padding: 2.35% 3.4% 2.5%;
+}
+#dialogue .rl-heading,
+#dialogue .rl-pophead,
+#dialogue .rl-next,
+#dialogue .rl-flex {
+  justify-content: space-between;
+  gap: 10px;
+}
+#dialogue .rl-heading {
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+}
+#dialogue h1 {
+  display: flex;
+  align-items: baseline;
+  gap: 12px;
+  line-height: 1.15;
+  font-size: clamp(27px, 3.5cqw, 40px);
+  font-weight: 800;
+  letter-spacing: -0.044em;
+}
+#dialogue h1 small {
+  font-size: clamp(15px, 1.7cqw, 19px);
+  color: var(--rl-dim);
+  letter-spacing: 0;
+  font-weight: 600;
+}
+#dialogue #rl-progress {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  font-size: 14px;
+  font-weight: 600;
+}
+#dialogue #rl-progress b {
+  color: var(--rl-red);
+  font-weight: 700;
+}
+#dialogue .rl-count {
+  font-size: 13px;
+  font-variant-numeric: tabular-nums;
+  color: var(--rl-dim);
+}
+#dialogue .rl-bar {
+  gap: 4px;
+}
+#dialogue .rl-bar i {
+  width: clamp(15px, 2.35cqw, 30px);
+  height: 5px;
+  background: var(--rl-edge);
+  border-radius: 10px;
+}
+#dialogue .rl-bar i.rl-now {
+  background: var(--rl-red);
+}
+#dialogue .rl-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.37fr) minmax(0, 1fr);
+  border: 1px solid var(--rl-edge);
+  border-radius: 22px;
+  overflow: hidden;
+  background: var(--rl-base);
+  box-shadow: 0 9px 28px var(--rl-shade);
+}
+#dialogue .rl-picture {
+  position: relative;
+  isolation: isolate;
+  aspect-ratio: 2;
+  overflow: hidden;
+}
+#dialogue .rl-art {
+  position: absolute;
+  inset: 0;
+  background: var(--rl-art) center/100% 100% no-repeat;
+}
+#dialogue .rl-mapbutton {
+  position: absolute;
+  right: 13px;
+  top: 12px;
+  background: var(--rl-paper);
+  padding: 8px 11px;
+  border-radius: 30px;
+  box-shadow: 0 1px 6px #13273b33;
+  font-size: 12px;
+  gap: 5px;
+}
+#dialogue .rl-mapbutton svg {
+  width: 16px;
+  height: 16px;
+}
+#dialogue .rl-mapbutton[aria-pressed="false"] {
+  color: var(--rl-dim);
+}
+#dialogue .rl-hot {
+  position: absolute;
+  width: 42px;
+  height: 42px;
+  transform: translate(-50%, -50%);
+  border-radius: 50%;
+}
+#dialogue .rl-hot i {
+  height: 16px;
+  width: 16px;
+  border-radius: 50%;
+  border: 3px solid #fffdf3;
+  background: #b0331c;
+  box-shadow:
+    0 0 0 5px #fff9ec55,
+    0 1px 6px #26110980;
+  transition: transform 0.15s;
+}
+#dialogue .rl-hot:hover i,
+#dialogue .rl-hot:focus-visible i {
+  transform: scale(1.22);
+}
+#dialogue .rl-scene {
+  display: flex;
+  flex-direction: column;
+}
+#dialogue #rl-question {
+  padding: clamp(18px, 2.2cqw, 30px) clamp(19px, 2.6cqw, 34px);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  flex: 1;
+  gap: 12px;
+}
+#dialogue .rl-ident {
+  gap: 10px;
+  font-size: 14px;
+  font-weight: 700;
+}
+#dialogue .rl-avatar {
+  display: block;
+  width: 39px;
+  height: 39px;
+  border-radius: 50%;
+  background: var(--rl-art) 3.7% 32% / 1280% auto;
+  flex: none;
+  box-shadow: inset 0 0 0 1px var(--rl-edge);
+}
+#dialogue .rl-avatar.rl-lot {
+  background-position: 63.7% 41%;
+  background-size: 1400% auto;
+}
+#dialogue .rl-ident small {
+  font-weight: 500;
+  color: var(--rl-dim);
+  margin-left: 6px;
+  font-size: 12px;
+}
+#dialogue .rl-actions {
+  gap: 7px;
+}
+#dialogue .rl-audio,
+#dialogue .rl-small {
+  width: 37px;
+  min-height: 37px;
+  border-radius: 50%;
+  flex: none;
+}
+#dialogue .rl-small {
+  color: var(--rl-dim);
+  background: var(--rl-fill);
+}
+#dialogue .rl-audio:hover,
+#dialogue .rl-small:hover,
+#dialogue .rl-saying {
+  color: var(--rl-on) !important;
+  background: var(--rl-cta) !important;
+}
+#dialogue .rl-quote {
+  font-size: clamp(21px, 2.48cqw, 30px);
+  line-height: 1.29;
+  font-weight: 710;
+  letter-spacing: -0.032em;
+  text-wrap: pretty;
+}
+#dialogue .rl-quote.rl-long {
+  font-size: clamp(19px, 2.05cqw, 24px);
+}
+#dialogue .rl-zh {
+  font-size: 0.94em;
+  font-weight: 450;
+  color: var(--rl-dim);
+  line-height: 1.55;
+}
+#dialogue #rl-turn {
+  border-left: 1px solid var(--rl-edge);
+  background: color-mix(in srgb, var(--rl-paper) 53%, var(--rl-base));
+  padding: clamp(18px, 2.55cqw, 34px);
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+#dialogue h2 {
+  font-size: 1.16em;
+  letter-spacing: -0.01em;
+  font-weight: 720;
+}
+#dialogue .rl-kicker {
+  font-weight: 600;
+  font-size: 13px;
+  color: var(--rl-dim);
+  margin-left: 9px;
+}
+#dialogue .rl-options {
+  display: grid;
+  gap: 10px;
+  flex: 1;
+}
+#dialogue .rl-choice {
+  border-radius: 14px;
+  border: 1px solid var(--rl-edge);
+  display: flex;
+  align-items: center;
+  gap: 2px;
+  background: var(--rl-base);
+  box-shadow: 0 2px 5px var(--rl-shade);
+  min-height: 72px;
+}
+#dialogue .rl-choice:has(.rl-pick:hover),
+#dialogue .rl-choice:focus-within {
+  border-color: var(--rl-red);
+  background: var(--rl-pale);
+}
+#dialogue .rl-pick {
+  flex: 1;
+  align-self: stretch;
+  justify-content: flex-start;
+  text-align: left;
+  padding: 13px 0 13px 13px;
+  gap: 12px;
+  font-size: 1em;
+  letter-spacing: -0.01em;
+}
+#dialogue .rl-pick strong {
+  display: block;
+  font-size: 1.02em;
+  line-height: 1.4;
+  font-weight: 640;
+}
+#dialogue .rl-pick small {
+  display: block;
+  font-size: 0.825em;
+  font-weight: 450;
+  line-height: 1.42;
+  color: var(--rl-dim);
+  margin-top: 4px;
+}
+#dialogue .rl-choice .rl-listen {
+  width: 39px;
+  height: 44px;
+  flex: none;
+  color: var(--rl-dim);
+  margin-right: 3px;
+}
+#dialogue .rl-listen svg {
+  width: 17px;
+}
+#dialogue .rl-listen:hover,
+#dialogue .rl-link:hover {
+  color: var(--rl-red);
+}
+#dialogue .rl-letter {
+  display: grid;
+  place-items: center;
+  width: 27px;
+  height: 27px;
+  flex: none;
+  border-radius: 8px;
+  background: var(--rl-fill);
+  font-size: 13px;
+  font-weight: 680;
+  color: var(--rl-dim);
+}
+#dialogue .rl-pick:hover .rl-letter {
+  background: var(--rl-cta);
+  color: var(--rl-on);
+}
+#dialogue .rl-or {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--rl-dim);
+  font-size: 12px;
+  justify-content: center;
+}
+#dialogue .rl-or:before,
+#dialogue .rl-or:after {
+  content: "";
+  height: 1px;
+  flex: 1;
+  background: var(--rl-edge);
+}
+#dialogue .rl-primary {
+  background: var(--rl-cta);
+  color: var(--rl-on);
+  min-height: 48px;
+  flex: 1;
+  gap: 10px;
+  padding: 10px 14px;
+  border-radius: 13px;
+  font-size: 15px;
+}
+#dialogue .rl-primary:hover {
+  filter: brightness(1.08);
+}
+#dialogue .rl-input {
+  width: 50px;
+  height: 48px;
+  border: 1px solid var(--rl-edge);
+  background: var(--rl-base);
+  border-radius: 13px;
+}
+#dialogue .rl-input:hover {
+  color: var(--rl-red);
+}
+#dialogue .rl-input svg {
+  width: 22px;
+  height: 22px;
+}
+#dialogue .rl-foot {
+  gap: 10px;
+  font-size: 14px;
+  margin-top: 18px;
+  line-height: 1.55;
+  color: var(--rl-dim);
+}
+#dialogue .rl-foot strong {
+  color: var(--rl-ink);
+  font-weight: 630;
+}
+#dialogue .rl-foot .rl-chip {
+  color: var(--rl-tip);
+  background: var(--rl-yellow);
+  border-radius: 50%;
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 31px;
+  height: 31px;
+}
+#dialogue .rl-foot .rl-chip svg {
+  width: 17px;
+  height: 17px;
+}
+#dialogue .rl-foot .rl-link {
+  font-weight: 500;
+  flex: none;
+  margin-left: auto;
+  font-size: 13px;
+}
+#dialogue .rl-link {
+  font-size: 13px;
+  color: var(--rl-dim);
+  min-height: 34px;
+}
+#dialogue #rl-status:not(:empty) {
+  font-size: 13px;
+  color: var(--rl-red);
+  margin-top: 10px;
+}
+#dialogue textarea {
+  background: var(--rl-base);
+  border: 1px solid var(--rl-edge);
+  border-radius: 12px;
+  resize: vertical;
+  padding: 13px;
+  width: 100%;
+  min-height: 94px;
+  font-size: 16px;
+}
+#dialogue .rl-muted {
+  font-size: 13px;
+  color: var(--rl-dim);
+}
+#dialogue .rl-help {
+  font-size: 14px;
+  padding: 13px;
+  border-radius: 12px;
+  background: var(--rl-fill);
+}
+#dialogue .rl-spacer {
+  margin-top: auto;
+}
+#dialogue .rl-wrap {
+  overflow-wrap: anywhere;
+}
+#dialogue .rl-total {
+  color: var(--rl-ok);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 680;
+}
+#dialogue .rl-log {
+  display: grid;
+  gap: 6px;
+  padding: 13px 0;
+  border-bottom: 1px solid var(--rl-edge);
+  overflow-wrap: anywhere;
+}
+#dialogue .rl-log .rl-ans {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+#dialogue .rl-log b {
+  color: var(--rl-red);
+  font-size: 13px;
+}
+#dialogue .rl-fill {
+  min-height: 44px;
+  padding: 9px 15px;
+  background: var(--rl-fill);
+}
+#dialogue dialog {
+  background: var(--rl-base);
+  color: var(--rl-ink);
+  border: none;
+  padding: 0;
+  max-width: 92%;
+  width: 455px;
+  max-height: 85dvh;
+  border-radius: 20px;
+  box-shadow: 0 10px 60px #08132333;
+}
+#dialogue dialog::backdrop {
+  background: rgb(10 30 44 / 0.45);
+}
+#dialogue #rl-pop {
+  padding: 21px 23px;
+}
+#dialogue .rl-pophead {
+  margin-bottom: 14px;
+}
+#dialogue .rl-pophead > span {
+  font-size: 13px;
+  color: var(--rl-dim);
+  font-weight: 600;
+}
+#dialogue .rl-lex {
+  font-size: 1.55em;
+  font-weight: 750;
+  letter-spacing: -0.025em;
+  line-height: 1.26;
+}
+#dialogue .rl-phonetic {
+  font-size: 14px;
+  color: var(--rl-dim);
+  margin: 5px 0 13px;
+}
+#dialogue .rl-sample {
+  background: var(--rl-fill);
+  padding: 14px;
+  border-radius: 12px;
+}
+#dialogue .rl-translation {
+  font-size: 14px;
+  color: var(--rl-dim);
+  margin-top: 6px;
+}
+#dialogue .rl-close {
+  height: 35px;
+  width: 35px;
+  background: var(--rl-fill);
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+#dialogue .rl-gloss {
+  display: flex;
+  gap: 7px;
+  flex-wrap: wrap;
+  margin-bottom: 16px;
+}
+#dialogue .rl-gloss button {
+  min-height: 38px;
+  padding: 6px 10px;
+  background: var(--rl-fill);
+  font-size: 13px;
+  overflow-wrap: anywhere;
+  max-width: 100%;
+}
+#dialogue .rl-gloss button[aria-pressed="true"] {
+  color: var(--rl-red);
+  background: var(--rl-pale);
+}
+#dialogue .rl-blank {
+  padding: 25px 0;
+  color: var(--rl-dim);
+}
+#dialogue .rl-back {
+  display: flex;
+  justify-content: space-between;
+  gap: 5px;
+  margin-top: 16px;
+}
+#dialogue .rl-back button {
+  font-size: 13px;
+}
+#dialogue .rl-steps {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  flex-wrap: wrap;
+}
+@container (max-width:910px) {
+  #dialogue .rl-grid {
+    grid-template-columns: minmax(0, 1.2fr) minmax(320px, 1fr);
+  }
+  #dialogue .rl-pick {
+    padding: 10px 0 10px 10px;
+    font-size: 15px;
+    gap: 9px;
+  }
+  #dialogue .rl-choice {
+    min-height: 68px;
+  }
+  #dialogue .rl-kicker {
+    font-size: 12px;
+  }
+  #dialogue .rl-mode {
+    display: none;
+  }
+  #dialogue .rl-ident small {
+    display: none;
+  }
+  #dialogue #rl-turn {
+    gap: 11px;
+  }
+}
+@container (max-width:720px) {
+  #dialogue .rl-grid {
+    display: block;
+    border-radius: 16px;
+  }
+  #dialogue .rl-toolbar {
+    gap: 5px;
+    min-height: 54px;
+  }
+  #dialogue .rl-logo {
+    font-size: 17px;
+    gap: 7px;
+  }
+  #dialogue .rl-logo img {
+    width: 29px;
+    height: 29px;
+  }
+  #dialogue .rl-tools {
+    gap: 2px;
+  }
+  #dialogue .rl-tools button {
+    padding: 0 7px;
+    font-size: 12px;
+    gap: 4px;
+    min-height: 35px;
+  }
+  #dialogue .rl-optional {
+    display: none;
+  }
+  #dialogue .rl-heading {
+    margin: 4px 0 13px;
+    gap: 6px;
+  }
+  #dialogue h1 {
+    font-size: 24px;
+    gap: 8px;
+  }
+  #dialogue h1 small {
+    font-size: 13px;
+  }
+  #dialogue #rl-progress {
+    gap: 6px;
+    flex-direction: row;
+  }
+  #dialogue #rl-progress b {
+    font-size: 13px;
+  }
+  #dialogue .rl-bar {
+    display: none;
+  }
+  #dialogue .rl-count {
+    font-size: 12px;
+  }
+  #dialogue .rl-mapbutton {
+    top: 8px;
+    right: 8px;
+    padding: 6px 9px;
+    font-size: 11px;
+  }
+  #dialogue .rl-avatar {
+    width: 32px;
+    height: 32px;
+  }
+  #dialogue .rl-ident small {
+    display: inline;
+    font-size: 11px;
+  }
+  #dialogue #rl-question {
+    padding: 13px 16px;
+    gap: 7px;
+  }
+  #dialogue .rl-quote {
+    font-size: 20px;
+  }
+  #dialogue .rl-zh {
+    font-size: 14px;
+  }
+  #dialogue #rl-turn {
+    border-left: none;
+    border-top: 1px solid var(--rl-edge);
+    padding: 15px 16px;
+    gap: 10px;
+  }
+  #dialogue .rl-options {
+    gap: 8px;
+  }
+  #dialogue .rl-choice {
+    min-height: 57px;
+  }
+  #dialogue .rl-pick {
+    padding: 10px 0 10px 11px;
+  }
+  #dialogue .rl-pick small {
+    margin-top: 3px;
+  }
+  #dialogue .rl-or {
+    display: none;
+  }
+  #dialogue .rl-primary,
+  #dialogue .rl-input {
+    min-height: 43px;
+    height: auto;
+  }
+  #dialogue .rl-foot {
+    margin: 12px 0;
+    font-size: 13px;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+  #dialogue .rl-foot div {
+    flex: 1 1 210px;
+  }
+  #dialogue h2 {
+    font-size: 17px;
+  }
+  #dialogue .rl-hot i {
+    width: 13px;
+    height: 13px;
+    border-width: 2px;
+  }
+}
+@container (max-width:365px) {
+  #dialogue .rl-ident small,
+  #dialogue .rl-kicker {
+    display: none;
+  }
+  #dialogue .rl-logo {
+    font-size: 15px;
+  }
+  #dialogue .rl-tools button {
+    padding: 0 5px;
+  }
+  #dialogue .rl-pick {
+    font-size: 14px;
+  }
+  #dialogue .rl-count {
+    font-size: 11px;
+  }
+  #dialogue #rl-pop {
+    padding: 16px;
+  }
+}
+@media (pointer: coarse) {
+  #dialogue .rl-hot {
+    height: 44px;
+    width: 44px;
+  }
+  #dialogue .rl-tools button,
+  #dialogue .rl-small,
+  #dialogue .rl-audio,
+  #dialogue .rl-close,
+  #dialogue .rl-listen {
+    min-height: 44px;
+    min-width: 44px;
+  }
+}
+
+#dialogue .rl-stage {
+  position: absolute;
+  inset: 0;
+}
+#dialogue .rl-mapbutton:hover,
+#dialogue .rl-view:hover {
+  color: var(--rl-red);
+}
+#dialogue .rl-view {
+  position: absolute;
+  left: 12px;
+  top: 12px;
+  background: var(--rl-base);
+  color: var(--rl-ink);
+  padding: 8px 11px;
+  border-radius: 30px;
+  box-shadow: 0 1px 6px #13273b33;
+  font-size: 12px;
+  gap: 5px;
+}
+#dialogue .rl-view svg {
+  width: 16px;
+  height: 16px;
+}
+#dialogue .rl-term {
+  display: inline;
+  font-size: inherit;
+  line-height: inherit;
+  font-weight: inherit;
+  letter-spacing: inherit;
+  white-space: normal;
+  text-align: left;
+  color: var(--rl-red);
+  text-decoration: underline dotted;
+  text-underline-offset: 0.18em;
+  text-decoration-thickness: 1.4px;
+  border-radius: 2px;
+}
+#dialogue .rl-term:hover {
+  text-decoration-style: solid;
+}
+#dialogue .rl-mapbutton,
+#dialogue .rl-view {
+  min-height: 32px;
+}
+#dialogue .rl-answer-note {
+  margin-top: 4px;
+  font-size: 14px;
+  color: var(--rl-dim);
+}
+#dialogue .rl-last {
+  font-size: 13px;
+  color: var(--rl-dim);
+  line-height: 1.55;
+}
+@container (max-width:720px) {
+  #dialogue .rl-view {
+    top: 8px;
+    left: 8px;
+    padding: 6px 9px;
+    font-size: 11px;
+  }
+}
+@media (pointer: coarse) {
+  #dialogue .rl-mapbutton,
+  #dialogue .rl-view {
+    min-height: 39px;
+  }
+}
+#dialogue a {
+  color: inherit;
+  text-decoration: none;
+}
+#dialogue nav {
+  margin-bottom: 14px;
+}
+#dialogue nav a {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-weight: 600;
+  font-size: 14px;
+  color: var(--rl-dim);
+  min-height: 33px;
+}
+#dialogue nav a:hover,
+#dialogue #explore {
+  color: var(--rl-red);
+}
+#dialogue h1 {
+  flex-wrap: wrap;
+  row-gap: 3px;
+}
+#dialogue .rl-ident {
+  flex-wrap: wrap;
+}
+#dialogue .rl-ident small {
+  display: inline-block;
+}
+#dialogue .rl-term {
+  display: inline;
+  white-space: normal;
+}
+#dialogue #gallery h1 {
+  margin: 14px 0;
+}
+#dialogue #gallery .rl-intro {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+  color: var(--rl-dim);
+  font-size: 15px;
+  margin-bottom: 24px;
+}
+#dialogue .rl-gallery {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+}
+#dialogue .rl-tile {
+  display: flex;
+  flex-direction: column;
+  background: var(--rl-base);
+  border-radius: 17px;
+  overflow: hidden;
+  box-shadow: 0 2px 15px var(--rl-shade);
+  border: 1px solid var(--rl-edge);
+}
+#dialogue .rl-tile:hover {
+  border-color: var(--rl-red);
+}
+#dialogue .rl-tile img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 2;
+  object-fit: cover;
+}
+#dialogue .rl-tile > div {
+  padding: 14px 17px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  flex: 1;
+}
+#dialogue .rl-tile strong {
+  letter-spacing: -0.025em;
+  font-size: 19px;
+  line-height: 1.25;
+}
+#dialogue .rl-tile small {
+  color: var(--rl-dim);
+  font-size: 14px;
+}
+#dialogue .rl-tile span {
+  margin-top: auto;
+  padding-top: 6px;
+  color: var(--rl-red);
+  font-size: 13px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-weight: 600;
+}
+#dialogue .rl-tile span svg:last-child {
+  margin-left: auto;
+}
+#dialogue .rl-tile span.complete {
+  color: var(--rl-ok);
+}
+#dialogue .rl-caution {
+  margin-top: 15px;
+  color: var(--rl-dim);
+  font-size: 12px;
+}
+#dialogue .rl-log strong {
+  overflow-wrap: anywhere;
+}
+#dialogue .rl-tips {
+  display: grid;
+  gap: 7px;
+}
+#dialogue .rl-hint {
+  font-size: 14px;
+  text-align: left;
+  justify-content: flex-start;
+  background: var(--rl-fill);
+  padding: 10px 13px;
+  line-height: 1.45;
+}
+#dialogue .rl-hint:hover {
+  color: var(--rl-red);
+}
+#dialogue .rl-next {
+  justify-content: flex-end;
+}
+#dialogue .rl-total {
+  flex-wrap: wrap;
+}
+#dialogue .rl-grid .rl-quote {
+  overflow-wrap: anywhere;
+}
+#dialogue .rl-quote .rl-term {
+  text-align: left;
+}
+#dialogue .rl-ident .rl-avatar {
+  flex-shrink: 0;
+}
+#dialogue .rl-foot div {
+  overflow-wrap: anywhere;
+}
+#dialogue .rl-actions {
+  flex-shrink: 0;
+}
+#dialogue .rl-choice {
+  min-width: 0;
+}
+#dialogue .rl-back {
+  flex-wrap: wrap;
+}
+#dialogue .rl-flex.rl-wrap > span {
+  min-width: 0;
+}
+#dialogue .rl-log .rl-ans span {
+  min-width: 0;
+}
+@container (max-width:900px) {
+  #dialogue .rl-gallery {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@container (max-width:600px) {
+  #dialogue .rl-gallery {
+    gap: 10px;
+  }
+  #dialogue .rl-tile > div {
+    padding: 12px;
+  }
+  #dialogue .rl-tile strong {
+    font-size: 16px;
+  }
+  #dialogue .rl-tile small {
+    font-size: 12px;
+  }
+  #dialogue .rl-ident {
+    gap: 5px;
+  }
+  #dialogue .rl-ident small {
+    margin: 0;
+    display: block;
+  }
+  #dialogue .rl-steps {
+    gap: 3px;
+  }
+  #dialogue nav {
+    margin-bottom: 6px;
+  }
+  #dialogue .rl-foot {
+    margin: 9px 0;
+  }
+  #dialogue .rl-heading {
+    align-items: flex-start;
+  }
+  #dialogue .rl-heading h1 {
+    flex: 1 1 155px;
+  }
+  #dialogue #rl-progress {
+    padding-top: 5px;
+  }
+}
+@container (max-width:380px) {
+  #dialogue .rl-ident small {
+    display: none;
+  }
+  #dialogue .rl-bar {
+    display: none;
+  }
+  #dialogue .rl-ident {
+    font-size: 13px;
+  }
+  #dialogue .rl-optional {
+    display: none;
+  }
+}

@@ -1,6 +1,6 @@
 # <img src="assets/brand/chairs.webp" width="42" height="42" align="top" alt=""> How Do You Say It? · 这怎么说？
 
-**English** · [简体中文](README.zh-CN.md) · [Try it online](https://dhtm6188-dot.github.io/field-english/?lang=en) · [Flashcards](https://dhtm6188-dot.github.io/field-english/?lang=en#cards) · [Picture library](https://dhtm6188-dot.github.io/field-english/?lang=en#atlas) · [Multilingual preview](https://dhtm6188-dot.github.io/field-english/compare.html?ui=en) · [Suggest a scene](https://github.com/dhtm6188-dot/field-english/issues/new?template=scene-en.md)
+**English** · [简体中文](README.zh-CN.md) · [Try it online](https://dhtm6188-dot.github.io/field-english/?lang=en) · [Flashcards](https://dhtm6188-dot.github.io/field-english/?lang=en#cards) · [Picture library](https://dhtm6188-dot.github.io/field-english/?lang=en#atlas) · [Multilingual preview](https://dhtm6188-dot.github.io/field-english/compare.html?ui=en) · [Suggest a scene](https://github.com/dhtm6188-dot/field-english/issues/new?template=scene-en.md) · [Conversations](https://dhtm6188-dot.github.io/field-english/dialogue.html?lang=en)
 
 **The full course currently pairs English with Simplified Chinese.** Learn everyday English in 84 illustrated situations. Tap an object to hear its name, listen to a conversation, then try your own reply. You can switch the interface between English and Chinese.
 
@@ -16,6 +16,14 @@
 - [Contribute in another language](https://github.com/dhtm6188-dot/field-english/issues/new?template=language.md) · Include the scene or picture number and, if helpful, the region where you use the expression.
 
 The separate [multilingual preview](https://dhtm6188-dot.github.io/field-english/compare.html?ui=en) has **8 scenes and 32 lines** in five languages. Japanese, French and Spanish are available in this preview only.
+
+## Practice a conversation
+
+[Choose one of 13 settings](https://dhtm6188-dot.github.io/field-english/dialogue.html?lang=en). Listen to the other speaker, then pick a line, type or speak. Each conversation lasts six turns with three suggested replies per turn. At [the DMV](https://dhtm6188-dot.github.io/field-english/dialogue.html?lang=en#dmv), ask **Do you take walk-ins?** and the clerk asks about your queue number. Say you have an appointment instead to practice giving your name.
+
+[Car Rental Center](https://dhtm6188-dot.github.io/field-english/dialogue.html?lang=en#rental) · [Passport Control](https://dhtm6188-dot.github.io/field-english/dialogue.html?lang=en#immigration) · [At the DMV](https://dhtm6188-dot.github.io/field-english/dialogue.html?lang=en#dmv) · [Police Station](https://dhtm6188-dot.github.io/field-english/dialogue.html?lang=en#police) · [City Hall](https://dhtm6188-dot.github.io/field-english/dialogue.html?lang=en#cityhall) · [Community Center](https://dhtm6188-dot.github.io/field-english/dialogue.html?lang=en#community) · [Real Estate Office](https://dhtm6188-dot.github.io/field-english/dialogue.html?lang=en#realty) · [Moving Day](https://dhtm6188-dot.github.io/field-english/dialogue.html?lang=en#moving) · [Shipping and Pickup](https://dhtm6188-dot.github.io/field-english/dialogue.html?lang=en#parcels) · [Public Library](https://dhtm6188-dot.github.io/field-english/dialogue.html?lang=en#publiclibrary) · [Around the Neighborhood](https://dhtm6188-dot.github.io/field-english/dialogue.html?lang=en#homes) · [At the Bank](https://dhtm6188-dot.github.io/field-english/dialogue.html?lang=en#bank) · [At the Post Office](https://dhtm6188-dot.github.io/field-english/dialogue.html?lang=en#post)
+
+Tap a hotspot or an underlined word for pronunciation and an example. Toggle Chinese, switch between US and UK voices, slow down a question or replay a turn from History. For a custom answer, keywords suggest an intent and you choose the closest meaning. Use fictional details. Confirm procedures and fees locally.
 
 ## Explore 100 panoramas
 
@@ -141,14 +149,14 @@ You can follow the eight stops of [a first trip to the US](https://dhtm6188-dot.
 - The first visit opens in English. Choose **中文** or **English** at the top of the page. You can share a link with `?lang=en` or `?lang=zh` before the scene fragment. Your manual choice is saved in this browser. A shared link takes precedence for that visit.
 - The English interface includes scene goals, topic names, tips, dialogue instructions and challenges. On flashcards, translations are hidden until you request them. The Chinese interface shows both languages together. Some usage notes for Chinese readers are available under **Usage note in Chinese**.
 - Try **Match words**, **Match audio** or **Match sentences**. Select **Show text** if audio is unavailable. Speech playback uses voices on your device. US and UK voices depend on your browser and operating system.
-- Bookmark difficult cards with **Saved**. **Review** schedules practice based on your answers. The app does not grade your pronunciation or request microphone access.
+- Bookmark difficult cards with **Saved**. **Review** schedules practice based on your answers. Only the optional Record button in Conversations requests microphone access. The browser may send audio to its speech recognition service. The site keeps custom replies in page memory only and saves no recordings. It does not score pronunciation.
 - Search in either language. The app shows curated scene cards before automatic dictionary matches. The latter may include uncommon meanings or miss everyday ones. See [sources and data notes](docs/SOURCES.md).
 
 ## Run locally
 
 Download the repository and open `index.html` in a browser. No sign-up, server or build step is required. Your saved cards and progress stay in browser storage. Clearing that storage, switching browsers or moving a local file can affect your records. Your speech service may need a network connection.
 
-For a local web server, run `python3 -m http.server 8080 --bind 127.0.0.1` in the project folder. Visit [the English interface](http://127.0.0.1:8080/?lang=en) or [the Chinese interface](http://127.0.0.1:8080/?lang=zh). Run `node tests/content.cjs` to check lesson data and localization. Run `python3 tools/bundle.py` to build three offline pages. Keep `dist/index.html`, `dist/panorama.html` and `dist/compare.html` together so you can switch between them.
+For a local web server, run `python3 -m http.server 8080 --bind 127.0.0.1` in the project folder. Visit [the English interface](http://127.0.0.1:8080/?lang=en) or [the Chinese interface](http://127.0.0.1:8080/?lang=zh). Run `node tests/content.cjs` to check lesson data and localization. Run `node tests/dialogue.cjs` to check dialogue branches. Run `python3 tools/bundle.py` to build four offline pages. Keep `dist/index.html`, `dist/panorama.html`, `dist/dialogue.html` and `dist/compare.html` together so you can switch between them.
 
 ## Help improve the English
 

@@ -222,6 +222,15 @@ if (!english) {
   $("#city").append(small);
 }
 $("#switch").title = t("切换全景", "Switch panorama");
+if (groups.find(g => g[0] === "errands")[2].includes(id)) {
+  const link = document.createElement("a");
+  link.className = "practice";
+  link.href = "dialogue.html?lang=" + t("zh","en") + "#" + id;
+  link.title = t("沉浸式对话", "Role-play");
+  link.setAttribute("aria-label",link.title);
+  link.innerHTML = '<svg aria-hidden="true" viewBox="0 0 24 24"><path d="M20 5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v16l5-4h10a2 2 0 0 0 2-2zM7 8h9M7 12h6"/></svg><span>'+t("练对话","Role-play")+'</span>';
+  $(".tools").append(link);
+}
 art.src = scene.image;
 art.alt = t(scene.zh, scene.en);
 $("#words .row b").textContent = t("词表", "Words") + " · " + data.length;

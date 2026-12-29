@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Conversations · How Do You Say It?</title>
+    <link rel="icon" href="assets/brand/favicon.svg" />
+    <link rel="stylesheet" href="dialogue.css" />
+  </head>
+  <body id="dialogue">
+    <div class="rl-shell">
+      <div class="rl-toolbar">
+        <a href="index.html" class="rl-logo"
+          ><img
+            alt=""
+            width="34"
+            height="34"
+            src="assets/brand/favicon.svg"
+          />How Do You Say It?</a
+        >
+        <span class="rl-mode"></span>
+        <div class="rl-tools" hidden>
+          <button data-act="accent" aria-label="切换美式或英式口音">
+            <i data-sym="sound"></i><span id="rl-accent">US</span>
+          </button>
+          <button
+            data-act="translate"
+            aria-pressed="true"
+            aria-label="显示中文翻译"
+          >
+            <i data-sym="lang"></i><span class="rl-optional">翻译</span>
+          </button>
+          <button data-act="history" aria-label="对话记录">
+            <i data-sym="history"></i><span class="rl-optional">对话记录</span>
+          </button>
+        </div>
+      </div>
+      <main id="gallery" class="rl-body" hidden></main>
+      <main id="practice" class="rl-body" hidden>
+        <nav class="rl-flex">
+          <a href="#" id="browse"></a><a id="explore"></a>
+        </nav>
+        <div class="rl-heading">
+          <h1></h1>
+          <div id="rl-progress"></div>
+        </div>
+        <div class="rl-grid">
+          <div class="rl-scene">
+            <div class="rl-picture">
+              <div class="rl-stage">
+                <div class="rl-art" role="img" aria-label=""></div>
+                <div id="rl-pins"></div>
+              </div>
+              <button
+                class="rl-view"
+                data-act="view"
+                aria-label="返回全景"
+                hidden
+              >
+                <i data-sym="view"></i><span>全景</span>
+              </button>
+              <button data-act="pins" class="rl-mapbutton" aria-pressed="true">
+                <i data-sym="pin"></i><span>点图查词</span>
+              </button>
+            </div>
+            <div id="rl-question" aria-live="polite"></div>
+          </div>
+          <section id="rl-turn" aria-label="你的回答"></section>
+        </div>
+        <div id="rl-note"></div>
+        <div id="rl-status" role="status"></div>
+        <p class="rl-caution"></p>
+      </main>
+    </div>
+    <dialog id="rl-modal" aria-label="练习详情"><div id="rl-pop"></div></dialog>
+    <script src="data/panoramas.js"></script>
+    <script src="data/dialogues.js"></script>
+    <script src="dialogue-model.js"></script>
+    <script src="dialogue.js"></script>
+  </body>
+</html>

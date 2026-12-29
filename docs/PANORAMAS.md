@@ -68,6 +68,10 @@ The gym and park join ten new panoramas for 1,200 learning points. Try [asking f
 
 [Explore 13 scenes](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=en&group=errands) · [进入社区办事专题](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=zh&group=errands)
 
+Each of these 13 panoramas links to [a six-turn role-play](https://dhtm6188-dot.github.io/field-english/dialogue.html?lang=en). Use **Role-play** to enter the conversation or **Explore panorama** to return to the same illustration.
+
+这 13 张全景均可点「练对话」进入[沉浸式对话](https://dhtm6188-dot.github.io/field-english/dialogue.html?lang=zh)。手机上点右上角的对话气泡。练习中点「探索全景」可以回到对应插画。
+
 Ten new scenes join the neighborhood, bank and post office for 1,300 points. Practice [getting a report number](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=en&group=errands#police/98), [asking about a charge on a bill](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=en&group=errands#cityhall/89) or [joining a waiting list](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=en&group=errands#community/85). For a moving-day sequence, [schedule a showing](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=en&group=errands#realty/86), [ask whether the couch will fit](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=en&group=errands#moving/87) and [point out a scratch on a rental car](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=en&group=errands#rental/94).
 
 社区办事专题共 1,300 个点。在[房产中介预约看房](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=zh&group=errands#realty/86)，搬家时[问沙发能不能搬过门](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=zh&group=errands#moving/87)，取车时[指出原有划痕](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=zh&group=errands#rental/94)。搜索 **hold** 可以比较[租车时预授权冻结的金额](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=zh&group=errands#rental/89)和[图书馆的预约借阅](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=zh&group=errands#publiclibrary/87)。

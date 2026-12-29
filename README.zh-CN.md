@@ -1,6 +1,6 @@
 # <img src="assets/brand/chairs.webp" width="42" height="42" align="top" alt=""> 这怎么说？ · How Do You Say It?
 
-[English](README.md) · **简体中文** · [在线学习](https://dhtm6188-dot.github.io/field-english/?lang=zh) · [主题单词卡](https://dhtm6188-dot.github.io/field-english/?lang=zh#cards) · [看图认词](https://dhtm6188-dot.github.io/field-english/?lang=zh#atlas) · [多语试用版](https://dhtm6188-dot.github.io/field-english/compare.html?ui=zh) · [提交场景](https://github.com/dhtm6188-dot/field-english/issues/new?template=scene.md) · [商用授权说明](COMMERCIAL.md)
+[English](README.md) · **简体中文** · [在线学习](https://dhtm6188-dot.github.io/field-english/?lang=zh) · [主题单词卡](https://dhtm6188-dot.github.io/field-english/?lang=zh#cards) · [看图认词](https://dhtm6188-dot.github.io/field-english/?lang=zh#atlas) · [多语试用版](https://dhtm6188-dot.github.io/field-english/compare.html?ui=zh) · [提交场景](https://github.com/dhtm6188-dot/field-english/issues/new?template=scene.md) · [商用授权说明](COMMERCIAL.md) · [沉浸式对话](https://dhtm6188-dot.github.io/field-english/dialogue.html?lang=zh)
 
 **完整课程目前支持中文（简体）与英语对照，界面可切换中英文。** 从厨房里的一只碗到机场柜台的一句问话，你可以在 84 个生活场景里点图认物、听例句、练习接话。
 
@@ -16,6 +16,14 @@
 - [用其他语言投稿](https://github.com/dhtm6188-dot/field-english/issues/new?template=language.md) · 附上场景链接或图片编号，方便我们找到你说的物品。
 
 日语、法语、西班牙语目前仅在[多语对照试用版](https://dhtm6188-dot.github.io/field-english/compare.html?ui=zh)中提供，共 8 个场景、32 句对话。
+
+## 沉浸式对话 · 社区办事
+
+[选择 13 个场景中的一个](https://dhtm6188-dot.github.io/field-english/dialogue.html?lang=zh)，听对方提问，选一句回答、输入英文，或开口说。每次练习有 6 轮，每轮 3 种参考回答。试试在[车管所](https://dhtm6188-dot.github.io/field-english/dialogue.html?lang=zh#dmv)说 **Do you take walk-ins?**，对方会接着问你取号了没有。再换成预约过的回答，练习核对姓名。
+
+[租车中心](https://dhtm6188-dot.github.io/field-english/dialogue.html?lang=zh#rental) · [入境检查大厅](https://dhtm6188-dot.github.io/field-english/dialogue.html?lang=zh#immigration) · [车管所](https://dhtm6188-dot.github.io/field-english/dialogue.html?lang=zh#dmv) · [警察局](https://dhtm6188-dot.github.io/field-english/dialogue.html?lang=zh#police) · [市政服务大厅](https://dhtm6188-dot.github.io/field-english/dialogue.html?lang=zh#cityhall) · [社区活动中心](https://dhtm6188-dot.github.io/field-english/dialogue.html?lang=zh#community) · [房产中介](https://dhtm6188-dot.github.io/field-english/dialogue.html?lang=zh#realty) · [搬家现场](https://dhtm6188-dot.github.io/field-english/dialogue.html?lang=zh#moving) · [快递服务站](https://dhtm6188-dot.github.io/field-english/dialogue.html?lang=zh#parcels) · [公共图书馆](https://dhtm6188-dot.github.io/field-english/dialogue.html?lang=zh#publiclibrary) · [居民区](https://dhtm6188-dot.github.io/field-english/dialogue.html?lang=zh#homes) · [银行](https://dhtm6188-dot.github.io/field-english/dialogue.html?lang=zh#bank) · [邮局](https://dhtm6188-dot.github.io/field-english/dialogue.html?lang=zh#post)
+
+点图上红点或提问里的下画线词，查看释义、音标和例句。可切换美音、英音、慢速和中文翻译。在「对话记录」中可以从任一轮重练。自由回答会按关键词推荐接近的意思，由你确认后继续。请使用虚构资料，具体手续和收费以当地机构为准。
 
 ## 逛 100 张互动全景图
 
@@ -130,7 +138,7 @@
 
 ## 试一试
 
-下载后双击 `index.html`。运行 `python3 tools/bundle.py` 可生成离线版，把 `dist/index.html`、`dist/panorama.html` 和 `dist/compare.html` 放在同一目录即可互相切换。无需登录或安装依赖。也可以在项目目录运行 `python3 -m http.server 8080 --bind 127.0.0.1`，然后打开 [本地网页](http://127.0.0.1:8080/)。
+下载后双击 `index.html`。运行 `python3 tools/bundle.py` 可生成离线版，把 `dist/index.html`、`dist/panorama.html`、`dist/dialogue.html` 和 `dist/compare.html` 放在同一目录即可互相切换。无需登录或安装依赖。也可以在项目目录运行 `python3 -m http.server 8080 --bind 127.0.0.1`，然后打开 [本地网页](http://127.0.0.1:8080/)。
 
 - **第一次去美国**。从订票、值机、安检、找登机口到机舱、入境、取行李、打车，沿着 8 站路线走。完成「先学这些」的词卡后记录这一站，其余小组可以自由选练。
 - **临时想查一个词**。按 `/` 输入中文或英文，试试「一个碗怎么说」「西葫芦」「司机找不到我」「courgette」。搜索匹配本地内容，不会自动生成新翻译。
@@ -177,7 +185,7 @@
 
 ## 使用边界
 
-页面不需要后端，查词和练习数据都在本地。进度使用浏览器 localStorage，换浏览器、移动本地文件、清理站点数据或使用无痕窗口可能丢失。设备语音合成服务可能使用网络，实际口音和可用性取决于系统语音包。网页不请求麦克风权限。
+页面不需要后端，查词和练习数据都在本地。进度使用浏览器 localStorage，换浏览器、移动本地文件、清理站点数据或使用无痕窗口可能丢失。设备语音合成服务可能使用网络，实际口音和可用性取决于系统语音包。在沉浸式对话中，只有主动点击「开始说话」才会请求麦克风权限。浏览器可能将声音发送给语音识别服务。也可全程选句或键入。网页只在本次页面会话中保留自由回答，不保存录音，不评发音。
 
 可直接搜「挂号」「银行卡丢了」「室友太吵」「回复审稿意见」进入对应任务。
 

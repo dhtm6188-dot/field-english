@@ -116,11 +116,16 @@ function cards(list){
     ${done(l)?`<span class="tag">${ui('已练习','Practiced')}</span>`:''}</a>`).join('')+'</div>';
 }
 function panoramaLink(){
-  return `<a class="panoramaLink" href="panorama.html?lang=${english?'en':'zh'}">
+  return `<div class="practiceLinks"><a class="panoramaLink" href="panorama.html?lang=${english?'en':'zh'}">
     <img src="assets/panorama/street-sm.webp" alt="" width="160" height="80">
     <span><strong>${ui('全景学英语 · 100 个场景','Explore 100 panoramas')}</strong>
-    <small>${ui('从入境、租车到搬家和社区办事，点图练习 10,000 处词汇和表达','Tap 10,000 spots to hear everyday English at home, on campus, at work and around town.')}</small></span>
-    ${icon('arrow',22)}</a>`;
+    <small>${ui('点击图片，练习 10,000 处词汇和表达','Tap 10,000 spots to hear everyday English.')}</small></span>
+    ${icon('arrow',22)}</a>
+    <a class="panoramaLink dialogueLink" href="dialogue.html?lang=${english?'en':'zh'}">
+    <img src="assets/panorama/rental-sm.webp" alt="" width="160" height="80">
+    <span><strong>${ui('沉浸式对话 · 13 个场景','13 role-play conversations')}</strong>
+    <small>${ui('听对方提问，选一句或自己开口回答','Listen, choose a reply or speak for yourself.')}</small></span>
+    ${icon('arrow',22)}</a></div>`;
 }
 function home(){
   const stage=journey.find(id=>!state.done.includes(id));
