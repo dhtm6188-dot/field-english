@@ -941,6 +941,12 @@
   display: inline;
   white-space: normal;
 }
+#dialogue .rl-title-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
 #dialogue #gallery h1 {
   margin: 14px 0;
 }
@@ -1176,13 +1182,19 @@
   color: var(--rl-dim);
   margin-bottom: 15px;
 }
-@container (max-width:940px) {
+@container (max-width:680px) {
   #dialogue .rl-search {
     max-width: 100%;
     flex-basis: 100%;
+    margin-bottom: 14px;
   }
-  #dialogue .rl-filters {
-    gap: 14px;
+  #dialogue .rl-search input {
+    font-size: 16px;
+  }
+  #dialogue #gallery .rl-intro {
+    font-size: 13px;
+    gap: 5px;
+    margin-bottom: 14px;
   }
 }
 @container (max-width:620px) {

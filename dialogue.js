@@ -249,9 +249,17 @@
       ...dialogueTopics,
     ];
     gallery.innerHTML =
-      "<h1>" +
+      '<div class="rl-title-row"><h1>' +
       title +
-      '</h1><div class="rl-intro"><p>' +
+      "</h1>" +
+      '<label class="rl-search">' +
+      icon("search") +
+      '<input type="search" aria-label="' +
+      t("搜索对话", "Search conversations") +
+      '" placeholder="' +
+      t("搜场景或说法，如咳嗽、延期", "Search for a scene or phrase") +
+      '"></label></div>' +
+      '<div class="rl-intro"><p>' +
       t(
         "听对方提问，选一句或自己开口回答。",
         "Listen and choose a reply, or speak for yourself.",
@@ -271,13 +279,7 @@
             "</button>",
         )
         .join("") +
-      '</div><label class="rl-search">' +
-      icon("search") +
-      '<input type="search" aria-label="' +
-      t("搜索对话", "Search conversations") +
-      '" placeholder="' +
-      t("搜场景或说法，如少冰", "Search for a scene or phrase") +
-      '"></label></div>' +
+      "</div></div>" +
       '<p id="rl-results" role="status"></p><div class="rl-gallery"></div><p class="rl-caution">' +
       hint +
       "</p>";
@@ -419,7 +421,9 @@
     true,
   );
 
+  let galleryScroll = 0;
   function route() {
+    if (!gallery.hidden) galleryScroll = window.scrollY;
     clearInput();
     if (modal.open) modal.close();
     lesson = lessons.find((l) => l.id === location.hash.slice(1));
@@ -433,6 +437,7 @@
     window.scrollTo(0, 0);
     if (!lesson) {
       directory();
+      window.scrollTo(0, galleryScroll);
       return;
     }
     const scene = lesson.scene;

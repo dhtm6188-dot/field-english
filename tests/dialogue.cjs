@@ -20,9 +20,17 @@ const { round, match } = dialogueModel;
 const expected = dialogueTopics.flatMap((g) => g.ids);
 assert.deepEqual(
   Object.fromEntries(dialogueTopics.map((g) => [g.key, g.ids.length])),
-  { food: 12, shopping: 11, travel: 7, errands: 13 },
+  {
+    food: 12,
+    shopping: 11,
+    travel: 7,
+    errands: 13,
+    health: 12,
+    academic: 11,
+    work: 11,
+  },
 );
-assert.equal(new Set(expected).size, 43);
+assert.equal(new Set(expected).size, 77);
 assert.deepEqual(
   Array.from(dialogueScenes, (s) => s.id).sort(),
   Array.from(expected).sort(),
@@ -101,6 +109,15 @@ for (const [id, turn, choice, topic] of [
   ["clothing", 3, 1, "Alterations"],
   ["airport", 2, 2, "Cabin"],
   ["parking", 2, 1, "Locate"],
+  ["clinic", 0, 0, "Cough"],
+  ["ward", 2, 1, "Allergy"],
+  ["pharmacy", 0, 1, "Refill"],
+  ["professor", 2, 1, "Data"],
+  ["defense", 2, 0, "Causality"],
+  ["bookstore", 3, 1, "Rental"],
+  ["meeting", 2, 0, "Pilot"],
+  ["interview", 0, 2, "Switch"],
+  ["mechanic", 0, 0, "Noise"],
 ]) {
   const s = dialogueScenes.find((s) => s.id === id);
   const log = Array.from({ length: turn + 1 }, () => ({ key: choice }));

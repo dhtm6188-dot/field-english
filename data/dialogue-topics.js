@@ -70,5 +70,60 @@ const dialogueTopics = [
       "bank",
       "post"
     ]
+  },
+  {
+    "key": "health",
+    "zh": "医疗与健康",
+    "en": "Health & care",
+    "ids": [
+      "hospital",
+      "clinic",
+      "emergency",
+      "ward",
+      "dental",
+      "vision",
+      "checkup",
+      "imaging",
+      "pharmacy",
+      "rehab",
+      "baby",
+      "vet"
+    ]
+  },
+  {
+    "key": "academic",
+    "zh": "校园与学术",
+    "en": "Campus & research",
+    "ids": [
+      "campus",
+      "classroom",
+      "library",
+      "dorm",
+      "dininghall",
+      "professor",
+      "lab",
+      "conference",
+      "defense",
+      "bookstore",
+      "stadium"
+    ]
+  },
+  {
+    "key": "work",
+    "zh": "职业与工作",
+    "en": "Workplaces",
+    "ids": [
+      "reception",
+      "office",
+      "meeting",
+      "interview",
+      "factory",
+      "construction",
+      "mechanic",
+      "warehouse",
+      "studio",
+      "farm",
+      "firehouse"
+    ]
   }
 ];
