@@ -47,6 +47,23 @@ const groups = [
     ],
   ],
   [
+    "academic",
+    t("校园与学术", "Campus & research"),
+    [
+      "campus",
+      "classroom",
+      "library",
+      "dorm",
+      "dininghall",
+      "professor",
+      "lab",
+      "conference",
+      "defense",
+      "bookstore",
+      "stadium",
+    ],
+  ],
+  [
     "travel",
     t("交通出行", "Travel"),
     ["street", "airport", "subway", "station", "hotel", "fuel", "parking"],
@@ -59,8 +76,8 @@ const groups = [
   ["food", t("购物餐饮", "Food & shopping"), ["market", "diner", "cafe"]],
   [
     "daily",
-    t("学习与休闲", "Work & leisure"),
-    ["office", "campus", "gym", "park"],
+    t("工作与休闲", "Work & leisure"),
+    ["office", "gym", "park"],
   ],
 ];
 let group =

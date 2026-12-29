@@ -17,11 +17,15 @@
 
 The separate [multilingual preview](https://dhtm6188-dot.github.io/field-english/compare.html?ui=en) has **8 scenes and 32 lines** in five languages. Japanese, French and Spanish are available in this preview only.
 
-## Explore 30 panoramas
+## Explore 40 panoramas
 
 [Choose a panorama](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=en) or go straight to [the street](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=en#street), [airport](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=en#airport), [supermarket](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=en#market) or [diner](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=en#diner). You can also explore a kitchen, campus, clinic, office, gym and park.
 
 [Subway](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=en#subway) · [Train station](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=en#station) · [Gas station](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=en#fuel) · [Bank](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=en#bank) · [Post office](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=en#post) · [Hotel](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=en#hotel) · [Pharmacy](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=en#pharmacy) · [Coffee shop](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=en#cafe) · [Parking lot](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=en#parking) · [Neighborhood](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=en#homes)
+
+**[Campus & research · 11 scenes](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=en&group=academic)**  Start with the campus overview, then try [asking for an extension](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=en&group=academic#professor/92), [presenting a poster](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=en&group=academic#conference/87) or [interpreting results at a defense](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=en&group=academic#defense/84).
+
+[Lecture hall](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=en&group=academic#classroom) · [Library](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=en&group=academic#library) · [Dorm room](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=en&group=academic#dorm) · [Dining hall](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=en&group=academic#dininghall) · [Office hours](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=en&group=academic#professor) · [Physics lab](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=en&group=academic#lab) · [Conference](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=en&group=academic#conference) · [Thesis defense](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=en&group=academic#defense) · [Bookstore](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=en&group=academic#bookstore) · [Stadium](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=en&group=academic#stadium)
 
 **[At home · 11 spaces](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=en&group=home)**  The kitchen joins ten new scenes. Practice everyday tasks as you [make the bed](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=en&group=home#bedroom/81), [sort laundry](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=en&group=home#laundry/81) and [grill burgers](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=en&group=home#backyard/81).
 
@@ -31,7 +35,7 @@ Search **check** in the panorama picker to compare [a bank check](https://dhtm61
 
 Each panorama has 100 places to tap. Hear *taxi* on the yellow cab and *hail a cab* on the person waving. Tap the title to switch scenes. Drag or zoom in, find a term under **Words**, then try **Listen & find**. Switch between US and UK to see the IPA and play the examples.
 
-The 3,000 markers cover 1,758 distinct English labels. Words can recur in different settings. These scenes are separate from the 84 lesson illustrations. [About the illustrations and pronunciation](docs/PANORAMAS.md)
+The 4,000 markers cover 2,195 distinct English labels. Words can recur in different settings. These scenes are separate from the 84 lesson illustrations. [About the illustrations and pronunciation](docs/PANORAMAS.md)
 
 [![American street panorama](assets/panorama/street-sm.webp)](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=en#street) [![Airport departure hall](assets/panorama/airport-sm.webp)](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=en#airport)
 

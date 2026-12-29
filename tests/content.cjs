@@ -415,9 +415,10 @@ console.log('IPA:',ipaLexicon.size,'word forms,',splitCards,'multiword cards,',s
     assert.ok(rows.length>=100,id);
   }
   const homeScenes = 'entryway living bedroom bathroom laundry kids study balcony garage backyard'.split(' ');
+  const academicScenes = 'classroom library dorm dininghall professor lab conference defense bookstore stadium'.split(' ');
   const expected='street market airport kitchen diner campus clinic office gym park subway station fuel bank post hotel pharmacy cafe parking homes';
-  for(const id of [...expected.split(' '),...homeScenes])assert.ok(seen.has(id),id);
-  for(const id of homeScenes){
+  for(const id of [...expected.split(' '),...homeScenes,...academicScenes])assert.ok(seen.has(id),id);
+  for(const id of [...homeScenes, ...academicScenes]){
     const s=scenes.find(s=>s.id===id);
     assert.equal(s.categories[4][0],'Actions',id);
     for(let i=0;i<5;i++)assert.ok(s.rows.filter(row=>row[2]===i).length>=20,id);
@@ -429,7 +430,12 @@ console.log('IPA:',ipaLexicon.size,'word forms,',splitCards,'multiword cards,',s
     ['kids','gate','城堡大门'],['backyard','gate','院门'],
     ['bedroom','compass','指南针'],['garage','washer','垫圈'],
     ['laundry','hose','吸尘器软管'],['laundry','whites','白色衣物'],
-    ['study','tablet','平板电脑']
+    ['study','tablet','平板电脑'],
+    ['classroom','slide','幻灯片'],['defense','slide','幻灯片'],
+    ['stadium','fan','球迷，支持者'],['dorm','fan','电扇'],
+    ['lab','terminal','接线端子'],['library','volume','卷，册'],
+    ['library','return a book','还书'],['bookstore','return a book','退书'],
+    ['conference','check in','会议签到'],['professor','triangle','三角形']
   ]){
     const target=scenes.find(s=>s.id===id).rows.find(row=>row[3]===term);
     assert.equal(target?.[4],meaning,id+' '+term);
