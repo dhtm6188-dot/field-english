@@ -45,6 +45,7 @@ const expected = dialogueTopics.flatMap((g) => g.ids);
 assert.deepEqual(
   Object.fromEntries(dialogueTopics.map((g) => [g.key, g.ids.length])),
   {
+    problems: 10,
     food: 12,
     shopping: 11,
     travel: 7,
@@ -56,9 +57,18 @@ assert.deepEqual(
     daily: 12,
   },
 );
-assert.equal(new Set(expected).size, 100);
+assert.equal(new Set(expected).size, 110);
+const originalIds = dialogueTopics
+  .filter((t) => !t.sources)
+  .flatMap((t) => t.ids);
+const problemTopic = dialogueTopics.find((t) => t.key === "problems");
 assert.deepEqual(
-  Array.from(expected).sort(),
+  Object.keys(problemTopic.sources).sort(),
+  Array.from(problemTopic.ids).sort(),
+);
+assert.equal(originalIds.length, 100);
+assert.deepEqual(
+  Array.from(originalIds).sort(),
   Array.from(panoramas, (p) => p.id).sort(),
 );
 assert.deepEqual(
@@ -75,9 +85,26 @@ function bilingual(pair) {
 let paths = 0,
   questions = 0,
   choices = 0;
-for (const s of dialogueScenes) {
-  const image = panoramas.find((p) => p.id === s.id);
+const lessons = dialogueModel.linkLessons(
+  dialogueScenes,
+  dialogueTopics,
+  panoramas,
+);
+for (const s of lessons) {
+  const image = s.scene;
   assert.ok(image, s.id);
+  assert.ok(s.imageTopic.ids.includes(image.id));
+  bilingual(s.name);
+  if (s.topic.key === "problems") {
+    assert.notEqual(s.id, image.id);
+    assert.equal(image.id, problemTopic.sources[s.id]);
+    assert.equal(s.quick.length, 3);
+    assert.equal(new Set(s.quick.map(([turn]) => turn)).size, 3);
+    for (const [turn, key] of s.quick)
+      bilingual(s.rounds[turn].choices[key].line);
+    for (const level of levels)
+      assert.notEqual(progressKey(level, s.id), progressKey(level, image.id));
+  } else assert.equal(image.id, s.id);
   bilingual(s.role);
   bilingual(s.title);
   assert.equal(s.rounds.length, 6, s.id);
@@ -135,6 +162,16 @@ for (const s of dialogueScenes) {
 }
 // These routes should respond to what the learner actually said.
 for (const [id, turn, choice, topic] of [
+  ["wrong-order", 2, 0, "Refund"],
+  ["missing-package", 0, 2, "Photo"],
+  ["double-charge", 2, 0, "Pending"],
+  ["clogged-toilet", 0, 2, "Overflow"],
+  ["no-heat", 0, 1, "Pattern"],
+  ["short-haircut", 2, 2, "Photo"],
+  ["lost-bag", 2, 2, "Lookup"],
+  ["canceled-flight", 2, 1, "Refund"],
+  ["price-check", 2, 1, "Difference"],
+  ["noisy-neighbor", 0, 1, "Bass"],
   ["bistro", 2, 0, "Steak"],
   ["cafe", 0, 0, "Milk"],
   ["shoes", 2, 0, "Width"],

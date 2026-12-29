@@ -5100,5 +5100,515 @@ const dialogueScenes = [
         {"line":["Can we come back in?","出去还能再进吗？"],"reply":["Let's check the reentry policy.","看看再入场规定。"],"match":["come","back","can we come back in"]},
         {"line":["Where's lost and found?","失物招领在哪儿？"],"reply":["By the main entrance.","正门旁。"],"match":["where's","lost","found","where's lost and found"]}
       ]}
+  ]},
+  {"id":"wrong-order","face":[288,148],"role":["Support agent","外卖客服"],"title":["Get the right meal or a refund","核对餐品、要求重送或退款"],"quick":[[0,0],[2,0],[5,1]],"name":["Wrong food order","外卖送错了"],"scale":22,
+    "rounds":[
+    {"stage":["Issue","说明问题"],"pins":[54,80,56],"ask":["What went wrong with your order?","您的订单出了什么问题？"],"word":"order","meaning":"订单","phrase":"mix-up","note":"弄错了，开口时用这个词比较委婉。","ipa":["ˈɔːr.dɚ","ˈɔː.də"],
+      "choices":[
+        {"line":["I think there was a mix-up. This isn't my order.","好像弄错了，这不是我点的。"],"reply":["I'm sorry about the mix-up.","抱歉送错了。"],"match":["think","was","mix","up","isn't"]},
+        {"line":["Part of my order is missing.","外卖少了东西。"],"reply":["Let's find out what's missing.","我们来核对少了什么。"],"match":["part","missing","part of my order is missing"]},
+        {"line":["I got someone else's bag.","我拿到的是别人的外卖。"],"reply":["Let's check the bag.","我们核对一下袋子。"],"match":["got","someone","else's","bag","i got someone else's bag"]}
+      ]},
+    {"stage":["Items","核对餐品"],"pins":[1,3,5,21],"ask":["What did you order?","您点了什么？"],"word":"order","meaning":"点餐","phrase":"instead","note":"表示送来的东西和预期不同。","ipa":["ˈɔːr.dɚ","ˈɔː.də"],
+      "choices":[
+        {"line":["I ordered a chicken sandwich but got a cheeseburger.","我点的是鸡肉汉堡，收到的却是芝士汉堡。"],"reply":["I'll note the wrong item.","我记下送错的餐品。"],"match":["chicken","sandwich","but","got","cheeseburger"]},
+        {"line":["I ordered a combo. The fries are missing.","我点了套餐，薯条没送来。"],"reply":["I see the fries on your order.","订单里确实有薯条。"],"match":["combo","fries","i ordered a combo the fries are missing"]},
+        {"line":["Two drinks were missing.","少了两杯饮料。"],"reply":["I'll check both drinks.","我查一下这两杯。"],"match":["two","drinks","were","two drinks were missing"]}
+      ],
+      "variant":{"stage":["Label","核对标签"],"branch":2,"pins":[54,56,79],"ask":["Is your name on the label?","标签上是您的名字吗？"],"word":"label","meaning":"标签","phrase":"doesn't match","note":"表示对不上。","ipa":["ˈleɪ.bəl"],
+      "choices":[
+        {"line":["No, the name doesn't match.","不是，名字不对。"],"reply":["Thanks for checking.","谢谢您核对。"],"match":["name","doesn't","match","no the name doesn't match"]},
+        {"line":["The order number is different too.","订单号也不一样。"],"reply":["That helps us track it down.","这能帮助我们查明情况。"],"match":["order","number","different","too","the order number is different too"]},
+        {"line":["There's no label on the bag.","袋子上没有标签。"],"reply":["I'll note that.","我会注明。"],"match":["there's","label","bag","there's no label on the bag"]}
+      ]}},
+    {"stage":["Resolution","提出诉求"],"pins":[43,54,53],"ask":["Would you prefer a refund or a redelivery?","您希望退款还是重送？"],"word":"refund","meaning":"退款","phrase":"I'd prefer…","note":"直接说明希望怎样处理。","ipa":["ˈriː.fʌnd"],
+      "choices":[
+        {"line":["I'd like a refund, please.","我想退款。"],"reply":["Let's check the refund options.","我们看看退款方式。"],"match":["refund","i'd like a refund please"]},
+        {"line":["Could you send the right items?","能把正确的餐品送来吗？"],"reply":["I'll check with the restaurant.","我问一下餐厅。"],"match":["send","items","could you send the right items"]},
+        {"line":["How long would a redelivery take?","重送要多久？"],"reply":["The current estimate is forty minutes.","目前预计四十分钟。"],"match":["long","redelivery","take","how long would a redelivery take"]}
+      ]},
+    {"stage":["Timing","确认时间"],"pins":[71,43,74],"ask":["Can you wait for another delivery?","您能等重送吗？"],"word":"wait","meaning":"等候","phrase":"make it by","note":"表示能否在某时间前送达。","ipa":["weɪt"],
+      "choices":[
+        {"line":["Yes, please send it again.","能，麻烦重送。"],"reply":["I'll put in a redelivery request.","我提交重送申请。"],"match":["yes","send","again","yes please send it again"]},
+        {"line":["Only if it gets here by eight.","八点前送到才行。"],"reply":["I'll check the estimated arrival time.","我会查一下预计送达时间。"],"match":["only","gets","by","eight","only if it gets here by eight"]},
+        {"line":["No, I'd rather have a refund.","等不了，还是退款吧。"],"reply":["I'll request a refund instead.","我改为申请退款。"],"match":["no","rather","refund","no i'd rather have a refund"]}
+      ],
+      "variant":{"stage":["Refund","退款方式"],"branch":0,"pins":[53,56,51],"ask":["Would you like store credit or a refund to your card?","您要平台余额还是退回银行卡？"],"word":"credit","meaning":"账户余额","phrase":"original payment method","note":"原支付方式。","ipa":["ˈkred.ɪt"],
+      "choices":[
+        {"line":["Please refund my original payment method.","请原路退款。"],"reply":["I'll request that.","我会按这个方式申请。"],"match":["original","payment","method","please refund my original payment method"]},
+        {"line":["Store credit is fine.","退到平台余额就行。"],"reply":["I'll note your preference.","我记下您的选择。"],"match":["store","credit","fine","store credit is fine"]},
+        {"line":["How long would a card refund take?","退到银行卡需要多久？"],"reply":["I'll check the estimated processing time.","我查一下预计处理时间。"],"match":["long","card","take","how long would a card refund take"]}
+      ]}},
+    {"stage":["Proof","提供凭据"],"pins":[56,54,80],"ask":["Can you attach a photo in the app?","能在应用里附上照片吗？"],"word":"photo","meaning":"照片","phrase":"attach","note":"附上照片或文件。","ipa":["ˈfoʊ.toʊ","ˈfəʊ.təʊ"],
+      "choices":[
+        {"line":["I've attached a photo of the bag.","我已附上袋子的照片。"],"reply":["I can see it now.","我看到了。"],"match":["i've","attached","photo","bag","i've attached a photo of the bag"]},
+        {"line":["Would a screenshot of the receipt work?","小票截图可以吗？"],"reply":["Let's add that to the case.","我们把截图附到工单里。"],"match":["screenshot","receipt","work","would a screenshot of the receipt work"]},
+        {"line":["The upload keeps failing.","上传一直失败。"],"reply":["I'll note the upload issue.","我记下上传故障。"],"match":["upload","keeps","failing","the upload keeps failing"]}
+      ]},
+    {"stage":["Confirmation","确认处理"],"pins":[56,79,74],"ask":["I've submitted your request. What else do you need?","申请已提交。还需要什么？"],"word":"request","meaning":"申请","phrase":"in writing","note":"以书面形式确认。","ipa":["rɪˈkwest"],
+      "choices":[
+        {"line":["Could you confirm that in writing?","能给我书面确认吗？"],"reply":["I'll send a summary in the app.","我会在应用里发送处理摘要。"],"match":["confirm","writing","could you confirm that in writing"]},
+        {"line":["Can I get a case number?","可以给我工单号吗？"],"reply":["It's at the top of this chat.","在这段聊天的顶部。"],"match":["case","number","can i get a case number"]},
+        {"line":["Where can I check the status?","在哪里查进度？"],"reply":["Open the help thread for this order.","打开这笔订单的客服对话就能查看。"],"match":["where","check","status","where can i check the status"]}
+      ]}
+  ]},
+  {"id":"missing-package","role":["Delivery support","快递客服"],"title":["Trace a parcel marked delivered","查投递照片、核对地址、申请查件"],"quick":[[0,0],[4,1],[5,0]],"name":["Missing package","快递显示已送达却没收到"],
+    "rounds":[
+    {"stage":["Status","签收状态"],"pins":[1,17,19],"ask":["What does the tracking page say?","物流页面显示什么？"],"word":"tracking","meaning":"物流追踪","phrase":"marked as delivered","note":"被标记为已送达。","ipa":["ˈtræk.ɪŋ"],
+      "choices":[
+        {"line":["It says delivered, but I haven't received it.","显示已送达，可我没收到。"],"reply":["Let's look into that.","我们来查一下。"],"match":["delivered","haven't","received","it says delivered but i haven't received it"]},
+        {"line":["It says I signed for it, but I didn't.","显示我签收了，可我没签。"],"reply":["I'll check the delivery record.","我查一下投递记录。"],"match":["signed","didn't","it says i signed for it but i didn't"]},
+        {"line":["The delivery photo isn't my front door.","投递照片里的门不是我家的。"],"reply":["Let's compare the details.","我们核对一下。"],"match":["delivery","photo","isn't","front","door"]}
+      ]},
+    {"stage":["Time","投递时间"],"pins":[17,1,5],"ask":["When was it marked delivered?","什么时候显示已送达的？"],"word":"delivered","meaning":"已送达","phrase":"according to","note":"根据页面或通知显示。","ipa":["dɪˈlɪv.ɚd","dɪˈlɪv.əd"],
+      "choices":[
+        {"line":["Around noon today.","今天中午左右。"],"reply":["I'll check the noon delivery.","我查一下午间的投递。"],"match":["around","noon","today","around noon today"]},
+        {"line":["Yesterday, according to the app.","应用里显示是昨天。"],"reply":["I'll pull up yesterday's record.","我调出昨天的记录。"],"match":["yesterday","according","app","yesterday according to the app"]},
+        {"line":["I just got the notification.","刚刚收到通知。"],"reply":["Thanks, that narrows it down.","谢谢，时间范围缩小了。"],"match":["got","notification","i just got the notification"]}
+      ],
+      "variant":{"stage":["Photo","核对照片"],"branch":2,"pins":[1,7,9],"ask":["What's different in the photo?","照片里哪儿不一样？"],"word":"different","meaning":"不同的","phrase":"that's not my…","note":"表示不是自己家的地点或物品。","ipa":["ˈdɪf.ə.rənt"],
+      "choices":[
+        {"line":["My door is red. That one's blue.","我家门是红的，照片里是蓝的。"],"reply":["I'll note the color.","我记一下颜色。"],"match":["door","red","one's","blue","my door is red that one's blue"]},
+        {"line":["That's a different building.","那是另一栋楼。"],"reply":["I'll flag the location.","我会标注地点不符。"],"match":["different","building","that's a different building"]},
+        {"line":["The unit number is wrong.","门牌号不对。"],"reply":["I'll note the unit mismatch.","我会注明房号不符。"],"match":["unit","number","wrong","the unit number is wrong"]}
+      ]}},
+    {"stage":["Search","寻找包裹"],"pins":[9,21,35],"ask":["Where have you checked so far?","您已经找过哪些地方？"],"word":"checked","meaning":"查看过","phrase":"so far","note":"截至目前。","ipa":["tʃekt"],
+      "choices":[
+        {"line":["I checked the porch and the lobby.","门廊和大堂都找过了。"],"reply":["Thanks for checking both.","谢谢您两处都找过了。"],"match":["checked","porch","lobby","i checked the porch and the lobby"]},
+        {"line":["I asked my neighbors.","我问过邻居了。"],"reply":["That helps.","谢谢您核实。"],"match":["asked","neighbors","i asked my neighbors"]},
+        {"line":["We have a package room.","楼里有包裹室。"],"reply":["Let's check that location.","我们核对一下那个地点。"],"match":["package","room","we have a package room"]}
+      ]},
+    {"stage":["Address","确认地址"],"pins":[5,76,1],"ask":["Does the address on the order look right?","订单上的地址正确吗？"],"word":"address","meaning":"地址","phrase":"apartment number","note":"公寓房号。","ipa":["ˈæd.res","əˈdres"],
+      "choices":[
+        {"line":["Yes, including the apartment number.","对，连房号都对。"],"reply":["That rules out a typo there.","那就排除了这里的输入错误。"],"match":["yes","including","apartment","number","yes including the apartment number"]},
+        {"line":["The building is right, but the unit is missing.","楼没错，没写房号。"],"reply":["I'll make a note of that.","我会注明。"],"match":["building","but","unit","missing","the building is right but the unit is missing"]},
+        {"line":["Can you read back just the street name?","能只念一下街道名吗？"],"reply":["It says Oak Street.","显示是橡树街。"],"match":["read","back","street","name","can you read back just the street name"]}
+      ],
+      "variant":{"stage":["Mailroom","包裹室"],"branch":2,"pins":[17,19,76],"ask":["Was the parcel in the mailroom?","包裹在收发室里吗？"],"word":"mailroom","meaning":"收发室","phrase":"on duty","note":"当时值班的。","ipa":["ˈmeɪl.ruːm"],
+      "choices":[
+        {"line":["No, the shelf was empty.","不在，架子是空的。"],"reply":["I'll add that detail.","我补充这条信息。"],"match":["no","shelf","was","empty","no the shelf was empty"]},
+        {"line":["The person on duty didn't see it.","值班人员说没看到。"],"reply":["I'll note that, too.","我也记下这一点。"],"match":["person","duty","didn't","see","the person on duty didn't see it"]},
+        {"line":["I can't get into the room.","我进不去。"],"reply":["I'll ask where the driver left it.","我去问司机放在哪儿了。"],"match":["can't","into","room","i can't get into the room"]}
+      ]}},
+    {"stage":["Trace","申请查件"],"pins":[17,19,1],"ask":["What would you like us to verify?","您希望我们核实什么？"],"word":"verify","meaning":"核实","phrase":"proof of delivery","note":"投递凭证。","ipa":["ˈver.ə.faɪ","ˈver.ɪ.faɪ"],
+      "choices":[
+        {"line":["Could I see the proof of delivery?","能让我看投递凭证吗？"],"reply":["I'll request a copy.","我申请一份副本。"],"match":["see","proof","delivery","could i see the proof of delivery"]},
+        {"line":["Could you contact the driver?","能联系一下送货员吗？"],"reply":["I'll send a message to dispatch.","我给调度发消息。"],"match":["contact","driver","could you contact the driver"]},
+        {"line":["Please open a missing package case.","请给我登记包裹遗失。"],"reply":["I'll open a case.","我来建工单。"],"match":["open","missing","package","case","please open a missing package case"]}
+      ]},
+    {"stage":["Update","后续进度"],"pins":[76,17,1],"ask":["How should we send you an update?","怎么通知您进展？"],"word":"update","meaning":"进展","phrase":"follow up on","note":"跟进某件事。","ipa":["ˈʌp.deɪt"],
+      "choices":[
+        {"line":["Please email me the case number.","请把工单号发到邮箱。"],"reply":["I'll include it in the email.","我会写进邮件里。"],"match":["email","case","number","please email me the case number"]},
+        {"line":["When should I follow up?","什么时候再联系你们？"],"reply":["I'll include a follow-up date in the message.","消息里会写下次跟进的日期。"],"match":["when","follow","up","when should i follow up"]},
+        {"line":["A text would be great.","发短信最好。"],"reply":["I'll request a text update.","我会申请短信通知。"],"match":["text","great","a text would be great"]}
+      ]}
+  ]},
+  {"id":"double-charge","face":[563,112],"role":["Bank representative","银行客服"],"title":["Report a duplicate card charge","核对重复交易、区分待处理和已入账"],"quick":[[0,0],[4,1],[5,0]],"name":["Charged twice","信用卡重复扣款"],"scale":30,
+    "rounds":[
+    {"stage":["Issue","重复扣款"],"pins":[43,59,21],"ask":["What did you notice on your statement?","账单上有什么异常？"],"word":"statement","meaning":"账单","phrase":"charged twice","note":"同一笔消费被收了两次钱。","ipa":["ˈsteɪt.mənt"],
+      "choices":[
+        {"line":["I was charged twice for the same purchase.","同一笔消费被扣了两次。"],"reply":["Let's compare the entries.","我们对比两条记录。"],"match":["was","charged","twice","same","purchase"]},
+        {"line":["I see two identical charges.","我看到两笔相同的扣款。"],"reply":["I'll pull up the transactions.","我调出交易记录。"],"match":["see","two","identical","charges","i see two identical charges"]},
+        {"line":["I recognize the store, but not the second charge.","店名我认识，第二笔扣款我不认得。"],"reply":["Let's take a closer look.","我们仔细核对一下。"],"match":["recognize","store","but","not","second"]}
+      ]},
+    {"stage":["Amount","金额"],"pins":[57,43,59],"ask":["Are the amounts the same?","两笔金额一样吗？"],"word":"amounts","meaning":"金额","phrase":"each","note":"表示每一笔。","ipa":["əˈmaʊnts"],
+      "choices":[
+        {"line":["Yes, thirty dollars each.","一样，每笔三十美元。"],"reply":["I see both entries.","我看到两条记录了。"],"match":["yes","thirty","dollars","each","yes thirty dollars each"]},
+        {"line":["One is a few cents higher.","有一笔多了几美分。"],"reply":["I'll check the difference.","我核对一下差额。"],"match":["one","few","cents","higher","one is a few cents higher"]},
+        {"line":["Can we compare them with my receipt?","能跟我的收据对一下吗？"],"reply":["Let's look at the receipt.","我们看看收据。"],"match":["compare","them","receipt","can we compare them with my receipt"]}
+      ],
+      "variant":{"stage":["Merchant","商家"],"branch":2,"pins":[59,58,43],"ask":["How many times did you shop at that store?","您在那家店买了几次东西？"],"word":"store","meaning":"商店","phrase":"only once","note":"只有一次。","ipa":["stɔːr","stɔː"],
+      "choices":[
+        {"line":["Just once that day.","那天只买过一次。"],"reply":["I'll note one visit.","我记下一次到店。"],"match":["once","day","just once that day"]},
+        {"line":["I only placed one online order.","我只下过一笔网购订单。"],"reply":["Let's check the order details.","我们核对一下订单。"],"match":["only","placed","online","order","i only placed one online order"]},
+        {"line":["I have one receipt for that purchase.","那笔消费只有一张收据。"],"reply":["That'll help us compare.","方便我们对照。"],"match":["receipt","purchase","i have one receipt for that purchase"]}
+      ]}},
+    {"stage":["Status","交易状态"],"pins":[59,25,43],"ask":["Does either charge say pending?","有没有一笔显示待处理？"],"word":"pending","meaning":"待处理","phrase":"posted","note":"指交易已在账上正式记入。","ipa":["ˈpen.dɪŋ"],
+      "choices":[
+        {"line":["One is pending.","有一笔待处理。"],"reply":["Let's check that entry.","看看待处理的那笔。"],"match":["one","pending","one is pending"]},
+        {"line":["Both have posted.","两笔都入账了。"],"reply":["I see two posted charges.","我看到了两笔已入账交易。"],"match":["both","posted","both have posted"]},
+        {"line":["Where can I find the status?","在哪里看状态？"],"reply":["Open the transaction details.","打开交易详情。"],"match":["where","find","status","where can i find the status"]}
+      ]},
+    {"stage":["Receipt","核对凭证"],"pins":[58,43,25],"ask":["Do you still have the receipt?","您还留着收据吗？"],"word":"receipt","meaning":"收据","phrase":"itemized receipt","note":"分项收据。","ipa":["rɪˈsiːt"],
+      "choices":[
+        {"line":["I have the itemized receipt.","我有明细收据。"],"reply":["Let's compare the totals.","对一下总金额。"],"match":["itemized","receipt","i have the itemized receipt"]},
+        {"line":["I have an order confirmation instead.","我这儿有订单确认邮件。"],"reply":["We can review that.","我们可以核对那份记录。"],"match":["order","confirmation","instead","i have an order confirmation instead"]},
+        {"line":["I can't find it.","找不到了。"],"reply":["Let's note what you remember.","我们记下您还记得的情况。"],"match":["can't","find","i can't find it"]}
+      ],
+      "variant":{"stage":["Pending","待处理"],"branch":0,"pins":[59,43,57],"ask":["What would you like to know about the pending entry?","您想了解这条待处理记录的什么情况？"],"word":"entry","meaning":"记录","phrase":"temporary hold","note":"临时预授权占用。","ipa":["ˈen.tri"],
+      "choices":[
+        {"line":["Could it be a temporary hold?","会不会是临时预授权？"],"reply":["I'll check how it's listed.","我查一下记录类型。"],"match":["temporary","hold","could it be a temporary hold"]},
+        {"line":["When will the status change?","状态什么时候更新？"],"reply":["I'll see if there's an estimated date.","我看看有没有预计日期。"],"match":["when","will","status","change","when will the status change"]},
+        {"line":["What if both charges post?","如果两笔都入账呢？"],"reply":["Let's go over how to report that.","我说明一下这种情况怎么反馈。"],"match":["both","charges","post","what if both charges post"]}
+      ]}},
+    {"stage":["Request","提出请求"],"pins":[21,25,43],"ask":["How would you like to proceed?","您想怎么处理？"],"word":"proceed","meaning":"继续处理","phrase":"dispute a charge","note":"对一笔扣款提出异议。","ipa":["prəˈsiːd"],
+      "choices":[
+        {"line":["Can I dispute the second charge?","我可以对第二笔扣款提出异议吗？"],"reply":["Let's check the options for that transaction.","我查一下这笔交易的处理选项。"],"match":["dispute","second","can i dispute the second charge"]},
+        {"line":["Could you check whether it's a duplicate charge?","能帮我查一下是不是重复扣款吗？"],"reply":["I'll submit a review request.","我提交核查申请。"],"match":["check","whether","duplicate","could you check whether it's a duplicate charge"]},
+        {"line":["I'd like to know what happens next.","我想了解下一步。"],"reply":["Let's go over the next steps.","我们过一下后续流程。"],"match":["know","happens","next","i'd like to know what happens next"]}
+      ]},
+    {"stage":["Record","留存记录"],"pins":[58,59,21],"ask":["What would you like for your records?","您想留存什么记录？"],"word":"records","meaning":"留存资料","phrase":"reference number","note":"查询时用的业务编号。","ipa":["ˈrek.ɚdz","ˈrek.ɔːdz"],
+      "choices":[
+        {"line":["Could I get a reference number?","可以给我业务编号吗？"],"reply":["I'll include it in the summary.","我会写在摘要里。"],"match":["reference","number","could i get a reference number"]},
+        {"line":["Please send me a written summary.","请发给我书面摘要。"],"reply":["I'll send it to your secure inbox.","我发到您的站内信箱。"],"match":["send","written","summary","please send me a written summary"]},
+        {"line":["Where can I check for updates?","在哪查进展？"],"reply":["I'll show you where to find the messages.","我给您看消息入口。"],"match":["where","check","updates","where can i check for updates"]}
+      ]}
+  ]},
+  {"id":"clogged-toilet","role":["Property manager","物业经理"],"title":["Request a plumber and agree on access","说明堵塞、约维修、确认入户安排"],"quick":[[0,0],[3,0],[5,0]],"name":["Clogged toilet","马桶堵了"],
+    "rounds":[
+    {"stage":["Report","报修"],"pins":[61,65,69],"ask":["What's wrong in the bathroom?","浴室里出了什么问题？"],"word":"bathroom","meaning":"卫生间","phrase":"clogged","note":"管道、马桶堵住了。","ipa":["ˈbæθ.ruːm","ˈbɑːθ.ruːm"],
+      "choices":[
+        {"line":["The toilet is clogged.","马桶堵了。"],"reply":["I'm sorry. Let me log that.","抱歉，我来登记。"],"match":["clogged","the toilet is clogged"]},
+        {"line":["The toilet won't flush.","马桶冲不下去。"],"reply":["I'll open a repair request.","我开一张维修单。"],"match":["won't","flush","the toilet won't flush"]},
+        {"line":["Water is spilling onto the floor.","水正往地上溢。"],"reply":["I'll alert maintenance right away.","我马上通知维修人员。"],"match":["water","spilling","onto","floor","water is spilling onto the floor"]}
+      ]},
+    {"stage":["Details","具体情况"],"pins":[65,62,61],"ask":["What happened the last time you tried to flush?","上次冲水时是什么情况？"],"word":"flush","meaning":"冲水","phrase":"won't drain","note":"水排不下去。","ipa":["flʌʃ"],
+      "choices":[
+        {"line":["The bowl fills up and won't drain.","水满了却排不下去。"],"reply":["That helps me describe the issue.","我可以把问题写清楚了。"],"match":["bowl","fills","up","won't","drain"]},
+        {"line":["The handle doesn't do anything.","按把手没反应。"],"reply":["I'll note the handle issue.","我记下把手的问题。"],"match":["handle","doesn't","anything","the handle doesn't do anything"]},
+        {"line":["The water goes down very slowly.","水下得很慢。"],"reply":["I'll note the slow drain.","我记下排水缓慢。"],"match":["water","goes","down","very","slowly"]}
+      ],
+      "variant":{"stage":["Overflow","溢水"],"branch":2,"pins":[78,17,61],"ask":["Is it still overflowing?","现在还在往外溢吗？"],"word":"overflowing","meaning":"溢出","phrase":"still","note":"表示状况仍在持续。","ipa":["ˌoʊ.vɚˈfloʊ.ɪŋ","ˌəʊ.vəˈfləʊ.ɪŋ"],
+      "choices":[
+        {"line":["Yes, it's still overflowing.","还在溢。"],"reply":["I'm calling the on-call team now.","我正在联系值班人员。"],"match":["yes","still","overflowing","yes it's still overflowing"]},
+        {"line":["It stopped, but the floor is wet.","停了，但地上都是水。"],"reply":["I'll add that to the report.","我会在报修单里注明。"],"match":["stopped","but","floor","wet","it stopped but the floor is wet"]},
+        {"line":["I can't tell from here.","我在这儿看不清。"],"reply":["I'll have someone check.","我请人来查看。"],"match":["can't","tell","i can't tell from here"]}
+      ]}},
+    {"stage":["Impact","影响范围"],"pins":[61,21,1],"ask":["Is that your only bathroom?","这是您家唯一的卫生间吗？"],"word":"only","meaning":"唯一的","phrase":"out of order","note":"设备坏了，暂时无法使用。","ipa":["ˈoʊn.li","ˈəʊn.li"],
+      "choices":[
+        {"line":["Yes, and we can't use it.","对，现在用不了。"],"reply":["I'll flag that for the team.","我会重点说明。"],"match":["yes","can't","use","yes and we can't use it"]},
+        {"line":["We have another one upstairs.","楼上还有一间。"],"reply":["Thanks for clarifying.","谢谢说清楚。"],"match":["another","upstairs","we have another one upstairs"]},
+        {"line":["It's the only one on this floor.","这层就这一间。"],"reply":["I'll mention that.","我会注明。"],"match":["only","floor","it's the only one on this floor"]}
+      ]},
+    {"stage":["Visit","预约维修"],"pins":[61,65,69],"ask":["When can a plumber come by?","水管工什么时候方便上门？"],"word":"plumber","meaning":"水管工","phrase":"come by","note":"过来一趟。","ipa":["ˈplʌm.ɚ","ˈplʌm.ə"],
+      "choices":[
+        {"line":["Can you send a plumber today?","今天能派水管工来吗？"],"reply":["I'll check today's schedule.","我查一下今天的安排。"],"match":["send","plumber","today","can you send a plumber today"]},
+        {"line":["After four would be best.","四点以后最好。"],"reply":["I'll check the afternoon schedule.","我查下午的安排。"],"match":["after","four","best","after four would be best"]},
+        {"line":["Can they call before they come?","能来之前先打电话吗？"],"reply":["I'll add a call-ahead note.","我会备注提前联系。"],"match":["call","before","come","can they call before they come"]}
+      ],
+      "variant":{"stage":["Urgency","加急处理"],"branch":0,"pins":[61,62,78],"ask":["Would you like me to request an urgent visit?","要我申请加急上门吗？"],"word":"urgent","meaning":"紧急的","phrase":"as soon as possible","note":"尽快。","ipa":["ˈɝː.dʒənt","ˈɜː.dʒənt"],
+      "choices":[
+        {"line":["Yes, as soon as possible.","好的，越快越好。"],"reply":["I'll mark it urgent.","我会注明加急。"],"match":["yes","soon","possible","yes as soon as possible"]},
+        {"line":["What's the earliest opening?","最早什么时候能来？"],"reply":["I'll check with the dispatcher.","我跟调度确认。"],"match":["earliest","opening","what's the earliest opening"]},
+        {"line":["Could you check if anyone is on call?","能查一下有没有人值班吗？"],"reply":["I'll contact the duty manager.","我联系值班经理。"],"match":["check","anyone","call","could you check if anyone is on call"]}
+      ]}},
+    {"stage":["Access","入户安排"],"pins":[19,21,61],"ask":["Will someone be home to let them in?","有人在家开门吗？"],"word":"home","meaning":"在家","phrase":"let someone in","note":"给某人开门让他进来。","ipa":["hoʊm","həʊm"],
+      "choices":[
+        {"line":["I'll be there.","我会在家。"],"reply":["They'll knock when they arrive.","到了会敲门。"],"match":["i'll be there"]},
+        {"line":["My roommate can let them in.","我室友可以开门。"],"reply":["I'll put that in the notes.","我会备注。"],"match":["roommate","let","them","my roommate can let them in"]},
+        {"line":["Please don't enter unless I'm there.","我不在时请别进屋。"],"reply":["I'll tell them to wait for you.","我会告诉他们等您。"],"match":["don't","enter","unless","i'm","please don't enter unless i'm there"]}
+      ]},
+    {"stage":["Ticket","维修单"],"pins":[61,65,69],"ask":["I've created a work order. What would you like me to send?","维修单已建好，您需要我发什么？"],"word":"work order","meaning":"维修工单","phrase":"work order number","note":"后续询问维修进展时用的工单号。","ipa":["ˈwɝːk ˌɔːr.dɚ","ˈwɜːk ˌɔː.də"],
+      "choices":[
+        {"line":["Please text me the work order number.","请短信发我工单号。"],"reply":["I'll send it now.","我现在发。"],"match":["text","work","order","number","please text me the work order number"]},
+        {"line":["Can I get the arrival window?","能告诉我预计到达时段吗？"],"reply":["I'll send it once it's confirmed.","确认后发给您。"],"match":["arrival","window","can i get the arrival window"]},
+        {"line":["Who do I call if no one shows up?","如果没人来我该联系谁？"],"reply":["I'll include the maintenance desk number.","我会附上维修处电话。"],"match":["who","call","no","one","shows"]}
+      ]}
+  ]},
+  {"id":"no-heat","role":["Maintenance coordinator","维修协调员"],"title":["Report a heating problem","描述室温、预约上门、追问维修进展"],"quick":[[0,0],[4,0],[5,2]],"name":["No heat","暖气不工作"],
+    "rounds":[
+    {"stage":["Call","报修"],"pins":[1,3,35],"ask":["What seems to be the problem in your apartment?","公寓里出了什么问题？"],"word":"problem","meaning":"问题","phrase":"the heat isn't working","note":"在美国报修时可以直接说暖气不工作了。","ipa":["ˈprɑː.bləm","ˈprɒb.ləm"],
+      "choices":[
+        {"line":["The heat isn't working.","暖气不工作了。"],"reply":["I'm sorry to hear that.","很抱歉。"],"match":["isn't","working","the heat isn't working"]},
+        {"line":["The heat keeps cutting out.","暖气总是断断续续的。"],"reply":["I'll note that it cuts out.","我会注明间歇停暖。"],"match":["keeps","cutting","out","the heat keeps cutting out"]},
+        {"line":["It's freezing in my apartment.","我家里冷得要命。"],"reply":["Let's get the details down.","我来记录具体情况。"],"match":["freezing","apartment","it's freezing in my apartment"]}
+      ]},
+    {"stage":["Onset","时间"],"pins":[23,35,1],"ask":["When did you first notice it?","您最早什么时候发现的？"],"word":"notice","meaning":"注意到","phrase":"since last night","note":"从昨晚一直到现在。","ipa":["ˈnoʊ.tɪs","ˈnəʊ.tɪs"],
+      "choices":[
+        {"line":["It's been cold since last night.","从昨晚起就很冷。"],"reply":["I'll put down last night.","我记下昨晚。"],"match":["been","cold","since","last","night"]},
+        {"line":["This morning when I woke up.","今天早上醒来时。"],"reply":["This morning, got it.","今早，明白。"],"match":["morning","when","woke","up","this morning when i woke up"]},
+        {"line":["It started again today.","今天又出问题了。"],"reply":["I'll note that it's happened before.","我会注明这不是第一次。"],"match":["started","again","today","it started again today"]}
+      ],
+      "variant":{"stage":["Pattern","间歇故障"],"branch":1,"pins":[23,1,3],"ask":["How often does it cut out?","暖气隔多久停一次？"],"word":"cut out","meaning":"突然停止运转","phrase":"every few minutes","note":"每隔几分钟。","ipa":["ˈkʌt aʊt"],
+      "choices":[
+        {"line":["Every few minutes.","每几分钟就停一次。"],"reply":["I'll note the frequency.","我记一下频率。"],"match":["every","few","minutes","every few minutes"]},
+        {"line":["It only happens at night.","只在晚上这样。"],"reply":["That helps narrow it down.","这有助于缩小范围。"],"match":["only","happens","night","it only happens at night"]},
+        {"line":["There's no clear pattern.","没什么规律。"],"reply":["I'll describe it as intermittent.","我会写成间歇性故障。"],"match":["there's","no","clear","pattern","there's no clear pattern"]}
+      ]}},
+    {"stage":["Rooms","影响房间"],"pins":[1,35,5],"ask":["Which rooms are affected?","哪些房间受影响？"],"word":"rooms","meaning":"房间","phrase":"throughout the apartment","note":"整套公寓里。","ipa":["ruːmz"],
+      "choices":[
+        {"line":["It's cold throughout the apartment.","整个公寓都很冷。"],"reply":["I'll report the whole unit.","我会报整套房子的问题。"],"match":["cold","throughout","apartment","it's cold throughout the apartment"]},
+        {"line":["Just the living room.","只有客厅。"],"reply":["The living room, okay.","客厅，好的。"],"match":["living","room","just the living room"]},
+        {"line":["The bedroom is the coldest.","卧室最冷。"],"reply":["I'll ask them to check there first.","我请他们先看卧室。"],"match":["bedroom","coldest","the bedroom is the coldest"]}
+      ]},
+    {"stage":["Temperature","室温"],"pins":[23,35,3],"ask":["Do you know the indoor temperature?","您知道室内温度吗？"],"word":"temperature","meaning":"温度","phrase":"set to","note":"表示设定温度，reads表示显示的实际读数。","ipa":["ˈtem.prə.tʃɚ","ˈtem.prə.tʃə"],
+      "choices":[
+        {"line":["It's set to seventy, but it reads fifty-eight.","设定温度是华氏七十度，实际显示五十八度。"],"reply":["I'll write down both numbers.","我会记下两个温度。"],"match":["set","seventy","but","reads","fifty"]},
+        {"line":["The thermostat screen is blank.","温控器屏幕不亮。"],"reply":["I'll mention the display.","我会注明屏幕情况。"],"match":["thermostat","screen","blank","the thermostat screen is blank"]},
+        {"line":["I don't have a reading.","我没有读数。"],"reply":["That's okay.","没关系。"],"match":["don't","reading","i don't have a reading"]}
+      ],
+      "variant":{"stage":["Building","整栋情况"],"branch":0,"pins":[35,7,23],"ask":["Has anyone else in the building reported this?","楼里还有其他人反映吗？"],"word":"building","meaning":"楼房","phrase":"as far as I know","note":"据我所知。","ipa":["ˈbɪl.dɪŋ"],
+      "choices":[
+        {"line":["My neighbor has the same issue.","邻居家也一样。"],"reply":["I'll check for related reports.","我会查相关报修。"],"match":["neighbor","same","issue","my neighbor has the same issue"]},
+        {"line":["Not as far as I know.","据我所知没有。"],"reply":["Thanks for letting me know.","谢谢告知。"],"match":["not","far","know","not as far as i know"]},
+        {"line":["Could you check whether it's building-wide?","能查查是不是整栋楼都这样吗？"],"reply":["I'll contact the building manager.","我联系楼管。"],"match":["check","whether","building","wide","could you check whether it's building wide"]}
+      ]}},
+    {"stage":["Visit","上门时间"],"pins":[23,1,9],"ask":["When are you available for a visit?","您什么时候方便让人上门？"],"word":"available","meaning":"有空的","phrase":"time window","note":"预计到达的时间范围。","ipa":["əˈveɪ.lə.bəl"],
+      "choices":[
+        {"line":["Could someone come today?","今天能派人来吗？"],"reply":["I'll ask for the earliest slot.","我会申请最早的时段。"],"match":["someone","come","today","could someone come today"]},
+        {"line":["Can you give me a time window?","能给个到达时段吗？"],"reply":["I'll confirm that with the technician.","我跟维修人员确认。"],"match":["give","time","window","can you give me a time window"]},
+        {"line":["Please call before coming over.","上门前请打电话。"],"reply":["I'll add that request.","我会备注。"],"match":["call","before","coming","over","please call before coming over"]}
+      ]},
+    {"stage":["Update","跟进"],"pins":[23,35,1],"ask":["Your request is in. How should we follow up?","申请已提交，后续怎么跟您联系？"],"word":"follow up","meaning":"跟进","phrase":"keep me posted","note":"有进展请随时通知我。","ipa":["ˈfɑː.loʊ ʌp","ˈfɒl.əʊ ʌp"],
+      "choices":[
+        {"line":["Please keep me posted by text.","有进展请发短信。"],"reply":["We'll text you with updates.","我们会短信通知。"],"match":["keep","posted","by","text","please keep me posted by text"]},
+        {"line":["Could I get the request number?","能给我报修编号吗？"],"reply":["I'll send the reference number.","我发给您查询编号。"],"match":["request","number","could i get the request number"]},
+        {"line":["When should I expect a call back?","大概什么时候回电？"],"reply":["I'll ask the team for a callback time.","我帮您问回电时间。"],"match":["when","expect","call","back","when should i expect a call back"]}
+      ]}
+  ]},
+  {"id":"short-haircut","face":[395,87],"role":["Stylist","发型师"],"title":["Speak up before the stylist cuts more","及时叫停、说明长度、商量补救"],"quick":[[0,0],[4,1],[5,0]],"name":["Haircut too short","头发剪得太短"],"scale":22,
+    "rounds":[
+    {"stage":["Pause","及时叫停"],"pins":[21,15,29],"ask":["How's the length looking so far?","目前看起来长度怎么样？"],"word":"length","meaning":"长度","phrase":"a little shorter than I wanted","note":"委婉表示剪短了。","ipa":["leŋθ"],
+      "choices":[
+        {"line":["Could we stop for a second? It's too short.","能先停一下吗？太短了。"],"reply":["Of course. I'll stop here.","当然，我先停下。"],"match":["stop","second","too","short","could we stop for a second it's too short"]},
+        {"line":["That's shorter than I asked for.","这比我要求的短了。"],"reply":["I'm sorry. Let's take a look.","抱歉，我们一起看看。"],"match":["shorter","than","asked","that's shorter than i asked for"]},
+        {"line":["Please don't take any more off.","请不要再剪短了。"],"reply":["I'll put the scissors down.","我先放下剪刀。"],"match":["don't","take","more","off","please don't take any more off"]}
+      ]},
+    {"stage":["Area","指出部位"],"pins":[25,27,29],"ask":["Where does it look too short?","哪里看着太短了？"],"word":"short","meaning":"短的","phrase":"around the ears","note":"耳朵周围。","ipa":["ʃɔːrt","ʃɔːt"],
+      "choices":[
+        {"line":["The sides, especially around my ears.","两侧，特别是耳朵旁。"],"reply":["I see what you mean.","我明白了。"],"match":["sides","especially","around","ears","the sides especially around my ears"]},
+        {"line":["My bangs are too short.","刘海太短了。"],"reply":["Let's look at the front.","看看前面。"],"match":["bangs","too","short","my bangs are too short"]},
+        {"line":["It's shorter all over.","整体都短了。"],"reply":["I understand.","我理解。"],"match":["shorter","over","it's shorter all over"]}
+      ],
+      "variant":{"stage":["Mirror","看后面"],"branch":2,"pins":[31,29,13],"ask":["Would you like to see the back?","要看看后面吗？"],"word":"back","meaning":"后面","phrase":"hand mirror","note":"手持镜，方便看后脑勺。","ipa":["bæk"],
+      "choices":[
+        {"line":["Could you hold up the hand mirror?","能帮我举一下手持镜吗？"],"reply":["Here you go.","给您看。"],"match":["hold","up","hand","mirror","could you hold up the hand mirror"]},
+        {"line":["Could you show me both sides?","能让我看看两边吗？"],"reply":["I'll turn the chair.","我转一下椅子。"],"match":["show","both","sides","could you show me both sides"]},
+        {"line":["I can see enough from here.","我在这儿看得够清楚了。"],"reply":["All right.","好的。"],"match":["see","enough","i can see enough from here"]}
+      ]}},
+    {"stage":["Reference","对照要求"],"pins":[25,27,21],"ask":["What did you have in mind?","您原来想要什么效果？"],"word":"mind","meaning":"想法","phrase":"a trim","note":"稍微修剪，不想大幅改变长度。","ipa":["maɪnd"],
+      "choices":[
+        {"line":["I only wanted a trim.","我只想稍微修一下。"],"reply":["I'm sorry I took off too much.","抱歉我剪多了。"],"match":["only","trim","i only wanted a trim"]},
+        {"line":["I wanted it to reach my shoulders.","我想保留到肩膀的长度。"],"reply":["I see the difference.","我看到差别了。"],"match":["reach","shoulders","i wanted it to reach my shoulders"]},
+        {"line":["Let me show you the photo again.","我再给您看一下照片。"],"reply":["Let's compare it.","我们对照一下。"],"match":["let","show","photo","again","let me show you the photo again"]}
+      ]},
+    {"stage":["Finish","补救"],"pins":[33,35,74],"ask":["Could we try a different style without cutting it?","不再剪，换个造型试试好吗？"],"word":"style","meaning":"造型","phrase":"without cutting","note":"明确表示不再剪。","ipa":["staɪl"],
+      "choices":[
+        {"line":["Could you part it on the other side?","能换一边分缝吗？"],"reply":["Let's try that.","我们试试。"],"match":["part","other","side","could you part it on the other side"]},
+        {"line":["Can you show me how to style it at home?","能教我回家怎么打理吗？"],"reply":["I'll show you with the brush.","我用梳子演示。"],"match":["show","style","home","can you show me how to style it at home"]},
+        {"line":["I'd rather leave it as it is.","我还是想保持现在这样。"],"reply":["I won't change anything else.","我不再动了。"],"match":["rather","leave","i'd rather leave it as it is"]}
+      ],
+      "variant":{"stage":["Photo","参考照片"],"branch":2,"pins":[29,31,25],"ask":["What's the biggest difference from the photo?","跟照片相比最大的差别在哪儿？"],"word":"difference","meaning":"差别","phrase":"in the photo","note":"说照片里的样子。","ipa":["ˈdɪf.ə.rəns"],
+      "choices":[
+        {"line":["The layers in the photo are longer.","照片里的层次留得更长。"],"reply":["I see that.","我看到了。"],"match":["layers","longer","the layers in the photo are longer"]},
+        {"line":["The photo shows more length on top.","照片里头顶更长。"],"reply":["You're right about the length.","长度确实有差别。"],"match":["shows","more","length","top","the photo shows more length on top"]},
+        {"line":["I wanted a softer outline.","我想要更柔和的轮廓。"],"reply":["Thanks for explaining.","谢谢您说明。"],"match":["wanted","softer","outline","i wanted a softer outline"]}
+      ]}},
+    {"stage":["Options","协商"],"pins":[62,61,67],"ask":["How would you like us to handle this?","您希望我们怎么处理？"],"word":"handle","meaning":"处理","phrase":"make it right","note":"把事情补救好。","ipa":["ˈhæn.dəl"],
+      "choices":[
+        {"line":["Could I speak to the manager?","我能跟经理谈谈吗？"],"reply":["I'll ask the manager to come over.","我请经理过来。"],"match":["speak","manager","could i speak to the manager"]},
+        {"line":["Would you consider a partial refund?","可以考虑退一部分钱吗？"],"reply":["I'll check what we can offer.","我问问能怎么处理。"],"match":["consider","partial","refund","would you consider a partial refund"]},
+        {"line":["Could we arrange a follow-up visit?","可以安排之后再来看看吗？"],"reply":["I'll check the calendar.","我查一下日程。"],"match":["arrange","follow","up","visit","could we arrange a follow up visit"]}
+      ]},
+    {"stage":["Notes","下次备注"],"pins":[67,66,62],"ask":["What should I put in your client notes?","我在您的顾客档案里备注什么？"],"word":"notes","meaning":"备注","phrase":"check with me first","note":"先征求我同意。","ipa":["noʊts","nəʊts"],
+      "choices":[
+        {"line":["Please check with me before cutting.","下次动剪刀前请先跟我确认。"],"reply":["I'll put that in writing.","我会写清楚。"],"match":["check","before","cutting","please check with me before cutting"]},
+        {"line":["Please note that I'm growing it out.","请注明我正在留长头发。"],"reply":["I'll add that.","我会记上。"],"match":["note","i'm","growing","out","please note that i'm growing it out"]},
+        {"line":["Please have the manager call me.","请让经理给我回电。"],"reply":["I'll pass that on.","我会转达。"],"match":["manager","call","please have the manager call me"]}
+      ]}
+  ]},
+  {"id":"lost-bag","face":[74,176],"role":["Baggage agent","行李服务员"],"title":["Report a missing checked bag","描述箱子、提供行李牌、登记送达地址"],"quick":[[0,0],[4,1],[5,0]],"name":["Missing luggage","托运行李没到"],"scale":22,
+    "rounds":[
+    {"stage":["Baggage","说明情况"],"pins":[49,41,21],"ask":["What happened at baggage claim?","在行李提取处遇到什么问题了？"],"word":"claim","meaning":"提取","phrase":"baggage claim","note":"机场提取托运行李的地方。","ipa":["kleɪm"],
+      "choices":[
+        {"line":["My suitcase never came out.","我的行李箱一直没出来。"],"reply":["Let's track it down.","我们来查一下。"],"match":["suitcase","never","came","out","my suitcase never came out"]},
+        {"line":["One of my two bags is missing.","托运的两件里有一件没到。"],"reply":["I'll note that one bag is missing.","我记下一件未到。"],"match":["one","two","bags","missing","one of my two bags is missing"]},
+        {"line":["I think someone took my bag by mistake.","可能有人错拿了我的包。"],"reply":["Let's check the details.","我们核对一下。"],"match":["think","someone","took","bag","by"]}
+      ]},
+    {"stage":["Route","航班"],"pins":[1,3,9],"ask":["Which flight were you on?","您乘坐哪趟航班？"],"word":"flight","meaning":"航班","phrase":"flew in from","note":"从某地飞来。","ipa":["flaɪt"],
+      "choices":[
+        {"line":["I flew in from Seattle.","我从西雅图飞来。"],"reply":["Let's check the arrivals.","我们查一下到达记录。"],"match":["flew","seattle","i flew in from seattle"]},
+        {"line":["Here's my boarding pass.","这是我的登机牌。"],"reply":["I see your flight number.","我看到航班号了。"],"match":["here's","boarding","pass","here's my boarding pass"]},
+        {"line":["I changed planes in Denver.","我在丹佛转机。"],"reply":["I'll check both flights.","我查两段航班。"],"match":["changed","planes","denver","i changed planes in denver"]}
+      ],
+      "variant":{"stage":["Mix-up","拿错行李"],"branch":2,"pins":[49,45,41],"ask":["Is there a similar bag left on the belt?","传送带上剩了个很像的箱子吗？"],"word":"bag","meaning":"行李","phrase":"by mistake","note":"不小心弄错。","ipa":["bæɡ"],
+      "choices":[
+        {"line":["Yes, but the tag isn't mine.","是的，但标签不是我的。"],"reply":["Thanks for checking the tag.","谢谢核对标签。"],"match":["yes","tag","isn't","yes but the tag isn't mine"]},
+        {"line":["The color matches, but the size is different.","颜色一样，尺寸不对。"],"reply":["I'll note the size difference.","我会记下尺寸差异。"],"match":["color","matches","size","different","the color matches but the size is different"]},
+        {"line":["No, the belt is empty.","没有，传送带空了。"],"reply":["Let's check the scan history.","我们查一下扫描记录。"],"match":["no","belt","empty","no the belt is empty"]}
+      ]}},
+    {"stage":["Tag","行李凭条"],"pins":[23,21,62],"ask":["Do you have your baggage tag receipt?","还有托运行李凭条吗？"],"word":"tag","meaning":"标签","phrase":"claim check","note":"也可指领取托运行李用的凭条。","ipa":["tæɡ"],
+      "choices":[
+        {"line":["It's stuck to my boarding pass.","粘在登机牌上。"],"reply":["I can read the number.","我看到编号了。"],"match":["stuck","boarding","pass","it's stuck to my boarding pass"]},
+        {"line":["I took a picture of it.","我拍过照片。"],"reply":["That helps.","这很有用。"],"match":["took","picture","i took a picture of it"]},
+        {"line":["I can't find it.","我找不到了。"],"reply":["Let's try your booking reference.","我们用预订编号查。"],"match":["can't","find","i can't find it"]}
+      ]},
+    {"stage":["Description","描述外观"],"pins":[49,45,47],"ask":["What does the suitcase look like?","箱子长什么样？"],"word":"suitcase","meaning":"行李箱","phrase":"hard-shell suitcase","note":"硬壳行李箱。","ipa":["ˈsuːt.keɪs"],
+      "choices":[
+        {"line":["It's a navy hard-shell suitcase.","深蓝色硬壳箱。"],"reply":["I'll enter that description.","我会录入描述。"],"match":["navy","hard","shell","suitcase","it's a navy hard shell suitcase"]},
+        {"line":["It has a yellow ribbon on the handle.","提手上系了黄丝带。"],"reply":["That's easy to spot.","这个很好辨认。"],"match":["yellow","ribbon","handle","it has a yellow ribbon on the handle"]},
+        {"line":["It's a black duffel with a red strap.","黑色旅行包，红色背带。"],"reply":["Thanks for the details.","谢谢说明细节。"],"match":["black","duffel","red","strap","it's a black duffel with a red strap"]}
+      ],
+      "variant":{"stage":["Lookup","替代查询"],"branch":2,"pins":[62,23,25],"ask":["Where can we find your booking reference?","能在哪儿找到预订编号？"],"word":"reference","meaning":"编号","phrase":"booking reference","note":"订票确认信息中的预订编号。","ipa":["ˈref.ə.rəns"],
+      "choices":[
+        {"line":["It's in my confirmation email.","在确认邮件里。"],"reply":["Let's use that.","就用这个查。"],"match":["confirmation","email","it's in my confirmation email"]},
+        {"line":["Can you look it up by name?","能按姓名查询吗？"],"reply":["I'll check the passenger list.","我核对一下旅客名单。"],"match":["look","up","by","name","can you look it up by name"]},
+        {"line":["Here's the airline app.","我打开航空公司应用了。"],"reply":["I'll show you where to look.","我指给您看。"],"match":["here's","airline","app","here's the airline app"]}
+      ]}},
+    {"stage":["Delivery","送达"],"pins":[62,21,49],"ask":["Where should we deliver the bag if we find it?","找到行李后送到哪里？"],"word":"deliver","meaning":"送达","phrase":"I'm staying at…","note":"说明暂住地点。","ipa":["dɪˈlɪv.ɚ","dɪˈlɪv.ə"],
+      "choices":[
+        {"line":["I'm staying at a hotel downtown.","我住在市中心酒店。"],"reply":["Let's record the hotel address.","我们记一下酒店地址。"],"match":["staying","hotel","downtown","i'm staying at a hotel downtown"]},
+        {"line":["Can I pick it up here?","我能来这里取吗？"],"reply":["I'll note airport pickup.","我备注机场自取。"],"match":["pick","up","can i pick it up here"]},
+        {"line":["I'm moving hotels tomorrow.","我明天换酒店。"],"reply":["I'll note both dates.","我会标注两个日期。"],"match":["moving","hotels","tomorrow","i'm moving hotels tomorrow"]}
+      ]},
+    {"stage":["Tracking","追踪"],"pins":[25,62,21],"ask":["I've filed a delayed baggage report. What do you need next?","行李延误报告已登记，还需要什么？"],"word":"report","meaning":"报告","phrase":"file a report","note":"正式登记问题。","ipa":["rɪˈpɔːrt","rɪˈpɔːt"],
+      "choices":[
+        {"line":["Could I have the report number?","能给我报告编号吗？"],"reply":["It's on this copy.","在这份副本上。"],"match":["report","number","could i have the report number"]},
+        {"line":["How do I track my bag?","怎么查行李进度？"],"reply":["I'll send the tracking link.","我把跟踪链接发给您。"],"match":["track","bag","how do i track my bag"]},
+        {"line":["Who should I ask about essential purchases?","生活必需品开销该咨询谁？"],"reply":["I'll give you the baggage team's contact details.","我给您行李服务部门的联系方式。"],"match":["who","ask","about","essential","purchases"]}
+      ]}
+  ]},
+  {"id":"canceled-flight","role":["Airline agent","航空公司客服"],"title":["Find another way to get there","确认航班取消、比较改签和退款、处理转机"],"quick":[[0,0],[2,0],[5,1]],"name":["Canceled flight","航班取消了"],
+    "rounds":[
+    {"stage":["Cancellation","确认取消"],"pins":[1,3,33],"ask":["What does your flight notification say?","航班通知上怎么写的？"],"word":"notification","meaning":"通知","phrase":"got canceled","note":"口语里表示被取消了。","ipa":["ˌnoʊ.tə.fəˈkeɪ.ʃən","ˌnəʊ.tə.fəˈkeɪ.ʃən"],
+      "choices":[
+        {"line":["My flight just got canceled.","我的航班刚被取消。"],"reply":["I'll check your booking.","我查一下您的预订。"],"match":["flight","got","my flight just got canceled"]},
+        {"line":["The board says canceled. Is that right?","显示屏写着取消了，是真的吗？"],"reply":["Yes, this flight was canceled.","是的，这趟航班取消了。"],"match":["board","says","the board says canceled is that right"]},
+        {"line":["I'm going to miss my connection.","我要赶不上转机了。"],"reply":["Let's look at the whole trip.","我们看一下全程安排。"],"match":["i'm","going","miss","connection","i'm going to miss my connection"]}
+      ]},
+    {"stage":["Timing","时间要求"],"pins":[1,35,62],"ask":["When do you need to arrive?","您最迟什么时候要到？"],"word":"arrive","meaning":"到达","phrase":"by tomorrow morning","note":"最迟明天早上。","ipa":["əˈraɪv"],
+      "choices":[
+        {"line":["I need to get there tonight.","我今晚就得赶到。"],"reply":["I'll check today's departures.","我查今天的航班。"],"match":["tonight","i need to get there tonight"]},
+        {"line":["By tomorrow morning.","最迟明天早上。"],"reply":["Let's check overnight options.","看看夜间的航班。"],"match":["by","tomorrow","morning","by tomorrow morning"]},
+        {"line":["My dates are flexible.","日期可以调整。"],"reply":["That gives us more options.","那可选的航班就多些。"],"match":["dates","flexible","my dates are flexible"]}
+      ],
+      "variant":{"stage":["Connection","转机"],"branch":2,"pins":[3,9,62],"ask":["Is the connecting flight on the same booking?","转机航段在同一笔预订里吗？"],"word":"booking","meaning":"预订","phrase":"connecting flight","note":"转机时要搭乘的下一班飞机。","ipa":["ˈbʊk.ɪŋ"],
+      "choices":[
+        {"line":["Yes, both flights are on one ticket.","是的，两段在一张票上。"],"reply":["I'll check both legs.","我查两个航段。"],"match":["yes","both","flights","one","ticket"]},
+        {"line":["I booked them separately.","分开订的。"],"reply":["I'll start with this flight.","我先查这趟航班。"],"match":["booked","them","separately","i booked them separately"]},
+        {"line":["Could you check my itinerary?","能看一下我的行程单吗？"],"reply":["Let's look at it together.","一起看一下。"],"match":["check","itinerary","could you check my itinerary"]}
+      ]}},
+    {"stage":["Choice","选择方案"],"pins":[21,25,33],"ask":["Would you like to rebook or ask about a refund?","想改签还是咨询退款？"],"word":"rebook","meaning":"改签","phrase":"next available flight","note":"最早还有座位的航班。","ipa":["ˌriːˈbʊk"],
+      "choices":[
+        {"line":["Please put me on the next available flight.","请帮我改到最早有座位的航班。"],"reply":["I'll check for seats.","我查一下空位。"],"match":["put","next","available","flight","please put me on the next available flight"]},
+        {"line":["What are my refund options?","有哪些退款方式？"],"reply":["Let's review the fare details.","我们看一下票价条款。"],"match":["refund","options","what are my refund options"]},
+        {"line":["Could I fly from another airport?","可以从另一个机场走吗？"],"reply":["I'll check nearby airports.","我查一下附近的机场。"],"match":["fly","another","airport","could i fly from another airport"]}
+      ]},
+    {"stage":["Options","比较航班"],"pins":[1,3,9],"ask":["Would you consider a flight with a layover?","能接受中途转机的航班吗？"],"word":"layover","meaning":"中途停留","phrase":"nonstop","note":"中途不停站的航班。","ipa":["ˈleɪ.oʊ.vɚ","ˈleɪ.əʊ.və"],
+      "choices":[
+        {"line":["How long is the layover?","中间要等多久？"],"reply":["About two hours on this route.","这个方案大约两小时。"],"match":["long","layover","how long is the layover"]},
+        {"line":["I'd prefer a nonstop flight.","我更想要直飞。"],"reply":["I'll check the nonstop flights.","我查直飞航班。"],"match":["prefer","nonstop","flight","i'd prefer a nonstop flight"]},
+        {"line":["Please check the arrival time first.","请先帮我看一下抵达时间。"],"reply":["I'll compare arrival times.","我对比一下。"],"match":["check","arrival","time","first","please check the arrival time first"]}
+      ],
+      "variant":{"stage":["Refund","退款细节"],"branch":1,"pins":[25,62,21],"ask":["Which refund detail would you like to check?","您想核实退款的哪个细节？"],"word":"refund","meaning":"退款","phrase":"travel credit","note":"用于之后订票的旅行额度。","ipa":["ˈriː.fʌnd"],
+      "choices":[
+        {"line":["Is that a refund or a travel credit?","这是退款还是旅行额度？"],"reply":["I'll check the exact wording.","我核对具体措辞。"],"match":["refund","travel","credit","is that a refund or a travel credit"]},
+        {"line":["Can it go back to my original card?","能退回原来付款的卡吗？"],"reply":["I'll check the payment options.","我查下退款途径。"],"match":["back","original","card","can it go back to my original card"]},
+        {"line":["Would that cancel my return flight too?","那样连回程也会取消吗？"],"reply":["Let's check before changing anything.","先确认清楚再操作。"],"match":["cancel","return","flight","too","would that cancel my return flight too"]}
+      ]}},
+    {"stage":["Bags","托运行李"],"pins":[49,41,27],"ask":["Did you check any bags?","有托运行李吗？"],"word":"check","meaning":"托运","phrase":"check a bag","note":"这里的 check 是托运。","ipa":["tʃek"],
+      "choices":[
+        {"line":["Yes, where should I collect them?","有，我该去哪儿取？"],"reply":["I'll confirm the pickup location.","我确认一下提取地点。"],"match":["yes","where","collect","them","yes where should i collect them"]},
+        {"line":["Can my bag be transferred to another flight?","行李能转到另一趟航班吗？"],"reply":["I'll check with baggage services.","我问下行李服务部门。"],"match":["bag","transferred","another","flight","can my bag be transferred to another flight"]},
+        {"line":["I only have a carry-on.","我只有随身行李。"],"reply":["Thanks for confirming.","谢谢确认。"],"match":["only","carry","i only have a carry on"]}
+      ]},
+    {"stage":["Confirm","最后确认"],"pins":[62,33,25],"ask":["What would you like me to confirm in writing?","哪些内容需要书面确认？"],"word":"confirm","meaning":"确认","phrase":"before I decide","note":"做决定之前先核实。","ipa":["kənˈfɝːm","kənˈfɜːm"],
+      "choices":[
+        {"line":["Please send the revised itinerary.","请发我更改后的行程单。"],"reply":["I'll send you the latest itinerary.","我把最新行程发给您。"],"match":["send","revised","itinerary","please send the revised itinerary"]},
+        {"line":["I'd like written confirmation of the cancellation.","我想要航班取消的书面证明。"],"reply":["I'll send a cancellation notice.","我发一份取消通知。"],"match":["written","confirmation","cancellation","i'd like written confirmation of the cancellation"]},
+        {"line":["Could I review the options before I decide?","能先看一下方案再决定吗？"],"reply":["I'll send the options without making changes.","我先发方案，暂时不改票。"],"match":["review","options","before","decide","could i review the options before i decide"]}
+      ]}
+  ]},
+  {"id":"price-check","face":[833,214],"role":["Cashier","收银员"],"title":["Check a price and ask for a correction","指出价差、核对促销、索取更正小票"],"quick":[[0,0],[3,2],[5,0]],"name":["Wrong price at checkout","结账价格不对"],"scale":22,
+    "rounds":[
+    {"stage":["Issue","发现价差"],"pins":[61,67,80],"ask":["Did something ring up at the wrong price?","有商品结账时价格不对吗？"],"word":"price","meaning":"价格","phrase":"ring up","note":"指收银机扫出来的价格。","ipa":["praɪs"],
+      "choices":[
+        {"line":["This rang up higher than the shelf price.","这件结账比货架标价贵。"],"reply":["Let's compare the prices.","我们核对一下价格。"],"match":["rang","up","higher","than","shelf"]},
+        {"line":["I think I was charged twice for the milk.","牛奶好像扫了两次。"],"reply":["I'll check the two entries.","我核对这两条记录。"],"match":["think","was","charged","twice","milk"]},
+        {"line":["The discount didn't come off.","折扣没有减掉。"],"reply":["Let's check the promotion.","我查一下促销。"],"match":["discount","didn't","come","off","the discount didn't come off"]}
+      ]},
+    {"stage":["Shelf","查看标价"],"pins":[80,15,27],"ask":["What did the shelf tag say?","货架价签上写的是什么？"],"word":"tag","meaning":"价签","phrase":"two for five","note":"两件共五美元。","ipa":["tæɡ"],
+      "choices":[
+        {"line":["It said two for five dollars.","写着两件五美元。"],"reply":["I'll check the offer.","我查一下活动。"],"match":["two","five","dollars","it said two for five dollars"]},
+        {"line":["The sign said three ninety-nine.","标牌上写着三美元九十九美分。"],"reply":["I'll verify the shelf price.","我核对下标价。"],"match":["sign","three","ninety","nine","the sign said three ninety nine"]},
+        {"line":["I have a photo of the tag.","我拍了价签照片。"],"reply":["Let's take a look.","我看一下。"],"match":["photo","tag","i have a photo of the tag"]}
+      ],
+      "variant":{"stage":["Quantity","核对数量"],"branch":1,"pins":[70,64,61],"ask":["How many cartons of milk did you buy?","买了几盒牛奶？"],"word":"milk","meaning":"牛奶","phrase":"only one","note":"强调实际只买了一件。","ipa":["mɪlk"],
+      "choices":[
+        {"line":["Just one. It shows up twice.","只买一盒，小票上有两条。"],"reply":["I'll check the duplicate scan.","我核对重复扫描。"],"match":["one","shows","up","twice","just one it shows up twice"]},
+        {"line":["Two, but they're different sizes.","两盒，但大小不一样。"],"reply":["Let's compare the barcodes.","我们比对条码。"],"match":["two","but","they're","different","sizes"]},
+        {"line":["Can we count what's in the cart?","能数数车里的东西吗？"],"reply":["Let's check together.","我们一起核对。"],"match":["count","cart","can we count what's in the cart"]}
+      ]}},
+    {"stage":["Payment","付款状态"],"pins":[63,61,62],"ask":["Have you already paid?","您已经付款了吗？"],"word":"paid","meaning":"已付款","phrase":"before you charge me","note":"扣款之前。","ipa":["peɪd"],
+      "choices":[
+        {"line":["Not yet. Can you fix it before I pay?","还没，能改好我再付吗？"],"reply":["I'll pause the transaction.","我先暂停这笔结账。"],"match":["not","fix","before","pay","not yet can you fix it before i pay"]},
+        {"line":["Yes, here's the receipt.","付了，这是小票。"],"reply":["Let's compare it with the register.","我们对下收银记录。"],"match":["yes","here's","receipt","yes here's the receipt"]},
+        {"line":["I haven't tapped my card yet.","我还没刷卡。"],"reply":["I'll hold the sale.","我先暂停结账。"],"match":["haven't","tapped","card","i haven't tapped my card yet"]}
+      ]},
+    {"stage":["Verify","核实商品"],"pins":[64,80,67],"ask":["Can I scan the barcode again to check?","可以再扫一下条码核实吗？"],"word":"barcode","meaning":"条形码","phrase":"price check","note":"指查询商品价格。","ipa":["ˈbɑːr.koʊd","ˈbɑː.kəʊd"],
+      "choices":[
+        {"line":["Sure, here's the item.","好，商品在这里。"],"reply":["I'll use the price check screen.","我用查价界面。"],"match":["sure","here's","item","sure here's the item"]},
+        {"line":["Will that charge me for it again?","这样会再算一件吗？"],"reply":["I'm just checking the price.","我只是在查价。"],"match":["will","charge","again","will that charge me for it again"]},
+        {"line":["Can someone check the shelf too?","能请人也看一下货架吗？"],"reply":["I'll ask a coworker.","我请同事去看。"],"match":["someone","check","shelf","too","can someone check the shelf too"]}
+      ],
+      "variant":{"stage":["Difference","退差价"],"branch":1,"pins":[61,62,63],"ask":["I see the difference. How would you like to handle it?","看到差额了，您希望怎么处理？"],"word":"difference","meaning":"差额","phrase":"refund the difference","note":"退还差价。","ipa":["ˈdɪf.ə.rəns"],
+      "choices":[
+        {"line":["Could you refund the difference?","能退差价吗？"],"reply":["I'll request the adjustment.","我来申请更正。"],"match":["refund","difference","could you refund the difference"]},
+        {"line":["Could you put it back on my card?","可以退到我卡上吗？"],"reply":["I'll check the original payment.","我核实一下原付款方式。"],"match":["put","back","card","could you put it back on my card"]},
+        {"line":["Could you show me the calculation?","能让我看看怎么算的吗？"],"reply":["Let's go through the numbers.","我们逐项看金额。"],"match":["show","calculation","could you show me the calculation"]}
+      ]}},
+    {"stage":["Total","核对总价"],"pins":[61,65,67],"ask":["Here's the corrected total. Does that look right?","这是更正后的总价，对吗？"],"word":"total","meaning":"总价","phrase":"go over it again","note":"再核对一次。","ipa":["ˈtoʊ.təl","ˈtəʊ.təl"],
+      "choices":[
+        {"line":["Yes, that looks right.","对，这下对了。"],"reply":["Great.","好。"],"match":["yes","looks","yes that looks right"]},
+        {"line":["Could we go over it again?","能再核对一次吗？"],"reply":["I'll go through it with you.","我和您一起看。"],"match":["over","again","could we go over it again"]},
+        {"line":["Can you show me the adjustment?","能指出更正的那一项吗？"],"reply":["It's on this line.","在这一行。"],"match":["show","adjustment","can you show me the adjustment"]}
+      ]},
+    {"stage":["Receipt","索取小票"],"pins":[61,65,68],"ask":["Do you want a new receipt?","您要新的小票吗？"],"word":"receipt","meaning":"收据","phrase":"corrected receipt","note":"更正后的小票。","ipa":["rɪˈsiːt"],
+      "choices":[
+        {"line":["Yes, a corrected receipt, please.","要，请给我更正后的小票。"],"reply":["I'll print it now.","我现在打印。"],"match":["yes","corrected","receipt","yes a corrected receipt please"]},
+        {"line":["Can I have both copies?","两份凭证都能给我吗？"],"reply":["I'll get those for you.","我拿给您。"],"match":["both","copies","can i have both copies"]},
+        {"line":["No thanks, that clears it up.","不用了，已经弄清楚了。"],"reply":["Thanks for pointing it out.","谢谢您指出来。"],"match":["no","clears","up","no thanks that clears it up"]}
+      ]}
+  ]},
+  {"id":"noisy-neighbor","role":["Neighbor","邻居"],"title":["Ask a neighbor to keep it down","礼貌说明噪声、商量安静时段、约定联系办法"],"quick":[[0,1],[3,0],[5,1]],"name":["Noisy neighbor","邻居半夜太吵"],
+    "rounds":[
+    {"stage":["Opener","礼貌开口"],"pins":[1,11,59],"ask":["Hey, is everything okay?","嗨，怎么了？"],"word":"everything","meaning":"一切","phrase":"Sorry to bother you","note":"礼貌打扰对方时的开场白。","ipa":["ˈev.ri.θɪŋ"],
+      "choices":[
+        {"line":["Sorry to bother you. Could you keep it down a bit?","不好意思打扰了，能小声一点吗？"],"reply":["I didn't realize you could hear us.","我没想到你们能听到。"],"match":["sorry","bother","keep","down","bit"]},
+        {"line":["The music is keeping me up.","音乐吵得我睡不着。"],"reply":["I'm sorry about that.","真抱歉。"],"match":["music","keeping","up","the music is keeping me up"]},
+        {"line":["Can I talk to you about the noise last night?","能说说昨晚的噪声吗？"],"reply":["Sure, thanks for letting me know.","当然，谢谢你告诉我。"],"match":["talk","about","noise","last","night"]}
+      ]},
+    {"stage":["Sound","声音来源"],"pins":[11,1,47],"ask":["What kind of noise can you hear?","您能听到什么声音？"],"word":"noise","meaning":"噪声","phrase":"sound carries","note":"声音会传到很远。","ipa":["nɔɪz"],
+      "choices":[
+        {"line":["I can hear people talking outside.","能听到外面聊天声。"],"reply":["Sound really carries out here.","这里声音确实传得远。"],"match":["people","talking","outside","i can hear people talking outside"]},
+        {"line":["It sounds like furniture moving.","听着像搬家具。"],"reply":["We were moving some chairs.","我们刚才挪了几把椅子。"],"match":["sounds","furniture","moving","it sounds like furniture moving"]},
+        {"line":["I hear a steady thumping sound.","一直有咚咚的声音。"],"reply":["I'll check where that's coming from.","我去看看声音从哪儿来。"],"match":["steady","thumping","sound","i hear a steady thumping sound"]}
+      ],
+      "variant":{"stage":["Bass","音乐低音"],"branch":1,"pins":[1,2,11],"ask":["Is it the bass or the overall volume?","是低音还是整体音量？"],"word":"bass","meaning":"低音","phrase":"turn it down","note":"把音量调低。","ipa":["beɪs"],
+      "choices":[
+        {"line":["Mostly the bass. I can feel it through the wall.","主要是低音，隔着墙都能感觉到。"],"reply":["I'll turn the bass down.","我调低音。"],"match":["mostly","bass","feel","through","wall"]},
+        {"line":["It's the whole song.","整首歌都听得见。"],"reply":["I'll lower the volume.","我调小音量。"],"match":["whole","song","it's the whole song"]},
+        {"line":["Could you use headphones?","能戴耳机吗？"],"reply":["I can switch to headphones.","我可以改戴耳机。"],"match":["use","headphones","could you use headphones"]}
+      ]}},
+    {"stage":["Timing","时间"],"pins":[2,11,14],"ask":["When is it most noticeable?","什么时候最明显？"],"word":"noticeable","meaning":"明显的","phrase":"after midnight","note":"午夜过后。","ipa":["ˈnoʊ.tə.sə.bəl","ˈnəʊ.tə.sə.bəl"],
+      "choices":[
+        {"line":["Usually after midnight.","通常是半夜十二点以后。"],"reply":["I didn't realize it was that late.","没注意已经那么晚了。"],"match":["usually","after","midnight","usually after midnight"]},
+        {"line":["It started around ten last night.","昨晚十点左右开始的。"],"reply":["I remember that.","我想起来了。"],"match":["started","around","ten","last","night"]},
+        {"line":["It's been happening most nights.","最近大多数晚上都有。"],"reply":["I'll pay more attention.","我会多注意。"],"match":["been","happening","most","nights","it's been happening most nights"]}
+      ]},
+    {"stage":["Request","商量办法"],"pins":[11,1,59],"ask":["What would help tonight?","今晚怎么做会好一点？"],"word":"help","meaning":"有帮助","phrase":"Would you mind…","note":"后接动词的 ing 形式来提出请求。","ipa":["help"],
+      "choices":[
+        {"line":["Would you mind keeping it down after ten?","十点后能小声一点吗？"],"reply":["We'll keep it down after ten.","十点后我们会小声点。"],"match":["mind","keeping","down","after","ten"]},
+        {"line":["Could you close the windows?","能把窗户关上吗？"],"reply":["I'll close them.","我会关上。"],"match":["close","windows","could you close the windows"]},
+        {"line":["Could we keep the patio quiet tonight?","今晚能让露台安静点吗？"],"reply":["We'll stay inside.","我们会留在屋里。"],"match":["keep","patio","quiet","tonight","could we keep the patio quiet tonight"]}
+      ],
+      "variant":{"stage":["Pattern","反复发生"],"branch":2,"pins":[1,2,45],"ask":["Has this been going on for long?","这种情况持续很久了吗？"],"word":"long","meaning":"长时间","phrase":"for the past week","note":"过去一周以来。","ipa":["lɔːŋ","lɒŋ"],
+      "choices":[
+        {"line":["For the past week.","有一周了。"],"reply":["I'm sorry it's gone on that long.","抱歉持续了这么久。"],"match":["past","week","for the past week"]},
+        {"line":["Mostly on weekends lately.","最近主要是周末。"],"reply":["We'll keep weekends quieter.","周末我们会小点声。"],"match":["mostly","weekends","lately","mostly on weekends lately"]},
+        {"line":["Could we agree on a quiet time?","能商量个安静时段吗？"],"reply":["Let's keep it down after ten.","十点后我们会小声点。"],"match":["agree","quiet","time","could we agree on a quiet time"]}
+      ]}},
+    {"stage":["Contact","再次联系"],"pins":[1,11,13],"ask":["If it happens again, how should we handle it?","如果再发生怎么办？"],"word":"again","meaning":"再次","phrase":"let you know","note":"告诉你一声。","ipa":["əˈɡen"],
+      "choices":[
+        {"line":["Can I text you?","能给你发短信吗？"],"reply":["Yes, send me a message.","好，给我发消息。"],"match":["text","can i text you"]},
+        {"line":["I'll let you know the next morning.","我第二天早上会告诉你。"],"reply":["That works.","可以。"],"match":["let","know","next","morning","i'll let you know the next morning"]},
+        {"line":["Could you ask your guests to keep it down, too?","能请你的客人也小声一点吗？"],"reply":["I'll remind everyone.","我会提醒大家。"],"match":["ask","guests","keep","down","too"]}
+      ]},
+    {"stage":["Close","友好收尾"],"pins":[1,11,21],"ask":["Thanks for telling me. Anything else?","谢谢告诉我，还有别的吗？"],"word":"else","meaning":"其他的","phrase":"I appreciate it","note":"表示感谢对方的配合。","ipa":["els"],
+      "choices":[
+        {"line":["That's all. I really appreciate it.","没有了，真的谢谢你。"],"reply":["Thanks for coming over.","谢谢你过来沟通。"],"match":["really","appreciate","that's all i really appreciate it"]},
+        {"line":["Let me know if we're ever too loud, too.","如果我们也太吵，你也告诉我。"],"reply":["Will do.","一定。"],"match":["let","know","we're","ever","too"]},
+        {"line":["Thanks for understanding.","谢谢理解。"],"reply":["Have a good night.","晚安。"],"match":["understanding","thanks for understanding"]}
+      ]}
   ]}
 ];

@@ -119,12 +119,17 @@ function panoramaLink(){
   return `<div class="practiceLinks"><a class="panoramaLink" href="panorama.html?lang=${english?'en':'zh'}">
     <img src="assets/panorama/street-sm.webp" alt="" width="160" height="80">
     <span><strong>${ui('全景学英语 · 100 个场景','Explore 100 panoramas')}</strong>
-    <small>${ui('点击图片，练习 10,000 处词汇和表达','Tap 10,000 spots to hear everyday English.')}</small></span>
+    <small>${ui('点图练习 10,000 个学习点','Tap 10,000 spots to hear everyday English.')}</small></span>
     ${icon('arrow',22)}</a>
     <a class="panoramaLink dialogueLink" href="dialogue.html?lang=${english?'en':'zh'}">
     <img src="assets/panorama/rental-sm.webp" alt="" width="160" height="80">
-    <span><strong>${ui('沉浸式对话 · 100 个场景','100 role-play conversations')}</strong>
-    <small>${ui('双语选答、听音选答、独立开口，练完逐轮复盘','Read, listen or speak. Review all six turns.')}</small></span>
+    <span><strong>${ui('沉浸式对话 · 110 段','110 conversations')}</strong>
+    <small>${ui('三档难度，六轮对话，逐轮复盘','Read, listen or speak. Six turns each.')}</small></span>
+    ${icon('arrow',22)}</a>
+    <a class="panoramaLink problemLink" href="dialogue.html?lang=${english?'en':'zh'}&group=problems">
+    <img src="assets/panorama/fastfood-sm.webp" alt="" width="160" height="80">
+    <span><strong>${ui('生活小麻烦 · 10 段','10 everyday problems')}</strong>
+    <small>${ui('外卖送错、航班取消、租房报修','Wrong orders, cancellations and repairs')}</small></span>
     ${icon('arrow',22)}</a></div>`;
 }
 function home(){

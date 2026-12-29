@@ -7,15 +7,14 @@
   const show = (pair) => pair[english ? 0 : 1];
   const lang = t("zh", "en");
   document.documentElement.lang = t("zh-CN", "en");
-  const lessons = dialogueTopics.flatMap((topic) =>
-    dialogueScenes
-      .filter((script) => topic.ids.includes(script.id))
-      .map((script) => ({
-        ...script,
-        topic,
-        scene: panoramas.find((s) => s.id === script.id),
-      })),
+  const lessons = dialogueModel.linkLessons(
+    dialogueScenes,
+    dialogueTopics,
+    panoramas,
   );
+  const problems = dialogueTopics.find((g) => g.key === "problems");
+  let quick = new URLSearchParams(location.search).get("quick") === "1";
+  const quickMode = () => active === problems && level === "beginner" && quick;
   const topicFilter = () =>
     dialogueTopics.find(
       (g) => g.key === new URLSearchParams(location.search).get("group"),
@@ -124,7 +123,8 @@
   const Recognition =
     window.SpeechRecognition || window.webkitSpeechRecognition;
   const status = (text) => {
-    $("#rl-status").textContent = text;
+    const target = lesson ? $("#rl-status") : $("#rl-gallery-status");
+    if (target) target.textContent = text;
   };
   const hint = t(
     "本页是语言练习。请使用虚构信息，实际手续和收费以当地机构为准。",
@@ -305,9 +305,11 @@
     rememberSession();
     clearInput();
     level = id;
+    quick = false;
     save("level", level);
     const url = new URL(location.href);
     url.searchParams.set("level", level);
+    url.searchParams.delete("quick");
     try {
       window.history.replaceState(null, "", url);
     } catch {}
@@ -324,10 +326,9 @@
   }
   function directory() {
     const title = t("沉浸式对话", "Conversations");
-    document.title = title + " · How Do You Say It?";
     const options = [
       { key: "all", zh: "全部", en: "All", ids: lessons },
-      ...dialogueTopics,
+      ...dialogueTopics.filter((g) => g !== problems),
     ];
     gallery.innerHTML =
       '<div class="rl-title-row"><h1>' +
@@ -338,9 +339,9 @@
       '<input type="search" aria-label="' +
       t("搜索对话", "Search conversations") +
       '" placeholder="' +
-      t("搜场景或说法，如换鞋、半码", "Search for a scene or phrase") +
+      t("搜问题或说法，如退款、半码", "Search for a scene or phrase") +
       '"></label></div>' +
-      '<div class="rl-intro"><p>' +
+      '<div class="rl-intro"><p id="rl-activity">' +
       {
         beginner: t(
           "看中英对照，选一句回答。也可以自己说。",
@@ -356,7 +357,14 @@
         ),
       }[level] +
       '</p><b id="rl-count"></b></div>' +
+      '<div class="rl-difficulty-row">' +
       levelPicker() +
+      '<button class="rl-problems" data-topic="problems">' +
+      icon("chat") +
+      t(problems.zh, problems.en) +
+      " · " +
+      problems.ids.length +
+      "</button></div>" +
       '<div class="rl-filters"><div class="rl-topic-list" role="group" aria-label="' +
       t("话题", "Topics") +
       '">' +
@@ -373,9 +381,29 @@
         )
         .join("") +
       "</div></div>" +
-      '<p id="rl-results" role="status"></p><div class="rl-gallery"></div><p class="rl-caution">' +
+      '<div id="rl-problem-tools" hidden><div class="rl-shortcuts">' +
+      '<button data-format="dialogue">' +
+      icon("chat") +
+      t("情境对话", "Role-play") +
+      "</button>" +
+      '<button data-format="quick">' +
+      icon("book") +
+      t("急用短句", "Quick phrases") +
+      "</button></div>" +
+      '<button data-format="voice" class="rl-light" aria-label="' +
+      t("切换美式或英式口音", "Switch accent") +
+      '">' +
+      icon("sound") +
+      "<span></span></button></div>" +
+      '<a id="rl-pdf" class="rl-link" href="docs/everyday-problems.pdf" target="_blank" rel="noopener">' +
+      t("下载 30 句中英速查表", "Download all 30 phrases") +
+      " · PDF " +
+      icon("arrow") +
+      "</a>" +
+      '<p id="rl-gallery-status" role="status"></p><p id="rl-results" role="status"></p><div class="rl-gallery"></div><p class="rl-caution">' +
       hint +
       "</p>";
+    gallery.dataset.intro = $("#rl-activity").textContent;
     const search = gallery.querySelector("input");
     search.value = query;
     search.oninput = () => {
@@ -384,27 +412,107 @@
     };
     listTiles();
   }
+  function quickCard(l) {
+    const prompts = [
+      t("说明情况", "Explain"),
+      t("提出诉求", "Request"),
+      t("跟进确认", "Follow up"),
+    ];
+    const lines = l.quick
+      .map(([step, option], i) => {
+        const [en, cn] = l.rounds[step].choices[option].line;
+        return (
+          '<div class="rl-quick-line"><div><b>' +
+          prompts[i] +
+          '</b><p lang="en">' +
+          esc(en) +
+          '</p><div lang="zh-CN">' +
+          esc(cn) +
+          "</div></div>" +
+          '<div class="rl-quick-audio">' +
+          audio(en, "rl-audio") +
+          audio(en, "rl-small", true) +
+          "</div></div>"
+        );
+      })
+      .join("");
+    return (
+      '<article class="rl-quick-card"><h2>' +
+      esc(show(l.name)) +
+      "</h2>" +
+      lines +
+      '<a class="rl-link rl-next" href="#' +
+      l.id +
+      '">' +
+      t("练完整对话", "Practice all six turns") +
+      icon("arrow") +
+      "</a></article>"
+    );
+  }
   function listTiles() {
+    stopSpeech();
+    status("");
+    const short = quickMode();
+    gallery.classList.toggle("rl-problem-view", active === problems);
+    document.title =
+      (active === problems
+        ? t(problems.zh, problems.en)
+        : t("沉浸式对话", "Conversations")) + " · How Do You Say It?";
+    $(".rl-problems").innerHTML =
+      active === problems
+        ? icon("back") + t("全部对话", "All conversations")
+        : icon("chat") +
+          t(problems.zh, problems.en) +
+          " · " +
+          problems.ids.length;
+    $("#rl-activity").textContent = short
+      ? t(
+          "每个问题三句话，点喇叭听发音，点小乌龟慢放。",
+          "Three lines per situation. Play each at normal or slow speed.",
+        )
+      : gallery.dataset.intro;
+
+    $("#rl-pdf").hidden = !short || location.protocol === "file:";
+    $("#rl-problem-tools").hidden = active !== problems || level !== "beginner";
+    for (const b of gallery.querySelectorAll(".rl-shortcuts button")) {
+      b.setAttribute(
+        "aria-pressed",
+        String(b.dataset.format === (short ? "quick" : "dialogue")),
+      );
+    }
+    $('[data-format="voice"]').hidden = !short;
+    $('[data-format="voice"] span').textContent = accent;
+    $(".rl-gallery").classList.toggle("rl-quick-list", short);
+    $(".rl-title-row h1").textContent =
+      active === problems
+        ? t(problems.zh, problems.en)
+        : t("沉浸式对话", "Conversations");
     const available = inGroup();
     const phrase = searchKey(query);
     const examples = new Map(
       phrase ? available.map((l) => [l.id, findExample(l, phrase)]) : [],
     );
-    const matches = available.filter(
-      (l) =>
-        !phrase ||
-        examples.get(l.id) ||
-        [
-          l.scene.en,
-          l.scene.zh,
-          ...l.title,
-          ...l.role,
-          ...l.rounds.flatMap((r) =>
-            [r, r.variant]
-              .filter(Boolean)
-              .flatMap((v) => [...v.stage, v.meaning]),
-          ),
-        ].some((value) => searchKey(value).includes(phrase)),
+    const matches = available.filter((l) =>
+      short
+        ? !phrase ||
+          [
+            ...l.name,
+            ...l.quick.flatMap(([i, j]) => l.rounds[i].choices[j].line),
+          ].some((v) => searchKey(v).includes(phrase))
+        : !phrase ||
+          examples.get(l.id) ||
+          [
+            ...l.name,
+            l.scene.en,
+            l.scene.zh,
+            ...l.title,
+            ...l.role,
+            ...l.rounds.flatMap((r) =>
+              [r, r.variant]
+                .filter(Boolean)
+                .flatMap((v) => [...v.stage, v.meaning]),
+            ),
+          ].some((value) => searchKey(value).includes(phrase)),
     );
     $("#rl-count").textContent =
       levelInfo[level][0] +
@@ -413,10 +521,13 @@
       " / " +
       available.length;
     for (const b of gallery.querySelectorAll("[data-topic]"))
-      b.setAttribute(
-        "aria-pressed",
-        String(b.dataset.topic === (active?.key || "all")),
-      );
+      if (b.dataset.topic === "problems" && active === problems)
+        b.removeAttribute("aria-pressed");
+      else
+        b.setAttribute(
+          "aria-pressed",
+          String(b.dataset.topic === (active?.key || "all")),
+        );
     $("#rl-results").textContent = phrase
       ? matches.length
         ? t("找到 " + matches.length + " 个场景", matches.length + " matches")
@@ -425,18 +536,24 @@
             "No matches. Try another topic or phrase.",
           )
       : "";
+    if (short) {
+      $(".rl-gallery").innerHTML = matches.map(quickCard).join("");
+      return;
+    }
     $(".rl-gallery").innerHTML = matches
       .map((l) => {
         const n = sessions.get(sessionKey(l.id))?.history.length || 0;
         return (
           '<a class="rl-tile" href="#' +
           l.id +
-          '"><img alt="" src="' +
+          '"><picture><img alt="" src="' +
           l.scene.thumb +
-          '" width="448" height="224"><div><strong>' +
-          l.scene.en +
+          '" width="448" height="224" class="rl-thumb-' +
+          l.id +
+          '"></picture><div><strong>' +
+          l.name[0] +
           "</strong><small>" +
-          (english ? "" : l.scene.zh + " · ") +
+          (english ? "" : l.name[1] + " · ") +
           show(l.title) +
           "</small>" +
           (level === "beginner" ? examples.get(l.id) || "" : "") +
@@ -461,9 +578,24 @@
   }
   gallery.addEventListener("click", (event) => {
     const control = event.target.closest("[data-topic]");
-    if (!control) return;
-    active = dialogueTopics.find((g) => g.key === control.dataset.topic);
+    const format = event.target.closest("[data-format]")?.dataset.format;
+    if (!control && !format) return;
+    if (format === "voice") {
+      stopSpeech();
+      accent = accent === "US" ? "UK" : "US";
+      save("accent", accent);
+      $('[data-format="voice"] span').textContent = accent;
+      return;
+    }
+    if (control)
+      active =
+        control.dataset.topic === "problems" && active === problems
+          ? undefined
+          : dialogueTopics.find((g) => g.key === control.dataset.topic);
+    quick = format === "quick";
     const url = new URL(location.href);
+    if (quickMode()) url.searchParams.set("quick", "1");
+    else url.searchParams.delete("quick");
     if (active) url.searchParams.set("group", active.key);
     else url.searchParams.delete("group");
     // Some file: browsers disallow replacing the query string.
@@ -525,6 +657,8 @@
     if (modal.open) modal.close();
     lesson = lessons.find((l) => l.id === location.hash.slice(1));
     if (lesson && active && lesson.topic !== active) active = lesson.topic;
+    if (!fromGallery && !active && lesson?.topic === problems)
+      active = problems;
     $("#browse").innerHTML =
       icon("back") +
       (active ? t(active.zh, active.en) : t("全部对话", "All conversations"));
@@ -546,13 +680,13 @@
     const scene = lesson.scene;
     gallery.replaceChildren();
     enterSession(true);
-    document.title = scene.en + " · " + t("沉浸式对话", "Conversation");
+    document.title = lesson.name[0] + " · " + t("沉浸式对话", "Conversation");
     loadSceneArt(scene);
     $(".rl-art").setAttribute("aria-label", t(scene.zh, scene.en));
 
     $("#practice h1").innerHTML =
-      scene.en +
-      (english ? "" : '<small lang="zh-CN">' + scene.zh + "</small>");
+      lesson.name[0] +
+      (english ? "" : '<small lang="zh-CN">' + lesson.name[1] + "</small>");
     render();
     if (shouldPlay && view.listening) playPrompt();
   }
@@ -796,9 +930,10 @@
         ? ""
         : "&level=" + level) +
       "&group=" +
-      lesson.topic.key +
+      lesson.imageTopic.key +
+      (lesson.id === lesson.scene.id ? "" : "&practice=" + lesson.id) +
       "#" +
-      lesson.id;
+      lesson.scene.id;
 
     $("#lesson-levels").innerHTML = levelPicker();
     $('[data-act="translate"]').hidden = view.listening;
@@ -872,7 +1007,7 @@
         '</div><a class="rl-link rl-next" href="#' +
         next.id +
         '">' +
-        t("下一场 · " + next.scene.zh, "Next · " + next.scene.en) +
+        t("下一场 · " + next.name[1], "Next · " + next.name[0]) +
         icon("arrow") +
         "</a>";
     } else if (view.choices && mode === "choice") {
@@ -1381,7 +1516,7 @@
       )
       .join("");
     showPop(
-      t(lesson.scene.zh + " · 本轮词汇", lesson.scene.en + " · Vocabulary"),
+      t(lesson.name[1] + " · 本轮词汇", lesson.name[0] + " · Vocabulary"),
       '<div class="rl-gloss">' +
         tags +
         '</div><div class="rl-flex"><div class="rl-lex">' +
@@ -1447,12 +1582,13 @@
       return;
     }
     if (el?.dataset.level) return switchLevel(el.dataset.level);
-    if (!el || !lesson) return;
+    if (!el) return;
     if (el.hasAttribute("data-speak")) {
       stopMic();
       speak(el.dataset.speak, el.dataset.slow === "1", el);
       return;
     }
+    if (!lesson) return;
     const [act, arg] = (el.dataset.act || "").split(":");
     if (act === "listen" || act === "slow") return playPrompt(act === "slow");
     if (act === "reveal") {

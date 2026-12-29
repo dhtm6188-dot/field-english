@@ -20,7 +20,11 @@ Use `level=beginner`, `level=intermediate` or `level=advanced` in a conversation
 
 分享指定难度时，把难度参数放在场景编号之前，例如[听音练机场值机](https://dhtm6188-dot.github.io/field-english/dialogue.html?lang=zh&level=intermediate#airport)或[独立回答面试问题](https://dhtm6188-dot.github.io/field-english/dialogue.html?lang=zh&level=advanced#interview)。
 
-For contributors, the two views share topic membership in `data/dialogue-topics.js`. Edit prompts in `data/dialogues.js`. Each variant replaces its parent turn when the preceding answer matches its zero-based branch index. Point numbers start at 1. Run `node tests/dialogue.cjs` to check every path.
+[Everyday problems](https://dhtm6188-dot.github.io/field-english/dialogue.html?lang=en&group=problems) adds ten conversations to existing illustrations. For example, the airport supports check-in, missing luggage and flight cancellation. Each has its own progress record. **Explore panorama** and **Role-play** take you back to the same task.
+
+[生活小麻烦](https://dhtm6188-dot.github.io/field-english/dialogue.html?lang=zh&group=problems)为已有插画增加 10 段对话。例如，同一张机场图现在可练值机、行李未到和航班取消，三者分开记录进度。从新对话进入全景后再点「练对话」会回到同一段练习。
+
+For contributors, the two views share topic membership in `data/dialogue-topics.js`. Edit prompts in `data/dialogues.js`. An additional dialogue has its own ID and bilingual name. The topic maps that ID to an illustration via `sources`. For the phrase sheet, each `quick` pair selects a zero-based main turn and answer. Each variant replaces its parent turn when the preceding answer matches its zero-based branch index. Point numbers start at 1. Run `node tests/dialogue.cjs` to check every path.
 
 ## At home · 家庭生活
 

@@ -45,8 +45,16 @@ header .wrap.bar{gap:2.2%}
 .panoramaLink small{margin-top:4px;color:#596a79;font-size:14px}
 .panoramaLink svg{margin-left:auto;color:var(--accent);flex:none}
 @media(max-width:650px){.panoramaLink{gap:10px;padding:7px 10px 7px 7px}.panoramaLink img{width:28%;height:76px}.panoramaLink strong{font-size:16px}.panoramaLink small{font-size:12px;line-height:1.5}.panoramaLink svg{width:16px}}
-.practiceLinks{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:18px}
+.practiceLinks{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:18px}
 .practiceLinks .panoramaLink{margin:0;gap:14px}
 .practiceLinks .panoramaLink img{width:26%;max-width:152px}
 @media(max-width:940px){.practiceLinks{grid-template-columns:1fr;gap:9px}.practiceLinks .panoramaLink img{height:68px}}
 @media(max-width:500px){.practiceLinks .panoramaLink{gap:10px}.practiceLinks .panoramaLink small{font-size:12px}.practiceLinks .panoramaLink img{height:63px}}
+
+.practiceLinks .problemLink{background:#fff7e9;border-color:#eadbc5}
+.practiceLinks .problemLink:hover{border-color:var(--accent)}
+@media(min-width:941px){
+  .practiceLinks .panoramaLink{gap:10px;padding-right:12px}
+  .practiceLinks .panoramaLink strong{font-size:clamp(15px,1.43vw,18px)}
+  .practiceLinks .panoramaLink small{font-size:13px;line-height:1.45}
+}

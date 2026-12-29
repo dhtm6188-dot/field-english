@@ -21,6 +21,26 @@ const dialogueModel = (() => {
       review: done,
     };
   }
+  // Several independent conversations may use the same illustration. Keep
+  // the conversation ID for progress and route back to the actual panorama.
+  function linkLessons(scripts, topics, panoramas) {
+    const scenes = new Map(panoramas.map((s) => [s.id, s]));
+    const byId = new Map(scripts.map((s) => [s.id, s]));
+    return topics.flatMap((topic) =>
+      topic.ids.map((id) => {
+        const script = byId.get(id);
+        const scene = scenes.get(topic.sources?.[id] ?? id);
+        const imageTopic = topics.find((g) => g.ids.includes(scene.id));
+        return {
+          ...script,
+          topic,
+          scene,
+          imageTopic,
+          name: script.name || [scene.en, scene.zh],
+        };
+      }),
+    );
+  }
   function round(scene, log) {
     const base = scene.rounds[log.length];
     return base?.variant && log.at(-1)?.key === base.variant.branch
@@ -46,5 +66,13 @@ const dialogueModel = (() => {
     );
     return hits.filter(Boolean).length === 1 ? hits.indexOf(true) : -1;
   }
-  return { levels, resolveLevel, progressKey, presentation, round, match };
+  return {
+    levels,
+    resolveLevel,
+    progressKey,
+    presentation,
+    linkLessons,
+    round,
+    match,
+  };
 })();

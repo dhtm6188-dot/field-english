@@ -1,6 +1,35 @@
 // Shared by the panorama picker and the conversation directory.
 const dialogueTopics = [
   {
+    "key": "problems",
+    "en": "Everyday problems",
+    "zh": "生活小麻烦",
+    "ids": [
+      "wrong-order",
+      "missing-package",
+      "double-charge",
+      "clogged-toilet",
+      "no-heat",
+      "short-haircut",
+      "lost-bag",
+      "canceled-flight",
+      "price-check",
+      "noisy-neighbor"
+    ],
+    "sources": {
+      "wrong-order": "fastfood",
+      "missing-package": "entryway",
+      "double-charge": "bank",
+      "clogged-toilet": "bathroom",
+      "no-heat": "living",
+      "short-haircut": "salon",
+      "lost-bag": "airport",
+      "canceled-flight": "airport",
+      "price-check": "market",
+      "noisy-neighbor": "homes"
+    }
+  },
+  {
     "key": "food",
     "zh": "餐饮与美食",
     "en": "Food & drink",

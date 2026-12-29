@@ -32,16 +32,17 @@ def script(match):
     if match[1] == 'data/panoramas.js':
         # A practice bundle only needs the illustrated scenes with a dialogue.
         if src == 'dialogue.html':
-            catalog = (root/'data/dialogues.js').read_text(encoding='utf8')
-            lessons = json.loads(catalog.split('const dialogueScenes = ', 1)[1].strip().rstrip(';'))
-            ids = {lesson['id'] for lesson in lessons}
+            catalog = (root/'data/dialogue-topics.js').read_text(encoding='utf8')
+            topics = json.loads(catalog.split('const dialogueTopics = ', 1)[1].strip().rstrip(';'))
+            ids = {topic.get('sources', {}).get(key, key)
+                   for topic in topics for key in topic['ids']}
             header, scenes = js.split('const panoramas = ', 1)
             selected = [s for s in json.loads(scenes.strip().rstrip(';')) if s['id'] in ids]
             assert len(selected) == len(ids)
             js = header + 'const panoramas = ' + json.dumps(selected, ensure_ascii=False) + ';'
         js = re.sub(r'"(assets/panorama/[^"]+\.webp)"',lambda m: '"'+data_uri(m[1])+'"',js)
     if match[1] == 'app.js':
-        for path in ('assets/panorama/street-sm.webp', 'assets/panorama/rental-sm.webp'):
+        for path in ('assets/panorama/street-sm.webp', 'assets/panorama/rental-sm.webp', 'assets/panorama/fastfood-sm.webp'):
             js = js.replace(path, data_uri(path))
     if match[1] in ('compare.js','panorama.js','dialogue.js'):
         js = js.replace('index.html?lang=', quote(out.name)+'?lang=')
