@@ -910,6 +910,7 @@ input {
 }
 
 @media (min-width: 1001px) {
+  #sceneList[data-group="food"],
   #sceneList[data-group="shopping"],
   #sceneList[data-group="health"],
   #sceneList[data-group="academic"],

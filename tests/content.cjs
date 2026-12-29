@@ -418,9 +418,10 @@ console.log('IPA:',ipaLexicon.size,'word forms,',splitCards,'multiword cards,',s
   const academicScenes = 'classroom library dorm dininghall professor lab conference defense bookstore stadium'.split(' ');
   const healthScenes = 'hospital emergency ward dental vision checkup imaging rehab baby vet'.split(' ');
   const shoppingScenes = 'mall clothing shoes furniture hardware electronics convenience farmers salon laundromat'.split(' ');
+  const foodScenes = 'chinese bistro fastfood pizza bakery dessert pub buffet kitchenpro familymeal'.split(' ');
   const expected='street market airport kitchen diner campus clinic office gym park subway station fuel bank post hotel pharmacy cafe parking homes';
-  for(const id of [...expected.split(' '),...homeScenes,...academicScenes, ...healthScenes, ...shoppingScenes])assert.ok(seen.has(id),id);
-  for(const id of [...homeScenes, ...academicScenes, ...healthScenes, ...shoppingScenes]){
+  for(const id of [...expected.split(' '),...homeScenes,...academicScenes, ...healthScenes, ...shoppingScenes, ...foodScenes])assert.ok(seen.has(id),id);
+  for(const id of [...homeScenes, ...academicScenes, ...healthScenes, ...shoppingScenes, ...foodScenes]){
     const s=scenes.find(s=>s.id===id);
     assert.equal(s.categories[4][0],'Actions',id);
     for(let i=0;i<5;i++)assert.ok(s.rows.filter(row=>row[2]===i).length>=20,id);
@@ -446,7 +447,13 @@ console.log('IPA:',ipaLexicon.size,'word forms,',splitCards,'multiword cards,',s
     ['electronics','key','按键'],['shoes','tongue','鞋舌'],
     ['hardware','shade','色调'],['furniture','catalog','商品目录'],
     ['laundromat','change','零钱'],['convenience','change','找零'],
-    ['farmers','zucchini','西葫芦'],['farmers','broccoli','西兰花']
+    ['farmers','zucchini','西葫芦'],['farmers','broccoli','西兰花'],
+    ['chinese','lazy Susan','餐桌转盘'],['chinese','push a cart','推点心车'],
+    ['bistro','host','迎宾员'],['familymeal','host','主人'],
+    ['fastfood','nozzle','饮料机出液嘴'],['pizza','thermometer','烤炉温度计'],
+    ['bakery','thermometer','烤箱温度计'],['pub','foam','啤酒泡沫'],
+    ['buffet','rice','米饭'],['kitchenpro','pass','出餐台'],
+    ['dessert','topping','冰淇淋配料']
   ]){
     const target=scenes.find(s=>s.id===id).rows.find(row=>row[3]===term);
     assert.equal(target?.[4],meaning,id+' '+term);

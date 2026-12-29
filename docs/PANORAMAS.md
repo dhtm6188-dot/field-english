@@ -40,15 +40,23 @@ The supermarket joins ten new panoramas for 1,100 learning points. Try asking fo
 
 原有超市和十张新图合计 1,100 个学习点。在本专题搜 **change**，可以练习在[便利店](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=zh&group=shopping#convenience/74)告诉收银员不用找零，或在[自助洗衣店](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=zh&group=shopping#laundromat/89)问哪里能换零钱。图中的价格和对话仅供练习，具体价格、退换货和保修条款请向店员确认。
 
+## Food and drink · 餐饮与美食
+
+[Explore 12 scenes](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=en&group=food) · [进入餐饮与美食专题](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=zh&group=food)
+
+The diner and coffee shop join ten new panoramas for 1,200 learning points. Each new scene includes 20 actions or conversation prompts. Try [asking for a box](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=en&group=food#bistro/100) or [going back for seconds](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=en&group=food#buffet/96).
+
+从订位、点菜、提出口味要求，到打包、付款和分账，都可以在场景中练习。搜 **host**，分别听听[西餐厅的迎宾员](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=zh&group=food#bistro/44)和[家庭聚餐做东的主人](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=zh&group=food#familymeal/67)在例句中怎么用。
+
 ## Find a word · 搜索与定位
 
-Search across all 60 scenes in the picker. Selecting a result opens its category and zooms to the marker. For example, [a tablet on campus](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=en#campus/52) and [a tablet at the pharmacy](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=en#pharmacy/43) have different meanings. Direct links use the scene ID and the one-based row number.
+Search across all 70 scenes in the picker. Selecting a result opens its category and zooms to the marker. For example, [a tablet on campus](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=en#campus/52) and [a tablet at the pharmacy](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=en#pharmacy/43) have different meanings. Direct links use the scene ID and the one-based row number.
 
 全景目录可以按中英文场景名、词语或中文释义搜索。选中结果会放大对应位置。例如 [机场值机](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=zh#airport/81) 和 [酒店入住](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=zh#hotel/81) 都可以说 **check in**。场景内的「词表」还能检索本图的双语例句。
 
 ## Sources and editing · 素材与维护
 
-The 60 illustrations were generated for this project with OpenAI image generation. They depict fictional settings. Signs, building layouts and depicted activities are illustrative. Voice playback uses the browser’s speech engine. Broad US and UK IPA follows the [pronunciation notes](PRONUNCIATION.md). Phrasing and stress can vary in connected speech.
+The 70 illustrations were generated for this project with OpenAI image generation. They depict fictional settings. Signs, building layouts and depicted activities are illustrative. Voice playback uses the browser’s speech engine. Broad US and UK IPA follows the [pronunciation notes](PRONUNCIATION.md). Phrasing and stress can vary in connected speech.
 
 插画由 OpenAI 图像生成工具为项目生成，画面为虚构场景。标牌、平面布局和人物动作只用于语言练习。音标由词典转写、规则和人工补充得到，尚未逐条人工审音。设备语音可能与标注有差异。
 
