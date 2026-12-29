@@ -257,7 +257,7 @@
       '<input type="search" aria-label="' +
       t("搜索对话", "Search conversations") +
       '" placeholder="' +
-      t("搜场景或说法，如咳嗽、延期", "Search for a scene or phrase") +
+      t("搜场景或说法，如换鞋、半码", "Search for a scene or phrase") +
       '"></label></div>' +
       '<div class="rl-intro"><p>' +
       t(
@@ -548,7 +548,8 @@
       : t("显示词点", "Show pins");
   }
   function agent(text, cn, r, done) {
-    const [x, y] = r.role ? [556, 185] : lesson.face;
+    const portrait = r.role ? [556, 185] : lesson.face;
+    const [x, y] = portrait ?? [0, 0];
     const scale =
       lesson.scale ?? (["homes", "post", "bank"].includes(lesson.id) ? 20 : 13);
     const pos = (x, w) => (((x / w) * scale - 0.5) / (scale - 1)) * 100 + "%";
@@ -575,9 +576,13 @@
           term +
           esc(text.slice(start + r.word.length));
     return (
-      '<div class="rl-flex"><div class="rl-ident"><span class="rl-avatar" style="' +
-      face +
-      '"></span><span>' +
+      '<div class="rl-flex"><div class="rl-ident">' +
+      (portrait
+        ? '<span class="rl-avatar" style="' + face + '"></span>'
+        : '<span class="rl-avatar rl-guest" aria-hidden="true">' +
+          icon("chat") +
+          "</span>") +
+      "<span>" +
       role[0] +
       (english ? "" : "<small>" + role[1] + "</small>") +
       '</span></div><div class="rl-actions">' +

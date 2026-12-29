@@ -28,9 +28,15 @@ assert.deepEqual(
     health: 12,
     academic: 11,
     work: 11,
+    home: 11,
+    daily: 12,
   },
 );
-assert.equal(new Set(expected).size, 77);
+assert.equal(new Set(expected).size, 100);
+assert.deepEqual(
+  Array.from(expected).sort(),
+  Array.from(panoramas, (p) => p.id).sort(),
+);
 assert.deepEqual(
   Array.from(dialogueScenes, (s) => s.id).sort(),
   Array.from(expected).sort(),
@@ -118,6 +124,16 @@ for (const [id, turn, choice, topic] of [
   ["meeting", 2, 0, "Pilot"],
   ["interview", 0, 2, "Switch"],
   ["mechanic", 0, 0, "Noise"],
+  ["entryway", 0, 1, "Rain"],
+  ["kitchen", 0, 0, "Pasta"],
+  ["bathroom", 0, 1, "Toothbrush"],
+  ["laundry", 2, 1, "Receipt"],
+  ["backyard", 2, 1, "Vegetables"],
+  ["trail", 2, 2, "Stop"],
+  ["gym", 0, 0, "Sets"],
+  ["cinema", 2, 0, "Together"],
+  ["zoo", 0, 2, "Penguins"],
+  ["concert", 0, 1, "Scan"],
 ]) {
   const s = dialogueScenes.find((s) => s.id === id);
   const log = Array.from({ length: turn + 1 }, () => ({ key: choice }));

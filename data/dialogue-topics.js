@@ -125,5 +125,42 @@ const dialogueTopics = [
       "farm",
       "firehouse"
     ]
+  },
+  {
+    "key": "home",
+    "zh": "家庭生活",
+    "en": "At home",
+    "ids": [
+      "entryway",
+      "living",
+      "bedroom",
+      "kitchen",
+      "bathroom",
+      "laundry",
+      "kids",
+      "study",
+      "balcony",
+      "garage",
+      "backyard"
+    ]
+  },
+  {
+    "key": "daily",
+    "zh": "运动与休闲",
+    "en": "Leisure",
+    "ids": [
+      "beach",
+      "camping",
+      "trail",
+      "ski",
+      "pool",
+      "gym",
+      "park",
+      "cinema",
+      "museum",
+      "zoo",
+      "fair",
+      "concert"
+    ]
   }
 ];

@@ -123,8 +123,8 @@ function panoramaLink(){
     ${icon('arrow',22)}</a>
     <a class="panoramaLink dialogueLink" href="dialogue.html?lang=${english?'en':'zh'}">
     <img src="assets/panorama/rental-sm.webp" alt="" width="160" height="80">
-    <span><strong>${ui('沉浸式对话 · 77 个场景','77 role-play conversations')}</strong>
-    <small>${ui('从看病、购物到答辩和面试，选句或开口回答','Practice daily life, healthcare, campus and work.')}</small></span>
+    <span><strong>${ui('沉浸式对话 · 100 个场景','100 role-play conversations')}</strong>
+    <small>${ui('从日常起居到出门办事，选句或开口回答','Choose a reply or speak in any panorama.')}</small></span>
     ${icon('arrow',22)}</a></div>`;
 }
 function home(){

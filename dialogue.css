@@ -1140,13 +1140,26 @@
   justify-content: space-between;
   margin-bottom: 20px;
 }
+#dialogue .rl-topic-list {
+  width: 100%;
+  gap: 6px;
+}
 #dialogue .rl-topic-list button {
   background: var(--rl-fill);
   color: var(--rl-dim);
   border-radius: 24px;
   min-height: 38px;
-  padding: 8px 14px;
-  font-size: 14px;
+  padding: 8px 9px;
+  font-size: 13px;
+}
+@container (min-width:700px) and (max-width:1199px) {
+  #dialogue .rl-topic-list {
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+  }
+  #dialogue .rl-topic-list button {
+    height: 100%;
+  }
 }
 #dialogue .rl-topic-list button:hover {
   color: var(--rl-red);
@@ -1182,6 +1195,20 @@
   color: var(--rl-dim);
   margin-bottom: 15px;
 }
+@container (max-width:699px) {
+  #dialogue .rl-topic-list {
+    display: grid;
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+  }
+  #dialogue .rl-topic-list button {
+    grid-column: span 2;
+    height: 100%;
+    padding: 7px 4px;
+  }
+  #dialogue .rl-topic-list button:nth-last-child(-n + 4) {
+    grid-column: span 3;
+  }
+}
 @container (max-width:680px) {
   #dialogue .rl-search {
     max-width: 100%;
@@ -1203,8 +1230,8 @@
   }
   #dialogue .rl-topic-list button {
     font-size: 12px;
-    padding: 7px 10px;
-    min-height: 34px;
+    padding: 7px 4px;
+    min-height: 36px;
   }
   #dialogue .rl-search input {
     font-size: 16px;
@@ -1230,4 +1257,21 @@
 }
 #dialogue .rl-hit small {
   font-size: 13px;
+}
+
+#dialogue .rl-avatar.rl-guest {
+  display: grid;
+  place-items: center;
+  color: var(--rl-red);
+  background: var(--rl-pale);
+}
+
+@container (max-width:369px) {
+  #dialogue .rl-topic-list {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  #dialogue .rl-topic-list button,
+  #dialogue .rl-topic-list button:nth-last-child(-n + 4) {
+    grid-column: auto;
+  }
 }

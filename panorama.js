@@ -33,23 +33,7 @@ function dialogueGroup(key) {
 }
 const groups = [
   ["all", t("全部", "All"), panoramas.map((s) => s.id)],
-  [
-    "home",
-    t("家庭生活", "At home"),
-    [
-      "entryway",
-      "living",
-      "bedroom",
-      "kitchen",
-      "bathroom",
-      "laundry",
-      "kids",
-      "study",
-      "balcony",
-      "garage",
-      "backyard",
-    ],
-  ],
+  dialogueGroup("home"),
   dialogueGroup("academic"),
   dialogueGroup("health"),
   dialogueGroup("shopping"),
@@ -57,24 +41,7 @@ const groups = [
   dialogueGroup("travel"),
   dialogueGroup("errands"),
   dialogueGroup("food"),
-  [
-    "daily",
-    t("运动与休闲", "Leisure"),
-    [
-      "beach",
-      "camping",
-      "trail",
-      "ski",
-      "pool",
-      "gym",
-      "park",
-      "cinema",
-      "museum",
-      "zoo",
-      "fair",
-      "concert",
-    ],
-  ],
+  dialogueGroup("daily"),
 ];
 let group =
   groups.find(
