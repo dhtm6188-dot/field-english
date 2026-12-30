@@ -1,6 +1,6 @@
 # <img src="assets/brand/chairs.webp" width="42" height="42" align="middle" alt=""> How Do You Say It? · 这怎么说？
 
-[简体中文](README.md) · **English**　｜　[Try it online](https://dhtm6188-dot.github.io/field-english/?lang=en) · [Pictures](https://dhtm6188-dot.github.io/field-english/?lang=en#atlas) · [Flashcards](https://dhtm6188-dot.github.io/field-english/?lang=en#cards) · [Panoramas](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=en) · [Conversations](https://dhtm6188-dot.github.io/field-english/dialogue.html?lang=en) · [What goes unsaid](https://dhtm6188-dot.github.io/field-english/half.html?lang=en) · [Listening](https://dhtm6188-dot.github.io/field-english/listen.html?lang=en) · [Everyday replies](https://dhtm6188-dot.github.io/field-english/replies.html?lang=en) · [One phrase, four ways](https://dhtm6188-dot.github.io/field-english/tones.html?lang=en) · [Everyday English](https://dhtm6188-dot.github.io/field-english/everyday.html?lang=en) · [Phrasal verbs](https://dhtm6188-dot.github.io/field-english/verbs.html?lang=en) · [Licensing](COMMERCIAL.md)
+[简体中文](README.md) · **English**　｜　[Try it online](https://dhtm6188-dot.github.io/field-english/?lang=en) · [Pictures](https://dhtm6188-dot.github.io/field-english/?lang=en#atlas) · [Flashcards](https://dhtm6188-dot.github.io/field-english/?lang=en#cards) · [Panoramas](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=en) · [Conversations](https://dhtm6188-dot.github.io/field-english/dialogue.html?lang=en) · [Everyday verbs](https://dhtm6188-dot.github.io/field-english/core.html?lang=en) · [What goes unsaid](https://dhtm6188-dot.github.io/field-english/half.html?lang=en) · [Listening](https://dhtm6188-dot.github.io/field-english/listen.html?lang=en) · [Everyday replies](https://dhtm6188-dot.github.io/field-english/replies.html?lang=en) · [One phrase, four ways](https://dhtm6188-dot.github.io/field-english/tones.html?lang=en) · [Everyday English](https://dhtm6188-dot.github.io/field-english/everyday.html?lang=en) · [Phrasal verbs](https://dhtm6188-dot.github.io/field-english/verbs.html?lang=en) · [Licensing](COMMERCIAL.md)
 
 How do you ask what zucchini costs per pound? How do you turn down a Friday invitation while leaving the door open? Practice everyday English with pictures, spoken examples and Simplified Chinese translations.
 
@@ -10,11 +10,36 @@ How do you ask what zucchini costs per pound? How do you turn down a Friday invi
 
 The tour combines Chinese on-screen guidance with spoken English examples. Try the [farmers market](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=en#farmers/1), compare uses of [pick up](https://dhtm6188-dot.github.io/field-english/verbs.html?lang=en#pick-up), [reschedule with a friend](https://dhtm6188-dot.github.io/field-english/dialogue.html?lang=en&group=social#rain-check) and [read the clues behind “Great timing”](https://dhtm6188-dot.github.io/field-english/dialogue.html?lang=en&group=subtext&level=beginner&quick=1&section=5). In the app, playback uses your device's available voices.
 
-The course includes 10,875 cards in 84 illustrated situations, 3,000 picture flashcards in 27 topics, 100 panoramas with 10,000 interactive points, 142 six-turn conversations and 500 short exchanges for 100 phrasal verbs. There are also 240 everyday English comparisons for Chinese speakers. The conversation section also covers 60 everyday expressions in 180 three-line exchanges. The listening section has 120 audio prompts for 60 listening points. What goes unsaid pairs 60 lines across 120 short conversations. These collections overlap.
+The course includes 10,875 cards in 84 illustrated situations, 3,000 picture flashcards in 27 topics, 100 panoramas with 10,000 interactive points, 142 six-turn conversations and 500 short exchanges for 100 phrasal verbs. There are also 240 everyday English comparisons for Chinese speakers. The conversation section also covers 60 everyday expressions in 180 three-line exchanges. The listening section has 120 audio prompts for 60 listening points. What goes unsaid pairs 60 lines across 120 short conversations. Everyday verbs covers 12 verbs in 200 short dialogues. These collections overlap.
 
 <!-- picture-progress -->
 **3,000 / 3,000 · 100% objects illustrated** · [Search pictures](https://dhtm6188-dot.github.io/field-english/pictures.html) · [Completed checklist](docs/PICTURES-TODO.md) · [Full CSV](docs/pictures.csv)
 <!-- end-picture-progress -->
+
+## Everyday verbs in American English
+
+[12 verbs · 100 pairs of uses · 200 illustrated conversations](https://dhtm6188-dot.github.io/field-english/core.html?lang=en)
+
+At a diner, [Could we **get the check**?](https://dhtm6188-dot.github.io/field-english/core.html?lang=en#get/check/diner) asks for the bill. At the movies, [I didn't **get the joke** either.](https://dhtm6188-dot.github.io/field-english/core.html?lang=en#get/check/cinema) means the speaker didn't understand the joke. Look at the words around the verb to see what changes.
+
+Hide the meanings, listen to both exchanges and compare the examples. Practice choosing a meaning, filling in a verb, picking a reply or speaking for yourself. Fill-in answers are checked against the example form. Open “Compare verbs” for 12 contrasts, including [take a call and make a call](https://dhtm6188-dot.github.io/field-english/core.html?lang=en#take).
+
+| Verb | Dialogues | Try a pair |
+| --- | ---: | --- |
+| [get](https://dhtm6188-dot.github.io/field-english/core.html?lang=en#get) | 20 | [get the check ↔ get the joke](https://dhtm6188-dot.github.io/field-english/core.html?lang=en#get/check) |
+| [take](https://dhtm6188-dot.github.io/field-english/core.html?lang=en#take) | 20 | [take cards ↔ take them](https://dhtm6188-dot.github.io/field-english/core.html?lang=en#take/payment) |
+| [make](https://dhtm6188-dot.github.io/field-english/core.html?lang=en#make) | 20 | [made the train ↔ make it](https://dhtm6188-dot.github.io/field-english/core.html?lang=en#make/catch) |
+| [put](https://dhtm6188-dot.github.io/field-english/core.html?lang=en#put) | 20 | [put this ↔ Well put](https://dhtm6188-dot.github.io/field-english/core.html?lang=en#put/words) |
+| [run](https://dhtm6188-dot.github.io/field-english/core.html?lang=en#run) | 20 | [ran me about eighty bucks ↔ run small](https://dhtm6188-dot.github.io/field-english/core.html?lang=en#run/cost) |
+| [hold](https://dhtm6188-dot.github.io/field-english/core.html?lang=en#hold) | 20 | [hold the onions ↔ hold my order](https://dhtm6188-dot.github.io/field-english/core.html?lang=en#hold/food) |
+| [work](https://dhtm6188-dot.github.io/field-english/core.html?lang=en#work) | 20 | [works ↔ works better for me](https://dhtm6188-dot.github.io/field-english/core.html?lang=en#work/fit) |
+| [go](https://dhtm6188-dot.github.io/field-english/core.html?lang=en#go) | 20 | [goes with your shirt ↔ go in the bottom drawer](https://dhtm6188-dot.github.io/field-english/core.html?lang=en#go/fit) |
+| [give](https://dhtm6188-dot.github.io/field-english/core.html?lang=en#give) | 10 | [give you a call ↔ give you a ride](https://dhtm6188-dot.github.io/field-english/core.html?lang=en#give/call) |
+| [keep](https://dhtm6188-dot.github.io/field-english/core.html?lang=en#keep) | 10 | [keep your voices low ↔ keeps freezing](https://dhtm6188-dot.github.io/field-english/core.html?lang=en#keep/state) |
+| [come](https://dhtm6188-dot.github.io/field-english/core.html?lang=en#come) | 10 | [comes with a charger ↔ come in black](https://dhtm6188-dot.github.io/field-english/core.html?lang=en#come/product) |
+| [leave](https://dhtm6188-dot.github.io/field-english/core.html?lang=en#leave) | 10 | [left Chicago ↔ left it in the room](https://dhtm6188-dot.github.io/field-english/core.html?lang=en#leave/place) |
+
+Playback uses your device's English voices. For more on the participle of get, see [Cambridge English Grammar Today](https://dictionary.cambridge.org/grammar/british-grammar/get).
 
 ## What goes unsaid in American English
 

@@ -505,3 +505,4 @@ require('./replies.cjs');
 
 require('./listening.cjs');
 require('./half.cjs');
+require('./core.cjs');

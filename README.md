@@ -1,6 +1,6 @@
 # <img src="assets/brand/chairs.webp" width="42" height="42" align="middle" alt=""> 这怎么说？ · How Do You Say It?
 
-**简体中文** · [English](README.en.md)　｜　[在线学习](https://dhtm6188-dot.github.io/field-english/?lang=zh) · [看图认词](https://dhtm6188-dot.github.io/field-english/?lang=zh#atlas) · [单词卡](https://dhtm6188-dot.github.io/field-english/?lang=zh#cards) · [全景图](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=zh) · [沉浸式对话](https://dhtm6188-dot.github.io/field-english/dialogue.html?lang=zh) · [半句话与言外之意](https://dhtm6188-dot.github.io/field-english/half.html?lang=zh) · [美音精听](https://dhtm6188-dot.github.io/field-english/listen.html?lang=zh) · [口头禅与接话](https://dhtm6188-dot.github.io/field-english/replies.html?lang=zh) · [一句四说](https://dhtm6188-dot.github.io/field-english/tones.html?lang=zh) · [生活英语辨析](https://dhtm6188-dot.github.io/field-english/everyday.html?lang=zh) · [短语动词](https://dhtm6188-dot.github.io/field-english/verbs.html?lang=zh) · [商用授权](COMMERCIAL.md)
+**简体中文** · [English](README.en.md)　｜　[在线学习](https://dhtm6188-dot.github.io/field-english/?lang=zh) · [看图认词](https://dhtm6188-dot.github.io/field-english/?lang=zh#atlas) · [单词卡](https://dhtm6188-dot.github.io/field-english/?lang=zh#cards) · [全景图](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=zh) · [沉浸式对话](https://dhtm6188-dot.github.io/field-english/dialogue.html?lang=zh) · [万能小词](https://dhtm6188-dot.github.io/field-english/core.html?lang=zh) · [半句话与言外之意](https://dhtm6188-dot.github.io/field-english/half.html?lang=zh) · [美音精听](https://dhtm6188-dot.github.io/field-english/listen.html?lang=zh) · [口头禅与接话](https://dhtm6188-dot.github.io/field-english/replies.html?lang=zh) · [一句四说](https://dhtm6188-dot.github.io/field-english/tones.html?lang=zh) · [生活英语辨析](https://dhtm6188-dot.github.io/field-english/everyday.html?lang=zh) · [短语动词](https://dhtm6188-dot.github.io/field-english/verbs.html?lang=zh) · [商用授权](COMMERCIAL.md)
 
 在菜摊上认出了西葫芦，怎么问一磅多少钱？朋友约你周五出门，想改天再聚，该怎么回？**这怎么说？** 把日常物品、动作和对话放回生活场景里。看图猜词，听一句英语，再试着自己接话。
 
@@ -21,13 +21,38 @@
 
 **目前可以练什么**
 
-84 个词汇场景收录 10,875 条词卡。可以按 27 个主题学 3,000 张图片单词卡，也可以探索 100 张全景图上的 10,000 个学习点。想练口语，有 142 段六轮对话和 100 个短语动词的 500 组短对话。240 组生活英语对照讲解中英表达的区别。口头禅专题用 180 段对话演示 60 个表达。精听专题用 120 句美音示范 60 个听辨点。半句话专题对照 60 个表达的 120 组对话。各入口有内容重合，分开统计。
+84 个词汇场景收录 10,875 条词卡。可以按 27 个主题学 3,000 张图片单词卡，也可以探索 100 张全景图上的 10,000 个学习点。想练口语，有 142 段六轮对话和 100 个短语动词的 500 组短对话。240 组生活英语对照讲解中英表达的区别。口头禅专题用 180 段对话演示 60 个表达。精听专题用 120 句美音示范 60 个听辨点。半句话专题对照 60 个表达的 120 组对话。万能小词用 200 段对话对照 12 个基础动词的用法。各入口有内容重合，分开统计。
 
 短片使用项目插画和实测页面，配有中文讲解文字、英文示范发音和原创音乐。网页朗读使用设备语音，音色可能与片中不同。
 
 <!-- picture-progress -->
 **已配图 3,000 / 3,000 · 100%** · [搜索实物图录](https://dhtm6188-dot.github.io/field-english/pictures.html) · [共建清单已完成](docs/PICTURES-TODO.md) · [完整图录 CSV](docs/pictures.csv)
 <!-- end-picture-progress -->
+
+## 美国人最常用的那些万能小词
+
+[12 个基础动词 · 100 组用法对照 · 200 段场景对话](https://dhtm6188-dot.github.io/field-english/core.html?lang=zh)
+
+餐厅里说 [Could we **get the check**?](https://dhtm6188-dot.github.io/field-english/core.html?lang=zh#get/check/diner) 是请服务员拿账单。看完电影说 [I didn't **get the joke** either.](https://dhtm6188-dot.github.io/field-english/core.html?lang=zh#get/check/cinema) 是自己也没听懂笑点。换个场景，看动词和哪些词搭配。
+
+先点「先猜词义」听对话，再揭晓。每个动词都可以查看音标、点读词形、练习辨词义、填动词、选回应和自己接话。填空按示范词形核对，其他自然说法可能不计分。展开「换个动词」可比较 [take a call 和 make a call](https://dhtm6188-dot.github.io/field-english/core.html?lang=zh#take) 等 12 组表达。
+
+| 动词 | 对话数 | 挑一组试试 |
+| --- | ---: | --- |
+| [get](https://dhtm6188-dot.github.io/field-english/core.html?lang=zh#get) | 20 | [get the check ↔ get the joke](https://dhtm6188-dot.github.io/field-english/core.html?lang=zh#get/check) |
+| [take](https://dhtm6188-dot.github.io/field-english/core.html?lang=zh#take) | 20 | [take cards ↔ take them](https://dhtm6188-dot.github.io/field-english/core.html?lang=zh#take/payment) |
+| [make](https://dhtm6188-dot.github.io/field-english/core.html?lang=zh#make) | 20 | [made the train ↔ make it](https://dhtm6188-dot.github.io/field-english/core.html?lang=zh#make/catch) |
+| [put](https://dhtm6188-dot.github.io/field-english/core.html?lang=zh#put) | 20 | [put this ↔ Well put](https://dhtm6188-dot.github.io/field-english/core.html?lang=zh#put/words) |
+| [run](https://dhtm6188-dot.github.io/field-english/core.html?lang=zh#run) | 20 | [ran me about eighty bucks ↔ run small](https://dhtm6188-dot.github.io/field-english/core.html?lang=zh#run/cost) |
+| [hold](https://dhtm6188-dot.github.io/field-english/core.html?lang=zh#hold) | 20 | [hold the onions ↔ hold my order](https://dhtm6188-dot.github.io/field-english/core.html?lang=zh#hold/food) |
+| [work](https://dhtm6188-dot.github.io/field-english/core.html?lang=zh#work) | 20 | [works ↔ works better for me](https://dhtm6188-dot.github.io/field-english/core.html?lang=zh#work/fit) |
+| [go](https://dhtm6188-dot.github.io/field-english/core.html?lang=zh#go) | 20 | [goes with your shirt ↔ go in the bottom drawer](https://dhtm6188-dot.github.io/field-english/core.html?lang=zh#go/fit) |
+| [give](https://dhtm6188-dot.github.io/field-english/core.html?lang=zh#give) | 10 | [give you a call ↔ give you a ride](https://dhtm6188-dot.github.io/field-english/core.html?lang=zh#give/call) |
+| [keep](https://dhtm6188-dot.github.io/field-english/core.html?lang=zh#keep) | 10 | [keep your voices low ↔ keeps freezing](https://dhtm6188-dot.github.io/field-english/core.html?lang=zh#keep/state) |
+| [come](https://dhtm6188-dot.github.io/field-english/core.html?lang=zh#come) | 10 | [comes with a charger ↔ come in black](https://dhtm6188-dot.github.io/field-english/core.html?lang=zh#come/product) |
+| [leave](https://dhtm6188-dot.github.io/field-english/core.html?lang=zh#leave) | 10 | [left Chicago ↔ left it in the room](https://dhtm6188-dot.github.io/field-english/core.html?lang=zh#leave/place) |
+
+发音依赖设备的英语语音。get 的过去分词可参考 [Cambridge English Grammar Today 的用法说明](https://dictionary.cambridge.org/grammar/british-grammar/get)。
 
 ## 美国人说话为什么总是说一半？
 
