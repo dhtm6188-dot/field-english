@@ -100,3 +100,6 @@ header .wrap.bar{gap:2.2%}
 .practiceLinks .choicesLink{background:#fff4e4;border-color:#efdcbf}
 .practiceLinks .choicesLink:hover{border-color:var(--accent)}
 .practiceLinks .choicesLink strong{text-wrap:balance;overflow-wrap:anywhere}
+.practiceLinks .numberLink{background:#eaf4f4;border-color:#cce3e1}
+.practiceLinks .numberLink:hover{border-color:var(--accent)}
+.practiceLinks .numberLink strong{text-wrap:balance;overflow-wrap:anywhere}

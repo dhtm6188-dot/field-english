@@ -508,3 +508,4 @@ require('./half.cjs');
 require('./core.cjs');
 require('./prepositions.cjs');
 require('./choices.cjs');
+require('./numbers.cjs');

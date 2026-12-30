@@ -1,0 +1,401 @@
+.number-course #verbs {
+  grid-template-columns: repeat(8, minmax(0, 1fr));
+  gap: 7px;
+}
+.number-course #verbs a {
+  font-size: 15px;
+  padding: 9px 4px;
+}
+.number-course #tryIt {
+  background: var(--light);
+  color: var(--accent);
+  min-height: 42px;
+}
+.number-course #tryIt[aria-expanded="true"] {
+  background: var(--accent);
+  color: var(--on);
+}
+.number-course #layout {
+  grid-template-columns: 200px minmax(0, 1fr);
+  gap: 20px;
+}
+.number-course .heading {
+  margin: 0 0 13px;
+}
+.number-course .heading h2 {
+  font-size: clamp(23px, 2.3vw, 30px);
+  letter-spacing: -0.025em;
+}
+.number-course #directory small {
+  font-variant-numeric: tabular-nums;
+  overflow-wrap: anywhere;
+  font-size: 13px;
+}
+.number-course .landmark {
+  width: 15px;
+  height: 15px;
+  box-shadow:
+    0 0 0 2px #b12614,
+    0 1px 6px 2px #231e1580;
+}
+.number-course .placebar {
+  padding: 6px 13px;
+  line-height: 1.3;
+  flex-wrap: wrap;
+}
+.number-course .inside {
+  padding: 0 10px 7px;
+  display: flex;
+  flex-direction: column;
+}
+.num,
+#readout,
+.reader-head,
+.sounds-like {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+.num {
+  margin: 0 5px 0 6px;
+  padding: 10px 3px;
+  border-bottom: 1px solid var(--line);
+}
+.num strong,
+.cueNum {
+  font-size: clamp(25px, 2.3vw, 34px);
+  font-weight: 780;
+  line-height: 1.2;
+  letter-spacing: -0.03em;
+  display: block;
+  font-variant-numeric: tabular-nums;
+  overflow-wrap: anywhere;
+}
+.num p {
+  margin-top: 5px;
+  font-size: 18px;
+  line-height: 1.3;
+  font-weight: 630;
+  color: var(--sea);
+}
+.num .audio,
+#readout .audio {
+  background: var(--ice);
+  color: var(--sea);
+  height: 40px;
+  width: 40px;
+}
+.num .audio.playing,
+#readout .audio.playing {
+  background: var(--sea);
+  color: var(--card);
+}
+.number-course .speaker {
+  width: auto;
+}
+.number-course .duet {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+.number-course .turn {
+  padding: 9px 5px;
+  gap: 5px;
+}
+.number-course .turn p[lang="en"] {
+  font-size: 16px;
+}
+.number-course .target p[lang="en"] {
+  font-size: 17px;
+}
+.number-course .turn p[lang="zh-CN"] {
+  font-size: 14px;
+}
+.number-course .sample .uncover {
+  justify-content: center;
+}
+.number-course #session .situation .picture {
+  width: 35%;
+}
+.number-course #session .situation .picture img {
+  max-height: none;
+}
+.number-course #session .answers button {
+  font-size: 20px;
+  font-weight: 680;
+  overflow-wrap: anywhere;
+}
+.number-course #result {
+  scroll-margin-top: 80px;
+}
+.number-course #result .foot {
+  overflow-wrap: anywhere;
+}
+.number-course .cueNum {
+  margin-top: 12px;
+  color: var(--sea);
+}
+.number-course .mask {
+  display: block;
+  font-size: 23px;
+  margin: 10px 0;
+  letter-spacing: 1px;
+}
+.number-course #task label {
+  color: var(--dim);
+  font-size: 15px;
+  font-weight: 470;
+}
+.number-course #task .row {
+  display: flex;
+}
+#reader {
+  background: var(--card);
+  padding: 16px 20px;
+  margin: 12px 0 18px;
+  border: 1px solid var(--line);
+  border-radius: 17px;
+}
+.reader-head {
+  font-size: 19px;
+  margin: 0 0 9px;
+}
+#closeReader {
+  padding: 0 6px;
+  color: var(--dim);
+  font-size: 24px;
+}
+.reader-grid {
+  display: flex;
+  align-items: end;
+  gap: 12px;
+}
+.reader-grid label {
+  flex: 1;
+  min-width: 0;
+  font-weight: 600;
+  color: var(--dim);
+  font-size: 14px;
+}
+.reader-grid label:first-child {
+  flex: 1.1;
+}
+.reader-grid #more {
+  flex: 0.6;
+}
+.reader-grid input,
+.reader-grid select {
+  display: block;
+  width: 100%;
+  height: 46px;
+  background: var(--paper);
+  font-weight: 520;
+  color: var(--ink);
+  border: 1px solid var(--line);
+  padding: 10px;
+  border-radius: 10px;
+  font-size: 16px;
+  margin-top: 4px;
+}
+#readout {
+  flex: 2;
+  background: var(--ice);
+  border-radius: 12px;
+  padding: 10px 14px;
+  overflow-wrap: anywhere;
+  color: var(--sea);
+  min-width: 0;
+  min-height: 67px;
+}
+#readout span {
+  font-weight: 640;
+  display: block;
+  color: var(--ink);
+  font-variant-numeric: tabular-nums;
+  font-size: 18px;
+}
+#readout .audio {
+  background: var(--card);
+}
+#readout .audio.playing {
+  background: var(--sea);
+  color: var(--card);
+}
+#guide {
+  display: block;
+  color: var(--dim);
+  font-size: 14px;
+  padding: 8px 0 12px;
+}
+.sounds-like {
+  justify-content: start;
+  border-top: 1px solid var(--line);
+  padding-top: 12px;
+  flex-wrap: wrap;
+}
+.sounds-like button {
+  font-size: 15px;
+  padding: 7px 12px;
+  background: var(--light);
+  color: var(--accent);
+}
+.sounds-like button.playing {
+  background: var(--accent);
+  color: var(--on);
+}
+@media (max-width: 1040px) {
+  .number-course #verbs {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+  .reader-grid {
+    flex-wrap: wrap;
+  }
+  #readout {
+    flex: 1 0 100%;
+  }
+}
+@media (max-width: 950px) {
+  .number-course #layout {
+    display: block;
+  }
+}
+@media (max-width: 710px) {
+  .number-course #tryIt {
+    flex: 1;
+    gap: 5px;
+    min-width: 120px;
+    font-size: 14px;
+    padding: 7px;
+  }
+  .number-course .heading {
+    margin-bottom: 10px;
+  }
+  .number-course .heading h2 {
+    font-size: 21px;
+  }
+  .number-course #session .situation .picture {
+    width: 100%;
+    max-width: 450px;
+    margin-inline: auto;
+  }
+  .number-course #session .situation .picture img {
+    aspect-ratio: 2;
+    object-fit: cover;
+  }
+  .number-course #verbs {
+    gap: 5px;
+  }
+  .number-course #verbs a {
+    font-size: 14px;
+    padding: 7px 1px;
+    text-wrap: balance;
+  }
+  .number-course #picker {
+    max-width: 61%;
+  }
+  .number-course .num strong {
+    font-size: 27px;
+  }
+  .number-course .num p {
+    font-size: 17px;
+  }
+  .number-course #session .modes {
+    display: flex;
+    flex-wrap: wrap;
+  }
+  .number-course #session .modes button {
+    flex: 1 1 auto;
+    font-size: 13px;
+    padding: 7px 4px;
+  }
+  .number-course #filters #blind,
+  .number-course #filters #reset {
+    padding: 7px 10px;
+  }
+  .number-course .below {
+    flex-wrap: wrap;
+  }
+  .number-course #session .answers button {
+    font-size: 17px;
+  }
+  #reader {
+    padding: 12px;
+  }
+  .reader-grid {
+    gap: 9px;
+  }
+  .reader-grid label:first-child {
+    flex: 1 0 100%;
+  }
+  .sounds-like {
+    gap: 6px;
+  }
+  .sounds-like b {
+    flex: 1 0 100%;
+  }
+  .sounds-like button {
+    padding: 6px 9px;
+    font-size: 14px;
+    gap: 5px;
+  }
+}
+@media (max-width: 480px) {
+  .number-course #session .modes:lang(en) {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  .number-course #session .modes:lang(zh-CN) {
+    gap: 4px;
+  }
+  .number-course #session .situation .picture .frame img {
+    max-height: 128px;
+    object-fit: contain;
+  }
+  .number-course #session .situation .picture .frame {
+    max-width: 256px;
+    margin: auto;
+  }
+  .number-course #tryIt svg,
+  .number-course .heading .primary svg {
+    display: none;
+  }
+  .number-course .heading .primary {
+    padding: 9px 8px;
+    font-size: 13px;
+  }
+  .number-course #verbs a {
+    font-size: 13px;
+  }
+  .number-course #filters {
+    gap: 5px;
+  }
+  .number-course #picker {
+    max-width: 54%;
+  }
+  .number-course #found {
+    font-size: 13px;
+  }
+  .number-course #session .situation > div:last-child {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 5px;
+  }
+  .number-course #session .hear {
+    margin: 4px 0;
+  }
+  .number-course .heading {
+    justify-content: space-between;
+    gap: 5px;
+  }
+  .number-course .heading h2 {
+    max-width: 100%;
+    font-size: 20px;
+  }
+  .number-course .stepper {
+    margin-right: 0;
+  }
+}

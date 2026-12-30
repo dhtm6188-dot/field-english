@@ -130,6 +130,11 @@ function panoramaLink(){
     <span><strong>${ui('沉浸式对话 · 142 段','142 conversations')}</strong>
     <small>${ui('三档难度，六轮对话，逐轮复盘','Read, listen or speak. Six turns each.')}</small></span>
     ${icon('arrow',22)}</a>
+    <a class="panoramaLink numberLink" href="numbers.html?lang=${english?'en':'zh'}">
+    <img src="assets/panorama/bakery-sm.webp" alt="" width="160" height="80">
+    <span><strong>${ui('美国人日常生活中的数字到底怎么读？','Everyday numbers in the US')}</strong>
+    <small>${ui('价格、时间、航班和单位 · 256 段对话，输入数字听读法','256 conversations, number dictation and a read-aloud tool')}</small></span>
+    ${icon('arrow',22)}</a>
     <a class="panoramaLink choicesLink" href="choices.html?lang=${english?'en':'zh'}">
     <img src="assets/panorama/airport-sm.webp" alt="" width="160" height="80">
     <span><strong>${ui('中国人最容易混淆的英语近义词','Which word fits?')}</strong>

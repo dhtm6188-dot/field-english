@@ -1,6 +1,6 @@
 # <img src="assets/brand/chairs.webp" width="42" height="42" align="middle" alt=""> How Do You Say It? · 这怎么说？
 
-[简体中文](README.md) · **English**　｜　[Try it online](https://dhtm6188-dot.github.io/field-english/?lang=en) · [Pictures](https://dhtm6188-dot.github.io/field-english/?lang=en#atlas) · [Flashcards](https://dhtm6188-dot.github.io/field-english/?lang=en#cards) · [Panoramas](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=en) · [Conversations](https://dhtm6188-dot.github.io/field-english/dialogue.html?lang=en) · [Word choice](https://dhtm6188-dot.github.io/field-english/choices.html?lang=en) · [Prepositions](https://dhtm6188-dot.github.io/field-english/prepositions.html?lang=en) · [Everyday verbs](https://dhtm6188-dot.github.io/field-english/core.html?lang=en) · [What goes unsaid](https://dhtm6188-dot.github.io/field-english/half.html?lang=en) · [Listening](https://dhtm6188-dot.github.io/field-english/listen.html?lang=en) · [Everyday replies](https://dhtm6188-dot.github.io/field-english/replies.html?lang=en) · [One phrase, four ways](https://dhtm6188-dot.github.io/field-english/tones.html?lang=en) · [Everyday English](https://dhtm6188-dot.github.io/field-english/everyday.html?lang=en) · [Phrasal verbs](https://dhtm6188-dot.github.io/field-english/verbs.html?lang=en) · [Licensing](COMMERCIAL.md)
+[简体中文](README.md) · **English**　｜　[Try it online](https://dhtm6188-dot.github.io/field-english/?lang=en) · [Pictures](https://dhtm6188-dot.github.io/field-english/?lang=en#atlas) · [Flashcards](https://dhtm6188-dot.github.io/field-english/?lang=en#cards) · [Panoramas](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=en) · [Conversations](https://dhtm6188-dot.github.io/field-english/dialogue.html?lang=en) · [Numbers](https://dhtm6188-dot.github.io/field-english/numbers.html?lang=en) · [Word choice](https://dhtm6188-dot.github.io/field-english/choices.html?lang=en) · [Prepositions](https://dhtm6188-dot.github.io/field-english/prepositions.html?lang=en) · [Everyday verbs](https://dhtm6188-dot.github.io/field-english/core.html?lang=en) · [What goes unsaid](https://dhtm6188-dot.github.io/field-english/half.html?lang=en) · [Listening](https://dhtm6188-dot.github.io/field-english/listen.html?lang=en) · [Everyday replies](https://dhtm6188-dot.github.io/field-english/replies.html?lang=en) · [One phrase, four ways](https://dhtm6188-dot.github.io/field-english/tones.html?lang=en) · [Everyday English](https://dhtm6188-dot.github.io/field-english/everyday.html?lang=en) · [Phrasal verbs](https://dhtm6188-dot.github.io/field-english/verbs.html?lang=en) · [Licensing](COMMERCIAL.md)
 
 How do you ask what zucchini costs per pound? How do you turn down a Friday invitation while leaving the door open? Practice everyday English with pictures, spoken examples and Simplified Chinese translations.
 
@@ -10,11 +10,44 @@ How do you ask what zucchini costs per pound? How do you turn down a Friday invi
 
 The tour combines Chinese on-screen guidance with spoken English examples. Try the [farmers market](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=en#farmers/1), compare uses of [pick up](https://dhtm6188-dot.github.io/field-english/verbs.html?lang=en#pick-up), [reschedule with a friend](https://dhtm6188-dot.github.io/field-english/dialogue.html?lang=en&group=social#rain-check) and [read the clues behind “Great timing”](https://dhtm6188-dot.github.io/field-english/dialogue.html?lang=en&group=subtext&level=beginner&quick=1&section=5). In the app, playback uses your device's available voices.
 
-The course includes 10,875 cards in 84 illustrated situations, 3,000 picture flashcards in 27 topics, 100 panoramas with 10,000 interactive points, 142 six-turn conversations and 500 short exchanges for 100 phrasal verbs. There are also 240 everyday English comparisons for Chinese speakers. The conversation section also covers 60 everyday expressions in 180 three-line exchanges. The listening section has 120 audio prompts for 60 listening points. What goes unsaid pairs 60 lines across 120 short conversations. Everyday verbs covers 12 verbs in 200 short dialogues. Prepositions includes 240 exchanges and 20 illustrated routes. Word choice covers 50 sets of easily confused words in 264 exchanges. These collections overlap.
+The course includes 10,875 cards in 84 illustrated situations, 3,000 picture flashcards in 27 topics, 100 panoramas with 10,000 interactive points, 142 six-turn conversations and 500 short exchanges for 100 phrasal verbs. There are also 240 everyday English comparisons for Chinese speakers. The conversation section also covers 60 everyday expressions in 180 three-line exchanges. The listening section has 120 audio prompts for 60 listening points. What goes unsaid pairs 60 lines across 120 short conversations. Everyday verbs covers 12 verbs in 200 short dialogues. Prepositions includes 240 exchanges and 20 illustrated routes. Word choice covers 50 sets of easily confused words in 264 exchanges. Everyday numbers adds 256 dialogues on prices, times, measurements and more. These collections overlap.
 
 <!-- picture-progress -->
 **3,000 / 3,000 · 100% objects illustrated** · [Search pictures](https://dhtm6188-dot.github.io/field-english/pictures.html) · [Completed checklist](docs/PICTURES-TODO.md) · [Full CSV](docs/pictures.csv)
 <!-- end-picture-progress -->
+
+## Everyday numbers in the US
+
+[16 topics · 128 listening contrasts · 256 everyday conversations](https://dhtm6188-dot.github.io/field-english/numbers.html?lang=en)
+
+Did the cashier say **four oh five** or **four fifty**? [Compare $4.05 and $4.50](https://dhtm6188-dot.github.io/field-english/numbers.html?lang=en#prices/cents). Then try [Gate B13 and Gate B30](https://dhtm6188-dot.github.io/field-english/numbers.html?lang=en#flights/gate). Choose “Listen first” to hide the answers. Practice isolated numbers, whole conversations, dictation, matching and speaking.
+
+“Try a number” offers 33 input types. Read dates, times and prices, calculate pre-tax sale prices or convert everyday measurements. Compare three uses of *three fifty* in a coffee order, a meeting time and an oven setting.
+
+[16 illustrated review sheets](https://dhtm6188-dot.github.io/field-english/docs/number-sheets.zip) · [All 256 dialogues with panorama links (CSV)](docs/numbers.csv)
+
+| Topic | Try a contrast |
+| --- | --- |
+| [Prices](https://dhtm6188-dot.github.io/field-english/numbers.html?lang=en#prices) | [$4.05 ↔ $4.50](https://dhtm6188-dot.github.io/field-english/numbers.html?lang=en#prices/cents) |
+| [Discounts](https://dhtm6188-dot.github.io/field-english/numbers.html?lang=en#deals) | [20% off ↔ 80% off](https://dhtm6188-dot.github.io/field-english/numbers.html?lang=en#deals/off) |
+| [Payments](https://dhtm6188-dot.github.io/field-english/numbers.html?lang=en#payments) | [$305.05 ↔ $305.50](https://dhtm6188-dot.github.io/field-english/numbers.html?lang=en#payments/balance) |
+| [Dates](https://dhtm6188-dot.github.io/field-english/numbers.html?lang=en#dates) | [03/04 ↔ 04/03](https://dhtm6188-dot.github.io/field-english/numbers.html?lang=en#dates/order) |
+| [Years](https://dhtm6188-dot.github.io/field-english/numbers.html?lang=en#years) | [1906 ↔ 1960](https://dhtm6188-dot.github.io/field-english/numbers.html?lang=en#years/zero) |
+| [Time](https://dhtm6188-dot.github.io/field-english/numbers.html?lang=en#time) | [10:05 ↔ 10:50](https://dhtm6188-dot.github.io/field-english/numbers.html?lang=en#time/clock) |
+| [Phone numbers](https://dhtm6188-dot.github.io/field-english/numbers.html?lang=en#phone) | [(212) 555-0148 ↔ (212) 555-0184](https://dhtm6188-dot.github.io/field-english/numbers.html?lang=en#phone/phone) |
+| [Addresses](https://dhtm6188-dot.github.io/field-english/numbers.html?lang=en#address) | [305 Oak St. ↔ 350 Oak St.](https://dhtm6188-dot.github.io/field-english/numbers.html?lang=en#address/house) |
+| [Flights](https://dhtm6188-dot.github.io/field-english/numbers.html?lang=en#flights) | [Gate B13 ↔ Gate B30](https://dhtm6188-dot.github.io/field-english/numbers.html?lang=en#flights/gate) |
+| [Getting around](https://dhtm6188-dot.github.io/field-english/numbers.html?lang=en#travel) | [Exit 15A ↔ Exit 50B](https://dhtm6188-dot.github.io/field-english/numbers.html?lang=en#travel/exit) |
+| [Temperature](https://dhtm6188-dot.github.io/field-english/numbers.html?lang=en#temperature) | [350°F ↔ 375°F](https://dhtm6188-dot.github.io/field-english/numbers.html?lang=en#temperature/oven) |
+| [Length](https://dhtm6188-dot.github.io/field-english/numbers.html?lang=en#length) | [5′9″ ↔ 5′11″](https://dhtm6188-dot.github.io/field-english/numbers.html?lang=en#length/height) |
+| [Weight](https://dhtm6188-dot.github.io/field-english/numbers.html?lang=en#weight) | [6 lb 8 oz ↔ 8 lb 6 oz](https://dhtm6188-dot.github.io/field-english/numbers.html?lang=en#weight/mixed) |
+| [Volume](https://dhtm6188-dot.github.io/field-english/numbers.html?lang=en#volume) | [1 tsp ↔ 1 tbsp](https://dhtm6188-dot.github.io/field-english/numbers.html?lang=en#volume/spoons) |
+| [Fractions](https://dhtm6188-dot.github.io/field-english/numbers.html?lang=en#fractions) | [1 3/4 cups ↔ 2 1/4 cups](https://dhtm6188-dot.github.io/field-english/numbers.html?lang=en#fractions/mixed) |
+| [Counts](https://dhtm6188-dot.github.io/field-english/numbers.html?lang=en#counts) | [15 ↔ 50](https://dhtm6188-dot.github.io/field-english/numbers.html?lang=en#counts/teen) |
+
+Figures, routes and schedules are illustrative. Some numbers have multiple readings. Dictation follows the displayed format. Speech uses your device’s voice. Changing accents keeps US conventions. Use fictional examples, never private numbers.
+
+References include [Cambridge on dates](https://dictionary.cambridge.org/grammar/british-grammar/speaking), [NIST on noon and midnight](https://www.nist.gov/pml/time-and-frequency-division/times-day-faqs) and [NANPA on fictional numbers](https://www.nanpa.com/numbering/555-line-numbers). For conversions see the NIST [tables of units](https://nvlpubs.nist.gov/nistpubs/hb/2026/NIST.HB.44-2026.pdf#page=536), [temperature formulas](https://www.nist.gov/pml/owm/si-units-temperature) and [kitchen measurement guide](https://www.nist.gov/pml/owm/metric-si/metric-kitchen/metric-kitchen-cooking-measurement-equivalencies).
 
 ## Which word fits?
 
