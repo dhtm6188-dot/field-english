@@ -94,3 +94,6 @@ header .wrap.bar{gap:2.2%}
 .practiceLinks .coreLink{background:#eaf4ea;border-color:#cfe5d3}
 .practiceLinks .coreLink:hover{border-color:var(--accent)}
 .practiceLinks .coreLink strong{text-wrap:balance;overflow-wrap:anywhere}
+.practiceLinks .prepLink{background:#eef4fc;border-color:#d0e1ed}
+.practiceLinks .prepLink:hover{border-color:var(--accent)}
+.practiceLinks .prepLink strong{text-wrap:balance;overflow-wrap:anywhere}

@@ -1,6 +1,6 @@
 # <img src="assets/brand/chairs.webp" width="42" height="42" align="middle" alt=""> 这怎么说？ · How Do You Say It?
 
-**简体中文** · [English](README.en.md)　｜　[在线学习](https://dhtm6188-dot.github.io/field-english/?lang=zh) · [看图认词](https://dhtm6188-dot.github.io/field-english/?lang=zh#atlas) · [单词卡](https://dhtm6188-dot.github.io/field-english/?lang=zh#cards) · [全景图](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=zh) · [沉浸式对话](https://dhtm6188-dot.github.io/field-english/dialogue.html?lang=zh) · [万能小词](https://dhtm6188-dot.github.io/field-english/core.html?lang=zh) · [半句话与言外之意](https://dhtm6188-dot.github.io/field-english/half.html?lang=zh) · [美音精听](https://dhtm6188-dot.github.io/field-english/listen.html?lang=zh) · [口头禅与接话](https://dhtm6188-dot.github.io/field-english/replies.html?lang=zh) · [一句四说](https://dhtm6188-dot.github.io/field-english/tones.html?lang=zh) · [生活英语辨析](https://dhtm6188-dot.github.io/field-english/everyday.html?lang=zh) · [短语动词](https://dhtm6188-dot.github.io/field-english/verbs.html?lang=zh) · [商用授权](COMMERCIAL.md)
+**简体中文** · [English](README.en.md)　｜　[在线学习](https://dhtm6188-dot.github.io/field-english/?lang=zh) · [看图认词](https://dhtm6188-dot.github.io/field-english/?lang=zh#atlas) · [单词卡](https://dhtm6188-dot.github.io/field-english/?lang=zh#cards) · [全景图](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=zh) · [沉浸式对话](https://dhtm6188-dot.github.io/field-english/dialogue.html?lang=zh) · [看图学介词](https://dhtm6188-dot.github.io/field-english/prepositions.html?lang=zh) · [万能小词](https://dhtm6188-dot.github.io/field-english/core.html?lang=zh) · [半句话与言外之意](https://dhtm6188-dot.github.io/field-english/half.html?lang=zh) · [美音精听](https://dhtm6188-dot.github.io/field-english/listen.html?lang=zh) · [口头禅与接话](https://dhtm6188-dot.github.io/field-english/replies.html?lang=zh) · [一句四说](https://dhtm6188-dot.github.io/field-english/tones.html?lang=zh) · [生活英语辨析](https://dhtm6188-dot.github.io/field-english/everyday.html?lang=zh) · [短语动词](https://dhtm6188-dot.github.io/field-english/verbs.html?lang=zh) · [商用授权](COMMERCIAL.md)
 
 在菜摊上认出了西葫芦，怎么问一磅多少钱？朋友约你周五出门，想改天再聚，该怎么回？**这怎么说？** 把日常物品、动作和对话放回生活场景里。看图猜词，听一句英语，再试着自己接话。
 
@@ -21,13 +21,42 @@
 
 **目前可以练什么**
 
-84 个词汇场景收录 10,875 条词卡。可以按 27 个主题学 3,000 张图片单词卡，也可以探索 100 张全景图上的 10,000 个学习点。想练口语，有 142 段六轮对话和 100 个短语动词的 500 组短对话。240 组生活英语对照讲解中英表达的区别。口头禅专题用 180 段对话演示 60 个表达。精听专题用 120 句美音示范 60 个听辨点。半句话专题对照 60 个表达的 120 组对话。万能小词用 200 段对话对照 12 个基础动词的用法。各入口有内容重合，分开统计。
+84 个词汇场景收录 10,875 条词卡。可以按 27 个主题学 3,000 张图片单词卡，也可以探索 100 张全景图上的 10,000 个学习点。想练口语，有 142 段六轮对话和 100 个短语动词的 500 组短对话。240 组生活英语对照讲解中英表达的区别。口头禅专题用 180 段对话演示 60 个表达。精听专题用 120 句美音示范 60 个听辨点。半句话专题对照 60 个表达的 120 组对话。万能小词用 200 段对话对照 12 个基础动词的用法。介词专题有 240 段对话和 20 条路线示意。各入口有内容重合，分开统计。
 
 短片使用项目插画和实测页面，配有中文讲解文字、英文示范发音和原创音乐。网页朗读使用设备语音，音色可能与片中不同。
 
 <!-- picture-progress -->
 **已配图 3,000 / 3,000 · 100%** · [搜索实物图录](https://dhtm6188-dot.github.io/field-english/pictures.html) · [共建清单已完成](docs/PICTURES-TODO.md) · [完整图录 CSV](docs/pictures.csv)
 <!-- end-picture-progress -->
+
+## 英语里的介词到底是怎么用的？
+
+[进入专题 · 12 个重点介词，120 组用法对照，240 段场景对话](https://dhtm6188-dot.github.io/field-english/prepositions.html?lang=zh)
+
+[下载 20 条路线中英对照长图](docs/preposition-routes.jpg) · [下载 240 段对话与全景定位表（CSV）](docs/prepositions.csv)
+
+[**through the park**](https://dhtm6188-dot.github.io/field-english/prepositions.html?lang=zh#through/park/park) 关注一路经过公园内部，[**across the street**](https://dhtm6188-dot.github.io/field-english/prepositions.html?lang=zh#through/park/street) 关注从街道一边到另一边。换成公园也可以说 *across the park*，这时强调的是到达对面。
+
+点「重画路线」看方向，点图在全景里找到参照物。「看图辨方向」收录 20 条示意路线。圆点对应全景中的物品或动作，配套对话为教学创作，图中不一定出现对话的全部细节。
+
+每个主题有 10 组对照。除了选介词，还能辨词义、填介词、选回应、自己开口。填空按示范短语核对，语境改变时也可能有其他合适说法。点读使用设备语音。
+
+| 重点介词 | 挑一组试试 |
+| --- | --- |
+| [in](https://dhtm6188-dot.github.io/field-english/prepositions.html?lang=zh#in) | [in the fridge ↔ on your desk](https://dhtm6188-dot.github.io/field-english/prepositions.html?lang=zh#in/place) |
+| [on](https://dhtm6188-dot.github.io/field-english/prepositions.html?lang=zh#on) | [on time ↔ in time](https://dhtm6188-dot.github.io/field-english/prepositions.html?lang=zh#on/punctual) |
+| [at](https://dhtm6188-dot.github.io/field-english/prepositions.html?lang=zh#at) | [at the gate ↔ in the lobby](https://dhtm6188-dot.github.io/field-english/prepositions.html?lang=zh#at/meeting) |
+| [by](https://dhtm6188-dot.github.io/field-english/prepositions.html?lang=zh#by) | [by noon ↔ until noon](https://dhtm6188-dot.github.io/field-english/prepositions.html?lang=zh#by/until) |
+| [for](https://dhtm6188-dot.github.io/field-english/prepositions.html?lang=zh#for) | [for my daughter ↔ to the courier](https://dhtm6188-dot.github.io/field-english/prepositions.html?lang=zh#for/gift) |
+| [to](https://dhtm6188-dot.github.io/field-english/prepositions.html?lang=zh#to) | [to the bridge ↔ toward the pier](https://dhtm6188-dot.github.io/field-english/prepositions.html?lang=zh#to/goal) |
+| [with](https://dhtm6188-dot.github.io/field-english/prepositions.html?lang=zh#with) | [with oat milk ↔ without onions](https://dhtm6188-dot.github.io/field-english/prepositions.html?lang=zh#with/food) |
+| [over](https://dhtm6188-dot.github.io/field-english/prepositions.html?lang=zh#over) | [over the hurdle ↔ through the automatic doors](https://dhtm6188-dot.github.io/field-english/prepositions.html?lang=zh#over/cross) |
+| [through](https://dhtm6188-dot.github.io/field-english/prepositions.html?lang=zh#through) | [through the park ↔ across the street](https://dhtm6188-dot.github.io/field-english/prepositions.html?lang=zh#through/park) |
+| [across](https://dhtm6188-dot.github.io/field-english/prepositions.html?lang=zh#across) | [across the footbridge ↔ under the bridge](https://dhtm6188-dot.github.io/field-english/prepositions.html?lang=zh#across/bridge) |
+| [into](https://dhtm6188-dot.github.io/field-english/prepositions.html?lang=zh#into) | [into the basket ↔ out of the truck](https://dhtm6188-dot.github.io/field-english/prepositions.html?lang=zh#into/box) |
+| [under](https://dhtm6188-dot.github.io/field-english/prepositions.html?lang=zh#under) | [under the coffee table ↔ below the red line](https://dhtm6188-dot.github.io/field-english/prepositions.html?lang=zh#under/below) |
+
+延伸阅读可以看 [Cambridge 的 across、over 和 through 辨析](https://dictionary.cambridge.org/us/grammar/british-grammar/across-over-or-through) 和 [British Council 的地点介词讲解](https://learnenglish.britishcouncil.org/free-resources/grammar/a1-a2/prepositions-place)。
 
 ## 美国人最常用的那些万能小词
 

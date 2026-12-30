@@ -1,0 +1,279 @@
+.prep #routePractice {
+  color: var(--accent);
+  background: var(--light);
+  min-height: 42px;
+}
+.prep .heading .word h2 {
+  font-size: 34px;
+}
+.trailbar {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px 14px;
+  color: var(--dim);
+  font-size: 14px;
+  margin: 8px 0 14px;
+}
+.trailbar > span {
+  margin-right: auto;
+}
+.trailbar button,
+.trailbar a {
+  color: var(--sea);
+  font-weight: 640;
+  font-size: 14px;
+}
+.trailbar button {
+  padding: 6px 10px;
+  background: var(--ice);
+}
+.prep .frame {
+  display: block;
+  position: relative;
+}
+.prep .picture .frame img,
+.prep #session .situation .picture .frame img {
+  width: 100%;
+  aspect-ratio: 2;
+  object-fit: contain;
+  display: block;
+  height: auto;
+}
+.prep .placebar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 6px;
+  background: var(--fill);
+  padding: 7px 15px;
+  color: var(--dim);
+  font-size: 13px;
+}
+.placebar > strong {
+  color: var(--ink);
+}
+.placebar > span {
+  font-weight: 630;
+  color: var(--sea);
+  text-align: right;
+  overflow-wrap: anywhere;
+}
+.prep a.picture:hover .placebar {
+  background: var(--ice);
+}
+.landmark {
+  position: absolute;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  border: 3px solid #fff;
+  transform: translate(-50%, -50%);
+  background: #c42e13a8;
+  box-shadow:
+    0 0 0 3px #b12614,
+    0 1px 6px 4px #231e1580;
+}
+.path {
+  color: #c22d10;
+  display: block;
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  filter: drop-shadow(0 1px 2px #18271580);
+}
+.prep #session {
+  max-width: 950px;
+}
+.prep #session .situation .picture {
+  max-width: 400px;
+  width: 44%;
+  overflow: hidden;
+  border-radius: 14px;
+}
+.prep #session .situation .frame img {
+  max-height: none;
+}
+.prep #session .placebar {
+  padding: 7px 10px;
+  font-size: 13px;
+  flex-wrap: wrap;
+}
+.prep #session .answers button {
+  justify-content: start;
+}
+.cue {
+  display: block;
+  color: var(--sea);
+  margin-top: 6px;
+  font-size: 15px;
+}
+.prep .word .audio {
+  flex-shrink: 0;
+}
+.prep .controls {
+  padding: 3px 0;
+}
+.prep .tip {
+  margin-top: 12px;
+}
+.prep .below {
+  margin-bottom: 10px;
+}
+.prep #verbs a {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+@media (max-width: 1050px) {
+  .prep #verbs {
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+  }
+  .prep #verbs a {
+    font-size: 16px;
+  }
+}
+@media (max-width: 710px) {
+  .prep #verbs a {
+    font-size: 15px;
+  }
+  .prep .heading .word h2 {
+    font-size: 27px;
+  }
+  .prep .heading .word {
+    gap: 6px;
+  }
+  .prep .heading .primary {
+    font-size: 13px;
+  }
+  .trailbar {
+    margin: 7px 0 10px;
+  }
+  .trailbar span {
+    flex: 1 0 100%;
+    font-size: 13px;
+  }
+  .trailbar a,
+  .trailbar button {
+    font-size: 13px;
+  }
+  .prep #filters #routePractice {
+    flex: 1;
+    min-width: 145px;
+    font-size: 14px;
+    padding: 6px 9px;
+  }
+  .prep #filters #blind,
+  .prep #filters #reset {
+    padding: 6px 9px;
+    font-size: 14px;
+  }
+  .prep #session .situation .picture {
+    width: 100%;
+    max-width: none;
+  }
+  .prep #session .situation {
+    max-width: 500px;
+    margin-inline: auto;
+  }
+  .prep #session .modes {
+    display: flex;
+    gap: 5px;
+  }
+  .prep #session .modes button {
+    padding: 7px 10px;
+    font-size: 14px;
+    flex: 1 1 auto;
+  }
+}
+@media (max-width: 500px) {
+  .prep #verbs {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 5px;
+  }
+  .prep #verbs a {
+    font-size: 15px;
+    padding: 7px 0;
+  }
+  .prep .heading .word {
+    width: auto;
+  }
+  .prep .heading {
+    gap: 5px;
+  }
+  .prep #session .modes button {
+    font-size: 13px;
+    padding: 7px 3px;
+  }
+  .prep #session .modes:lang(en) {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  .prep #filters {
+    gap: 4px;
+  }
+  .prep #filters #routePractice svg {
+    display: none;
+  }
+}
+@media (max-width: 410px) {
+  .prep .heading .word {
+    width: 100%;
+  }
+  .prep .heading .primary {
+    flex-grow: 0;
+  }
+  .prep #filters #routePractice {
+    min-width: 110px;
+  }
+}
+.prep .companion {
+  display: inline-flex;
+  gap: 7px;
+  align-items: center;
+  font-size: 24px;
+  font-weight: 660;
+  letter-spacing: -0.03em;
+  color: var(--sea);
+}
+.companion > span {
+  font-weight: 400;
+  color: var(--dim);
+}
+.prep .word {
+  flex-wrap: wrap;
+}
+@media (max-width: 710px) {
+  .prep .heading .word {
+    width: 100%;
+  }
+  .prep .companion {
+    font-size: 20px;
+    gap: 3px;
+  }
+  .prep .word .audio {
+    width: 28px;
+    height: 30px;
+  }
+  .prep #ipa {
+    font-size: 16px;
+  }
+  .prep .heading .primary svg {
+    display: inline-block;
+  }
+}
+@media (max-width: 400px) {
+  .prep .heading .word {
+    gap: 4px;
+  }
+  .prep .word h2 {
+    font-size: 23px;
+  }
+  .prep .companion {
+    font-size: 18px;
+  }
+  .prep .word .audio {
+    width: 24px;
+  }
+}

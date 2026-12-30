@@ -1,6 +1,13 @@
 (() => {
   "use strict";
-  const kit = practiceKit("field-english.core.");
+  // Both courses use the same paired examples, voice controls and review queue.
+  const prep = typeof prepositionCourse === "function";
+  const kit = practiceKit(
+    prep ? "field-english.prepositions." : "field-english.core.",
+  );
+  const course = prep ? prepositionCourse(kit) : null;
+  const topics = course?.topics ?? coreVerbs;
+  const start = prep ? "through" : "get";
   const {
     $,
     cn,
@@ -20,15 +27,12 @@
     audio,
     setupVoice,
   } = kit;
-  const title = t(
-    "美国人最常用的那些万能小词",
-    "Everyday verbs in American English",
-  );
-  const groups = new Map(coreVerbs.map((v) => [v.id, v]));
+  const title =
+    course?.title ??
+    t("美国人最常用的那些万能小词", "Everyday verbs in American English");
+  const groups = new Map(topics.map((v) => [v.id, v]));
   const clean = (s) => normalize(plain(s)).replace(/['.…?!]/g, "");
-  const pairs = coreVerbs.flatMap((v) =>
-    v.pairs.map((pair) => ({ ...pair, v })),
-  );
+  const pairs = topics.flatMap((v) => v.pairs.map((pair) => ({ ...pair, v })));
   const cards = pairs.flatMap((pair) =>
     pair.examples.map((e, i) => {
       const place = scenes.get(e.scene);
@@ -41,6 +45,7 @@
         search: clean(
           [
             pair.v.id,
+            ...(e.anchor || []),
             place.zh,
             place.en,
             ...e.lead,
@@ -67,22 +72,30 @@
   text("h1", title);
   text(
     "#summary",
-    t(
-      "12 个动词 · 100 组用法对照 · 200 段生活对话",
-      "12 verbs · 100 paired uses · 200 everyday conversations",
-    ),
+    course?.summary ??
+      t(
+        "12 个动词 · 100 组用法对照 · 200 段生活对话",
+        "12 verbs · 100 paired uses · 200 everyday conversations",
+      ),
   );
   $(".brand").href = "index.html?lang=" + lang;
-  $("#talk").href = "verbs.html?lang=" + lang;
-  text("#talk", t("短语动词", "Phrasal verbs"));
+  $("#talk").href = (prep ? "core.html?lang=" : "verbs.html?lang=") + lang;
+  text(
+    "#talk",
+    prep ? t("万能小词", "Everyday verbs") : t("短语动词", "Phrasal verbs"),
+  );
   text("#language", t("English", "中文"));
   text("#reset", t("重置", "Reset"));
   $("#search").insertAdjacentHTML("afterbegin", icon("search"));
-  $("#query").ariaLabel = $("#query").placeholder = t(
-    "跨动词搜索搭配、中文意思或场景",
-    "Search all verbs, meanings or settings",
-  );
-  $("#verbs").ariaLabel = t("选择动词", "Choose a verb");
+  $("#query").ariaLabel = $("#query").placeholder =
+    course?.search ??
+    t(
+      "跨动词搜索搭配、中文意思或场景",
+      "Search all verbs, meanings or settings",
+    );
+  $("#verbs").ariaLabel = prep
+    ? t("选择介词", "Prepositions")
+    : t("选择动词", "Choose a verb");
   $("#picker").ariaLabel = $("#directory").ariaLabel = t(
     "用法对照",
     "Compare uses",
@@ -91,15 +104,17 @@
   setupVoice(() => {
     if ($("#ipa")) {
       text("#ipa", ipa(active.v));
-      $(".forms").outerHTML = forms(active.v);
+      if (!prep) $(".forms").outerHTML = forms(active.v);
     }
   });
-  const picture = (c, exam = false) => {
-    const inner = `<img width="448" height="224" alt="" src="${c.place.thumb}"><b>${esc(c.place[lang])}${exam ? "" : " ↗"}</b>`;
-    return exam
-      ? `<div class="picture">${inner}</div>`
-      : `<a class="picture" href="panorama.html?lang=${lang}#${c.scene}">${inner}</a>`;
-  };
+  const picture =
+    course?.image ??
+    ((c, exam = false) => {
+      const inner = `<img width="448" height="224" alt="" src="${c.place.thumb}"><b>${esc(c.place[lang])}${exam ? "" : " ↗"}</b>`;
+      return exam
+        ? `<div class="picture">${inner}</div>`
+        : `<a class="picture" href="panorama.html?lang=${lang}#${c.scene}">${inner}</a>`;
+    });
   const save = (c) =>
     `<button class="bookmark" data-save="${c.key}" aria-pressed="${saved.has(c.key)}" aria-label="${t("收藏", "Save")} · ${esc(c.place[lang])}">${icon("book")}</button>`;
   const line = (who, [en, zh], show = true) =>
@@ -176,10 +191,10 @@ ${blind ? uncover(t("揭晓用法", "Show meaning")) : ""}
       i = visible.indexOf(p);
     document.title = (p ? p.v.id + " · " : "") + title;
     $("#language").href =
-      "core.html?lang=" +
+      (prep ? "prepositions.html?lang=" : "core.html?lang=") +
       (cn ? "en" : "zh") +
       (p ? "#" + (focusKey || p.id) : "");
-    $("#verbs").innerHTML = coreVerbs
+    $("#verbs").innerHTML = topics
       .map(
         (v) =>
           `<a href="#${v.id}" lang="en" ${v === scope ? 'aria-current="true"' : ""}>${v.id}</a>`,
@@ -219,15 +234,15 @@ ${blind ? uncover(t("揭晓用法", "Show meaning")) : ""}
         ? `<a href="#${visible[i + d].id}" aria-label="${d < 0 ? t("上一组", "Previous") : t("下一组", "Next")}">${icon(k)}</a>`
         : "<span></span>";
     $("#panel").innerHTML =
-      `<div class="heading"><div class="word"><h2 lang="en">${v.id}</h2><span id="ipa">${ipa(v)}</span>${audio(v.id)}</div>
+      `<div class="heading"><div class="word"><h2 lang="en">${v.id}</h2><span id="ipa">${ipa(v)}</span>${audio(v.id)}${prep ? course.compareWord(p) : ""}</div>
 <nav class="stepper">${step(-1, "back")}<b>${i + 1} / ${visible.length}</b>${step(1, "arrow")}</nav>
 <button class="primary" data-act="pair">${icon("play")}${t("练这两段", "Practice both")}</button></div>
-${forms(v)}
+${prep ? course.header(p) : forms(v)}
 <div class="twocases">${both.map(panel).join("")}</div>
-${blind ? uncover(t("对照讲解", "Compare uses")) : ""}<div ${blind ? "hidden" : ""}>${note(p)}${contrast(v)}</div>
+${blind ? uncover(t("对照讲解", "Compare uses")) : ""}<div ${blind ? "hidden" : ""}>${note(p)}${prep ? "" : contrast(v)}</div>
 <div class="below"><button data-act="verb">${icon("play")}${t("专项练习 · ", "Practice ")}${v.id} · ${v.pairs.length * 2}</button>
-${v.id !== "leave" ? `<a href="verbs.html?lang=${lang}#family/${v.id}">${v.id} ${t("的短语动词", "phrasal verbs")} →</a>` : ""}</div>
-<p class="foot">${t("点词形听发音。朗读使用设备语音。", "Tap a form to hear it. Playback uses your device's voice.")}${v.id === "get" ? t(" 美式英语常用 gotten 表示获得或变化，表示拥有的 have got 仍用 got。", " In US English, gotten is common for acquiring or becoming. For possession, have got keeps got.") : ""}</p>`;
+${!prep && v.id !== "leave" ? `<a href="verbs.html?lang=${lang}#family/${v.id}">${v.id} ${t("的短语动词", "phrasal verbs")} →</a>` : ""}</div>
+<p class="foot">${course?.footer ?? t("点词形听发音。朗读使用设备语音。", "Tap a form to hear it. Playback uses your device's voice.")}${v.id === "get" ? t(" 美式英语常用 gotten 表示获得或变化，表示拥有的 have got 仍用 got。", " In US English, gotten is common for acquiring or becoming. For possession, have got keeps got.") : ""}</p>`;
   }
   function clear() {
     onlySaved = false;
@@ -241,7 +256,7 @@ ${v.id !== "leave" ? `<a href="verbs.html?lang=${lang}#family/${v.id}">${v.id} $
       p = hit?.pair || pairs.find((x) => x.id === id);
     if (!p || hit || !visible.includes(p)) {
       clear();
-      scope = p?.v || groups.get(id) || coreVerbs[0];
+      scope = p?.v || groups.get(id) || groups.get(start);
     }
     focusKey = hit?.key;
     active = p;
@@ -274,8 +289,8 @@ ${v.id !== "leave" ? `<a href="verbs.html?lang=${lang}#family/${v.id}">${v.id} $
     else home();
   };
   function home() {
-    if (location.hash === "#get") route();
-    else location.hash = "get";
+    if (location.hash === "#" + start) route();
+    else location.hash = start;
   }
   $("#reset").onclick = () => {
     blind = false;
@@ -288,13 +303,15 @@ ${v.id !== "leave" ? `<a href="verbs.html?lang=${lang}#family/${v.id}">${v.id} $
   $("#picker").onchange = (e) => (location.hash = e.target.value);
   $("#mix").onclick = () => (scope ? begin(cards, 10) : begin(filtered));
   $("#review").onclick = () => begin(cards.filter((c) => missed.has(c.key)));
+  course?.startUI(begin, cards);
   const modes = {
+    ...(prep ? { entry: t("选介词", "Choose") } : {}),
     meaning: t("辨词义", "Meaning"),
-    gap: t("填动词", "Fill in"),
+    gap: prep ? t("填介词", "Fill in") : t("填动词", "Fill in"),
     line: t("选回应", "Reply"),
     own: t("自己说", "Your turn"),
   };
-  function begin(list, count = list.length, mode = "meaning") {
+  function begin(list, count = list.length, mode = prep ? "entry" : "meaning") {
     if (!count) return;
     const queue = list.slice();
     for (let i = queue.length - 1; i > 0; i--) {
@@ -320,35 +337,48 @@ ${v.id !== "leave" ? `<a href="verbs.html?lang=${lang}#family/${v.id}">${v.id} $
     quiz.c = c;
     quiz.options = Math.random() < 0.5 ? [c, c.other] : [c.other, c];
     const prompt = {
+      entry: t(
+        "结合情境选择示范句中的介词或介词短语。",
+        "Which preposition or phrase fits the intended meaning?",
+      ),
       meaning: t(
         "标出的搭配在这里是什么意思？",
         "What does the highlighted phrase mean here?",
       ),
-      gap: t(
-        "按示范补出一个动词，注意时态和词形。",
-        "Supply the verb form used in the example.",
-      ),
+      gap: prep
+        ? t(
+            "填入示范介词或介词短语。其他说法也可能成立。",
+            "Supply the example preposition or phrase. Other readings may be possible.",
+          )
+        : t(
+            "按示范补出一个动词，注意时态和词形。",
+            "Supply the verb form used in the example.",
+          ),
       line: t(
         "哪一句回应更符合这个场景？",
         "Which reply fits this setting better?",
       ),
       own:
         t("试着用 ", "Reply using ") +
-        c.pair.v.id +
+        (prep ? c.word : c.pair.v.id) +
         t(" 接话，再对照示范。不录音。", " and compare. No recording."),
     }[mode];
     const turns =
       line("A", c.lead) +
-      (mode === "gap"
+      (mode === "gap" || mode === "entry"
         ? missing(c)
         : mode === "meaning"
           ? line("B", c.line, false)
           : "");
     let task = "";
+    const cue =
+      prep && (mode === "entry" || mode === "gap")
+        ? t("用意 · ", "Clue · ") + esc(local(c.meaning))
+        : "";
     if (mode === "gap") {
-      task = `<details class="hint"><summary>${t("看动词原形", "Show base verb")}</summary><b lang="en">${c.pair.v.id}</b></details><form><div class="row"><input id="attempt" lang="en" aria-label="${prompt}" required autocomplete="off" autocapitalize="off" spellcheck="false"><button class="primary">${t("核对", "Check")}</button></div></form>`;
+      task = `<details class="hint"><summary>${prep ? t("看两个备选项", "Show two options") : t("看动词原形", "Show base verb")}</summary><b lang="en">${prep ? quiz.options.map((o) => esc(o.word.toLowerCase())).join(" / ") : c.pair.v.id}</b></details><form><div class="row"><input id="attempt" lang="en" aria-label="${prompt}" required autocomplete="off" autocapitalize="off" spellcheck="false"><button class="primary">${t("核对", "Check")}</button></div></form>`;
     } else if (mode !== "own") {
-      task = `<div class="answers">${quiz.options.map((o, i) => `<button data-choice="${i}"><b>${i + 1}</b>${esc(mode === "meaning" ? local(o.meaning) : plain(o.line[0]))}</button>`).join("")}</div>`;
+      task = `<div class="answers">${quiz.options.map((o, i) => `<button data-choice="${i}"><b>${i + 1}</b>${esc(mode === "entry" ? o.word.toLowerCase() : mode === "meaning" ? local(o.meaning) : plain(o.line[0]))}</button>`).join("")}</div>`;
     }
     $("#session").innerHTML =
       `<div class="quizbar"><button data-act="exit">${icon("back")}${t("返回学习", "Back")}</button><b>${pos + 1} / ${queue.length}</b></div>
@@ -359,7 +389,7 @@ ${v.id !== "leave" ? `<a href="verbs.html?lang=${lang}#family/${v.id}">${v.id} $
         )
         .join("")}</div>
 <article><div class="situation">${picture(c, true)}<div>${turns}</div></div>
-<div id="task"><p>${prompt}</p>${task}<button class="reveal" data-act="reveal">${t("看参考和讲解", "Show example")}</button></div><div id="result" aria-live="polite"></div></article>`;
+<div id="task"><p>${prompt}</p>${cue ? `<small class="cue">${cue}</small>` : ""}${task}<button class="reveal" data-act="reveal">${t("看参考和讲解", "Show example")}</button></div><div id="result" aria-live="polite"></div></article>`;
     if (mode === "gap")
       $("#attempt").form.onsubmit = (e) => {
         e.preventDefault();
@@ -384,13 +414,18 @@ ${v.id !== "leave" ? `<a href="verbs.html?lang=${lang}#family/${v.id}">${v.id} $
     let feedback = "";
     if (scored && !correct) {
       const message =
-        mode === "gap"
-          ? t("你填的是 ", "You wrote ") +
-            pick +
-            t("，示范用的是 ", ". The example uses ") +
-            c.word
-          : t("这个选项对应另一处场景 · ", "That option belongs to ") +
-            scenes.get(pick.scene)[lang];
+        mode === "entry"
+          ? t("示范选用 ", "The example uses ") +
+            c.word.toLowerCase() +
+            " · " +
+            local(c.meaning)
+          : mode === "gap"
+            ? t("你填的是 ", "You wrote ") +
+              pick +
+              t("，示范用的是 ", ". The example uses ") +
+              c.word
+            : t("这个选项对应另一处场景 · ", "That option belongs to ") +
+              scenes.get(pick.scene)[lang];
       feedback = `<p class="foot">${esc(message)}</p>`;
     }
     $("#result").innerHTML =

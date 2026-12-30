@@ -1,6 +1,6 @@
 # <img src="assets/brand/chairs.webp" width="42" height="42" align="middle" alt=""> How Do You Say It? · 这怎么说？
 
-[简体中文](README.md) · **English**　｜　[Try it online](https://dhtm6188-dot.github.io/field-english/?lang=en) · [Pictures](https://dhtm6188-dot.github.io/field-english/?lang=en#atlas) · [Flashcards](https://dhtm6188-dot.github.io/field-english/?lang=en#cards) · [Panoramas](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=en) · [Conversations](https://dhtm6188-dot.github.io/field-english/dialogue.html?lang=en) · [Everyday verbs](https://dhtm6188-dot.github.io/field-english/core.html?lang=en) · [What goes unsaid](https://dhtm6188-dot.github.io/field-english/half.html?lang=en) · [Listening](https://dhtm6188-dot.github.io/field-english/listen.html?lang=en) · [Everyday replies](https://dhtm6188-dot.github.io/field-english/replies.html?lang=en) · [One phrase, four ways](https://dhtm6188-dot.github.io/field-english/tones.html?lang=en) · [Everyday English](https://dhtm6188-dot.github.io/field-english/everyday.html?lang=en) · [Phrasal verbs](https://dhtm6188-dot.github.io/field-english/verbs.html?lang=en) · [Licensing](COMMERCIAL.md)
+[简体中文](README.md) · **English**　｜　[Try it online](https://dhtm6188-dot.github.io/field-english/?lang=en) · [Pictures](https://dhtm6188-dot.github.io/field-english/?lang=en#atlas) · [Flashcards](https://dhtm6188-dot.github.io/field-english/?lang=en#cards) · [Panoramas](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=en) · [Conversations](https://dhtm6188-dot.github.io/field-english/dialogue.html?lang=en) · [Prepositions](https://dhtm6188-dot.github.io/field-english/prepositions.html?lang=en) · [Everyday verbs](https://dhtm6188-dot.github.io/field-english/core.html?lang=en) · [What goes unsaid](https://dhtm6188-dot.github.io/field-english/half.html?lang=en) · [Listening](https://dhtm6188-dot.github.io/field-english/listen.html?lang=en) · [Everyday replies](https://dhtm6188-dot.github.io/field-english/replies.html?lang=en) · [One phrase, four ways](https://dhtm6188-dot.github.io/field-english/tones.html?lang=en) · [Everyday English](https://dhtm6188-dot.github.io/field-english/everyday.html?lang=en) · [Phrasal verbs](https://dhtm6188-dot.github.io/field-english/verbs.html?lang=en) · [Licensing](COMMERCIAL.md)
 
 How do you ask what zucchini costs per pound? How do you turn down a Friday invitation while leaving the door open? Practice everyday English with pictures, spoken examples and Simplified Chinese translations.
 
@@ -10,11 +10,40 @@ How do you ask what zucchini costs per pound? How do you turn down a Friday invi
 
 The tour combines Chinese on-screen guidance with spoken English examples. Try the [farmers market](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=en#farmers/1), compare uses of [pick up](https://dhtm6188-dot.github.io/field-english/verbs.html?lang=en#pick-up), [reschedule with a friend](https://dhtm6188-dot.github.io/field-english/dialogue.html?lang=en&group=social#rain-check) and [read the clues behind “Great timing”](https://dhtm6188-dot.github.io/field-english/dialogue.html?lang=en&group=subtext&level=beginner&quick=1&section=5). In the app, playback uses your device's available voices.
 
-The course includes 10,875 cards in 84 illustrated situations, 3,000 picture flashcards in 27 topics, 100 panoramas with 10,000 interactive points, 142 six-turn conversations and 500 short exchanges for 100 phrasal verbs. There are also 240 everyday English comparisons for Chinese speakers. The conversation section also covers 60 everyday expressions in 180 three-line exchanges. The listening section has 120 audio prompts for 60 listening points. What goes unsaid pairs 60 lines across 120 short conversations. Everyday verbs covers 12 verbs in 200 short dialogues. These collections overlap.
+The course includes 10,875 cards in 84 illustrated situations, 3,000 picture flashcards in 27 topics, 100 panoramas with 10,000 interactive points, 142 six-turn conversations and 500 short exchanges for 100 phrasal verbs. There are also 240 everyday English comparisons for Chinese speakers. The conversation section also covers 60 everyday expressions in 180 three-line exchanges. The listening section has 120 audio prompts for 60 listening points. What goes unsaid pairs 60 lines across 120 short conversations. Everyday verbs covers 12 verbs in 200 short dialogues. Prepositions includes 240 exchanges and 20 illustrated routes. These collections overlap.
 
 <!-- picture-progress -->
 **3,000 / 3,000 · 100% objects illustrated** · [Search pictures](https://dhtm6188-dot.github.io/field-english/pictures.html) · [Completed checklist](docs/PICTURES-TODO.md) · [Full CSV](docs/pictures.csv)
 <!-- end-picture-progress -->
+
+## Prepositions in everyday English
+
+[12 focus words · 120 paired uses · 240 everyday exchanges](https://dhtm6188-dot.github.io/field-english/prepositions.html?lang=en)
+
+[Download the route sheet](docs/preposition-routes.jpg) · [All 240 exchanges with panorama links (CSV)](docs/prepositions.csv)
+
+[**Through the park**](https://dhtm6188-dot.github.io/field-english/prepositions.html?lang=en#through/park/park) highlights the space you pass through. [**Across the street**](https://dhtm6188-dot.github.io/field-english/prepositions.html?lang=en#through/park/street) draws attention to the other side. You can also walk *across the park* if you want to emphasize getting from one side to the other.
+
+Replay a route, then tap a scene to find the landmark in its panorama. The route quiz has 20 illustrated paths. The dots mark objects and actions from the panoramas. The dialogues are written for practice and can include details outside the picture.
+
+Choose or type the preposition, identify its meaning, pick a reply or try speaking for yourself. Fill-in exercises check the wording of the example. Other readings may be possible. Playback uses your device’s voice.
+
+| Focus | Try a contrast |
+| --- | --- |
+| [in](https://dhtm6188-dot.github.io/field-english/prepositions.html?lang=en#in) | [in the fridge ↔ on your desk](https://dhtm6188-dot.github.io/field-english/prepositions.html?lang=en#in/place) |
+| [on](https://dhtm6188-dot.github.io/field-english/prepositions.html?lang=en#on) | [on time ↔ in time](https://dhtm6188-dot.github.io/field-english/prepositions.html?lang=en#on/punctual) |
+| [at](https://dhtm6188-dot.github.io/field-english/prepositions.html?lang=en#at) | [at the gate ↔ in the lobby](https://dhtm6188-dot.github.io/field-english/prepositions.html?lang=en#at/meeting) |
+| [by](https://dhtm6188-dot.github.io/field-english/prepositions.html?lang=en#by) | [by noon ↔ until noon](https://dhtm6188-dot.github.io/field-english/prepositions.html?lang=en#by/until) |
+| [for](https://dhtm6188-dot.github.io/field-english/prepositions.html?lang=en#for) | [for my daughter ↔ to the courier](https://dhtm6188-dot.github.io/field-english/prepositions.html?lang=en#for/gift) |
+| [to](https://dhtm6188-dot.github.io/field-english/prepositions.html?lang=en#to) | [to the bridge ↔ toward the pier](https://dhtm6188-dot.github.io/field-english/prepositions.html?lang=en#to/goal) |
+| [with](https://dhtm6188-dot.github.io/field-english/prepositions.html?lang=en#with) | [with oat milk ↔ without onions](https://dhtm6188-dot.github.io/field-english/prepositions.html?lang=en#with/food) |
+| [over](https://dhtm6188-dot.github.io/field-english/prepositions.html?lang=en#over) | [over the hurdle ↔ through the automatic doors](https://dhtm6188-dot.github.io/field-english/prepositions.html?lang=en#over/cross) |
+| [through](https://dhtm6188-dot.github.io/field-english/prepositions.html?lang=en#through) | [through the park ↔ across the street](https://dhtm6188-dot.github.io/field-english/prepositions.html?lang=en#through/park) |
+| [across](https://dhtm6188-dot.github.io/field-english/prepositions.html?lang=en#across) | [across the footbridge ↔ under the bridge](https://dhtm6188-dot.github.io/field-english/prepositions.html?lang=en#across/bridge) |
+| [into](https://dhtm6188-dot.github.io/field-english/prepositions.html?lang=en#into) | [into the basket ↔ out of the truck](https://dhtm6188-dot.github.io/field-english/prepositions.html?lang=en#into/box) |
+| [under](https://dhtm6188-dot.github.io/field-english/prepositions.html?lang=en#under) | [under the coffee table ↔ below the red line](https://dhtm6188-dot.github.io/field-english/prepositions.html?lang=en#under/below) |
+
+For further practice, see [Cambridge on across, over and through](https://dictionary.cambridge.org/us/grammar/british-grammar/across-over-or-through) and [British Council on prepositions of place](https://learnenglish.britishcouncil.org/free-resources/grammar/a1-a2/prepositions-place).
 
 ## Everyday verbs in American English
 
