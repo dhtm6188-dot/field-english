@@ -1,4 +1,4 @@
-// Shared playback, display and browser storage helpers for the two practice pages.
+// Shared playback, display and browser storage helpers for the practice pages.
 function practiceKit(prefix) {
   "use strict";
   const $ = (s) => document.querySelector(s);

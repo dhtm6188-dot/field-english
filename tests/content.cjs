@@ -498,3 +498,5 @@ console.log('IPA:',ipaLexicon.size,'word forms,',splitCards,'multiword cards,',s
 require('./verbs.cjs');
 
 require('./everyday.cjs');
+
+require('./tones.cjs');

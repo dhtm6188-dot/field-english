@@ -1931,6 +1931,7 @@
   }
 }
 
+#dialogue a.rl-tones,
 #dialogue a.rl-everyday,
 #dialogue a.rl-verbs {
   display: inline-flex;

@@ -9,7 +9,7 @@ import shutil
 
 root = Path(__file__).resolve().parents[1]
 out = Path(sys.argv[1]) if len(sys.argv) > 1 else root / 'dist' / 'index.html'
-companions = ('compare.html', 'panorama.html', 'dialogue.html', 'verbs.html', 'everyday.html')
+companions = ('compare.html', 'panorama.html', 'dialogue.html', 'verbs.html', 'everyday.html', 'tones.html')
 if out.name.lower() in companions or out.resolve().parent == root:
     raise SystemExit('Choose a main page outside the source directory, separate from the companion pages.')
 out.parent.mkdir(parents=True, exist_ok=True)
@@ -32,7 +32,7 @@ def script(match):
         raise ValueError('Unexpected script delimiter')
     if match[1] == 'data/panoramas.js':
         # A practice bundle only needs the illustrated scenes with a dialogue.
-        if src in ('verbs.html','everyday.html'):
+        if src in ('verbs.html','everyday.html','tones.html'):
             header, scenes = js.split('const panoramas = ', 1)
             # Only the scene names and thumbnails are needed for comparisons.
             selected = [{k: scene[k] for k in ('id', 'en', 'zh', 'thumb')}
@@ -49,9 +49,9 @@ def script(match):
             js = header + 'const panoramas = ' + json.dumps(selected, ensure_ascii=False) + ';'
         js = re.sub(r'"(assets/panorama/[^"]+\.webp)"',lambda m: '"'+data_uri(m[1])+'"',js)
     if match[1] == 'app.js':
-        for path in ('assets/panorama/street-sm.webp', 'assets/panorama/rental-sm.webp', 'assets/panorama/fastfood-sm.webp', 'assets/panorama/familymeal-sm.webp', 'assets/panorama/park-sm.webp', 'assets/panorama/cafe-sm.webp', 'assets/panorama/living-sm.webp'):
+        for path in ('assets/panorama/street-sm.webp', 'assets/panorama/rental-sm.webp', 'assets/panorama/fastfood-sm.webp', 'assets/panorama/familymeal-sm.webp', 'assets/panorama/park-sm.webp', 'assets/panorama/cafe-sm.webp', 'assets/panorama/living-sm.webp', 'assets/panorama/pizza-sm.webp'):
             js = js.replace(path, data_uri(path))
-    if match[1] in ('compare.js','panorama.js','dialogue.js','verbs.js','everyday.js'):
+    if match[1] in ('compare.js','panorama.js','dialogue.js','verbs.js','everyday.js','tones.js'):
         js = js.replace('index.html?lang=', quote(out.name)+'?lang=')
     return '<script>' + js + '</script>'
 

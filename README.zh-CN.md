@@ -1,6 +1,6 @@
 # <img src="assets/brand/chairs.webp" width="42" height="42" align="middle" alt=""> 这怎么说？ · How Do You Say It?
 
-**简体中文** · [English](README.en.md)　｜　[在线学习](https://dhtm6188-dot.github.io/field-english/?lang=zh) · [看图认词](https://dhtm6188-dot.github.io/field-english/?lang=zh#atlas) · [单词卡](https://dhtm6188-dot.github.io/field-english/?lang=zh#cards) · [全景图](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=zh) · [沉浸式对话](https://dhtm6188-dot.github.io/field-english/dialogue.html?lang=zh) · [生活英语辨析](https://dhtm6188-dot.github.io/field-english/everyday.html?lang=zh) · [短语动词](https://dhtm6188-dot.github.io/field-english/verbs.html?lang=zh) · [商用授权](COMMERCIAL.md)
+**简体中文** · [English](README.en.md)　｜　[在线学习](https://dhtm6188-dot.github.io/field-english/?lang=zh) · [看图认词](https://dhtm6188-dot.github.io/field-english/?lang=zh#atlas) · [单词卡](https://dhtm6188-dot.github.io/field-english/?lang=zh#cards) · [全景图](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=zh) · [沉浸式对话](https://dhtm6188-dot.github.io/field-english/dialogue.html?lang=zh) · [一句四说](https://dhtm6188-dot.github.io/field-english/tones.html?lang=zh) · [生活英语辨析](https://dhtm6188-dot.github.io/field-english/everyday.html?lang=zh) · [短语动词](https://dhtm6188-dot.github.io/field-english/verbs.html?lang=zh) · [商用授权](COMMERCIAL.md)
 
 在菜摊上认出了西葫芦，怎么问一磅多少钱？朋友约你周五出门，想改天再聚，该怎么回？**这怎么说？** 把日常物品、动作和对话放回生活场景里。看图猜词，听一句英语，再试着自己接话。
 
@@ -28,6 +28,37 @@
 <!-- picture-progress -->
 **已配图 3,000 / 3,000 · 100%** · [搜索实物图录](https://dhtm6188-dot.github.io/field-english/pictures.html) · [共建清单已完成](docs/PICTURES-TODO.md) · [完整图录 CSV](docs/pictures.csv)
 <!-- end-picture-progress -->
+
+## 中国人天天说，却不知道英语怎么说的那些话
+
+[进入专题 · 60 句中文，240 组情境对话](https://dhtm6188-dot.github.io/field-english/tones.html?lang=zh)。说「随便吧」，[朋友问吃披萨还是意面](https://dhtm6188-dot.github.io/field-english/tones.html?lang=zh#whatever/pizza)，两种你都喜欢，可以说 *Either sounds good to me.* [室友选音乐](https://dhtm6188-dot.github.io/field-english/tones.html?lang=zh#whatever/dorm)，真心不介意可以说 *I'm good with whatever you put on.* 赌气时的 *Whatever. Do what you want.* 听起来可能是想结束争论。
+
+每句中文配四种场景、说话对象和语气。点开「换种语气」，还能在同一个场景里听另一种说法，共 60 条额外示范。可按主题、对象或语气筛选，做看场合选句、听句猜场合和开口自测。练习按题设匹配，示例只是可能的回答。设备朗读用于示范发音，判断语气时请结合文字和场景。
+
+<details>
+<summary>查看全部 60 句</summary>
+
+**做决定**　[随便吧](https://dhtm6188-dot.github.io/field-english/tones.html?lang=zh#whatever) · [你看着办](https://dhtm6188-dot.github.io/field-english/tones.html?lang=zh#your-call) · [听你的](https://dhtm6188-dot.github.io/field-english/tones.html?lang=zh#lead) · [我都行](https://dhtm6188-dot.github.io/field-english/tones.html?lang=zh#flexible) · [我再想想](https://dhtm6188-dot.github.io/field-english/tones.html?lang=zh#think) · [算了吧](https://dhtm6188-dot.github.io/field-english/tones.html?lang=zh#forget)
+
+**将就与取舍**　[凑合一下](https://dhtm6188-dot.github.io/field-english/tones.html?lang=zh#make-do) · [来都来了](https://dhtm6188-dot.github.io/field-english/tones.html?lang=zh#already-here) · [差不多得了](https://dhtm6188-dot.github.io/field-english/tones.html?lang=zh#enough) · [没必要吧](https://dhtm6188-dot.github.io/field-english/tones.html?lang=zh#necessary) · [就这样吧](https://dhtm6188-dot.github.io/field-english/tones.html?lang=zh#leave-it) · [不着急](https://dhtm6188-dot.github.io/field-english/tones.html?lang=zh#rush)
+
+**帮忙与道谢**　[麻烦你了](https://dhtm6188-dot.github.io/field-english/tones.html?lang=zh#trouble) · [顺手帮我拿一下](https://dhtm6188-dot.github.io/field-english/tones.html?lang=zh#grab) · [辛苦了](https://dhtm6188-dot.github.io/field-english/tones.html?lang=zh#effort) · [你先忙](https://dhtm6188-dot.github.io/field-english/tones.html?lang=zh#busy) · [别客气](https://dhtm6188-dot.github.io/field-english/tones.html?lang=zh#welcome) · [举手之劳](https://dhtm6188-dot.github.io/field-english/tones.html?lang=zh#nothing)
+
+**邀约与告别**　[回头再说](https://dhtm6188-dot.github.io/field-english/tones.html?lang=zh#later) · [改天吧](https://dhtm6188-dot.github.io/field-english/tones.html?lang=zh#another-day) · [有空再约](https://dhtm6188-dot.github.io/field-english/tones.html?lang=zh#catch-up) · [我先走了](https://dhtm6188-dot.github.io/field-english/tones.html?lang=zh#head-out) · [到了说一声](https://dhtm6188-dot.github.io/field-english/tones.html?lang=zh#arrive) · [慢走](https://dhtm6188-dot.github.io/field-english/tones.html?lang=zh#take-care)
+
+**误会与澄清**　[我一下子没反应过来](https://dhtm6188-dot.github.io/field-english/tones.html?lang=zh#slow-to-catch) · [没听清](https://dhtm6188-dot.github.io/field-english/tones.html?lang=zh#missed) · [什么意思](https://dhtm6188-dot.github.io/field-english/tones.html?lang=zh#meaning) · [我不是那个意思](https://dhtm6188-dot.github.io/field-english/tones.html?lang=zh#intent) · [我说错了](https://dhtm6188-dot.github.io/field-english/tones.html?lang=zh#correction) · [我搞错了](https://dhtm6188-dot.github.io/field-english/tones.html?lang=zh#mix-up)
+
+**惊讶与吐槽**　[我也是服了](https://dhtm6188-dot.github.io/field-english/tones.html?lang=zh#speechless) · [真的假的](https://dhtm6188-dot.github.io/field-english/tones.html?lang=zh#really) · [太离谱了](https://dhtm6188-dot.github.io/field-english/tones.html?lang=zh#ridiculous) · [不至于吧](https://dhtm6188-dot.github.io/field-english/tones.html?lang=zh#that-far) · [这也太巧了](https://dhtm6188-dot.github.io/field-english/tones.html?lang=zh#coincidence) · [可算来了](https://dhtm6188-dot.github.io/field-english/tones.html?lang=zh#finally)
+
+**安慰与支持**　[没事](https://dhtm6188-dot.github.io/field-english/tones.html?lang=zh#fine) · [别多想](https://dhtm6188-dot.github.io/field-english/tones.html?lang=zh#overthink) · [想开点](https://dhtm6188-dot.github.io/field-english/tones.html?lang=zh#perspective) · [别着急](https://dhtm6188-dot.github.io/field-english/tones.html?lang=zh#steady) · [要不算了](https://dhtm6188-dot.github.io/field-english/tones.html?lang=zh#let-go) · [有我呢](https://dhtm6188-dot.github.io/field-english/tones.html?lang=zh#got-you)
+
+**评价与判断**　[还行吧](https://dhtm6188-dot.github.io/field-english/tones.html?lang=zh#okay) · [够呛](https://dhtm6188-dot.github.io/field-english/tones.html?lang=zh#unlikely) · [差不多了](https://dhtm6188-dot.github.io/field-english/tones.html?lang=zh#almost) · [有点东西](https://dhtm6188-dot.github.io/field-english/tones.html?lang=zh#impressed) · [看情况吧](https://dhtm6188-dot.github.io/field-english/tones.html?lang=zh#depends) · [不好说](https://dhtm6188-dot.github.io/field-english/tones.html?lang=zh#hard-to-say)
+
+**拒绝与界限**　[不太方便](https://dhtm6188-dot.github.io/field-english/tones.html?lang=zh#not-convenient) · [下次一定](https://dhtm6188-dot.github.io/field-english/tones.html?lang=zh#next-time) · [我有点事](https://dhtm6188-dot.github.io/field-english/tones.html?lang=zh#something) · [我赶时间](https://dhtm6188-dot.github.io/field-english/tones.html?lang=zh#hurry) · [到时候再说](https://dhtm6188-dot.github.io/field-english/tones.html?lang=zh#decide-later) · [有话直说](https://dhtm6188-dot.github.io/field-english/tones.html?lang=zh#straight)
+
+**日常随口说**　[等我一下](https://dhtm6188-dot.github.io/field-english/tones.html?lang=zh#wait) · [我马上到](https://dhtm6188-dot.github.io/field-english/tones.html?lang=zh#on-my-way) · [你先来](https://dhtm6188-dot.github.io/field-english/tones.html?lang=zh#first) · [借过一下](https://dhtm6188-dot.github.io/field-english/tones.html?lang=zh#excuse-me) · [忘了跟你说](https://dhtm6188-dot.github.io/field-english/tones.html?lang=zh#forgot) · [说来话长](https://dhtm6188-dot.github.io/field-english/tones.html?lang=zh#long-story)
+
+</details>
 
 ## 中国人最容易说错的生活英语
 

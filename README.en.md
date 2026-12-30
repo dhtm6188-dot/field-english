@@ -1,6 +1,6 @@
 # <img src="assets/brand/chairs.webp" width="42" height="42" align="middle" alt=""> How Do You Say It? · 这怎么说？
 
-[简体中文](README.md) · **English**　｜　[Try it online](https://dhtm6188-dot.github.io/field-english/?lang=en) · [Pictures](https://dhtm6188-dot.github.io/field-english/?lang=en#atlas) · [Flashcards](https://dhtm6188-dot.github.io/field-english/?lang=en#cards) · [Panoramas](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=en) · [Conversations](https://dhtm6188-dot.github.io/field-english/dialogue.html?lang=en) · [Everyday English](https://dhtm6188-dot.github.io/field-english/everyday.html?lang=en) · [Phrasal verbs](https://dhtm6188-dot.github.io/field-english/verbs.html?lang=en) · [Licensing](COMMERCIAL.md)
+[简体中文](README.md) · **English**　｜　[Try it online](https://dhtm6188-dot.github.io/field-english/?lang=en) · [Pictures](https://dhtm6188-dot.github.io/field-english/?lang=en#atlas) · [Flashcards](https://dhtm6188-dot.github.io/field-english/?lang=en#cards) · [Panoramas](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=en) · [Conversations](https://dhtm6188-dot.github.io/field-english/dialogue.html?lang=en) · [One phrase, four ways](https://dhtm6188-dot.github.io/field-english/tones.html?lang=en) · [Everyday English](https://dhtm6188-dot.github.io/field-english/everyday.html?lang=en) · [Phrasal verbs](https://dhtm6188-dot.github.io/field-english/verbs.html?lang=en) · [Licensing](COMMERCIAL.md)
 
 How do you ask what zucchini costs per pound? How do you turn down a Friday invitation while leaving the door open? Practice everyday English with pictures, spoken examples and Simplified Chinese translations.
 
@@ -15,6 +15,37 @@ The course includes 10,875 cards in 84 illustrated situations, 3,000 picture fla
 <!-- picture-progress -->
 **3,000 / 3,000 · 100% objects illustrated** · [Search pictures](https://dhtm6188-dot.github.io/field-english/pictures.html) · [Completed checklist](docs/PICTURES-TODO.md) · [Full CSV](docs/pictures.csv)
 <!-- end-picture-progress -->
+
+## One phrase, four ways
+
+[Explore 60 Chinese phrases in 240 conversations](https://dhtm6188-dot.github.io/field-english/tones.html?lang=en). When a friend offers two foods you like, [随便吧](https://dhtm6188-dot.github.io/field-english/tones.html?lang=en#whatever/pizza) might be *Either sounds good to me.* With a roommate picking music, [the same phrase](https://dhtm6188-dot.github.io/field-english/tones.html?lang=en#whatever/dorm) could signal genuine flexibility or frustration.
+
+Each phrase comes with four different settings, listeners and tones. Open “Change the tone” for one extra example in the same setting. Filter by topic, listener or tone. Choose a line, listen and identify the situation, or say it yourself first. Examples are possible responses, and device voices demonstrate pronunciation. Use the context to infer intent.
+
+<details>
+<summary>Browse all 60 phrases</summary>
+
+**Choices**　[随便吧](https://dhtm6188-dot.github.io/field-english/tones.html?lang=en#whatever) · [你看着办](https://dhtm6188-dot.github.io/field-english/tones.html?lang=en#your-call) · [听你的](https://dhtm6188-dot.github.io/field-english/tones.html?lang=en#lead) · [我都行](https://dhtm6188-dot.github.io/field-english/tones.html?lang=en#flexible) · [我再想想](https://dhtm6188-dot.github.io/field-english/tones.html?lang=en#think) · [算了吧](https://dhtm6188-dot.github.io/field-english/tones.html?lang=en#forget)
+
+**Compromises**　[凑合一下](https://dhtm6188-dot.github.io/field-english/tones.html?lang=en#make-do) · [来都来了](https://dhtm6188-dot.github.io/field-english/tones.html?lang=en#already-here) · [差不多得了](https://dhtm6188-dot.github.io/field-english/tones.html?lang=en#enough) · [没必要吧](https://dhtm6188-dot.github.io/field-english/tones.html?lang=en#necessary) · [就这样吧](https://dhtm6188-dot.github.io/field-english/tones.html?lang=en#leave-it) · [不着急](https://dhtm6188-dot.github.io/field-english/tones.html?lang=en#rush)
+
+**Favors**　[麻烦你了](https://dhtm6188-dot.github.io/field-english/tones.html?lang=en#trouble) · [顺手帮我拿一下](https://dhtm6188-dot.github.io/field-english/tones.html?lang=en#grab) · [辛苦了](https://dhtm6188-dot.github.io/field-english/tones.html?lang=en#effort) · [你先忙](https://dhtm6188-dot.github.io/field-english/tones.html?lang=en#busy) · [别客气](https://dhtm6188-dot.github.io/field-english/tones.html?lang=en#welcome) · [举手之劳](https://dhtm6188-dot.github.io/field-english/tones.html?lang=en#nothing)
+
+**Making plans**　[回头再说](https://dhtm6188-dot.github.io/field-english/tones.html?lang=en#later) · [改天吧](https://dhtm6188-dot.github.io/field-english/tones.html?lang=en#another-day) · [有空再约](https://dhtm6188-dot.github.io/field-english/tones.html?lang=en#catch-up) · [我先走了](https://dhtm6188-dot.github.io/field-english/tones.html?lang=en#head-out) · [到了说一声](https://dhtm6188-dot.github.io/field-english/tones.html?lang=en#arrive) · [慢走](https://dhtm6188-dot.github.io/field-english/tones.html?lang=en#take-care)
+
+**Clarifying**　[我一下子没反应过来](https://dhtm6188-dot.github.io/field-english/tones.html?lang=en#slow-to-catch) · [没听清](https://dhtm6188-dot.github.io/field-english/tones.html?lang=en#missed) · [什么意思](https://dhtm6188-dot.github.io/field-english/tones.html?lang=en#meaning) · [我不是那个意思](https://dhtm6188-dot.github.io/field-english/tones.html?lang=en#intent) · [我说错了](https://dhtm6188-dot.github.io/field-english/tones.html?lang=en#correction) · [我搞错了](https://dhtm6188-dot.github.io/field-english/tones.html?lang=en#mix-up)
+
+**Reactions**　[我也是服了](https://dhtm6188-dot.github.io/field-english/tones.html?lang=en#speechless) · [真的假的](https://dhtm6188-dot.github.io/field-english/tones.html?lang=en#really) · [太离谱了](https://dhtm6188-dot.github.io/field-english/tones.html?lang=en#ridiculous) · [不至于吧](https://dhtm6188-dot.github.io/field-english/tones.html?lang=en#that-far) · [这也太巧了](https://dhtm6188-dot.github.io/field-english/tones.html?lang=en#coincidence) · [可算来了](https://dhtm6188-dot.github.io/field-english/tones.html?lang=en#finally)
+
+**Reassurance**　[没事](https://dhtm6188-dot.github.io/field-english/tones.html?lang=en#fine) · [别多想](https://dhtm6188-dot.github.io/field-english/tones.html?lang=en#overthink) · [想开点](https://dhtm6188-dot.github.io/field-english/tones.html?lang=en#perspective) · [别着急](https://dhtm6188-dot.github.io/field-english/tones.html?lang=en#steady) · [要不算了](https://dhtm6188-dot.github.io/field-english/tones.html?lang=en#let-go) · [有我呢](https://dhtm6188-dot.github.io/field-english/tones.html?lang=en#got-you)
+
+**Opinions**　[还行吧](https://dhtm6188-dot.github.io/field-english/tones.html?lang=en#okay) · [够呛](https://dhtm6188-dot.github.io/field-english/tones.html?lang=en#unlikely) · [差不多了](https://dhtm6188-dot.github.io/field-english/tones.html?lang=en#almost) · [有点东西](https://dhtm6188-dot.github.io/field-english/tones.html?lang=en#impressed) · [看情况吧](https://dhtm6188-dot.github.io/field-english/tones.html?lang=en#depends) · [不好说](https://dhtm6188-dot.github.io/field-english/tones.html?lang=en#hard-to-say)
+
+**Boundaries**　[不太方便](https://dhtm6188-dot.github.io/field-english/tones.html?lang=en#not-convenient) · [下次一定](https://dhtm6188-dot.github.io/field-english/tones.html?lang=en#next-time) · [我有点事](https://dhtm6188-dot.github.io/field-english/tones.html?lang=en#something) · [我赶时间](https://dhtm6188-dot.github.io/field-english/tones.html?lang=en#hurry) · [到时候再说](https://dhtm6188-dot.github.io/field-english/tones.html?lang=en#decide-later) · [有话直说](https://dhtm6188-dot.github.io/field-english/tones.html?lang=en#straight)
+
+**Daily exchanges**　[等我一下](https://dhtm6188-dot.github.io/field-english/tones.html?lang=en#wait) · [我马上到](https://dhtm6188-dot.github.io/field-english/tones.html?lang=en#on-my-way) · [你先来](https://dhtm6188-dot.github.io/field-english/tones.html?lang=en#first) · [借过一下](https://dhtm6188-dot.github.io/field-english/tones.html?lang=en#excuse-me) · [忘了跟你说](https://dhtm6188-dot.github.io/field-english/tones.html?lang=en#forgot) · [说来话长](https://dhtm6188-dot.github.io/field-english/tones.html?lang=en#long-story)
+
+</details>
 
 ## Everyday English for Chinese speakers
 
