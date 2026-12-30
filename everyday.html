@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Everyday English · How Do You Say It?</title>
+    <link rel="icon" href="assets/brand/favicon.svg" />
+    <link rel="stylesheet" href="verbs.css" />
+    <link rel="stylesheet" href="everyday.css" />
+  </head>
+  <body>
+    <header>
+      <nav class="wrap">
+        <a class="brand" href="index.html"
+          ><img
+            alt=""
+            width="36"
+            height="36"
+            src="assets/brand/favicon.svg"
+          />How Do You Say It?</a
+        >
+        <a id="talk" href="dialogue.html"></a>
+        <div class="tools">
+          <button id="accent"></button><button id="speed"></button
+          ><a id="language"></a>
+        </div>
+      </nav>
+    </header>
+    <main class="wrap">
+      <div class="intro">
+        <div>
+          <h1></h1>
+          <p id="summary"></p>
+        </div>
+        <div class="actions">
+          <button id="saved"></button><button id="review"></button
+          ><button id="mix"></button>
+        </div>
+      </div>
+      <p id="notice" role="status"></p>
+      <section id="catalog">
+        <div class="filters">
+          <label id="search"
+            ><input type="search" autocomplete="off" id="query"
+          /></label>
+          <select id="type"></select>
+          <select id="topic"></select>
+          <button id="reset"></button>
+        </div>
+        <div id="layout">
+          <aside><nav id="topics"></nav></aside>
+          <div id="stage">
+            <div id="position" class="row"></div>
+            <div id="example"></div>
+            <div class="row" id="browse"></div>
+            <div id="directory"></div>
+          </div>
+        </div>
+      </section>
+      <section id="session" hidden></section>
+    </main>
+    <script src="data/panoramas.js"></script>
+    <script src="data/everyday.js"></script>
+    <script src="practice-kit.js"></script>
+    <script src="everyday.js"></script>
+  </body>
+</html>

@@ -1,6 +1,6 @@
 # <img src="assets/brand/chairs.webp" width="42" height="42" align="middle" alt=""> How Do You Say It? · 这怎么说？
 
-[简体中文](README.md) · **English**　｜　[Try it online](https://dhtm6188-dot.github.io/field-english/?lang=en) · [Pictures](https://dhtm6188-dot.github.io/field-english/?lang=en#atlas) · [Flashcards](https://dhtm6188-dot.github.io/field-english/?lang=en#cards) · [Panoramas](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=en) · [Conversations](https://dhtm6188-dot.github.io/field-english/dialogue.html?lang=en) · [Phrasal verbs](https://dhtm6188-dot.github.io/field-english/verbs.html?lang=en) · [Licensing](COMMERCIAL.md)
+[简体中文](README.md) · **English**　｜　[Try it online](https://dhtm6188-dot.github.io/field-english/?lang=en) · [Pictures](https://dhtm6188-dot.github.io/field-english/?lang=en#atlas) · [Flashcards](https://dhtm6188-dot.github.io/field-english/?lang=en#cards) · [Panoramas](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=en) · [Conversations](https://dhtm6188-dot.github.io/field-english/dialogue.html?lang=en) · [Everyday English](https://dhtm6188-dot.github.io/field-english/everyday.html?lang=en) · [Phrasal verbs](https://dhtm6188-dot.github.io/field-english/verbs.html?lang=en) · [Licensing](COMMERCIAL.md)
 
 How do you ask what zucchini costs per pound? How do you turn down a Friday invitation while leaving the door open? Practice everyday English with pictures, spoken examples and Simplified Chinese translations.
 
@@ -10,11 +10,22 @@ How do you ask what zucchini costs per pound? How do you turn down a Friday invi
 
 The tour combines Chinese on-screen guidance with spoken English examples. Try the [farmers market](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=en#farmers/1), compare uses of [pick up](https://dhtm6188-dot.github.io/field-english/verbs.html?lang=en#pick-up), [reschedule with a friend](https://dhtm6188-dot.github.io/field-english/dialogue.html?lang=en&group=social#rain-check) and [read the clues behind “Great timing”](https://dhtm6188-dot.github.io/field-english/dialogue.html?lang=en&group=subtext&level=beginner&quick=1&section=5). In the app, playback uses your device's available voices.
 
-The course includes 10,875 cards in 84 illustrated situations, 3,000 picture flashcards in 27 topics, 100 panoramas with 10,000 interactive points, 142 six-turn conversations and 500 short exchanges for 100 phrasal verbs. These collections overlap.
+The course includes 10,875 cards in 84 illustrated situations, 3,000 picture flashcards in 27 topics, 100 panoramas with 10,000 interactive points, 142 six-turn conversations and 500 short exchanges for 100 phrasal verbs. There are also 240 everyday English comparisons for Chinese speakers. These collections overlap.
 
 <!-- picture-progress -->
 **3,000 / 3,000 · 100% objects illustrated** · [Search pictures](https://dhtm6188-dot.github.io/field-english/pictures.html) · [Completed checklist](docs/PICTURES-TODO.md) · [Full CSV](docs/pictures.csv)
 <!-- end-picture-progress -->
+
+## Everyday English for Chinese speakers
+
+[Explore 240 comparisons in 16 topics](https://dhtm6188-dot.github.io/field-english/everyday.html?lang=en). You *open a window* but [turn on the AC](https://dhtm6188-dot.github.io/field-english/everyday.html?lang=en#home/ac). A shirt can be [inside out or backwards](https://dhtm6188-dot.github.io/field-english/everyday.html?lang=en#clothes/inside). A Chinese sign advertising 七折 means [30% off](https://dhtm6188-dot.github.io/field-english/everyday.html?lang=en#shopping/discount).
+
+Read the Chinese intent, compare two English lines and listen to a possible reply. Choose a line or say it yourself before revealing the example. For differences in tone, regional usage and other valid alternatives, decide whether to review after reading the note. These are practice examples, not a frequency ranking.
+
+- [Around the house](https://dhtm6188-dot.github.io/field-english/everyday.html?lang=en#home) · [In the kitchen](https://dhtm6188-dot.github.io/field-english/everyday.html?lang=en#cook) · [Clothing and laundry](https://dhtm6188-dot.github.io/field-english/everyday.html?lang=en#clothes) · [Phones and internet](https://dhtm6188-dot.github.io/field-english/everyday.html?lang=en#tech)
+- [Eating out](https://dhtm6188-dot.github.io/field-english/everyday.html?lang=en#food) · [Shopping and returns](https://dhtm6188-dot.github.io/field-english/everyday.html?lang=en#shopping) · [Getting around](https://dhtm6188-dot.github.io/field-english/everyday.html?lang=en#travel) · [Flights and hotels](https://dhtm6188-dot.github.io/field-english/everyday.html?lang=en#trip)
+- [Renting and repairs](https://dhtm6188-dot.github.io/field-english/everyday.html?lang=en#rent) · [Describing symptoms](https://dhtm6188-dot.github.io/field-english/everyday.html?lang=en#health) · [At work](https://dhtm6188-dot.github.io/field-english/everyday.html?lang=en#work) · [Campus and research](https://dhtm6188-dot.github.io/field-english/everyday.html?lang=en#study)
+- [Friends and family](https://dhtm6188-dot.github.io/field-english/everyday.html?lang=en#social) · [Everyday errands](https://dhtm6188-dot.github.io/field-english/everyday.html?lang=en#services) · [Days out and sports](https://dhtm6188-dot.github.io/field-english/everyday.html?lang=en#leisure) · [Getting the tone right](https://dhtm6188-dot.github.io/field-english/everyday.html?lang=en#talk)
 
 ## Everyday American phrasal verbs
 

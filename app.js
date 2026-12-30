@@ -127,6 +127,11 @@ function panoramaLink(){
     <span><strong>${ui('沉浸式对话 · 142 段','142 conversations')}</strong>
     <small>${ui('三档难度，六轮对话，逐轮复盘','Read, listen or speak. Six turns each.')}</small></span>
     ${icon('arrow',22)}</a>
+    <a class="panoramaLink everydayLink" href="everyday.html?lang=${english?'en':'zh'}">
+    <img src="assets/panorama/living-sm.webp" alt="" width="160" height="80">
+    <span><strong>${ui('中国人最容易说错的生活英语','Everyday English for Chinese speakers')}</strong>
+    <small>${ui('240 组表达对照 · 先想怎么说，再听对方怎么接','240 examples with explanations and replies')}</small></span>
+    ${icon('arrow',22)}</a>
     <a class="panoramaLink verbsLink" href="verbs.html?lang=${english?'en':'zh'}">
     <img src="assets/panorama/cafe-sm.webp" alt="" width="160" height="80">
     <span><strong>${ui('美国人每天都在说的短语动词','Everyday phrasal verbs')}</strong>

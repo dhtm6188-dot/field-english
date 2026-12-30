@@ -1,6 +1,6 @@
 # <img src="assets/brand/chairs.webp" width="42" height="42" align="middle" alt=""> 这怎么说？ · How Do You Say It?
 
-**简体中文** · [English](README.en.md)　｜　[在线学习](https://dhtm6188-dot.github.io/field-english/?lang=zh) · [看图认词](https://dhtm6188-dot.github.io/field-english/?lang=zh#atlas) · [单词卡](https://dhtm6188-dot.github.io/field-english/?lang=zh#cards) · [全景图](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=zh) · [沉浸式对话](https://dhtm6188-dot.github.io/field-english/dialogue.html?lang=zh) · [短语动词](https://dhtm6188-dot.github.io/field-english/verbs.html?lang=zh) · [商用授权](COMMERCIAL.md)
+**简体中文** · [English](README.en.md)　｜　[在线学习](https://dhtm6188-dot.github.io/field-english/?lang=zh) · [看图认词](https://dhtm6188-dot.github.io/field-english/?lang=zh#atlas) · [单词卡](https://dhtm6188-dot.github.io/field-english/?lang=zh#cards) · [全景图](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=zh) · [沉浸式对话](https://dhtm6188-dot.github.io/field-english/dialogue.html?lang=zh) · [生活英语辨析](https://dhtm6188-dot.github.io/field-english/everyday.html?lang=zh) · [短语动词](https://dhtm6188-dot.github.io/field-english/verbs.html?lang=zh) · [商用授权](COMMERCIAL.md)
 
 在菜摊上认出了西葫芦，怎么问一磅多少钱？朋友约你周五出门，想改天再聚，该怎么回？**这怎么说？** 把日常物品、动作和对话放回生活场景里。看图猜词，听一句英语，再试着自己接话。
 
@@ -21,13 +21,24 @@
 
 **目前可以练什么**
 
-84 个词汇场景收录 10,875 条词卡。可以按 27 个主题学 3,000 张图片单词卡，也可以探索 100 张全景图上的 10,000 个学习点。想练口语，有 142 段六轮对话和 100 个短语动词的 500 组短对话。各入口有内容重合，分开统计。
+84 个词汇场景收录 10,875 条词卡。可以按 27 个主题学 3,000 张图片单词卡，也可以探索 100 张全景图上的 10,000 个学习点。想练口语，有 142 段六轮对话和 100 个短语动词的 500 组短对话。还有 240 组生活英语对照，专门练习从中文到英文容易说偏的地方。各入口有内容重合，分开统计。
 
 短片使用项目插画和实测页面，配有中文讲解文字、英文示范发音和原创音乐。网页朗读使用设备语音，音色可能与片中不同。
 
 <!-- picture-progress -->
 **已配图 3,000 / 3,000 · 100%** · [搜索实物图录](https://dhtm6188-dot.github.io/field-english/pictures.html) · [共建清单已完成](docs/PICTURES-TODO.md) · [完整图录 CSV](docs/pictures.csv)
 <!-- end-picture-progress -->
+
+## 中国人最容易说错的生活英语
+
+[进入专题 · 16 个主题，240 组对照](https://dhtm6188-dot.github.io/field-english/everyday.html?lang=zh)。同一个“开”，开窗是 *open the window*，[开空调](https://dhtm6188-dot.github.io/field-english/everyday.html?lang=zh#home/ac) 却是 *turn on the AC*。[衣服穿反了](https://dhtm6188-dot.github.io/field-english/everyday.html?lang=zh#clothes/inside)，要看是里外反了还是前后反了。[打七折](https://dhtm6188-dot.github.io/field-english/everyday.html?lang=zh#shopping/discount)，用英语说的是省掉的三成。
+
+每组都有中文原意、两句英文、使用区别和一句可能的回应。选择「按情境选句」或「先自己说」。遇到语气、地区或两种说法都成立的情况，读完说明再自己判断要不要重练。收藏和错题保存在当前浏览器。例子按实用场景编写，未按错误发生频率排名。
+
+- [居家起居](https://dhtm6188-dot.github.io/field-english/everyday.html?lang=zh#home) · [厨房做饭](https://dhtm6188-dot.github.io/field-english/everyday.html?lang=zh#cook) · [穿戴洗衣](https://dhtm6188-dot.github.io/field-english/everyday.html?lang=zh#clothes) · [手机网络](https://dhtm6188-dot.github.io/field-english/everyday.html?lang=zh#tech)
+- [餐厅点单](https://dhtm6188-dot.github.io/field-english/everyday.html?lang=zh#food) · [购物退换](https://dhtm6188-dot.github.io/field-english/everyday.html?lang=zh#shopping) · [交通出行](https://dhtm6188-dot.github.io/field-english/everyday.html?lang=zh#travel) · [机场与酒店](https://dhtm6188-dot.github.io/field-english/everyday.html?lang=zh#trip)
+- [租房维修](https://dhtm6188-dot.github.io/field-english/everyday.html?lang=zh#rent) · [身体不适](https://dhtm6188-dot.github.io/field-english/everyday.html?lang=zh#health) · [职场沟通](https://dhtm6188-dot.github.io/field-english/everyday.html?lang=zh#work) · [校园与研究](https://dhtm6188-dot.github.io/field-english/everyday.html?lang=zh#study)
+- [朋友与家人](https://dhtm6188-dot.github.io/field-english/everyday.html?lang=zh#social) · [日常办事](https://dhtm6188-dot.github.io/field-english/everyday.html?lang=zh#services) · [休闲与运动](https://dhtm6188-dot.github.io/field-english/everyday.html?lang=zh#leisure) · [接话与分寸](https://dhtm6188-dot.github.io/field-english/everyday.html?lang=zh#talk)
 
 ## 美国人每天都在说的短语动词
 

@@ -73,3 +73,6 @@ header .wrap.bar{gap:2.2%}
 #tour button{font-size:28px;line-height:1;width:40px;height:40px;justify-content:center;color:var(--ink)}
 #tour video{width:100%;display:block;aspect-ratio:16/9;max-height:calc(92dvh - 52px);background:black}
 @media(max-width:390px){#tour strong{font-size:14px}}
+
+.practiceLinks .everydayLink{grid-column:1/-1;background:#f0f5ef;border-color:#d4e2d1}
+.practiceLinks .everydayLink:hover{border-color:var(--accent)}

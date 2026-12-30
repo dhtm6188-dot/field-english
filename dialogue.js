@@ -379,7 +379,12 @@
       '</p><b id="rl-count"></b></div>' +
       '<div class="rl-difficulty-row">' +
       levelPicker() +
-      '<div class="rl-featured"><a class="rl-problems rl-verbs" href="verbs.html?lang=' +
+      '<div class="rl-featured"><a class="rl-problems rl-everyday" href="everyday.html?lang=' +
+      lang +
+      '">' +
+      icon("chat") +
+      t("生活英语辨析 · 240", "Everyday English · 240") +
+      '</a><a class="rl-problems rl-verbs" href="verbs.html?lang=' +
       lang +
       '">' +
       icon("book") +
@@ -682,7 +687,8 @@
     const short = quickMode();
     const special = featured.includes(active);
     gallery.classList.toggle("rl-problem-view", special);
-    $(".rl-verbs").hidden = special;
+    for (const link of gallery.querySelectorAll(".rl-verbs, .rl-everyday"))
+      link.hidden = special;
     gallery.classList.toggle("rl-guess-view", short && active === subtext);
     const heading = special
       ? t(active.zh, active.en)
