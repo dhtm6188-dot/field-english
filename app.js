@@ -130,6 +130,11 @@ function panoramaLink(){
     <span><strong>${ui('沉浸式对话 · 142 段','142 conversations')}</strong>
     <small>${ui('三档难度，六轮对话，逐轮复盘','Read, listen or speak. Six turns each.')}</small></span>
     ${icon('arrow',22)}</a>
+    <a class="panoramaLink listenLink" href="listen.html?lang=${english?'en':'zh'}">
+    <img src="assets/panorama/subway-sm.webp" alt="" width="160" height="80">
+    <span><strong>${ui('为什么单词都认识，<wbr>美国人说出来却听不懂？','Understanding spoken American English')}</strong>
+    <small>${ui('连读、弱读、吞音与缩略 · 120 句美音精听','120 listening clips with transcripts and practice')}</small></span>
+    ${icon('arrow',22)}</a>
     <a class="panoramaLink repliesLink" href="replies.html?lang=${english?'en':'zh'}">
     <img src="assets/panorama/diner-sm.webp" alt="" width="160" height="80">
     <span><strong>${ui('美国人真实聊天中的高频口头禅和接话方式','Everyday American conversation')}</strong>
