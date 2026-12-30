@@ -88,3 +88,6 @@ header .wrap.bar{gap:2.2%}
 .practiceLinks .listenLink{background:#e8f4f4;border-color:#cce3e1}
 .practiceLinks .listenLink:hover{border-color:var(--accent)}
 .practiceLinks .listenLink strong,.practiceLinks .repliesLink strong{text-wrap:balance;word-break:keep-all;overflow-wrap:anywhere}
+.practiceLinks .halfLink{background:#fdf1ef;border-color:#f1d5ce}
+.practiceLinks .halfLink:hover{border-color:var(--accent)}
+.practiceLinks .halfLink strong{text-wrap:balance;overflow-wrap:anywhere}

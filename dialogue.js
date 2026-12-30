@@ -384,6 +384,11 @@
       '">' +
       icon("headset") +
       t("美音精听 · 120", "Listening · 120") +
+      '</a><a class="rl-problems rl-half" href="half.html?lang=' +
+      lang +
+      '">' +
+      icon("headset") +
+      t("半句话与言外之意 · 60", "What goes unsaid · 60") +
       '</a><a class="rl-problems rl-replies" href="replies.html?lang=' +
       lang +
       '">' +
@@ -703,7 +708,7 @@
     const special = featured.includes(active);
     gallery.classList.toggle("rl-problem-view", special);
     for (const link of gallery.querySelectorAll(
-      ".rl-verbs, .rl-everyday, .rl-tones, .rl-replies, .rl-listen-link",
+      ".rl-verbs, .rl-everyday, .rl-tones, .rl-replies, .rl-listen-link, .rl-half",
     ))
       link.hidden = special;
     gallery.classList.toggle("rl-guess-view", short && active === subtext);

@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>What goes unsaid · How Do You Say It?</title>
+    <link rel="icon" href="assets/brand/favicon.svg" />
+    <link rel="stylesheet" href="verbs.css" />
+    <link rel="stylesheet" href="tones.css" />
+    <link rel="stylesheet" href="listen.css" />
+    <link rel="stylesheet" href="half.css" />
+  </head>
+  <body class="listening half">
+    <header>
+      <nav class="wrap">
+        <a class="brand" href="index.html"
+          ><img
+            alt=""
+            width="36"
+            height="36"
+            src="assets/brand/favicon.svg"
+          />How Do You Say It?</a
+        >
+        <a id="talk" href="dialogue.html"></a>
+        <div class="tools">
+          <button id="accent"></button><button id="speed"></button
+          ><a id="language"></a>
+        </div>
+      </nav>
+    </header>
+    <main class="wrap">
+      <div class="intro">
+        <div>
+          <h1></h1>
+          <p id="summary"></p>
+        </div>
+        <div class="actions">
+          <button id="saved"></button><button id="review"></button
+          ><button id="mix"></button>
+        </div>
+      </div>
+      <p id="notice" role="status"></p>
+      <section id="study">
+        <div id="filters">
+          <label id="search"
+            ><input id="query" type="search" autocomplete="off"
+          /></label>
+          <select id="group"></select>
+          <button id="blind" aria-pressed="false"></button>
+          <button id="reset"></button>
+        </div>
+        <div id="layout">
+          <aside>
+            <div id="found" role="status"></div>
+            <select id="picker"></select>
+            <nav id="directory"></nav>
+          </aside>
+          <div id="panel"></div>
+        </div>
+      </section>
+      <section id="session" hidden></section>
+    </main>
+    <script src="data/scene-index.js"></script>
+    <script src="data/half.js"></script>
+    <script src="practice-kit.js"></script>
+    <script src="half.js"></script>
+  </body>
+</html>

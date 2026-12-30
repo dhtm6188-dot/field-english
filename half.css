@@ -1,0 +1,202 @@
+.half .intro h1 {
+  word-break: normal;
+  overflow-wrap: anywhere;
+  text-wrap: balance;
+}
+.half .heading {
+  gap: 12px;
+}
+.half .heading h2 {
+  font-size: clamp(26px, 3vw, 36px);
+  letter-spacing: -0.04em;
+}
+.half .heading .primary {
+  font-size: 15px;
+  padding: 11px 15px;
+}
+.half .intro-text b {
+  color: var(--sea);
+}
+.inside {
+  padding: 7px 8px 3px;
+  flex: 1;
+}
+.turn {
+  display: grid;
+  grid-template-columns: 22px minmax(0, 1fr) 34px;
+  align-items: start;
+  gap: 8px;
+  padding: 12px 7px;
+  border-radius: 10px;
+}
+.turn b {
+  color: var(--dim);
+  font-size: 13px;
+  padding-top: 3px;
+  text-align: center;
+}
+.turn .audio {
+  margin-top: -5px;
+}
+.turn p {
+  font-size: 17px;
+  line-height: 1.36;
+  font-weight: 580;
+  overflow-wrap: anywhere;
+}
+.turn p[lang="zh-CN"],
+.translation {
+  margin-top: 4px;
+  color: var(--dim);
+  font-size: 15px;
+  font-weight: 450;
+  line-height: 1.48;
+}
+.translation {
+  margin: 5px 10px 5px 37px;
+}
+.target {
+  background: var(--light);
+}
+.target b,
+.target .audio,
+.target p[lang="en"] {
+  color: var(--accent);
+}
+.target p[lang="en"] {
+  font-size: 22px;
+  font-weight: 770;
+}
+.meaning {
+  padding: 11px 0 0;
+}
+.meaning strong {
+  font-size: 13px;
+  margin-left: 37px;
+  color: var(--sea);
+}
+.meaning .turn {
+  padding-top: 4px;
+}
+.meaning .turn b,
+.meaning .audio {
+  color: var(--sea);
+}
+.meaning .turn p[lang="en"] {
+  font-weight: 520;
+  font-size: 16px;
+}
+.reply {
+  border-top: 1px dashed var(--line);
+  border-radius: 0;
+}
+.controls,
+.tip {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+.controls {
+  margin: 0 16px;
+  padding: 5px 0 7px;
+  border-top: 1px solid var(--line);
+}
+.controls [data-play] {
+  font-size: 14px;
+  color: var(--sea);
+  padding: 8px 4px;
+}
+.tip {
+  margin-top: 16px;
+  align-items: flex-start;
+  justify-content: start;
+  padding: 14px 18px;
+  background: var(--ice);
+  color: var(--sea);
+  font-size: 16px;
+  line-height: 1.55;
+  border-radius: 14px;
+}
+.tip svg {
+  margin-top: 3px;
+  flex: none;
+}
+.half #session .situation {
+  margin: 0;
+  border: none;
+  padding: 0;
+}
+.half #session .situation > div:last-child {
+  flex: 1;
+  min-width: 0;
+}
+.half #session .situation .picture {
+  width: 30%;
+  max-width: 220px;
+}
+.half #session .situation .picture img {
+  aspect-ratio: 1.45;
+}
+.half .answers button:hover,
+.half .answers button:focus-visible {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+.half #rating {
+  margin-top: 16px;
+}
+.half #result > .row:first-child {
+  color: var(--sea);
+  margin-bottom: 8px;
+}
+.half #task .reveal {
+  color: var(--ink);
+}
+@media (max-width: 710px) {
+  .half .heading {
+    gap: 6px;
+  }
+  .half .heading .primary {
+    padding: 8px 10px;
+    font-size: 14px;
+  }
+  .half .heading h2 {
+    font-size: 24px;
+  }
+  .half #session .situation {
+    display: block;
+  }
+  .half #session .situation .picture {
+    width: 100%;
+    max-width: none;
+    margin-bottom: 8px;
+  }
+  .half #session .situation .picture img {
+    aspect-ratio: 3.6;
+  }
+  .half .turn p[lang="en"] {
+    font-size: 16px;
+  }
+  .half .target p[lang="en"] {
+    font-size: 20px;
+  }
+  .tip {
+    font-size: 15px;
+    padding: 12px;
+  }
+}
+.half #summary {
+  text-wrap: balance;
+}
+.half #result:not(:empty) {
+  border: 0;
+  margin: 0;
+  padding: 0;
+}
+.half .meaning mark {
+  color: var(--sea);
+  background: var(--ice);
+  padding: 0;
+  font-weight: 750;
+}

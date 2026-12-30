@@ -130,6 +130,11 @@ function panoramaLink(){
     <span><strong>${ui('沉浸式对话 · 142 段','142 conversations')}</strong>
     <small>${ui('三档难度，六轮对话，逐轮复盘','Read, listen or speak. Six turns each.')}</small></span>
     ${icon('arrow',22)}</a>
+    <a class="panoramaLink halfLink" href="half.html?lang=${english?'en':'zh'}">
+    <img src="assets/panorama/backyard-sm.webp" alt="" width="160" height="80">
+    <span><strong>${ui('美国人说话为什么总是说一半？','What goes unsaid in American English')}</strong>
+    <small>${ui('省略句、半句话和言外之意 · 60 个表达，120 组对话','60 short lines in 120 conversations. What do they mean here?')}</small></span>
+    ${icon('arrow',22)}</a>
     <a class="panoramaLink listenLink" href="listen.html?lang=${english?'en':'zh'}">
     <img src="assets/panorama/subway-sm.webp" alt="" width="160" height="80">
     <span><strong>${ui('为什么单词都认识，<wbr>美国人说出来却听不懂？','Understanding spoken American English')}</strong>

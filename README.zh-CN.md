@@ -1,6 +1,6 @@
 # <img src="assets/brand/chairs.webp" width="42" height="42" align="middle" alt=""> 这怎么说？ · How Do You Say It?
 
-**简体中文** · [English](README.en.md)　｜　[在线学习](https://dhtm6188-dot.github.io/field-english/?lang=zh) · [看图认词](https://dhtm6188-dot.github.io/field-english/?lang=zh#atlas) · [单词卡](https://dhtm6188-dot.github.io/field-english/?lang=zh#cards) · [全景图](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=zh) · [沉浸式对话](https://dhtm6188-dot.github.io/field-english/dialogue.html?lang=zh) · [美音精听](https://dhtm6188-dot.github.io/field-english/listen.html?lang=zh) · [口头禅与接话](https://dhtm6188-dot.github.io/field-english/replies.html?lang=zh) · [一句四说](https://dhtm6188-dot.github.io/field-english/tones.html?lang=zh) · [生活英语辨析](https://dhtm6188-dot.github.io/field-english/everyday.html?lang=zh) · [短语动词](https://dhtm6188-dot.github.io/field-english/verbs.html?lang=zh) · [商用授权](COMMERCIAL.md)
+**简体中文** · [English](README.en.md)　｜　[在线学习](https://dhtm6188-dot.github.io/field-english/?lang=zh) · [看图认词](https://dhtm6188-dot.github.io/field-english/?lang=zh#atlas) · [单词卡](https://dhtm6188-dot.github.io/field-english/?lang=zh#cards) · [全景图](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=zh) · [沉浸式对话](https://dhtm6188-dot.github.io/field-english/dialogue.html?lang=zh) · [半句话与言外之意](https://dhtm6188-dot.github.io/field-english/half.html?lang=zh) · [美音精听](https://dhtm6188-dot.github.io/field-english/listen.html?lang=zh) · [口头禅与接话](https://dhtm6188-dot.github.io/field-english/replies.html?lang=zh) · [一句四说](https://dhtm6188-dot.github.io/field-english/tones.html?lang=zh) · [生活英语辨析](https://dhtm6188-dot.github.io/field-english/everyday.html?lang=zh) · [短语动词](https://dhtm6188-dot.github.io/field-english/verbs.html?lang=zh) · [商用授权](COMMERCIAL.md)
 
 在菜摊上认出了西葫芦，怎么问一磅多少钱？朋友约你周五出门，想改天再聚，该怎么回？**这怎么说？** 把日常物品、动作和对话放回生活场景里。看图猜词，听一句英语，再试着自己接话。
 
@@ -21,13 +21,35 @@
 
 **目前可以练什么**
 
-84 个词汇场景收录 10,875 条词卡。可以按 27 个主题学 3,000 张图片单词卡，也可以探索 100 张全景图上的 10,000 个学习点。想练口语，有 142 段六轮对话和 100 个短语动词的 500 组短对话。240 组生活英语对照讲解中英表达的区别。口头禅专题用 180 段对话演示 60 个表达。精听专题用 120 句美音示范 60 个听辨点。各入口有内容重合，分开统计。
+84 个词汇场景收录 10,875 条词卡。可以按 27 个主题学 3,000 张图片单词卡，也可以探索 100 张全景图上的 10,000 个学习点。想练口语，有 142 段六轮对话和 100 个短语动词的 500 组短对话。240 组生活英语对照讲解中英表达的区别。口头禅专题用 180 段对话演示 60 个表达。精听专题用 120 句美音示范 60 个听辨点。半句话专题对照 60 个表达的 120 组对话。各入口有内容重合，分开统计。
 
 短片使用项目插画和实测页面，配有中文讲解文字、英文示范发音和原创音乐。网页朗读使用设备语音，音色可能与片中不同。
 
 <!-- picture-progress -->
 **已配图 3,000 / 3,000 · 100%** · [搜索实物图录](https://dhtm6188-dot.github.io/field-english/pictures.html) · [共建清单已完成](docs/PICTURES-TODO.md) · [完整图录 CSV](docs/pictures.csv)
 <!-- end-picture-progress -->
+
+## 美国人说话为什么总是说一半？
+
+[打开专题 · 60 个表达，120 组对话，覆盖 100 张全景图](https://dhtm6188-dot.github.io/field-english/half.html?lang=zh)
+
+朋友说起明天的午饭，问 **[Still on?](https://dhtm6188-dot.github.io/field-english/half.html?lang=zh#still-on/campus)**，想知道约定还算不算数。换到[客厅](https://dhtm6188-dot.github.io/field-english/half.html?lang=zh#still-on/living)，刚刚有人说关了电视，同一句话就成了“还开着吗？” 比较 **Are we** 和 **Is the TV**，看看前一句给了你什么线索。
+
+点「先猜一猜」听前两句，自己接一句，再揭晓参考。点「练这两段」可选听懂半句、倒推上文、选择接话或自己开口。可以逐句朗读、收藏和复习错题。语音使用设备的英语声音。
+
+**省掉句首**　[You good?](https://dhtm6188-dot.github.io/field-english/half.html?lang=zh#good) · [Coming?](https://dhtm6188-dot.github.io/field-english/half.html?lang=zh#coming) · [Got a minute?](https://dhtm6188-dot.github.io/field-english/half.html?lang=zh#minute) · [Need a hand?](https://dhtm6188-dot.github.io/field-english/half.html?lang=zh#hand) · [Been here before?](https://dhtm6188-dot.github.io/field-english/half.html?lang=zh#been) · [Want one?](https://dhtm6188-dot.github.io/field-english/half.html?lang=zh#want-one) · [Seen it?](https://dhtm6188-dot.github.io/field-english/half.html?lang=zh#seen) · [Sound good?](https://dhtm6188-dot.github.io/field-english/half.html?lang=zh#sound) · [Ready?](https://dhtm6188-dot.github.io/field-english/half.html?lang=zh#ready) · [Still on?](https://dhtm6188-dot.github.io/field-english/half.html?lang=zh#still-on)
+
+**借用上一句**　[I can.](https://dhtm6188-dot.github.io/field-english/half.html?lang=zh#can) · [I did.](https://dhtm6188-dot.github.io/field-english/half.html?lang=zh#did) · [I think so.](https://dhtm6188-dot.github.io/field-english/half.html?lang=zh#so) · [Me neither.](https://dhtm6188-dot.github.io/field-english/half.html?lang=zh#neither) · [I used to.](https://dhtm6188-dot.github.io/field-english/half.html?lang=zh#used) · [Not yet.](https://dhtm6188-dot.github.io/field-english/half.html?lang=zh#yet) · [I'd rather not.](https://dhtm6188-dot.github.io/field-english/half.html?lang=zh#rather) · [Do I have to?](https://dhtm6188-dot.github.io/field-english/half.html?lang=zh#have-to) · [If you want to.](https://dhtm6188-dot.github.io/field-english/half.html?lang=zh#if-you) · [Probably should.](https://dhtm6188-dot.github.io/field-english/half.html?lang=zh#should)
+
+**柜台上的半句话**　[Name?](https://dhtm6188-dot.github.io/field-english/half.html?lang=zh#name) · [For here?](https://dhtm6188-dot.github.io/field-english/half.html?lang=zh#here) · [Cash back?](https://dhtm6188-dot.github.io/field-english/half.html?lang=zh#cash) · [Anything else?](https://dhtm6188-dot.github.io/field-english/half.html?lang=zh#anything) · [A bag?](https://dhtm6188-dot.github.io/field-english/half.html?lang=zh#bag) · [Which one?](https://dhtm6188-dot.github.io/field-english/half.html?lang=zh#which) · [Together or separate?](https://dhtm6188-dot.github.io/field-english/half.html?lang=zh#together) · [ID?](https://dhtm6188-dot.github.io/field-english/half.html?lang=zh#id) · [How many?](https://dhtm6188-dot.github.io/field-english/half.html?lang=zh#how-many) · [What size?](https://dhtm6188-dot.github.io/field-english/half.html?lang=zh#size)
+
+**话到嘴边又停住**　[I would, but…](https://dhtm6188-dot.github.io/field-english/half.html?lang=zh#would-but) · [Unless…](https://dhtm6188-dot.github.io/field-english/half.html?lang=zh#unless) · [If only…](https://dhtm6188-dot.github.io/field-english/half.html?lang=zh#if-only) · [It's just that…](https://dhtm6188-dot.github.io/field-english/half.html?lang=zh#just) · [I was going to…](https://dhtm6188-dot.github.io/field-english/half.html?lang=zh#was-going) · [Or…?](https://dhtm6188-dot.github.io/field-english/half.html?lang=zh#or) · [If you don't mind…](https://dhtm6188-dot.github.io/field-english/half.html?lang=zh#mind) · [About that…](https://dhtm6188-dot.github.io/field-english/half.html?lang=zh#about) · [I was wondering…](https://dhtm6188-dot.github.io/field-english/half.html?lang=zh#wondering) · [What if…?](https://dhtm6188-dot.github.io/field-english/half.html?lang=zh#what-if)
+
+**没开口的请求**　[It's getting late.](https://dhtm6188-dot.github.io/field-english/half.html?lang=zh#late) · [It's cold in here.](https://dhtm6188-dot.github.io/field-english/half.html?lang=zh#cold) · [My hands are full.](https://dhtm6188-dot.github.io/field-english/half.html?lang=zh#hands) · [We're running low.](https://dhtm6188-dot.github.io/field-english/half.html?lang=zh#low) · [There's a line.](https://dhtm6188-dot.github.io/field-english/half.html?lang=zh#line) · [That's pretty heavy.](https://dhtm6188-dot.github.io/field-english/half.html?lang=zh#heavy) · [You look busy.](https://dhtm6188-dot.github.io/field-english/half.html?lang=zh#busy) · [I can hear you.](https://dhtm6188-dot.github.io/field-english/half.html?lang=zh#hear) · [Is there room?](https://dhtm6188-dot.github.io/field-english/half.html?lang=zh#room) · [One more time?](https://dhtm6188-dot.github.io/field-english/half.html?lang=zh#again)
+
+**委婉和分寸**　[We'll see.](https://dhtm6188-dot.github.io/field-english/half.html?lang=zh#see) · [It's fine.](https://dhtm6188-dot.github.io/field-english/half.html?lang=zh#fine) · [Kind of.](https://dhtm6188-dot.github.io/field-english/half.html?lang=zh#kind) · [That's interesting.](https://dhtm6188-dot.github.io/field-english/half.html?lang=zh#interesting) · [Maybe next time.](https://dhtm6188-dot.github.io/field-english/half.html?lang=zh#maybe) · [If you're sure.](https://dhtm6188-dot.github.io/field-english/half.html?lang=zh#sure) · [That's a bit much.](https://dhtm6188-dot.github.io/field-english/half.html?lang=zh#much) · [For now.](https://dhtm6188-dot.github.io/field-english/half.html?lang=zh#for-now) · [I guess.](https://dhtm6188-dot.github.io/field-english/half.html?lang=zh#guess) · [Let's leave it there.](https://dhtm6188-dot.github.io/field-english/half.html?lang=zh#leave)
+
+补全意思、试着续一句和推测用意是三种不同的练习。停顿后可能有很多种接法，参考答案只举一种。语气和关系也会影响判断。关于会话中哪些词可以省略，可参阅 [Cambridge English Grammar Today](https://dictionary.cambridge.org/us/grammar/british-grammar/ellipsis)。
 
 ## 为什么单词都认识，美国人说出来却听不懂？
 

@@ -9,7 +9,7 @@ import shutil
 
 root = Path(__file__).resolve().parents[1]
 out = Path(sys.argv[1]) if len(sys.argv) > 1 else root / 'dist' / 'index.html'
-companions = ('compare.html', 'panorama.html', 'dialogue.html', 'verbs.html', 'everyday.html', 'tones.html', 'replies.html', 'listen.html')
+companions = ('compare.html', 'panorama.html', 'dialogue.html', 'verbs.html', 'everyday.html', 'tones.html', 'replies.html', 'listen.html', 'half.html')
 if out.name.lower() in companions or out.resolve().parent == root:
     raise SystemExit('Choose a main page outside the source directory, separate from the companion pages.')
 out.parent.mkdir(parents=True, exist_ok=True)
@@ -47,13 +47,14 @@ def script(match):
             selected = [s for s in json.loads(scenes.strip().rstrip(';')) if s['id'] in ids]
             assert len(selected) == len(ids)
             js = header + 'const panoramas = ' + json.dumps(selected, ensure_ascii=False) + ';'
+    if match[1] in ('data/panoramas.js', 'data/scene-index.js'):
         js = re.sub(r'"(assets/panorama/[^"]+\.webp)"',lambda m: '"'+data_uri(m[1])+'"',js)
     if match[1] == 'data/listening.js':
         js = re.sub(r'"(assets/listening/[a-z0-9-]+\.mp3)"', lambda m: '"'+data_uri(m[1])+'"', js)
     if match[1] == 'app.js':
-        for path in ('assets/panorama/street-sm.webp', 'assets/panorama/rental-sm.webp', 'assets/panorama/fastfood-sm.webp', 'assets/panorama/familymeal-sm.webp', 'assets/panorama/park-sm.webp', 'assets/panorama/cafe-sm.webp', 'assets/panorama/living-sm.webp', 'assets/panorama/pizza-sm.webp', 'assets/panorama/diner-sm.webp', 'assets/panorama/subway-sm.webp'):
+        for path in ('assets/panorama/street-sm.webp', 'assets/panorama/rental-sm.webp', 'assets/panorama/fastfood-sm.webp', 'assets/panorama/familymeal-sm.webp', 'assets/panorama/park-sm.webp', 'assets/panorama/cafe-sm.webp', 'assets/panorama/living-sm.webp', 'assets/panorama/pizza-sm.webp', 'assets/panorama/diner-sm.webp', 'assets/panorama/subway-sm.webp', 'assets/panorama/backyard-sm.webp'):
             js = js.replace(path, data_uri(path))
-    if match[1] in ('compare.js','panorama.js','dialogue.js','verbs.js','everyday.js','tones.js','listen.js'):
+    if match[1] in ('compare.js','panorama.js','dialogue.js','verbs.js','everyday.js','tones.js','listen.js','half.js'):
         js = js.replace('index.html?lang=', quote(out.name)+'?lang=')
     return '<script>' + js + '</script>'
 

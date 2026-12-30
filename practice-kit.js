@@ -67,7 +67,7 @@ function practiceKit(prefix) {
     speaking = null;
     window.speechSynthesis?.cancel();
   }
-  function speak(el) {
+  function speak(el, onEnd) {
     stop();
     const synth = window.speechSynthesis;
     const unavailable = () => {
@@ -90,6 +90,7 @@ function practiceKit(prefix) {
       if (speaking?.u !== u) return;
       speaking = null;
       el.classList.remove("playing");
+      if (e.type === "end") onEnd?.();
       if (e.type === "error" && !["interrupted", "canceled"].includes(e.error))
         unavailable();
     };
