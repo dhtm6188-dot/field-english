@@ -8,7 +8,7 @@ import sys
 
 root = Path(__file__).resolve().parents[1]
 out = Path(sys.argv[1]) if len(sys.argv) > 1 else root / 'dist' / 'index.html'
-companions = ('compare.html', 'panorama.html', 'dialogue.html')
+companions = ('compare.html', 'panorama.html', 'dialogue.html', 'verbs.html')
 if out.name.lower() in companions or out.resolve().parent == root:
     raise SystemExit('Choose a main page outside the source directory, separate from the companion pages.')
 out.parent.mkdir(parents=True, exist_ok=True)
@@ -31,7 +31,13 @@ def script(match):
         raise ValueError('Unexpected script delimiter')
     if match[1] == 'data/panoramas.js':
         # A practice bundle only needs the illustrated scenes with a dialogue.
-        if src == 'dialogue.html':
+        if src == 'verbs.html':
+            header, scenes = js.split('const panoramas = ', 1)
+            # Only the scene names and thumbnails are needed for comparisons.
+            selected = [{k: scene[k] for k in ('id', 'en', 'zh', 'thumb')}
+                        for scene in json.loads(scenes.strip().rstrip(';'))]
+            js = header + 'const panoramas = ' + json.dumps(selected, ensure_ascii=False) + ';'
+        elif src == 'dialogue.html':
             catalog = (root/'data/dialogue-topics.js').read_text(encoding='utf8')
             topics = json.loads(catalog.split('const dialogueTopics = ', 1)[1].strip().rstrip(';'))
             ids = {topic.get('sources', {}).get(key, key)
@@ -42,9 +48,9 @@ def script(match):
             js = header + 'const panoramas = ' + json.dumps(selected, ensure_ascii=False) + ';'
         js = re.sub(r'"(assets/panorama/[^"]+\.webp)"',lambda m: '"'+data_uri(m[1])+'"',js)
     if match[1] == 'app.js':
-        for path in ('assets/panorama/street-sm.webp', 'assets/panorama/rental-sm.webp', 'assets/panorama/fastfood-sm.webp', 'assets/panorama/familymeal-sm.webp', 'assets/panorama/park-sm.webp'):
+        for path in ('assets/panorama/street-sm.webp', 'assets/panorama/rental-sm.webp', 'assets/panorama/fastfood-sm.webp', 'assets/panorama/familymeal-sm.webp', 'assets/panorama/park-sm.webp', 'assets/panorama/cafe-sm.webp'):
             js = js.replace(path, data_uri(path))
-    if match[1] in ('compare.js','panorama.js','dialogue.js'):
+    if match[1] in ('compare.js','panorama.js','dialogue.js','verbs.js'):
         js = js.replace('index.html?lang=', quote(out.name)+'?lang=')
     return '<script>' + js + '</script>'
 

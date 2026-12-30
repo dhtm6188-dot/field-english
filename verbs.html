@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Everyday phrasal verbs · How Do You Say It?</title>
+    <link rel="icon" href="assets/brand/favicon.svg" />
+    <link rel="stylesheet" href="verbs.css" />
+  </head>
+  <body>
+    <header>
+      <nav class="wrap">
+        <a class="brand" href="index.html"
+          ><img
+            alt=""
+            width="36"
+            height="36"
+            src="assets/brand/favicon.svg"
+          />How Do You Say It?</a
+        >
+        <a id="talk" href="dialogue.html"></a>
+        <div class="tools">
+          <button id="accent"></button><button id="speed"></button
+          ><a id="language"></a>
+        </div>
+      </nav>
+    </header>
+    <main class="wrap">
+      <div class="intro">
+        <div>
+          <h1></h1>
+          <p id="summary"></p>
+        </div>
+        <div class="actions">
+          <button id="saved"></button><button id="review"></button
+          ><button id="mix"></button>
+        </div>
+      </div>
+      <div id="notice" role="status"></div>
+      <section id="learn">
+        <aside>
+          <label id="search"
+            ><input id="query" type="search" autocomplete="off"
+          /></label>
+          <div id="matches" role="status"></div>
+          <select id="jump"></select>
+          <nav id="index"></nav>
+        </aside>
+        <section id="focus"></section>
+      </section>
+      <section id="test" hidden></section>
+    </main>
+    <script src="data/panoramas.js"></script>
+    <script src="data/phrasal-verbs.js"></script>
+    <script src="verbs.js"></script>
+  </body>
+</html>

@@ -1930,3 +1930,12 @@
     font-size: 13px;
   }
 }
+
+#dialogue a.rl-verbs {
+  display: inline-flex;
+  gap: 7px;
+  align-items: center;
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+}

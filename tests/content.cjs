@@ -492,3 +492,5 @@ console.log('IPA:',ipaLexicon.size,'word forms,',splitCards,'multiword cards,',s
   }
   console.log('Panoramas:',scenes.length,'scenes,',points,'points,',terms.size,'distinct labels');
 }
+
+require('./verbs.cjs');

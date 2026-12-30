@@ -17,6 +17,31 @@
 
 日语、法语、西班牙语目前仅在[多语对照试用版](https://dhtm6188-dot.github.io/field-english/compare.html?ui=zh)中提供，共 8 个场景、32 句对话。
 
+## 美国人每天都在说的短语动词
+
+[48 个短语 · 79 个场景 · 201 组双语短对话](https://dhtm6188-dot.github.io/field-english/verbs.html?lang=zh)。试试 [pick up](https://dhtm6188-dot.github.io/field-english/verbs.html?lang=zh#pick-up)。在机场说 “Can you pick me up at arrivals?” 是请人接机。在校园听到 “I picked it up from my roommates.”，可能说的是从室友那里学会了一门语言。点图片可以回到相应的全景图。
+
+- 搜中文、英文或场景，对照同一短语的不同用法。高亮部分会标出拆开的动词和小品词。
+- 选择看句辨义、听音辨义或听写。听到 “I picked it up” 时，中间的 it 已经给出，只要填 `picked up`。可切换美式、英式、常速和慢速。
+- 收藏和错题按具体用法保存在当前浏览器。重练答对后，该用法会从错题中移除。
+
+<details>
+<summary>查看全部 48 个短语</summary>
+
+[pick up](https://dhtm6188-dot.github.io/field-english/verbs.html?lang=zh#pick-up) · [take off](https://dhtm6188-dot.github.io/field-english/verbs.html?lang=zh#take-off) · [drop off](https://dhtm6188-dot.github.io/field-english/verbs.html?lang=zh#drop-off) · [get off](https://dhtm6188-dot.github.io/field-english/verbs.html?lang=zh#get-off) · [get on](https://dhtm6188-dot.github.io/field-english/verbs.html?lang=zh#get-on) · [take out](https://dhtm6188-dot.github.io/field-english/verbs.html?lang=zh#take-out) · [check out](https://dhtm6188-dot.github.io/field-english/verbs.html?lang=zh#check-out) · [work out](https://dhtm6188-dot.github.io/field-english/verbs.html?lang=zh#work-out)
+
+[figure out](https://dhtm6188-dot.github.io/field-english/verbs.html?lang=zh#figure-out) · [run into](https://dhtm6188-dot.github.io/field-english/verbs.html?lang=zh#run-into) · [put up with](https://dhtm6188-dot.github.io/field-english/verbs.html?lang=zh#put-up-with) · [get away with](https://dhtm6188-dot.github.io/field-english/verbs.html?lang=zh#get-away-with) · [put up](https://dhtm6188-dot.github.io/field-english/verbs.html?lang=zh#put-up) · [get away](https://dhtm6188-dot.github.io/field-english/verbs.html?lang=zh#get-away) · [get over](https://dhtm6188-dot.github.io/field-english/verbs.html?lang=zh#get-over) · [get through](https://dhtm6188-dot.github.io/field-english/verbs.html?lang=zh#get-through)
+
+[turn down](https://dhtm6188-dot.github.io/field-english/verbs.html?lang=zh#turn-down) · [turn up](https://dhtm6188-dot.github.io/field-english/verbs.html?lang=zh#turn-up) · [turn out](https://dhtm6188-dot.github.io/field-english/verbs.html?lang=zh#turn-out) · [turn in](https://dhtm6188-dot.github.io/field-english/verbs.html?lang=zh#turn-in) · [turn on](https://dhtm6188-dot.github.io/field-english/verbs.html?lang=zh#turn-on) · [turn off](https://dhtm6188-dot.github.io/field-english/verbs.html?lang=zh#turn-off) · [put off](https://dhtm6188-dot.github.io/field-english/verbs.html?lang=zh#put-off) · [put on](https://dhtm6188-dot.github.io/field-english/verbs.html?lang=zh#put-on)
+
+[break down](https://dhtm6188-dot.github.io/field-english/verbs.html?lang=zh#break-down) · [break up](https://dhtm6188-dot.github.io/field-english/verbs.html?lang=zh#break-up) · [bring up](https://dhtm6188-dot.github.io/field-english/verbs.html?lang=zh#bring-up) · [bring back](https://dhtm6188-dot.github.io/field-english/verbs.html?lang=zh#bring-back) · [give up](https://dhtm6188-dot.github.io/field-english/verbs.html?lang=zh#give-up) · [give away](https://dhtm6188-dot.github.io/field-english/verbs.html?lang=zh#give-away) · [take over](https://dhtm6188-dot.github.io/field-english/verbs.html?lang=zh#take-over) · [take back](https://dhtm6188-dot.github.io/field-english/verbs.html?lang=zh#take-back)
+
+[go off](https://dhtm6188-dot.github.io/field-english/verbs.html?lang=zh#go-off) · [go through](https://dhtm6188-dot.github.io/field-english/verbs.html?lang=zh#go-through) · [go over](https://dhtm6188-dot.github.io/field-english/verbs.html?lang=zh#go-over) · [get back](https://dhtm6188-dot.github.io/field-english/verbs.html?lang=zh#get-back) · [come up](https://dhtm6188-dot.github.io/field-english/verbs.html?lang=zh#come-up) · [come across](https://dhtm6188-dot.github.io/field-english/verbs.html?lang=zh#come-across) · [come out](https://dhtm6188-dot.github.io/field-english/verbs.html?lang=zh#come-out) · [come around](https://dhtm6188-dot.github.io/field-english/verbs.html?lang=zh#come-around)
+
+[look up](https://dhtm6188-dot.github.io/field-english/verbs.html?lang=zh#look-up) · [look out for](https://dhtm6188-dot.github.io/field-english/verbs.html?lang=zh#look-out-for) · [make up](https://dhtm6188-dot.github.io/field-english/verbs.html?lang=zh#make-up) · [make out](https://dhtm6188-dot.github.io/field-english/verbs.html?lang=zh#make-out) · [pass out](https://dhtm6188-dot.github.io/field-english/verbs.html?lang=zh#pass-out) · [show up](https://dhtm6188-dot.github.io/field-english/verbs.html?lang=zh#show-up) · [hold up](https://dhtm6188-dot.github.io/field-english/verbs.html?lang=zh#hold-up) · [set up](https://dhtm6188-dot.github.io/field-english/verbs.html?lang=zh#set-up)
+
+</details>
+
 ## 沉浸式对话 · 142 段
 
 [美国生活中的潜台词 · 12 段](https://dhtm6188-dot.github.io/field-english/dialogue.html?lang=zh&group=subtext) · [猜潜台词 · 24 个情境](https://dhtm6188-dot.github.io/field-english/dialogue.html?lang=zh&group=subtext&level=beginner&quick=1)
@@ -185,7 +210,7 @@
 
 ## 试一试
 
-下载后双击 `index.html`。运行 `python3 tools/bundle.py` 可生成离线版，把 `dist/index.html`、`dist/panorama.html`、`dist/dialogue.html` 和 `dist/compare.html` 放在同一目录即可互相切换。无需登录或安装依赖。也可以在项目目录运行 `python3 -m http.server 8080 --bind 127.0.0.1`，然后打开 [本地网页](http://127.0.0.1:8080/)。
+下载后双击 `index.html`。运行 `python3 tools/bundle.py` 可生成离线版，把 `dist/index.html`、`dist/panorama.html`、`dist/dialogue.html`、`dist/verbs.html` 和 `dist/compare.html` 放在同一目录即可互相切换。无需登录或安装依赖。也可以在项目目录运行 `python3 -m http.server 8080 --bind 127.0.0.1`，然后打开 [本地网页](http://127.0.0.1:8080/)。
 
 - **第一次去美国**。从订票、值机、安检、找登机口到机舱、入境、取行李、打车，沿着 8 站路线走。完成「先学这些」的词卡后记录这一站，其余小组可以自由选练。
 - **临时想查一个词**。按 `/` 输入中文或英文，试试「一个碗怎么说」「西葫芦」「司机找不到我」「courgette」。搜索匹配本地内容，不会自动生成新翻译。

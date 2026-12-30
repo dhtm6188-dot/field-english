@@ -379,7 +379,12 @@
       '</p><b id="rl-count"></b></div>' +
       '<div class="rl-difficulty-row">' +
       levelPicker() +
-      '<div class="rl-featured">' +
+      '<div class="rl-featured"><a class="rl-problems rl-verbs" href="verbs.html?lang=' +
+      lang +
+      '">' +
+      icon("book") +
+      t("短语动词 · 48", "Phrasal verbs · 48") +
+      "</a>" +
       featured
         .map(
           (g) =>
@@ -677,6 +682,7 @@
     const short = quickMode();
     const special = featured.includes(active);
     gallery.classList.toggle("rl-problem-view", special);
+    $(".rl-verbs").hidden = special;
     gallery.classList.toggle("rl-guess-view", short && active === subtext);
     const heading = special
       ? t(active.zh, active.en)

@@ -17,6 +17,31 @@
 
 The separate [multilingual preview](https://dhtm6188-dot.github.io/field-english/compare.html?ui=en) has **8 scenes and 32 lines** in five languages. Japanese, French and Spanish are available in this preview only.
 
+## Everyday American phrasal verbs
+
+[Compare 48 verbs in 201 short exchanges across 79 settings](https://dhtm6188-dot.github.io/field-english/verbs.html?lang=en). Start with [pick up](https://dhtm6188-dot.github.io/field-english/verbs.html?lang=en#pick-up). “Can you pick me up at arrivals?” asks for a ride. “I picked it up from my roommates” can describe learning a language informally. Open a picture to explore its panorama.
+
+- Search in English or Chinese and compare different uses. Highlights show where a pronoun can separate the verb and particle.
+- Read, listen or try dictation. For “I picked it up,” type `picked up` because the pronoun is already there. Switch between US and UK voices and two speeds.
+- Save individual uses and retry missed questions in the same browser. A correct answer clears that use from review.
+
+<details>
+<summary>Browse all 48 verbs</summary>
+
+[pick up](https://dhtm6188-dot.github.io/field-english/verbs.html?lang=en#pick-up) · [take off](https://dhtm6188-dot.github.io/field-english/verbs.html?lang=en#take-off) · [drop off](https://dhtm6188-dot.github.io/field-english/verbs.html?lang=en#drop-off) · [get off](https://dhtm6188-dot.github.io/field-english/verbs.html?lang=en#get-off) · [get on](https://dhtm6188-dot.github.io/field-english/verbs.html?lang=en#get-on) · [take out](https://dhtm6188-dot.github.io/field-english/verbs.html?lang=en#take-out) · [check out](https://dhtm6188-dot.github.io/field-english/verbs.html?lang=en#check-out) · [work out](https://dhtm6188-dot.github.io/field-english/verbs.html?lang=en#work-out)
+
+[figure out](https://dhtm6188-dot.github.io/field-english/verbs.html?lang=en#figure-out) · [run into](https://dhtm6188-dot.github.io/field-english/verbs.html?lang=en#run-into) · [put up with](https://dhtm6188-dot.github.io/field-english/verbs.html?lang=en#put-up-with) · [get away with](https://dhtm6188-dot.github.io/field-english/verbs.html?lang=en#get-away-with) · [put up](https://dhtm6188-dot.github.io/field-english/verbs.html?lang=en#put-up) · [get away](https://dhtm6188-dot.github.io/field-english/verbs.html?lang=en#get-away) · [get over](https://dhtm6188-dot.github.io/field-english/verbs.html?lang=en#get-over) · [get through](https://dhtm6188-dot.github.io/field-english/verbs.html?lang=en#get-through)
+
+[turn down](https://dhtm6188-dot.github.io/field-english/verbs.html?lang=en#turn-down) · [turn up](https://dhtm6188-dot.github.io/field-english/verbs.html?lang=en#turn-up) · [turn out](https://dhtm6188-dot.github.io/field-english/verbs.html?lang=en#turn-out) · [turn in](https://dhtm6188-dot.github.io/field-english/verbs.html?lang=en#turn-in) · [turn on](https://dhtm6188-dot.github.io/field-english/verbs.html?lang=en#turn-on) · [turn off](https://dhtm6188-dot.github.io/field-english/verbs.html?lang=en#turn-off) · [put off](https://dhtm6188-dot.github.io/field-english/verbs.html?lang=en#put-off) · [put on](https://dhtm6188-dot.github.io/field-english/verbs.html?lang=en#put-on)
+
+[break down](https://dhtm6188-dot.github.io/field-english/verbs.html?lang=en#break-down) · [break up](https://dhtm6188-dot.github.io/field-english/verbs.html?lang=en#break-up) · [bring up](https://dhtm6188-dot.github.io/field-english/verbs.html?lang=en#bring-up) · [bring back](https://dhtm6188-dot.github.io/field-english/verbs.html?lang=en#bring-back) · [give up](https://dhtm6188-dot.github.io/field-english/verbs.html?lang=en#give-up) · [give away](https://dhtm6188-dot.github.io/field-english/verbs.html?lang=en#give-away) · [take over](https://dhtm6188-dot.github.io/field-english/verbs.html?lang=en#take-over) · [take back](https://dhtm6188-dot.github.io/field-english/verbs.html?lang=en#take-back)
+
+[go off](https://dhtm6188-dot.github.io/field-english/verbs.html?lang=en#go-off) · [go through](https://dhtm6188-dot.github.io/field-english/verbs.html?lang=en#go-through) · [go over](https://dhtm6188-dot.github.io/field-english/verbs.html?lang=en#go-over) · [get back](https://dhtm6188-dot.github.io/field-english/verbs.html?lang=en#get-back) · [come up](https://dhtm6188-dot.github.io/field-english/verbs.html?lang=en#come-up) · [come across](https://dhtm6188-dot.github.io/field-english/verbs.html?lang=en#come-across) · [come out](https://dhtm6188-dot.github.io/field-english/verbs.html?lang=en#come-out) · [come around](https://dhtm6188-dot.github.io/field-english/verbs.html?lang=en#come-around)
+
+[look up](https://dhtm6188-dot.github.io/field-english/verbs.html?lang=en#look-up) · [look out for](https://dhtm6188-dot.github.io/field-english/verbs.html?lang=en#look-out-for) · [make up](https://dhtm6188-dot.github.io/field-english/verbs.html?lang=en#make-up) · [make out](https://dhtm6188-dot.github.io/field-english/verbs.html?lang=en#make-out) · [pass out](https://dhtm6188-dot.github.io/field-english/verbs.html?lang=en#pass-out) · [show up](https://dhtm6188-dot.github.io/field-english/verbs.html?lang=en#show-up) · [hold up](https://dhtm6188-dot.github.io/field-english/verbs.html?lang=en#hold-up) · [set up](https://dhtm6188-dot.github.io/field-english/verbs.html?lang=en#set-up)
+
+</details>
+
 ## Practice 142 conversations
 
 [Reading between the lines · 12 conversations](https://dhtm6188-dot.github.io/field-english/dialogue.html?lang=en&group=subtext) · [Read the clues · 24 situations](https://dhtm6188-dot.github.io/field-english/dialogue.html?lang=en&group=subtext&level=beginner&quick=1)
@@ -203,7 +228,7 @@ You can follow the eight stops of [a first trip to the US](https://dhtm6188-dot.
 
 Download the repository and open `index.html` in a browser. No sign-up, server or build step is required. Your saved cards and progress stay in browser storage. Clearing that storage, switching browsers or moving a local file can affect your records. Your speech service may need a network connection.
 
-For a local web server, run `python3 -m http.server 8080 --bind 127.0.0.1` in the project folder. Visit [the English interface](http://127.0.0.1:8080/?lang=en) or [the Chinese interface](http://127.0.0.1:8080/?lang=zh). Run `node tests/content.cjs` to check lesson data and localization. Run `node tests/dialogue.cjs` to check dialogue branches. Run `python3 tools/bundle.py` to build four offline pages. Keep `dist/index.html`, `dist/panorama.html`, `dist/dialogue.html` and `dist/compare.html` together so you can switch between them.
+For a local web server, run `python3 -m http.server 8080 --bind 127.0.0.1` in the project folder. Visit [the English interface](http://127.0.0.1:8080/?lang=en) or [the Chinese interface](http://127.0.0.1:8080/?lang=zh). Run `node tests/content.cjs` to check lesson data and localization. Run `node tests/dialogue.cjs` to check dialogue branches. Run `python3 tools/bundle.py` to build five offline pages. Keep `dist/index.html`, `dist/panorama.html`, `dist/dialogue.html`, `dist/verbs.html` and `dist/compare.html` together so you can switch between them.
 
 ## Help improve the English
 
