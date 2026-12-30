@@ -384,6 +384,11 @@
       '">' +
       icon("headset") +
       t("美音精听 · 120", "Listening · 120") +
+      '</a><a class="rl-problems rl-choices" href="choices.html?lang=' +
+      lang +
+      '">' +
+      icon("headset") +
+      t("易混词辨析 · 50", "Word choice · 50") +
       '</a><a class="rl-problems rl-prepositions" href="prepositions.html?lang=' +
       lang +
       '">' +
@@ -718,7 +723,7 @@
     const special = featured.includes(active);
     gallery.classList.toggle("rl-problem-view", special);
     for (const link of gallery.querySelectorAll(
-      ".rl-verbs, .rl-everyday, .rl-tones, .rl-replies, .rl-listen-link, .rl-half, .rl-core, .rl-prepositions",
+      ".rl-verbs, .rl-everyday, .rl-tones, .rl-replies, .rl-listen-link, .rl-half, .rl-core, .rl-prepositions, .rl-choices",
     ))
       link.hidden = special;
     gallery.classList.toggle("rl-guess-view", short && active === subtext);

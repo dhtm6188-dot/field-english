@@ -507,3 +507,4 @@ require('./listening.cjs');
 require('./half.cjs');
 require('./core.cjs');
 require('./prepositions.cjs');
+require('./choices.cjs');

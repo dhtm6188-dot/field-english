@@ -130,6 +130,11 @@ function panoramaLink(){
     <span><strong>${ui('沉浸式对话 · 142 段','142 conversations')}</strong>
     <small>${ui('三档难度，六轮对话，逐轮复盘','Read, listen or speak. Six turns each.')}</small></span>
     ${icon('arrow',22)}</a>
+    <a class="panoramaLink choicesLink" href="choices.html?lang=${english?'en':'zh'}">
+    <img src="assets/panorama/airport-sm.webp" alt="" width="160" height="80">
+    <span><strong>${ui('中国人最容易混淆的英语近义词','Which word fits?')}</strong>
+    <small>${ui('look、see 还是 watch？50 组辨析 · 264 段对话','50 sets of easily confused words in 264 conversations')}</small></span>
+    ${icon('arrow',22)}</a>
     <a class="panoramaLink prepLink" href="prepositions.html?lang=${english?'en':'zh'}">
     <img src="assets/panorama/park-sm.webp" alt="" width="160" height="80">
     <span><strong>${ui('英语里的介词到底是怎么用的？','Prepositions in everyday English')}</strong>
