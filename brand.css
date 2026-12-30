@@ -4,7 +4,7 @@
 .chairs img{display:block;width:100%;height:100%;transform:scale(1.26)}
 .brand span{font-size:23px;font-weight:790}
 html:lang(en) .brand span{letter-spacing:-1px;font-size:21px}
-.compareLink,.keyword .regional,.both{color:#a72f18}
+.demoLink,.keyword .regional,.both{color:#a72f18}
 .steps [aria-current=step]{background:#fceddf;color:#a52c17}
 .target .tag,.reveal{color:#13634e}
 .bar nav{gap:21px}
@@ -67,3 +67,9 @@ header .wrap.bar{gap:2.2%}
 
 .practiceLinks .verbsLink{background:#fff0e9;border-color:#f0d9ce}
 .practiceLinks .verbsLink:hover{border-color:var(--accent)}
+
+#tour{width:min(1120px,94vw);max-width:94vw;background:var(--paper,#fcfaf5);border-radius:16px;overflow:hidden}
+#tour>div{display:flex;align-items:center;justify-content:space-between;padding:6px 12px 6px 19px}
+#tour button{font-size:28px;line-height:1;width:40px;height:40px;justify-content:center;color:var(--ink)}
+#tour video{width:100%;display:block;aspect-ratio:16/9;max-height:calc(92dvh - 52px);background:black}
+@media(max-width:390px){#tour strong{font-size:14px}}

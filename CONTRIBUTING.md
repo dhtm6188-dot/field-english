@@ -22,13 +22,11 @@ Include both accents and word meanings for new multiword cards. See the [pronunc
 
 在 `data/flashcards.js` 中安排主题，独立图卡按图组或从零开始的格子编号段分配。场景标记可按场景或具体词条归类。基础例句沿用课程内容，补充例句放在 `data/card-examples.js`，用原有词卡编号匹配语义。进阶句和口语句都需附中文，口语句另附表达与释义。每个物品最多三句。
 
-## Add a language · 贡献当地说法
+## 补充日常英语
 
-The main course pairs Chinese and English. We welcome a single natural expression or an entire set in another language. Choose [日本語](https://github.com/dhtm6188-dot/field-english/issues/new?template=language-ja.md), [français](https://github.com/dhtm6188-dot/field-english/issues/new?template=language-fr.md), [español](https://github.com/dhtm6188-dot/field-english/issues/new?template=language-es.md) or [any other language](https://github.com/dhtm6188-dot/field-english/issues/new?template=language.md). No coding or translation into English is required.
+可以[提交场景或纠正说法](https://github.com/dhtm6188-dot/field-english/issues/new?template=scene.md)。请写明说话双方的关系、当时想办的事和更自然的英文表达。附上词卡或场景链接，方便核对。
 
-For example, open [vegetable card 11](https://dhtm6188-dot.github.io/field-english/?lang=en#deck/veg), the eggplant. Tell us how you would ask a shopkeeper for one in your region. Include the scene link or the picture number, your preferred term and, if useful, how to pronounce it or who you would say it to. A project maintainer can match it to the existing card. Language proposals are reviewed before inclusion.
-
-例如打开[蔬菜与菌菇](https://dhtm6188-dot.github.io/field-english/?lang=zh#deck/veg)第 11 张茄子，写下当地怎么称呼这种蔬菜，或者你会怎么跟店员说“我想买一根茄子”。标明语种、地区和图卡编号即可。新语言会先做语境核对，再纳入相应课程。
+中文版介绍维护在 `README.md`，英文版在 `README.en.md`。运行 `node tools/pictures.cjs --write` 更新统计并同步旧版中文链接。
 
 ## Scene suggestions
 

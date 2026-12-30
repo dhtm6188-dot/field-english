@@ -205,15 +205,17 @@ for(const [id,list] of cardsByScene)assert.equal(list.length,4,id);
 for(const [id,set] of variants)for(const v of ['en','es','fr','ja','zh'])assert.ok(set.has(v),id+' '+v);
 console.log('Language pairs:',cardsByScene.size,'scenes,',variants.size,'lines');
 
-// Contribution links in both READMEs must lead to a template in this repository.
-for(const doc of ['README.md','README.zh-CN.md']){
+// Both language editions point to the same tour and the appropriate scene form.
+for(const [doc,template] of [['README.md','scene.md'],['README.en.md','scene-en.md']]){
   const text=fs.readFileSync(path.join(root,doc),'utf8');
-  for(const suffix of ['-ja','-fr','-es','']){
-    const template='language'+suffix+'.md';
-    assert.ok(text.includes('issues/new?template='+template+')'),doc+' '+template);
-    assert.ok(fs.existsSync(path.join(root,'.github/ISSUE_TEMPLATE',template)),template);
-  }
+  assert.ok(text.includes('issues/new?template='+template+')'),doc+' '+template);
+  assert.ok(fs.existsSync(path.join(root,'.github/ISSUE_TEMPLATE',template)),template);
   assert.ok(text.includes(objectKeys.size.toLocaleString('en-US')),doc+' inventory count');
+  for(const ext of ['webp','mp4','gif','srt']){
+    const asset='docs/demo-zh.'+ext;
+    assert.ok(text.includes(asset)&&fs.statSync(path.join(root,asset)).size,asset);
+  }
+  assert.ok(!text.includes('compare.html'),doc);
 }
 
 // Some logical decks span multiple sheets. Check all their physical cells.

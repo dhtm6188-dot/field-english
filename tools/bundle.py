@@ -5,6 +5,7 @@ from urllib.parse import quote
 import json
 import re
 import sys
+import shutil
 
 root = Path(__file__).resolve().parents[1]
 out = Path(sys.argv[1]) if len(sys.argv) > 1 else root / 'dist' / 'index.html'
@@ -66,3 +67,8 @@ for src in ('index.html', *companions):
     else:
         html = html.replace('href="index.html"', 'href="'+quote(out.name)+'"')
     target.write_text(html,encoding='utf8')
+
+# Keep the film separate so opening the course never loads the video.
+movie = Path('docs/demo-zh.mp4')
+(out.parent / movie).parent.mkdir(parents=True, exist_ok=True)
+shutil.copyfile(root / movie, out.parent / movie)

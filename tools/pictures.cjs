@@ -58,7 +58,7 @@ for(const [key,list] of groups){
   if(pending.length)sections.push('',`### ${title}`,'',`[查认领与投稿 · Check issues and contribute](${url})`,'','| ID | English | 中文 |','| --- | --- | --- |',...pending.map(o=>`| ${o.id} | ${o.en} | ${o.zh} |`));
 }
 publish('docs/PICTURES-TODO.md',md.concat(sections,'').join('\n'));
-const cn=read('README.zh-CN.md'),en=read('README.md');
+const cn=read('README.md'),en=read('README.en.md');
 const tiles=words.filter(w=>w.tile), actions=tiles.filter(w=>!objectKey(w)).length;
 const n=fmt(total), missing=fmt(todo.length), examples=fmt(words.filter(w=>w.ex).length);
 const distinct=new Set(words.map(w=>norm(w.en)));
@@ -76,13 +76,13 @@ function banner(text,line){
   assert.match(text,re);
   return text.replace(re,`<!-- picture-progress -->\n${line}\n<!-- end-picture-progress -->`);
 }
-publish('README.md',banner(en,`**${summary} objects illustrated** · [Search pictures](${board}) · [${todo.length?missing+" pictures needed":"Completed checklist"}](docs/PICTURES-TODO.md) · [Full CSV](docs/pictures.csv)`)
+publish('README.en.md',banner(en,`**${summary} objects illustrated** · [Search pictures](${board}) · [${todo.length?missing+" pictures needed":"Completed checklist"}](docs/PICTURES-TODO.md) · [Full CSV](docs/pictures.csv)`)
   .replace(/\d+ illustrated situations/,sceneCount+' illustrated situations')
   .replace(/\d+ scenes\*\*/,sceneCount+' scenes**')
   .replace(/\d+ conversational exchanges/,exchanges+' conversational exchanges')
   .replace(/[\d,]+ of 3,000 distinct objects/,n+' of 3,000 distinct objects')
   .replace(/Together they contain [\d,]+ cards/,'Together they contain '+count+' cards'));
-publish('README.zh-CN.md',banner(cn,`**已配图 ${summary}** · [搜索实物图录](${board}) · [${todo.length?"待补 "+missing+" 种":"共建清单已完成"}](docs/PICTURES-TODO.md) · [完整图录 CSV](docs/pictures.csv)`)
+publish('README.md',banner(cn,`**已配图 ${summary}** · [搜索实物图录](${board}) · [${todo.length?"待补 "+missing+" 种":"共建清单已完成"}](docs/PICTURES-TODO.md) · [完整图录 CSV](docs/pictures.csv)`)
   .replace(/[\d,]+ \/ 3,000 种配图物品/,n+' / 3,000 种配图物品')
   .replace(/\d+ 个生活场景/,sceneCount+' 个生活场景')
   .replace(/\d+ 张场景图/,sceneCount+' 张场景图')
@@ -94,6 +94,8 @@ publish('README.zh-CN.md',banner(cn,`**已配图 ${summary}** · [搜索实物�
   .replace(/共 [\d,]+ 组、[\d,]+ 条场景词卡，按英文写法去重后是 [\d,]+ 个/,`共 ${packs} 组、${count} 条场景词卡，按英文写法去重后是 ${fmt(distinct.size)} 个`)
   .replace(/[\d,]+ 张卡另配双语例句/,examples+' 张卡另配双语例句')
   .replace(/^\| ([^|\n]+) \| [\d,]+ \|/gm,(line,group)=>groupsByName.has(group)?`| ${group} | ${fmt(groupsByName.get(group))} |`:line));
+// Preserve previously shared links to the Chinese introduction.
+publish('README.zh-CN.md',read('README.md'));
 publish('docs/INVENTORY.md',read('docs/INVENTORY.md').replace(/^当前有 .*$/m,
   `当前有 ${illustrated} 张配图课程词卡，对应 ${n} 种物品，${todo.length?"距离 3,000 种还差 "+missing+" 种":"已达到 3,000 种目标"}。独立图卡中包括 ${objects} 张物品图和 ${actions} 张动作图。另有 ${lessons.length} 张场景图、${marks} 处可点击标记。不同入口可能指向同一张词卡。`));
 publish('docs/SOURCES.md',read('docs/SOURCES.md')

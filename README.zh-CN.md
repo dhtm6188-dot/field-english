@@ -1,21 +1,33 @@
-# <img src="assets/brand/chairs.webp" width="42" height="42" align="top" alt=""> 这怎么说？ · How Do You Say It?
+# <img src="assets/brand/chairs.webp" width="42" height="42" align="middle" alt=""> 这怎么说？ · How Do You Say It?
 
-[English](README.md) · **简体中文** · [在线学习](https://dhtm6188-dot.github.io/field-english/?lang=zh) · [主题单词卡](https://dhtm6188-dot.github.io/field-english/?lang=zh#cards) · [看图认词](https://dhtm6188-dot.github.io/field-english/?lang=zh#atlas) · [多语试用版](https://dhtm6188-dot.github.io/field-english/compare.html?ui=zh) · [提交场景](https://github.com/dhtm6188-dot/field-english/issues/new?template=scene.md) · [商用授权说明](COMMERCIAL.md) · [沉浸式对话](https://dhtm6188-dot.github.io/field-english/dialogue.html?lang=zh)
+**简体中文** · [English](README.en.md)　｜　[在线学习](https://dhtm6188-dot.github.io/field-english/?lang=zh) · [看图认词](https://dhtm6188-dot.github.io/field-english/?lang=zh#atlas) · [单词卡](https://dhtm6188-dot.github.io/field-english/?lang=zh#cards) · [全景图](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=zh) · [沉浸式对话](https://dhtm6188-dot.github.io/field-english/dialogue.html?lang=zh) · [短语动词](https://dhtm6188-dot.github.io/field-english/verbs.html?lang=zh) · [商用授权](COMMERCIAL.md)
 
-**完整课程目前支持中文（简体）与英语对照，界面可切换中英文。** 从厨房里的一只碗到机场柜台的一句问话，你可以在 84 个生活场景里点图认物、听例句、练习接话。
+在菜摊上认出了西葫芦，怎么问一磅多少钱？朋友约你周五出门，想改天再聚，该怎么回？**这怎么说？** 把日常物品、动作和对话放回生活场景里。看图猜词，听一句英语，再试着自己接话。
+
+[![60 秒看懂「这怎么说？」。从西葫芦的英文到朋友改约，点击播放有声版。](docs/demo-zh.webp)](https://dhtm6188-dot.github.io/field-english/docs/demo-zh.mp4)
+
+[▶ 播放 60 秒有声版 · 1080p](https://dhtm6188-dot.github.io/field-english/docs/demo-zh.mp4)　·　[轻量 GIF](docs/demo-zh.gif)　·　[中英字幕](docs/demo-zh.srt)　·　[提交场景](https://github.com/dhtm6188-dot/field-english/issues/new?template=scene.md)
+
+**跟着短片练一遍**
+
+| 时间 | 打开同一处练习 |
+| --- | --- |
+| 00:00 | [看图猜词](https://dhtm6188-dot.github.io/field-english/?lang=zh#cards/produce/159)。听听 *zucchini* 和 *cucumber*，看看怎么用在一句话里。 |
+| 00:11 | [走进农贸市场](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=zh#farmers/1)。点西葫芦，跟读 *How much is the zucchini per pound?* |
+| 00:17 | [对照 pick up](https://dhtm6188-dot.github.io/field-english/verbs.html?lang=zh#pick-up)。顺路买牛奶、到机场接人、接电话，同一个短语换着用。 |
+| 00:29 | [练习改约](https://dhtm6188-dot.github.io/field-english/dialogue.html?lang=zh&group=social&level=beginner#rain-check)。选 *Can I take a rain check?*，听朋友怎么追问。 |
+| 00:40 | [自己接话](https://dhtm6188-dot.github.io/field-english/dialogue.html?lang=zh&group=social&level=advanced#rain-check)。高级模式隐藏参考回答，支持开口或打字。 |
+| 00:45 | [猜潜台词](https://dhtm6188-dot.github.io/field-english/dialogue.html?lang=zh&group=subtext&level=beginner&quick=1&section=5)。听两遍 *Great timing.*，结合场景判断是调侃还是夸奖。 |
+
+**目前可以练什么**
+
+84 个词汇场景收录 10,875 条词卡。可以按 27 个主题学 3,000 张图片单词卡，也可以探索 100 张全景图上的 10,000 个学习点。想练口语，有 142 段六轮对话和 48 个短语动词的 201 组短对话。各入口有内容重合，分开统计。
+
+短片使用项目插画和实测页面，配有中文讲解文字、英文示范发音和原创音乐。网页朗读使用设备语音，音色可能与片中不同。
 
 <!-- picture-progress -->
 **已配图 3,000 / 3,000 · 100%** · [搜索实物图录](https://dhtm6188-dot.github.io/field-english/pictures.html) · [共建清单已完成](docs/PICTURES-TODO.md) · [完整图录 CSV](docs/pictures.csv)
 <!-- end-picture-progress -->
-
-**欢迎各地的朋友一起补充日语、法语、西班牙语和其他语言。** 选一张图，告诉我们你平时怎么叫它，或写一句你在这个场景里真的会说的话。只写一个词也可以，无需编程。
-
-- [日本語で投稿する](https://github.com/dhtm6188-dot/field-english/issues/new?template=language-ja.md)　この場面で、あなたなら何と言いますか？ 単語ひとつでも歓迎です。
-- [Proposer une expression en français](https://github.com/dhtm6188-dot/field-english/issues/new?template=language-fr.md) · Comment le diriez-vous chez vous ? Un mot suffit.
-- [Proponer una expresión en español](https://github.com/dhtm6188-dot/field-english/issues/new?template=language-es.md) · ¿Cómo lo dirías en tu región? Basta con una frase.
-- [用其他语言投稿](https://github.com/dhtm6188-dot/field-english/issues/new?template=language.md) · 附上场景链接或图片编号，方便我们找到你说的物品。
-
-日语、法语、西班牙语目前仅在[多语对照试用版](https://dhtm6188-dot.github.io/field-english/compare.html?ui=zh)中提供，共 8 个场景、32 句对话。
 
 ## 美国人每天都在说的短语动词
 
@@ -194,14 +206,6 @@
 
 </details>
 
-## 多语对照 · 试用版
-
-[请司机打开后备箱](https://dhtm6188-dot.github.io/field-english/compare.html?ui=zh&from=en&to=es&scene=taxi&card=trunk)。选择西班牙或墨西哥，对照 maletero 和 cajuela。点中间的交换按钮，可以用西班牙语看英语请求句的讲解。
-
-界面语言、熟悉的语言、想学的语言可以分开选择。试用版有 8 个场景、32 句对话，支持中文、英语、西班牙语、日语和法语。英语和西语各有两个地区选项。主课程仍保留原有的中英双语词卡。查看[试用说明和参考资料](docs/COMPARE.md)。
-
-![用英语和西班牙语向司机说明需求](docs/pair.png)
-
 ## 切换语言
 
 用右上角的 English 或中文切换界面。也可以分享[英文版](https://dhtm6188-dot.github.io/field-english/?lang=en)或[中文版](https://dhtm6188-dot.github.io/field-english/?lang=zh)。首次访问默认显示英文。手动选择会保存在本浏览器。指定语言的链接只控制当前页面，不会改写你的偏好。
@@ -210,7 +214,7 @@
 
 ## 试一试
 
-下载后双击 `index.html`。运行 `python3 tools/bundle.py` 可生成离线版，把 `dist/index.html`、`dist/panorama.html`、`dist/dialogue.html`、`dist/verbs.html` 和 `dist/compare.html` 放在同一目录即可互相切换。无需登录或安装依赖。也可以在项目目录运行 `python3 -m http.server 8080 --bind 127.0.0.1`，然后打开 [本地网页](http://127.0.0.1:8080/)。
+下载后双击 `index.html`。运行 `python3 tools/bundle.py` 可生成离线版，保留整个 `dist` 目录即可播放短片并切换页面。无需登录或安装依赖。也可以在项目目录运行 `python3 -m http.server 8080 --bind 127.0.0.1`，然后打开 [本地网页](http://127.0.0.1:8080/)。
 
 - **第一次去美国**。从订票、值机、安检、找登机口到机舱、入境、取行李、打车，沿着 8 站路线走。完成「先学这些」的词卡后记录这一站，其余小组可以自由选练。
 - **临时想查一个词**。按 `/` 输入中文或英文，试试「一个碗怎么说」「西葫芦」「司机找不到我」「courgette」。搜索匹配本地内容，不会自动生成新翻译。

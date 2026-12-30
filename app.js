@@ -2,6 +2,7 @@
 const $ = s => document.querySelector(s);
 const main = $('#main'), input = $('#q');
 const paths = {
+  demo:'M22 12a10 10 0 1 1-20 0 10 10 0 1 1 20 0M10 8l6 4-6 4z',
   cards:'M7 6h14v15H7z M3 16V2h14 M11 11h6 M11 15h4',
   translate:'M3 7h17l-4-4M21 17H4l4 4',
   image:'M3 4h18v16H3z M3 16l5-5 4 4 3-3 6 6 M15 8h.01',
@@ -97,7 +98,7 @@ $('#find').insertAdjacentHTML('afterbegin',icon('search',17));
 function topNav(active){
   $('#nav').innerHTML=[['explore','grid','探索场景'],['atlas','image','看图认词'],['cards','cards','单词卡'],['saved','book','我的词本'],['review','review','今日复习']].map(([page,i,title])=>
   `<a href="#${page}" ${active===page?'class="active" aria-current="page"':''}>${icon(i)}${labelFor(title)}</a>`).join('')+
-    `<a class="compareLink" href="compare.html?ui=${english?'en':'zh'}">${icon('translate')}${ui('多语对照','Compare')}</a>`;
+    `<a class="demoLink" aria-haspopup="dialog" href="docs/demo-zh.mp4">${icon('demo')}${ui('看演示','Watch demo')}</a>`;
 }
 const courseGroups=[...new Set(['全部','居家英语','生活图解','出行','生活',...coursePaths.keys(),'学习','社交','数字生活'])];
 function adjacent(l){
@@ -219,12 +220,10 @@ function lesson(l,tab){
     ${w?`<div class="dialogNote" hidden><b>${w.en}</b> · ${w.zh} ${speakBtn(w.en)} ${bookmark(w)}${studyNote(w.note,w.lesson)}</div>`:''}
     </div>`).join('')}`:packMenu(l,part);
   const next=adjacent(l);
-  const parallel=['taxi','produce','coffee','checkin','kitchen','apps','class','friends'].includes(l.id)
-    ? `<a class="link compareLink" href="compare.html?ui=${english?'en':'zh'}&amp;scene=${l.id}">${icon('translate',16)} ${ui('多语对照','Compare languages')}</a>` : '';
   const album=tab==='picture';
   return narrow(`<div class="line">${album?(l.room?back('room/'+l.room,rooms[l.room].title):back('atlas','看图认词')):l.path?back('group/'+encodeURIComponent(l.group),labelFor(l.group)+ui(' · 全部场景',' · All scenes')):back()}${index>=0?back('route',ui('赴美路线 · 第 ','US trip · Stop ')+(index+1)+ui(' 站','')):''}</div>
   ${album?`<section class="pictureTitle"><span class="small">${ui(l.en,l.title)}</span><h1>${lessonTitle(l)}</h1></section>`:`<section class="intro">${art(l)}<div><span class="small">${ui(l.en,l.title)}</span><h1>${lessonTitle(l)}</h1><p>${ui(l.goal,sceneEnglish[l.id].goal)}</p>
-    <div class="flex"><span class="small">${l.items.length} ${ui('条词卡','cards')} · ${l.packs.length} ${ui('组','sets')} · ${l.lines.length} ${ui('轮对话','exchanges')}</span>${parallel}</div></div></section>`}
+    <div class="flex"><span class="small">${l.items.length} ${ui('条词卡','cards')} · ${l.packs.length} ${ui('组','sets')} · ${l.lines.length} ${ui('轮对话','exchanges')}</span></div></div></section>`}
   <div class="tabs">${tabs.map(([name,title])=>
     `<a class="tab${(tab||'')===name?' active':''}" href="#lesson/${l.id}${name?'/'+name:''}">${labelFor(title)}</a>`).join('')}</div>
   ${tab==='picture'&&hasPicture?picture(l):tab==='test'?challenge(l):`${talk||!part?`<details class="tip" ${talk?'open':''}><summary><b>${ui('现场提示',talk?'Language tip':'Show a language tip')}</b>${!talk?ui('点开看本课用法',''):''}</summary>${ui(l.tip,englishTips[l.id])}</details>`:''}${mode}
@@ -419,8 +418,28 @@ function answer(b){
   const note=b.closest('.dialogue').querySelector('.dialogNote');
   if(note)note.hidden=false;
 }
+const tour=$('#tour'),film=$('#tour video');
+$('#tourName').textContent=ui('这怎么说？ · 60 秒演示','How Do You Say It? · 60 seconds');
+$('#closeTour').ariaLabel=ui('关闭演示','Close video');
+$('#closeTour').onclick=()=>tour.close();
+tour.addEventListener('click',e=>{
+  if(e.target!==tour)return;
+  const r=tour.getBoundingClientRect();
+  if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)tour.close();
+});
+tour.addEventListener('close',()=>film.pause());
+window.addEventListener('pagehide',()=>film.pause());
 document.addEventListener('click',e=>{
   const b=e.target.closest('button,a');if(!b)return;
+  if(b.matches('a.demoLink')&&!e.ctrlKey&&!e.metaKey&&!e.shiftKey&&!e.altKey&&tour.showModal){
+    e.preventDefault();
+    stopSpeech();
+    if(!film.hasAttribute('src'))film.src=b.href;
+    if(film.ended)film.currentTime=0;
+    tour.showModal();
+    film.play().catch(()=>{}); // Native controls remain available if autoplay is restricted.
+    return;
+  }
   if(b.matches('a')){
     if(b.getAttribute('href')?.startsWith('#')&&b.hash===location.hash){e.preventDefault();render()}
     return;
@@ -479,6 +498,7 @@ document.addEventListener('click',e=>{
 });
 input.addEventListener('input',search);
 document.addEventListener('keydown',e=>{
+  if(tour.open)return;
   if(e.key==='Escape'&&input.value){render();input.blur()}
   if(e.key==='/'&&!$('#viewer').open&&document.activeElement!==input){e.preventDefault();input.focus()}
 });
