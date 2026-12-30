@@ -80,3 +80,7 @@ header .wrap.bar{gap:2.2%}
 .practiceLinks .tonesLink{background:#f5f2fe;border-color:#ddd7ee}
 .practiceLinks .tonesLink:hover{border-color:var(--accent)}
 .practiceLinks .tonesLink strong{text-wrap:balance;word-break:keep-all;overflow-wrap:anywhere}
+
+.practiceLinks .repliesLink{grid-column:1/-1;background:#fff5e6;border-color:#edd7b8}
+.practiceLinks .repliesLink:hover{border-color:var(--accent)}
+.practiceLinks .repliesLink strong{text-wrap:balance}

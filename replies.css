@@ -1,0 +1,252 @@
+.replies .cases {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+}
+.replies .cases article {
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+}
+.replies .cases .situation {
+  display: block;
+  padding: 0;
+  margin: 0;
+  border: 0;
+}
+.replies .cases .picture {
+  width: 100%;
+  border-radius: 0;
+}
+.replies .cases .picture img {
+  width: 100%;
+  aspect-ratio: 2.7;
+  object-fit: cover;
+}
+.replies .cases .situation > div {
+  display: flex;
+  flex-direction: column-reverse;
+  padding: 14px 16px 4px;
+  gap: 6px;
+}
+.replies .cases .situation p {
+  font-weight: 700;
+  font-size: 20px;
+  line-height: 1.3;
+}
+.replies .cases .tags {
+  margin-bottom: 0;
+}
+.turn,
+.controls {
+  display: flex;
+  gap: 6px;
+  justify-content: space-between;
+  align-items: flex-start;
+  padding: 10px 12px;
+}
+.turn {
+  margin: 0 5px;
+}
+.turn > div {
+  min-width: 0;
+}
+.turn b {
+  display: block;
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--dim);
+  margin-bottom: 3px;
+}
+.turn p[lang="en"] {
+  font-size: 16px;
+  font-weight: 580;
+  line-height: 1.36;
+}
+.turn-1 {
+  border-radius: 11px;
+  background: var(--light);
+}
+.turn-1 b,
+.turn-1 .audio {
+  color: var(--accent);
+}
+.turn-1 p[lang="en"] {
+  font-size: 18px;
+}
+.turn-1 mark {
+  padding: 0;
+}
+.turn .audio {
+  margin-right: -7px;
+}
+.controls {
+  align-items: center;
+  padding: 5px 10px;
+  border-top: 1px solid var(--line);
+  margin: 4px 10px 0;
+}
+.cases .controls {
+  margin-top: auto;
+}
+.controls button:first-child {
+  color: var(--ok);
+  font-size: 13px;
+  padding: 8px 2px;
+}
+.cross {
+  margin: 22px 0;
+}
+.cross h3 {
+  font-size: 18px;
+}
+.contrast {
+  display: grid;
+  grid-template-columns: minmax(200px, 34%) 1fr;
+  gap: 20px;
+  padding: 15px 0;
+  border-bottom: 1px solid var(--line);
+  font-size: 15px;
+}
+.contrast a {
+  color: var(--accent);
+  font-weight: 650;
+}
+.contrast svg {
+  margin-left: 6px;
+}
+.contrast p {
+  color: var(--dim);
+}
+.replies .answers {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+.replies .prompt {
+  display: grid;
+  grid-template-columns: minmax(0, 36%) minmax(0, 1fr);
+  gap: 16px;
+  margin: 18px 0;
+  align-items: center;
+}
+.prompt img {
+  width: 100%;
+  height: auto;
+  border-radius: 14px;
+}
+.prompt > div > b {
+  font-size: 14px;
+  color: var(--dim);
+  margin: 0 16px 4px;
+  display: block;
+}
+.replies #session details {
+  display: block;
+  margin-bottom: 14px;
+}
+.replies #session .turn p[lang="en"] {
+  font-size: 19px;
+}
+.replies #session h2,
+.replies #panel h2 {
+  letter-spacing: -0.02em;
+}
+.replies #session .controls {
+  margin-bottom: 12px;
+}
+.replies #feedback .picture img {
+  aspect-ratio: 2.6;
+}
+.replies #feedback .other p {
+  font-size: 16px;
+  font-weight: 500;
+}
+.replies #feedback .other button {
+  margin-top: 8px;
+  background: var(--card);
+}
+@media (max-width: 1120px) {
+  .replies .cases {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .replies .cases article {
+    padding: 14px;
+  }
+  .replies .cases .situation {
+    display: flex;
+  }
+  .replies .cases .picture {
+    max-width: 215px;
+    width: 32%;
+    border-radius: 13px;
+  }
+  .replies .cases .picture img {
+    aspect-ratio: 2;
+  }
+  .replies .cases .situation > div {
+    padding: 6px;
+  }
+}
+@media (max-width: 720px) {
+  .replies .answers,
+  .contrast,
+  .replies .prompt {
+    grid-template-columns: 1fr;
+  }
+  .contrast {
+    gap: 7px;
+  }
+  .replies .prompt img {
+    max-height: 134px;
+    object-fit: cover;
+  }
+  .replies .intro h1 {
+    word-break: normal;
+    text-wrap: balance;
+  }
+  .replies #session .turn p[lang="en"] {
+    font-size: 16px;
+  }
+  .replies .cases article {
+    padding: 10px;
+  }
+  .replies .cases .picture img {
+    aspect-ratio: 1.3;
+  }
+  .replies .cases .situation p {
+    font-size: 18px;
+  }
+  .turn {
+    padding: 9px 10px;
+    margin: 0;
+  }
+  .replies #session .situation p {
+    font-size: 15px;
+  }
+  .replies #feedback .picture img {
+    aspect-ratio: 1.4;
+  }
+  .replies .modes button {
+    font-size: 12px;
+    padding: 8px 6px;
+  }
+}
+.replies #session .modes button {
+  min-height: 40px;
+}
+.replies #session .answers button {
+  align-items: flex-start;
+}
+@media (max-width: 720px) {
+  .replies:lang(zh-CN) .intro h1 {
+    word-break: keep-all;
+    text-wrap: initial;
+  }
+}
+.replies #panel .head h2 {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.replies .head .audio {
+  background: var(--light);
+  color: var(--accent);
+}

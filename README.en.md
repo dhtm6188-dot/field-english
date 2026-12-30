@@ -1,6 +1,6 @@
 # <img src="assets/brand/chairs.webp" width="42" height="42" align="middle" alt=""> How Do You Say It? · 这怎么说？
 
-[简体中文](README.md) · **English**　｜　[Try it online](https://dhtm6188-dot.github.io/field-english/?lang=en) · [Pictures](https://dhtm6188-dot.github.io/field-english/?lang=en#atlas) · [Flashcards](https://dhtm6188-dot.github.io/field-english/?lang=en#cards) · [Panoramas](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=en) · [Conversations](https://dhtm6188-dot.github.io/field-english/dialogue.html?lang=en) · [One phrase, four ways](https://dhtm6188-dot.github.io/field-english/tones.html?lang=en) · [Everyday English](https://dhtm6188-dot.github.io/field-english/everyday.html?lang=en) · [Phrasal verbs](https://dhtm6188-dot.github.io/field-english/verbs.html?lang=en) · [Licensing](COMMERCIAL.md)
+[简体中文](README.md) · **English**　｜　[Try it online](https://dhtm6188-dot.github.io/field-english/?lang=en) · [Pictures](https://dhtm6188-dot.github.io/field-english/?lang=en#atlas) · [Flashcards](https://dhtm6188-dot.github.io/field-english/?lang=en#cards) · [Panoramas](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=en) · [Conversations](https://dhtm6188-dot.github.io/field-english/dialogue.html?lang=en) · [Everyday replies](https://dhtm6188-dot.github.io/field-english/replies.html?lang=en) · [One phrase, four ways](https://dhtm6188-dot.github.io/field-english/tones.html?lang=en) · [Everyday English](https://dhtm6188-dot.github.io/field-english/everyday.html?lang=en) · [Phrasal verbs](https://dhtm6188-dot.github.io/field-english/verbs.html?lang=en) · [Licensing](COMMERCIAL.md)
 
 How do you ask what zucchini costs per pound? How do you turn down a Friday invitation while leaving the door open? Practice everyday English with pictures, spoken examples and Simplified Chinese translations.
 
@@ -10,11 +10,42 @@ How do you ask what zucchini costs per pound? How do you turn down a Friday invi
 
 The tour combines Chinese on-screen guidance with spoken English examples. Try the [farmers market](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=en#farmers/1), compare uses of [pick up](https://dhtm6188-dot.github.io/field-english/verbs.html?lang=en#pick-up), [reschedule with a friend](https://dhtm6188-dot.github.io/field-english/dialogue.html?lang=en&group=social#rain-check) and [read the clues behind “Great timing”](https://dhtm6188-dot.github.io/field-english/dialogue.html?lang=en&group=subtext&level=beginner&quick=1&section=5). In the app, playback uses your device's available voices.
 
-The course includes 10,875 cards in 84 illustrated situations, 3,000 picture flashcards in 27 topics, 100 panoramas with 10,000 interactive points, 142 six-turn conversations and 500 short exchanges for 100 phrasal verbs. There are also 240 everyday English comparisons for Chinese speakers. These collections overlap.
+The course includes 10,875 cards in 84 illustrated situations, 3,000 picture flashcards in 27 topics, 100 panoramas with 10,000 interactive points, 142 six-turn conversations and 500 short exchanges for 100 phrasal verbs. There are also 240 everyday English comparisons for Chinese speakers. The conversation section also covers 60 everyday expressions in 180 three-line exchanges. These collections overlap.
 
 <!-- picture-progress -->
 **3,000 / 3,000 · 100% objects illustrated** · [Search pictures](https://dhtm6188-dot.github.io/field-english/pictures.html) · [Completed checklist](docs/PICTURES-TODO.md) · [Full CSV](docs/pictures.csv)
 <!-- end-picture-progress -->
+
+## Everyday American conversation
+
+[Explore 60 expressions in 180 three-line exchanges with 37 comparisons](https://dhtm6188-dot.github.io/field-english/replies.html?lang=en). After *More coffee?*, [*I'm good, thanks.*](https://dhtm6188-dot.github.io/field-english/replies.html?lang=en#im-good/diner) usually declines a refill. After *How are you?*, [*I'm good. How about you?*](https://dhtm6188-dot.github.io/field-english/replies.html?lang=en#im-good/campus) answers a greeting.
+
+Listen to the opener, hear the response and practice what comes next. Choose a follow-up, listen for intent or try your own reply. Filter by topic, conversation partner and tone. The exchanges are scripted examples. Device voices demonstrate pronunciation, while the context helps you infer intent.
+
+<details>
+<summary>Browse all 60 expressions</summary>
+
+**Acknowledging a point**　[Fair enough](https://dhtm6188-dot.github.io/field-english/replies.html?lang=en#fair-enough) · [You bet](https://dhtm6188-dot.github.io/field-english/replies.html?lang=en#you-bet) · [Tell me about it](https://dhtm6188-dot.github.io/field-english/replies.html?lang=en#tell-me-about-it) · [Sounds good](https://dhtm6188-dot.github.io/field-english/replies.html?lang=en#sounds-good) · [Exactly](https://dhtm6188-dot.github.io/field-english/replies.html?lang=en#exactly) · [I'm with you](https://dhtm6188-dot.github.io/field-english/replies.html?lang=en#im-with-you)
+
+**Offers and thanks**　[I'm good](https://dhtm6188-dot.github.io/field-english/replies.html?lang=en#im-good) · [No worries](https://dhtm6188-dot.github.io/field-english/replies.html?lang=en#no-worries) · [You're good](https://dhtm6188-dot.github.io/field-english/replies.html?lang=en#youre-good) · [All good](https://dhtm6188-dot.github.io/field-english/replies.html?lang=en#all-good) · [Anytime](https://dhtm6188-dot.github.io/field-english/replies.html?lang=en#anytime) · [You got it](https://dhtm6188-dot.github.io/field-english/replies.html?lang=en#you-got-it)
+
+**Shaping a thought**　[I mean](https://dhtm6188-dot.github.io/field-english/replies.html?lang=en#i-mean) · [You know what](https://dhtm6188-dot.github.io/field-english/replies.html?lang=en#you-know-what) · [Actually](https://dhtm6188-dot.github.io/field-english/replies.html?lang=en#actually) · [Well](https://dhtm6188-dot.github.io/field-english/replies.html?lang=en#well) · [By the way](https://dhtm6188-dot.github.io/field-english/replies.html?lang=en#by-the-way) · [Anyway](https://dhtm6188-dot.github.io/field-english/replies.html?lang=en#anyway)
+
+**Surprises**　[No way](https://dhtm6188-dot.github.io/field-english/replies.html?lang=en#no-way) · [For real](https://dhtm6188-dot.github.io/field-english/replies.html?lang=en#for-real) · [Seriously](https://dhtm6188-dot.github.io/field-english/replies.html?lang=en#seriously) · [You're kidding](https://dhtm6188-dot.github.io/field-english/replies.html?lang=en#youre-kidding) · [Oh wow](https://dhtm6188-dot.github.io/field-english/replies.html?lang=en#oh-wow) · [Good for you](https://dhtm6188-dot.github.io/field-english/replies.html?lang=en#good-for-you)
+
+**Active listening**　[Got it](https://dhtm6188-dot.github.io/field-english/replies.html?lang=en#got-it) · [That makes sense](https://dhtm6188-dot.github.io/field-english/replies.html?lang=en#that-makes-sense) · [I see](https://dhtm6188-dot.github.io/field-english/replies.html?lang=en#i-see) · [Right](https://dhtm6188-dot.github.io/field-english/replies.html?lang=en#right) · [I hear you](https://dhtm6188-dot.github.io/field-english/replies.html?lang=en#i-hear-you) · [Go on](https://dhtm6188-dot.github.io/field-english/replies.html?lang=en#go-on)
+
+**Lending a hand**　[There you go](https://dhtm6188-dot.github.io/field-english/replies.html?lang=en#there-you-go) · [Here you go](https://dhtm6188-dot.github.io/field-english/replies.html?lang=en#here-you-go) · [Go ahead](https://dhtm6188-dot.github.io/field-english/replies.html?lang=en#go-ahead) · [Let me see](https://dhtm6188-dot.github.io/field-english/replies.html?lang=en#let-me-see) · [Hang on](https://dhtm6188-dot.github.io/field-english/replies.html?lang=en#hang-on) · [I got you](https://dhtm6188-dot.github.io/field-english/replies.html?lang=en#i-got-you)
+
+**Plans and invitations**　[I'm down](https://dhtm6188-dot.github.io/field-english/replies.html?lang=en#im-down) · [I'm in](https://dhtm6188-dot.github.io/field-english/replies.html?lang=en#im-in) · [Works for me](https://dhtm6188-dot.github.io/field-english/replies.html?lang=en#works-for-me) · [It's up to you](https://dhtm6188-dot.github.io/field-english/replies.html?lang=en#its-up-to-you) · [Play it by ear](https://dhtm6188-dot.github.io/field-english/replies.html?lang=en#play-it-by-ear) · [We'll see](https://dhtm6188-dot.github.io/field-english/replies.html?lang=en#well-see)
+
+**Gentle pushback**　[It depends](https://dhtm6188-dot.github.io/field-english/replies.html?lang=en#it-depends) · [Not really](https://dhtm6188-dot.github.io/field-english/replies.html?lang=en#not-really) · [I'm not sure about that](https://dhtm6188-dot.github.io/field-english/replies.html?lang=en#im-not-sure-about-that) · [Kind of](https://dhtm6188-dot.github.io/field-english/replies.html?lang=en#kind-of) · [I guess so](https://dhtm6188-dot.github.io/field-english/replies.html?lang=en#i-guess-so) · [I'd rather not](https://dhtm6188-dot.github.io/field-english/replies.html?lang=en#id-rather-not)
+
+**Clearing things up**　[My bad](https://dhtm6188-dot.github.io/field-english/replies.html?lang=en#my-bad) · [Never mind](https://dhtm6188-dot.github.io/field-english/replies.html?lang=en#never-mind) · [It's fine](https://dhtm6188-dot.github.io/field-english/replies.html?lang=en#its-fine) · [Don't worry about it](https://dhtm6188-dot.github.io/field-english/replies.html?lang=en#dont-worry-about-it) · [That's on me](https://dhtm6188-dot.github.io/field-english/replies.html?lang=en#thats-on-me) · [I didn't catch that](https://dhtm6188-dot.github.io/field-english/replies.html?lang=en#i-didnt-catch-that)
+
+**Wrapping up**　[Sounds like a plan](https://dhtm6188-dot.github.io/field-english/replies.html?lang=en#sounds-like-a-plan) · [I'm all set](https://dhtm6188-dot.github.io/field-english/replies.html?lang=en#im-all-set) · [I'll let you go](https://dhtm6188-dot.github.io/field-english/replies.html?lang=en#ill-let-you-go) · [Take care](https://dhtm6188-dot.github.io/field-english/replies.html?lang=en#take-care) · [Catch you later](https://dhtm6188-dot.github.io/field-english/replies.html?lang=en#catch-you-later) · [Have a good one](https://dhtm6188-dot.github.io/field-english/replies.html?lang=en#have-a-good-one)
+
+</details>
 
 ## One phrase, four ways
 

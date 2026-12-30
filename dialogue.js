@@ -379,7 +379,12 @@
       '</p><b id="rl-count"></b></div>' +
       '<div class="rl-difficulty-row">' +
       levelPicker() +
-      '<div class="rl-featured"><a class="rl-problems rl-tones" href="tones.html?lang=' +
+      '<div class="rl-featured"><a class="rl-problems rl-replies" href="replies.html?lang=' +
+      lang +
+      '">' +
+      icon("chat") +
+      t("口头禅与接话 · 60", "Everyday replies · 60") +
+      '</a><a class="rl-problems rl-tones" href="tones.html?lang=' +
       lang +
       '">' +
       icon("chat") +
@@ -693,7 +698,7 @@
     const special = featured.includes(active);
     gallery.classList.toggle("rl-problem-view", special);
     for (const link of gallery.querySelectorAll(
-      ".rl-verbs, .rl-everyday, .rl-tones",
+      ".rl-verbs, .rl-everyday, .rl-tones, .rl-replies",
     ))
       link.hidden = special;
     gallery.classList.toggle("rl-guess-view", short && active === subtext);

@@ -1,5 +1,11 @@
 (() => {
   "use strict";
+  const replies = document.body.classList.contains("replies");
+  const groups = replies ? replyGroups : toneGroups;
+  const phraseTitle = (p) => (replies ? p.en : p.zh);
+  const kit = practiceKit(
+    replies ? "field-english.replies." : "field-english.tones.",
+  );
   const {
     $,
     cn,
@@ -16,8 +22,9 @@
     speak,
     audio,
     setupVoice,
-  } = practiceKit("field-english.tones.");
-  const phrases = toneGroups.flatMap((group) =>
+  } = kit;
+  const chat = replies ? replyPractice(kit) : null;
+  const phrases = groups.flatMap((group) =>
     group.phrases.map((p) => ({ ...p, group })),
   );
   const clean = (s) => normalize(s).replace(/[，。！？、,.!?…\s'“”‘’]/g, "");
@@ -27,7 +34,8 @@
         scene = scenes.get(c.scene);
       const text = clean(
         [
-          p.zh,
+          phraseTitle(p),
+          ...(c.lead || []),
           ...c.context,
           ...c.line,
           ...c.reply,
@@ -45,10 +53,12 @@
   const byId = new Map(all.map((x) => [x.key, x]));
   const saved = readSet("saved", byId),
     missed = readSet("missed", byId);
-  const title = t(
-    "中国人天天说，却不知道英语怎么说的那些话",
-    "One phrase, four ways",
-  );
+  const title = replies
+    ? t(
+        "美国人真实聊天中的高频口头禅和接话方式",
+        "Everyday American conversation",
+      )
+    : t("中国人天天说，却不知道英语怎么说的那些话", "One phrase, four ways");
   const forPhrase = (p) => all.filter((c) => c.p === p);
   const role = (c) => local(toneRoles[c.role]);
   const mood = (c) => local(toneMoods[c.tone]);
@@ -70,18 +80,27 @@
   }
   document.documentElement.lang = t("zh-CN", "en");
   $(".brand").href = "index.html?lang=" + lang;
-  $("#talk").textContent = t("生活英语辨析", "Everyday English");
-  $("#talk").href = "everyday.html?lang=" + lang;
+  $("#talk").textContent = replies
+    ? t("一句四说", "One phrase, four ways")
+    : t("生活英语辨析", "Everyday English");
+  $("#talk").href = (replies ? "tones" : "everyday") + ".html?lang=" + lang;
   $("h1").textContent = title;
-  if (cn) $("h1").innerHTML = "中国人天天说，<wbr>却不知道英语怎么说的那些话";
+  if (cn && !replies)
+    $("h1").innerHTML = "中国人天天说，<wbr>却不知道英语怎么说的那些话";
+  if (cn && replies)
+    $("h1").innerHTML = "美国人真实聊天中的<wbr>高频口头禅和接话方式";
   $("#summary").textContent =
     phrases.length +
-    t(" 句中文", " Chinese phrases") +
+    (replies
+      ? t(" 个表达", " expressions")
+      : t(" 句中文", " Chinese phrases")) +
     " · " +
     all.length +
     t(" 组对话", " exchanges") +
     " · " +
-    t("换个场合，换种说法", "Choose words to fit the situation");
+    (replies
+      ? replyComparisons.length + t(" 组辨析", " comparisons")
+      : t("换个场合，换种说法", "Choose words to fit the situation"));
   $("#language").textContent = t("English", "中文");
   $("#search").insertAdjacentHTML("afterbegin", icon("search"));
   $("#query").placeholder = t("搜中文、英文或场景", "Find a phrase or scene");
@@ -94,17 +113,21 @@
   select(
     "#group",
     t("全部主题", "All topics"),
-    toneGroups.map((g) => [g.id, local(g.title)]),
+    groups.map((g) => [g.id, local(g.title)]),
   );
   select(
     "#person",
-    t("对谁说", "Listener"),
-    Object.entries(toneRoles).map(([id, v]) => [id, local(v)]),
+    replies ? t("对话对象", "Partner") : t("对谁说", "Listener"),
+    Object.entries(toneRoles)
+      .filter(([id]) => all.some((c) => c.role === id))
+      .map(([id, v]) => [id, local(v)]),
   );
   select(
     "#mood",
     t("全部语气", "All tones"),
-    Object.entries(toneMoods).map(([id, v]) => [id, local(v)]),
+    Object.entries(toneMoods)
+      .filter(([id]) => all.some((c) => c.tone === id))
+      .map(([id, v]) => [id, local(v)]),
   );
   $("#reset").textContent = t("重置", "Reset");
   setupVoice();
@@ -237,18 +260,21 @@
     counts();
     const panel = $("#panel");
     $("#language").href =
-      "tones.html?lang=" +
+      (replies ? "replies" : "tones") +
+      ".html?lang=" +
       (cn ? "en" : "zh") +
       (active ? "#" + (focusKey || active.id) : "");
-    document.title = (active ? active.zh + " · " : "") + title;
+    document.title = (active ? phraseTitle(active) + " · " : "") + title;
     $("#found").textContent =
       visible.length +
-      t(" 句中文", " phrases") +
+      (replies ? t(" 个表达", " expressions") : t(" 句中文", " phrases")) +
       " · " +
       hits.length +
       t(" 个情境", " situations");
     $("#picker").hidden = !visible.length;
-    $("#picker").innerHTML = visible.map((p) => opt(p.id, p.zh)).join("");
+    $("#picker").innerHTML = visible
+      .map((p) => opt(p.id, phraseTitle(p)))
+      .join("");
     $("#directory").innerHTML = visible
       .map(
         (p) =>
@@ -256,8 +282,10 @@
           p.id +
           '"' +
           (p === active ? ' aria-current="true"' : "") +
-          '><span lang="zh-CN">' +
-          esc(p.zh) +
+          '><span lang="' +
+          (replies ? "en" : "zh-CN") +
+          '">' +
+          esc(phraseTitle(p)) +
           "</span><small>" +
           esc(local(p.group.title)) +
           "</small></a>",
@@ -285,7 +313,7 @@
         ? '<a href="#' +
           visible[pos + d].id +
           '" aria-label="' +
-          esc(visible[pos + d].zh) +
+          esc(phraseTitle(visible[pos + d])) +
           '">' +
           icon(name) +
           "</a>"
@@ -295,8 +323,13 @@
     const match = (c) => (focusKey ? c.key === focusKey : hits.includes(c));
     cards.sort((a, b) => Number(match(b)) - Number(match(a)));
     panel.innerHTML =
-      '<div class="head"><h2 lang="zh-CN">' +
-      esc(active.zh) +
+      '<div class="head"><h2 lang="' +
+      (replies ? "en" : "zh-CN") +
+      '">' +
+      esc(phraseTitle(active)) +
+      (replies
+        ? audio(active.en, t("单独听这个表达", "Play this expression"))
+        : "") +
       '</h2><div class="row"><nav class="stepper">' +
       move(-1, "back") +
       "<b>" +
@@ -307,7 +340,9 @@
       move(1, "arrow") +
       '</nav><button class="primary" data-act="practice">' +
       icon("play") +
-      t("练这四种说法", "Practice all four") +
+      (replies
+        ? t("练这三段对话", "Practice these three")
+        : t("练这四种说法", "Practice all four")) +
       "</button></div></div>" +
       tip(active) +
       (targeted
@@ -328,15 +363,20 @@
             (targeted && match(c) ? "matched" : "") +
             '">' +
             setting(c) +
-            exchange(c) +
+            (replies ? chat.exchange(c, bookmark) : exchange(c)) +
             "</article>",
         )
         .join("") +
       "</div>" +
+      (replies ? chat.compare(active) : "") +
       '<div class="foot">' +
       t(
-        "语气标签描述说话人的意图。设备朗读用于示范发音。",
-        "Tone labels describe intent. Device voices demonstrate pronunciation.",
+        replies
+          ? "参考接话不止一种。设备朗读用于示范发音，理解语气还要结合上下文。"
+          : "语气标签描述说话人的意图。设备朗读用于示范发音。",
+        replies
+          ? "Other replies may fit. Listen for pronunciation and use the context to infer intent."
+          : "Tone labels describe intent. Device voices demonstrate pronunciation.",
       ) +
       "</div>";
   }
@@ -396,11 +436,13 @@
     }
     return b;
   }
-  const modes = {
-    choose: t("看场合选句", "Choose a line"),
-    listen: t("听句猜场合", "Listen"),
-    recall: t("先自己说", "Say it first"),
-  };
+  const modes = replies
+    ? chat.modes
+    : {
+        choose: t("看场合选句", "Choose a line"),
+        listen: t("听句猜场合", "Listen"),
+        recall: t("先自己说", "Say it first"),
+      };
   function begin(pool, count = pool.length) {
     if (!pool.length) return;
     session = {
@@ -423,6 +465,7 @@
   }
   function question() {
     stop();
+    if (replies) return chat.question(session);
     const { queue, index, target: c, mode, options } = session;
     const listen = mode === "listen";
     const prompt = listen
@@ -536,8 +579,9 @@
       c = s.target;
     $("#task").hidden = true;
     for (const b of document.querySelectorAll("[data-mode]")) b.disabled = true;
-    const explain =
-      chosen && chosen !== c
+    const explain = replies
+      ? chat.explain(c, chosen, session.mode)
+      : chosen && chosen !== c
         ? '<div class="other"><b>' +
           t("你选的这句更适合", "Your choice fits") +
           " · " +
@@ -559,7 +603,7 @@
           "</b>"
         : "") +
       setting(c) +
-      exchange(c) +
+      (replies ? chat.exchange(c, bookmark) : exchange(c)) +
       tip(c.p) +
       explain +
       '<div id="rating" class="row"><button data-act="retry">' +

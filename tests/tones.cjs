@@ -8,6 +8,8 @@ new vm.Script(source("tones.js"));
 const { groups, roles, moods, scenes } = vm.runInNewContext(
   source("data/panoramas.js") +
     "\n" +
+    source("data/conversation-tags.js") +
+    "\n" +
     source("data/tones.js") +
     "\n;({groups:toneGroups,roles:toneRoles,moods:toneMoods,scenes:panoramas})",
 );

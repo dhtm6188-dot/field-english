@@ -1,6 +1,6 @@
 # <img src="assets/brand/chairs.webp" width="42" height="42" align="middle" alt=""> 这怎么说？ · How Do You Say It?
 
-**简体中文** · [English](README.en.md)　｜　[在线学习](https://dhtm6188-dot.github.io/field-english/?lang=zh) · [看图认词](https://dhtm6188-dot.github.io/field-english/?lang=zh#atlas) · [单词卡](https://dhtm6188-dot.github.io/field-english/?lang=zh#cards) · [全景图](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=zh) · [沉浸式对话](https://dhtm6188-dot.github.io/field-english/dialogue.html?lang=zh) · [一句四说](https://dhtm6188-dot.github.io/field-english/tones.html?lang=zh) · [生活英语辨析](https://dhtm6188-dot.github.io/field-english/everyday.html?lang=zh) · [短语动词](https://dhtm6188-dot.github.io/field-english/verbs.html?lang=zh) · [商用授权](COMMERCIAL.md)
+**简体中文** · [English](README.en.md)　｜　[在线学习](https://dhtm6188-dot.github.io/field-english/?lang=zh) · [看图认词](https://dhtm6188-dot.github.io/field-english/?lang=zh#atlas) · [单词卡](https://dhtm6188-dot.github.io/field-english/?lang=zh#cards) · [全景图](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=zh) · [沉浸式对话](https://dhtm6188-dot.github.io/field-english/dialogue.html?lang=zh) · [口头禅与接话](https://dhtm6188-dot.github.io/field-english/replies.html?lang=zh) · [一句四说](https://dhtm6188-dot.github.io/field-english/tones.html?lang=zh) · [生活英语辨析](https://dhtm6188-dot.github.io/field-english/everyday.html?lang=zh) · [短语动词](https://dhtm6188-dot.github.io/field-english/verbs.html?lang=zh) · [商用授权](COMMERCIAL.md)
 
 在菜摊上认出了西葫芦，怎么问一磅多少钱？朋友约你周五出门，想改天再聚，该怎么回？**这怎么说？** 把日常物品、动作和对话放回生活场景里。看图猜词，听一句英语，再试着自己接话。
 
@@ -21,13 +21,44 @@
 
 **目前可以练什么**
 
-84 个词汇场景收录 10,875 条词卡。可以按 27 个主题学 3,000 张图片单词卡，也可以探索 100 张全景图上的 10,000 个学习点。想练口语，有 142 段六轮对话和 100 个短语动词的 500 组短对话。还有 240 组生活英语对照，专门练习从中文到英文容易说偏的地方。各入口有内容重合，分开统计。
+84 个词汇场景收录 10,875 条词卡。可以按 27 个主题学 3,000 张图片单词卡，也可以探索 100 张全景图上的 10,000 个学习点。想练口语，有 142 段六轮对话和 100 个短语动词的 500 组短对话。240 组生活英语对照讲解中英表达的区别。口头禅专题用 180 段对话演示 60 个表达。各入口有内容重合，分开统计。
 
 短片使用项目插画和实测页面，配有中文讲解文字、英文示范发音和原创音乐。网页朗读使用设备语音，音色可能与片中不同。
 
 <!-- picture-progress -->
 **已配图 3,000 / 3,000 · 100%** · [搜索实物图录](https://dhtm6188-dot.github.io/field-english/pictures.html) · [共建清单已完成](docs/PICTURES-TODO.md) · [完整图录 CSV](docs/pictures.csv)
 <!-- end-picture-progress -->
+
+## 美国人真实聊天中的高频口头禅和接话方式
+
+[进入专题 · 60 个表达，180 段三句对话，37 组辨析](https://dhtm6188-dot.github.io/field-english/replies.html?lang=zh)。在餐厅，服务员问 *More coffee?*，客人回答 [*I'm good, thanks.*](https://dhtm6188-dot.github.io/field-english/replies.html?lang=zh#im-good/diner)，通常是在婉拒续杯。换到校园，同学问 *How are you?*，[*I'm good. How about you?*](https://dhtm6188-dot.github.io/field-english/replies.html?lang=zh#im-good/campus) 就是在回应问候。
+
+先听 A 怎么开场、B 怎么接，再试试自己当 A，接住下一句。可以逐句点读或连听整段，也可以按主题、对话对象和语气筛选，练「接下一句」「听懂用意」和「自己开口」。试试 [*Fair enough*](https://dhtm6188-dot.github.io/field-english/replies.html?lang=zh#fair-enough)、[*You bet*](https://dhtm6188-dot.github.io/field-english/replies.html?lang=zh#you-bet) 和 [*Tell me about it*](https://dhtm6188-dot.github.io/field-english/replies.html?lang=zh#tell-me-about-it)。这些是按日常用法编写的练习对话，设备朗读用于示范发音。
+
+<details>
+<summary>查看全部 60 个口头表达</summary>
+
+**认可与附和**　[Fair enough](https://dhtm6188-dot.github.io/field-english/replies.html?lang=zh#fair-enough) · [You bet](https://dhtm6188-dot.github.io/field-english/replies.html?lang=zh#you-bet) · [Tell me about it](https://dhtm6188-dot.github.io/field-english/replies.html?lang=zh#tell-me-about-it) · [Sounds good](https://dhtm6188-dot.github.io/field-english/replies.html?lang=zh#sounds-good) · [Exactly](https://dhtm6188-dot.github.io/field-english/replies.html?lang=zh#exactly) · [I'm with you](https://dhtm6188-dot.github.io/field-english/replies.html?lang=zh#im-with-you)
+
+**好意与道谢**　[I'm good](https://dhtm6188-dot.github.io/field-english/replies.html?lang=zh#im-good) · [No worries](https://dhtm6188-dot.github.io/field-english/replies.html?lang=zh#no-worries) · [You're good](https://dhtm6188-dot.github.io/field-english/replies.html?lang=zh#youre-good) · [All good](https://dhtm6188-dot.github.io/field-english/replies.html?lang=zh#all-good) · [Anytime](https://dhtm6188-dot.github.io/field-english/replies.html?lang=zh#anytime) · [You got it](https://dhtm6188-dot.github.io/field-english/replies.html?lang=zh#you-got-it)
+
+**转折与补充**　[I mean](https://dhtm6188-dot.github.io/field-english/replies.html?lang=zh#i-mean) · [You know what](https://dhtm6188-dot.github.io/field-english/replies.html?lang=zh#you-know-what) · [Actually](https://dhtm6188-dot.github.io/field-english/replies.html?lang=zh#actually) · [Well](https://dhtm6188-dot.github.io/field-english/replies.html?lang=zh#well) · [By the way](https://dhtm6188-dot.github.io/field-english/replies.html?lang=zh#by-the-way) · [Anyway](https://dhtm6188-dot.github.io/field-english/replies.html?lang=zh#anyway)
+
+**惊喜与质疑**　[No way](https://dhtm6188-dot.github.io/field-english/replies.html?lang=zh#no-way) · [For real](https://dhtm6188-dot.github.io/field-english/replies.html?lang=zh#for-real) · [Seriously](https://dhtm6188-dot.github.io/field-english/replies.html?lang=zh#seriously) · [You're kidding](https://dhtm6188-dot.github.io/field-english/replies.html?lang=zh#youre-kidding) · [Oh wow](https://dhtm6188-dot.github.io/field-english/replies.html?lang=zh#oh-wow) · [Good for you](https://dhtm6188-dot.github.io/field-english/replies.html?lang=zh#good-for-you)
+
+**听懂与追问**　[Got it](https://dhtm6188-dot.github.io/field-english/replies.html?lang=zh#got-it) · [That makes sense](https://dhtm6188-dot.github.io/field-english/replies.html?lang=zh#that-makes-sense) · [I see](https://dhtm6188-dot.github.io/field-english/replies.html?lang=zh#i-see) · [Right](https://dhtm6188-dot.github.io/field-english/replies.html?lang=zh#right) · [I hear you](https://dhtm6188-dot.github.io/field-english/replies.html?lang=zh#i-hear-you) · [Go on](https://dhtm6188-dot.github.io/field-english/replies.html?lang=zh#go-on)
+
+**帮忙与配合**　[There you go](https://dhtm6188-dot.github.io/field-english/replies.html?lang=zh#there-you-go) · [Here you go](https://dhtm6188-dot.github.io/field-english/replies.html?lang=zh#here-you-go) · [Go ahead](https://dhtm6188-dot.github.io/field-english/replies.html?lang=zh#go-ahead) · [Let me see](https://dhtm6188-dot.github.io/field-english/replies.html?lang=zh#let-me-see) · [Hang on](https://dhtm6188-dot.github.io/field-english/replies.html?lang=zh#hang-on) · [I got you](https://dhtm6188-dot.github.io/field-english/replies.html?lang=zh#i-got-you)
+
+**邀约与安排**　[I'm down](https://dhtm6188-dot.github.io/field-english/replies.html?lang=zh#im-down) · [I'm in](https://dhtm6188-dot.github.io/field-english/replies.html?lang=zh#im-in) · [Works for me](https://dhtm6188-dot.github.io/field-english/replies.html?lang=zh#works-for-me) · [It's up to you](https://dhtm6188-dot.github.io/field-english/replies.html?lang=zh#its-up-to-you) · [Play it by ear](https://dhtm6188-dot.github.io/field-english/replies.html?lang=zh#play-it-by-ear) · [We'll see](https://dhtm6188-dot.github.io/field-english/replies.html?lang=zh#well-see)
+
+**保留与婉拒**　[It depends](https://dhtm6188-dot.github.io/field-english/replies.html?lang=zh#it-depends) · [Not really](https://dhtm6188-dot.github.io/field-english/replies.html?lang=zh#not-really) · [I'm not sure about that](https://dhtm6188-dot.github.io/field-english/replies.html?lang=zh#im-not-sure-about-that) · [Kind of](https://dhtm6188-dot.github.io/field-english/replies.html?lang=zh#kind-of) · [I guess so](https://dhtm6188-dot.github.io/field-english/replies.html?lang=zh#i-guess-so) · [I'd rather not](https://dhtm6188-dot.github.io/field-english/replies.html?lang=zh#id-rather-not)
+
+**道歉与澄清**　[My bad](https://dhtm6188-dot.github.io/field-english/replies.html?lang=zh#my-bad) · [Never mind](https://dhtm6188-dot.github.io/field-english/replies.html?lang=zh#never-mind) · [It's fine](https://dhtm6188-dot.github.io/field-english/replies.html?lang=zh#its-fine) · [Don't worry about it](https://dhtm6188-dot.github.io/field-english/replies.html?lang=zh#dont-worry-about-it) · [That's on me](https://dhtm6188-dot.github.io/field-english/replies.html?lang=zh#thats-on-me) · [I didn't catch that](https://dhtm6188-dot.github.io/field-english/replies.html?lang=zh#i-didnt-catch-that)
+
+**确认与告别**　[Sounds like a plan](https://dhtm6188-dot.github.io/field-english/replies.html?lang=zh#sounds-like-a-plan) · [I'm all set](https://dhtm6188-dot.github.io/field-english/replies.html?lang=zh#im-all-set) · [I'll let you go](https://dhtm6188-dot.github.io/field-english/replies.html?lang=zh#ill-let-you-go) · [Take care](https://dhtm6188-dot.github.io/field-english/replies.html?lang=zh#take-care) · [Catch you later](https://dhtm6188-dot.github.io/field-english/replies.html?lang=zh#catch-you-later) · [Have a good one](https://dhtm6188-dot.github.io/field-english/replies.html?lang=zh#have-a-good-one)
+
+</details>
 
 ## 中国人天天说，却不知道英语怎么说的那些话
 

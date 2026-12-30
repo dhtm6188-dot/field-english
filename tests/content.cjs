@@ -500,3 +500,5 @@ require('./verbs.cjs');
 require('./everyday.cjs');
 
 require('./tones.cjs');
+
+require('./replies.cjs');
