@@ -383,7 +383,7 @@
       lang +
       '">' +
       icon("book") +
-      t("短语动词 · 48", "Phrasal verbs · 48") +
+      t("短语动词 · 100", "Phrasal verbs · 100") +
       "</a>" +
       featured
         .map(

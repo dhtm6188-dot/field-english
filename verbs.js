@@ -160,7 +160,8 @@
       "verbs.html?lang=" +
       (cn ? "en" : "zh") +
       (selected
-        ? "#" + (linked?.v === selected ? linked.id : selected.id)
+        ? "#" +
+          (linked?.v === selected ? linked.id : familyRoute() + selected.id)
         : "");
     $("#language").textContent = t("English", "中文");
     if (selected && $("#ipa")) $("#ipa").textContent = ipa(selected);
@@ -190,8 +191,8 @@
   $("#jump").onchange = (e) => {
     const id = e.target.value;
     if (!id) return;
-    if (location.hash === "#" + id) navigate();
-    else location.hash = id;
+    if (location.hash === "#" + familyRoute() + id) navigate();
+    else location.hash = familyRoute() + id;
   };
   $("#accent").onclick = () => {
     stop();
@@ -222,10 +223,231 @@
       ),
     ]),
   );
+  const headword = (v) => v.term.split(" ")[0];
+  const groups = [...new Set(verbs.map(headword))].sort(
+    (a, b) =>
+      verbs.filter((v) => headword(v) === b).length -
+        verbs.filter((v) => headword(v) === a).length || a.localeCompare(b),
+  );
+  const terms = new Map(verbs.map((v) => [v.term, v]));
+  const pairs = verbContrasts.map((p) => ({
+    ...p,
+    id: p.terms.map((s) => terms.get(s).id).join("/"),
+  }));
+  const pairLink = (p) => "#compare/" + p.id;
+  const familySelect = $("#family");
+  const familyRoute = () =>
+    familySelect.value ? "family/" + familySelect.value + "/" : "";
+  const verbLink = (v) => "#" + familyRoute() + v.id;
+  familySelect.ariaLabel = t("动词家族", "Verb family");
+  familySelect.innerHTML =
+    '<option value="">' +
+    t("全部动词家族", "All verb families") +
+    "</option>" +
+    groups
+      .map(
+        (g) =>
+          '<option value="' +
+          g +
+          '">' +
+          g +
+          " · " +
+          verbs.filter((v) => headword(v) === g).length +
+          "</option>",
+      )
+      .join("");
+  familySelect.onchange = () => {
+    $("#query").value = "";
+    filterSaved = false;
+    const hash = familySelect.value
+      ? "#family/" + familySelect.value
+      : "#" + verbs[0].id;
+    if (hash === location.hash) navigate();
+    else location.hash = hash;
+  };
+  $("#compare").textContent =
+    t("近义与易混", "Compare verbs") + " · " + pairs.length;
+  $("#compare").href = pairLink(pairs[0]);
+  const pairText = (p) =>
+    normalize(
+      [...p.terms, ...p.topic, ...p.examples.flat(), ...p.note].join(" "),
+    );
+  const pairNames = (p) => p.terms.join(" / ");
+  let currentPair;
+  const related = (v) => pairs.filter((p) => p.terms.includes(v.term));
+  function links(v) {
+    return (
+      '<div class="related"><b>' +
+      t("辨析", "Compare") +
+      "</b>" +
+      related(v)
+        .map(
+          (p) =>
+            '<a href="' +
+            pairLink(p) +
+            '">' +
+            esc(pairNames(p)) +
+            " " +
+            icon("arrow") +
+            "</a>",
+        )
+        .join("") +
+      "</div>"
+    );
+  }
+  function drawPairs() {
+    stop();
+    const q = normalize($("#pairSearch").value);
+    const choices = pairs.filter((p) => pairText(p).includes(q));
+    $("#pairItems").innerHTML = choices
+      .map(
+        (p) =>
+          '<a href="' +
+          pairLink(p) +
+          '" aria-current="' +
+          (p === currentPair) +
+          '">' +
+          esc(pairNames(p)) +
+          "<small>" +
+          esc(local(p.topic)) +
+          "</small></a>",
+      )
+      .join("");
+    $("#pickPair").innerHTML = choices
+      .map(
+        (p) =>
+          '<option value="' +
+          p.id +
+          '" ' +
+          (p === currentPair ? "selected" : "") +
+          ">" +
+          esc(pairNames(p)) +
+          "</option>",
+      )
+      .join("");
+    $("#pickPair").hidden = !choices.length;
+    const p = choices.includes(currentPair) ? currentPair : choices[0];
+    const body = $("#difference");
+    if (!p) {
+      body.innerHTML =
+        '<div class="empty">' +
+        t(
+          "没有匹配的对照，试试别的词。",
+          "No matching pairs. Try another word.",
+        ) +
+        "</div>";
+      return;
+    }
+    const n = choices.indexOf(p);
+    const move = (step, title) =>
+      choices[n + step]
+        ? '<a href="' +
+          pairLink(choices[n + step]) +
+          '">' +
+          (step < 0 ? icon("back") : "") +
+          title +
+          (step > 0 ? icon("arrow") : "") +
+          "</a>"
+        : "<span></span>";
+    $("#language").href = "verbs.html?lang=" + (cn ? "en" : "zh") + pairLink(p);
+    $("#pairItems a[href='" + pairLink(p) + "']").setAttribute(
+      "aria-current",
+      "true",
+    );
+    document.title = pairNames(p) + " · " + t("用法辨析", "Compare verbs");
+    body.innerHTML =
+      '<div class="row pair-heading"><h2>' +
+      esc(local(p.topic)) +
+      "</h2><b>" +
+      (n + 1) +
+      " / " +
+      choices.length +
+      "</b></div>" +
+      '<div class="twins">' +
+      p.examples
+        .map(([en, zh], i) => {
+          const v = terms.get(p.terms[i]);
+          return (
+            '<section><div class="row"><h3 lang="en">' +
+            v.term +
+            "</h3>" +
+            audio(en, t("听例句", "Play example") + " · " + v.term) +
+            "</div>" +
+            '<p lang="en">' +
+            esc(en) +
+            '</p><p class="zh">' +
+            esc(zh) +
+            "</p>" +
+            '<a href="#' +
+            v.id +
+            '">' +
+            t("查看场景", "Explore uses") +
+            " · " +
+            v.uses.length +
+            icon("arrow") +
+            "</a></section>"
+          );
+        })
+        .join("") +
+      "</div>" +
+      '<div class="point"><b>' +
+      icon("bulb") +
+      t("用法区别", "Usage notes") +
+      "</b><p>" +
+      esc(local(p.note)) +
+      "</p></div>" +
+      '<nav class="pager">' +
+      move(-1, t("上一组", "Previous")) +
+      move(1, t("下一组", "Next")) +
+      "</nav>";
+  }
+  function openPair(pair) {
+    currentPair = pair;
+    quiz = null;
+    $("#test").hidden = $("#learn").hidden = $(".actions").hidden = true;
+    $("#test").replaceChildren();
+    $("#pairs").hidden = false;
+    const key = normalize($("#pairSearch").value);
+    if (!pairText(pair).includes(key)) $("#pairSearch").value = "";
+    top();
+    drawPairs();
+    $('#pairItems [aria-current="true"]')?.scrollIntoView({ block: "nearest" });
+    window.scrollTo(0, 0);
+  }
+  $("#exitPair").textContent = t("返回短语", "Back to verbs");
+  $("#exitPair").onclick = () => {
+    location.hash = selected
+      ? verbLink(selected)
+      : terms.get(currentPair.terms[0]).id;
+  };
+  $("#pairSearch").placeholder = t("查短语或场景", "Find a pair");
+  $("#pairSearch").ariaLabel = $("#pairSearch").placeholder;
+  $("#pairSearch").oninput = drawPairs;
+  $("#pickPair").ariaLabel = t("选择对照", "Choose a pair");
+  $("#pickPair").onchange = (e) => {
+    location.hash = "compare/" + e.target.value;
+  };
+  $("#inFamily").onclick = () =>
+    begin(
+      items.filter(
+        (x) => visible.includes(x.v) && (!filterSaved || saved.has(x.id)),
+      ),
+      "family",
+    );
+
   function drawIndex() {
     const q = normalize($("#query").value);
     const hits = (v) => uses(v).filter((x) => searches.get(x).includes(q));
-    visible = verbs.filter((v) => hits(v).length);
+    visible = verbs.filter(
+      (v) =>
+        (!familySelect.value || headword(v) === familySelect.value) &&
+        hits(v).length,
+    );
+    $("#inFamily").hidden = !familySelect.value || !visible.length;
+    $("#inFamily").textContent =
+      t("练这个家族", "Practice family") +
+      " · " +
+      visible.reduce((n, v) => n + uses(v).length, 0);
     if (!visible.includes(selected)) selected = visible[0];
     $("#matches").textContent = visible.length + t(" 个短语", " verbs");
     $("#jump").innerHTML = visible
@@ -246,8 +468,8 @@
     $("#index").innerHTML = visible
       .map(
         (v) =>
-          '<a href="#' +
-          v.id +
+          '<a href="' +
+          verbLink(v) +
           '" ' +
           (selected === v ? 'aria-current="true"' : "") +
           "><span>" +
@@ -309,6 +531,7 @@
     quiz = null;
     $("#test").replaceChildren();
     $("#test").hidden = true;
+    $("#pairs").hidden = true;
     $("#learn").hidden = false;
     $(".actions").hidden = false;
     drawIndex();
@@ -343,8 +566,8 @@
     const nav = (step, ico) => {
       const next = visible[pos + step];
       return next
-        ? '<a href="#' +
-            next.id +
+        ? '<a href="' +
+            verbLink(next) +
             '" aria-label="' +
             esc(next.term) +
             '">' +
@@ -368,7 +591,9 @@
       icon("bulb") +
       "<span>" +
       esc(local(v.rule)) +
-      '</span></p><div class="grid">' +
+      "</span></p>" +
+      links(v) +
+      '<div class="grid">' +
       cards.map(card).join("") +
       '</div><nav class="pager">' +
       nav(-1, "back") +
@@ -376,8 +601,29 @@
       "</nav>";
   }
   function navigate() {
-    const v = verbs.find((v) => v.id === location.hash.slice(1).split("/")[0]);
-    selected = v || verbs[0];
+    const route = location.hash.slice(1).split("/");
+    if (route[0] === "compare") {
+      return openPair(
+        pairs.find((p) => p.id === route.slice(1).join("/")) || pairs[0],
+      );
+    }
+    if (currentPair) {
+      currentPair = null;
+      filterSaved = false;
+      $("#query").value = "";
+      $("#pairSearch").value = "";
+    }
+    const family =
+      route[0] === "family" && groups.includes(route[1]) ? route[1] : "";
+    if (familySelect.value !== family) {
+      $("#query").value = "";
+      filterSaved = false;
+    }
+    familySelect.value = family;
+    selected =
+      verbs.find((v) => v.id === (family ? route[2] : route[0])) ||
+      verbs.find((v) => headword(v) === family) ||
+      verbs[0];
     study();
     $("#index a[aria-current]")?.scrollIntoView({
       block: "nearest",
@@ -393,6 +639,7 @@
   $("#query").oninput = study;
   $("#saved").onclick = () => {
     filterSaved = !filterSaved;
+    familySelect.value = "";
     $("#query").value = "";
     study();
   };
@@ -620,6 +867,7 @@
     next: advance,
     clear: () => {
       filterSaved = false;
+      familySelect.value = "";
       $("#query").value = "";
       study();
     },

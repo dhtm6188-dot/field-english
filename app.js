@@ -130,7 +130,7 @@ function panoramaLink(){
     <a class="panoramaLink verbsLink" href="verbs.html?lang=${english?'en':'zh'}">
     <img src="assets/panorama/cafe-sm.webp" alt="" width="160" height="80">
     <span><strong>${ui('美国人每天都在说的短语动词','Everyday phrasal verbs')}</strong>
-    <small>${ui('48 个短语 · 201 组对话 · 听音辨义与听写','48 verbs in 201 exchanges. Compare, listen and practice.')}</small></span>
+    <small>${ui('100 个短语 · 500 组对话 · 64 组用法辨析','100 verbs, 500 exchanges and 64 comparisons.')}</small></span>
     ${icon('arrow',22)}</a>
     <a class="panoramaLink subtextLink" href="dialogue.html?lang=${english?'en':'zh'}&group=subtext&level=beginner&quick=1">
     <img src="assets/panorama/park-sm.webp" alt="" width="160" height="80">

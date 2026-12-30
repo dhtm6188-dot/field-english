@@ -4,11 +4,13 @@ const path = require("node:path");
 const vm = require("node:vm");
 const source = (f) => fs.readFileSync(path.join(__dirname, "..", f), "utf8");
 new vm.Script(source("verbs.js"));
-const { phrasalVerbs, panoramas } = vm.runInNewContext(
+const { phrasalVerbs, panoramas, verbContrasts } = vm.runInNewContext(
   source("data/panoramas.js") +
     "\n" +
     source("data/phrasal-verbs.js") +
-    "\n;({panoramas,phrasalVerbs})",
+    "\n" +
+    source("data/verb-contrasts.js") +
+    "\n;({panoramas,phrasalVerbs,verbContrasts})",
 );
 const panoramaIds = new Set(panoramas.map((s) => s.id));
 const examples = new Set(),
@@ -20,7 +22,7 @@ function bilingual(pair) {
   assert.match(pair[1], /[一-龥]/);
   assert.doesNotMatch(pair[1], /\*/);
 }
-assert.equal(phrasalVerbs.length, 48);
+assert.equal(phrasalVerbs.length, 100);
 assert.equal(
   new Set(phrasalVerbs.map((x) => x.term)).size,
   phrasalVerbs.length,
@@ -66,8 +68,8 @@ for (const { term, rule, ipa, uses } of phrasalVerbs) {
     );
   }
 }
-assert.equal(examples.size, 201);
-assert.equal(scenes.size, 79);
+assert.equal(examples.size, 500);
+assert.equal(scenes.size, 100);
 console.log(
   "Phrasal verbs:",
   phrasalVerbs.length,
@@ -77,3 +79,30 @@ console.log(
   scenes.size,
   "settings",
 );
+
+const families = new Set(phrasalVerbs.map((v) => v.term.split(" ")[0]));
+assert.equal(families.size, 26);
+assert.equal(verbContrasts.length, 64);
+const compared = new Set(),
+  matched = new Set();
+for (const { terms, examples, topic, note } of verbContrasts) {
+  assert.equal(new Set(terms).size, 2);
+  assert.equal(terms.length, 2);
+  const key = [...terms].sort().join("/");
+  assert(!matched.has(key), key);
+  matched.add(key);
+  assert.equal(examples.length, 2);
+  bilingual(topic);
+  bilingual(note);
+  for (const [i, term] of terms.entries()) {
+    compared.add(term);
+    bilingual(examples[i]);
+    const particle = term.split(" ").slice(1).join(" ");
+    assert.ok(examples[i][0].toLowerCase().includes(particle), term);
+  }
+}
+assert.deepEqual(
+  [...compared].sort(),
+  Array.from(phrasalVerbs, (v) => v.term).sort(),
+);
+console.log("Families:", families.size, "paired comparisons:", matched.size);

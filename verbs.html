@@ -32,14 +32,16 @@
           <p id="summary"></p>
         </div>
         <div class="actions">
-          <button id="saved"></button><button id="review"></button
-          ><button id="mix"></button>
+          <a id="compare"></a> <button id="saved"></button
+          ><button id="review"></button><button id="mix"></button>
         </div>
       </div>
       <div id="notice" role="status"></div>
       <section id="learn">
         <aside>
-          <label id="search"
+          <select id="family"></select
+          ><button id="inFamily" hidden></button
+          ><label id="search"
             ><input id="query" type="search" autocomplete="off"
           /></label>
           <div id="matches" role="status"></div>
@@ -48,10 +50,23 @@
         </aside>
         <section id="focus"></section>
       </section>
+      <section id="pairs" hidden>
+        <div class="row"><button id="exitPair"></button></div>
+        <div class="pair-layout">
+          <aside>
+            <input type="search" id="pairSearch" autocomplete="off" /><select
+              id="pickPair"
+            ></select>
+            <nav id="pairItems"></nav>
+          </aside>
+          <section id="difference"></section>
+        </div>
+      </section>
       <section id="test" hidden></section>
     </main>
     <script src="data/panoramas.js"></script>
     <script src="data/phrasal-verbs.js"></script>
+    <script src="data/verb-contrasts.js"></script>
     <script src="verbs.js"></script>
   </body>
 </html>
