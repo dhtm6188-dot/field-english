@@ -130,6 +130,11 @@ function panoramaLink(){
     <span><strong>${ui('沉浸式对话 · 142 段','142 conversations')}</strong>
     <small>${ui('三档难度，六轮对话，逐轮复盘','Read, listen or speak. Six turns each.')}</small></span>
     ${icon('arrow',22)}</a>
+    <a class="panoramaLink signsLink" href="signs.html?lang=${english?'en':'zh'}">
+    <img src="assets/panorama/parking-sm.webp" alt="" width="160" height="80">
+    <span><strong>${ui('在美国生活，随处可见的英文标识都是什么意思？','Everyday signs in the US')}</strong>
+    <small>${ui('8 类场所 · 256 张图牌，认标识，练应对','256 signs in 8 settings. Read the sign and decide what to do.')}</small></span>
+    ${icon('arrow',22)}</a>
     <a class="panoramaLink numberLink" href="numbers.html?lang=${english?'en':'zh'}">
     <img src="assets/panorama/bakery-sm.webp" alt="" width="160" height="80">
     <span><strong>${ui('美国人日常生活中的数字到底怎么读？','Everyday numbers in the US')}</strong>

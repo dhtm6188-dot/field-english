@@ -1,6 +1,6 @@
 # <img src="assets/brand/chairs.webp" width="42" height="42" align="middle" alt=""> 这怎么说？ · How Do You Say It?
 
-**简体中文** · [English](README.en.md)　｜　[在线学习](https://dhtm6188-dot.github.io/field-english/?lang=zh) · [看图认词](https://dhtm6188-dot.github.io/field-english/?lang=zh#atlas) · [单词卡](https://dhtm6188-dot.github.io/field-english/?lang=zh#cards) · [全景图](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=zh) · [沉浸式对话](https://dhtm6188-dot.github.io/field-english/dialogue.html?lang=zh) · [数字听读](https://dhtm6188-dot.github.io/field-english/numbers.html?lang=zh) · [易混词辨析](https://dhtm6188-dot.github.io/field-english/choices.html?lang=zh) · [看图学介词](https://dhtm6188-dot.github.io/field-english/prepositions.html?lang=zh) · [万能小词](https://dhtm6188-dot.github.io/field-english/core.html?lang=zh) · [半句话与言外之意](https://dhtm6188-dot.github.io/field-english/half.html?lang=zh) · [美音精听](https://dhtm6188-dot.github.io/field-english/listen.html?lang=zh) · [口头禅与接话](https://dhtm6188-dot.github.io/field-english/replies.html?lang=zh) · [一句四说](https://dhtm6188-dot.github.io/field-english/tones.html?lang=zh) · [生活英语辨析](https://dhtm6188-dot.github.io/field-english/everyday.html?lang=zh) · [短语动词](https://dhtm6188-dot.github.io/field-english/verbs.html?lang=zh) · [商用授权](COMMERCIAL.md)
+**简体中文** · [English](README.en.md)　｜　[在线学习](https://dhtm6188-dot.github.io/field-english/?lang=zh) · [看图认词](https://dhtm6188-dot.github.io/field-english/?lang=zh#atlas) · [单词卡](https://dhtm6188-dot.github.io/field-english/?lang=zh#cards) · [全景图](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=zh) · [沉浸式对话](https://dhtm6188-dot.github.io/field-english/dialogue.html?lang=zh) · [看懂英文标识](https://dhtm6188-dot.github.io/field-english/signs.html?lang=zh) · [数字听读](https://dhtm6188-dot.github.io/field-english/numbers.html?lang=zh) · [易混词辨析](https://dhtm6188-dot.github.io/field-english/choices.html?lang=zh) · [看图学介词](https://dhtm6188-dot.github.io/field-english/prepositions.html?lang=zh) · [万能小词](https://dhtm6188-dot.github.io/field-english/core.html?lang=zh) · [半句话与言外之意](https://dhtm6188-dot.github.io/field-english/half.html?lang=zh) · [美音精听](https://dhtm6188-dot.github.io/field-english/listen.html?lang=zh) · [口头禅与接话](https://dhtm6188-dot.github.io/field-english/replies.html?lang=zh) · [一句四说](https://dhtm6188-dot.github.io/field-english/tones.html?lang=zh) · [生活英语辨析](https://dhtm6188-dot.github.io/field-english/everyday.html?lang=zh) · [短语动词](https://dhtm6188-dot.github.io/field-english/verbs.html?lang=zh) · [商用授权](COMMERCIAL.md)
 
 在菜摊上认出了西葫芦，怎么问一磅多少钱？朋友约你周五出门，想改天再聚，该怎么回？**这怎么说？** 把日常物品、动作和对话放回生活场景里。看图猜词，听一句英语，再试着自己接话。
 
@@ -21,13 +21,34 @@
 
 **目前可以练什么**
 
-84 个词汇场景收录 10,875 条词卡。可以按 27 个主题学 3,000 张图片单词卡，也可以探索 100 张全景图上的 10,000 个学习点。想练口语，有 142 段六轮对话和 100 个短语动词的 500 组短对话。240 组生活英语对照讲解中英表达的区别。口头禅专题用 180 段对话演示 60 个表达。精听专题用 120 句美音示范 60 个听辨点。半句话专题对照 60 个表达的 120 组对话。万能小词用 200 段对话对照 12 个基础动词的用法。介词专题有 240 段对话和 20 条路线示意。易混词专题用 264 段对话练习 50 组选词区别。数字听读用 256 段对话练习价格、时间和计量单位等。各入口有内容重合，分开统计。
+84 个词汇场景收录 10,875 条词卡。可以按 27 个主题学 3,000 张图片单词卡，也可以探索 100 张全景图上的 10,000 个学习点。想练口语，有 142 段六轮对话和 100 个短语动词的 500 组短对话。240 组生活英语对照讲解中英表达的区别。口头禅专题用 180 段对话演示 60 个表达。精听专题用 120 句美音示范 60 个听辨点。半句话专题对照 60 个表达的 120 组对话。万能小词用 200 段对话对照 12 个基础动词的用法。介词专题有 240 段对话和 20 条路线示意。易混词专题用 264 段对话练习 50 组选词区别。数字听读用 256 段对话练习价格、时间和计量单位等。英文标识专题有 256 张图牌和 128 组对照。各入口有内容重合，分开统计。
 
 短片使用项目插画和实测页面，配有中文讲解文字、英文示范发音和原创音乐。网页朗读使用设备语音，音色可能与片中不同。
 
 <!-- picture-progress -->
 **已配图 3,000 / 3,000 · 100%** · [搜索实物图录](https://dhtm6188-dot.github.io/field-english/pictures.html) · [共建清单已完成](docs/PICTURES-TODO.md) · [完整图录 CSV](docs/pictures.csv)
 <!-- end-picture-progress -->
+
+## 在美国生活，随处可见的英文标识都是什么意思？
+
+[打开专题](https://dhtm6188-dot.github.io/field-english/signs.html?lang=zh) · [浏览全部 256 张图牌](https://dhtm6188-dot.github.io/field-english/signs.html?lang=zh#gallery) · [下载 16 张手机复习图](https://dhtm6188-dot.github.io/field-english/docs/sign-sheets.zip) · [256 段对话与全景定位表](docs/signs.csv)
+
+在机场接人看 [Arrivals](https://dhtm6188-dot.github.io/field-english/signs.html?lang=zh#airport/flow/2)，送人出发看 [Departures](https://dhtm6188-dot.github.io/field-english/signs.html?lang=zh#airport/flow/1)。到收银台，看到 [Exact Change Only](https://dhtm6188-dot.github.io/field-english/signs.html?lang=zh#market/pay/2) 就先数好零钱。走进小区，再分清 [No Soliciting 和 No Trespassing](https://dhtm6188-dot.github.io/field-english/signs.html?lang=zh#home/private)。
+
+八类场所各有 32 张标识卡。可以按场所翻图鉴、点图放大或遮住答案，也可以从「常用 24」开始练认标识、怎么做、看情境找牌、听音选牌和自己开口。每张卡都配有中英文含义、示范问答和相关全景入口。
+
+| 场所 | 挑两块牌子比较 |
+| --- | --- |
+| [机场](https://dhtm6188-dot.github.io/field-english/signs.html?lang=zh#gallery/airport) | [Bag Drop ↔ Baggage Claim](https://dhtm6188-dot.github.io/field-english/signs.html?lang=zh#airport/bags) |
+| [马路交通](https://dhtm6188-dot.github.io/field-english/signs.html?lang=zh#gallery/road) | [Stop ↔ Yield](https://dhtm6188-dot.github.io/field-english/signs.html?lang=zh#road/stop) |
+| [停车场](https://dhtm6188-dot.github.io/field-english/signs.html?lang=zh#gallery/parking) | [No Stopping Any Time ↔ Tow Away Zone](https://dhtm6188-dot.github.io/field-english/signs.html?lang=zh#parking/tow) |
+| [超市购物](https://dhtm6188-dot.github.io/field-english/signs.html?lang=zh#gallery/market) | [Cash Only ↔ Exact Change Only](https://dhtm6188-dot.github.io/field-english/signs.html?lang=zh#market/pay) |
+| [医院诊所](https://dhtm6188-dot.github.io/field-english/signs.html?lang=zh#gallery/hospital) | [Stop See Nurse Before Entering ↔ Masks Required](https://dhtm6188-dot.github.io/field-english/signs.html?lang=zh#hospital/isolation) |
+| [学校校园](https://dhtm6188-dot.github.io/field-english/signs.html?lang=zh#gallery/school) | [Main Office ↔ All Visitors Must Sign In](https://dhtm6188-dot.github.io/field-english/signs.html?lang=zh#school/office) |
+| [公共卫生间](https://dhtm6188-dot.github.io/field-english/signs.html?lang=zh#gallery/restroom) | [Out of Order ↔ Closed for Cleaning](https://dhtm6188-dot.github.io/field-english/signs.html?lang=zh#restroom/closed) |
+| [住宅小区](https://dhtm6188-dot.github.io/field-english/signs.html?lang=zh#gallery/home) | [No Soliciting ↔ No Trespassing](https://dhtm6188-dot.github.io/field-english/signs.html?lang=zh#home/private) |
+
+图牌和场景是教学示意，实际文字、图形、时段和规定因地点而异。请以当地规则、现场标线和工作人员指示为准。在安全停妥后练习。详见[阅读提示、适用范围和参考资料](docs/SIGNS.md)。
 
 ## 美国人日常生活中的数字到底怎么读？
 

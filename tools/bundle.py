@@ -9,7 +9,7 @@ import shutil
 
 root = Path(__file__).resolve().parents[1]
 out = Path(sys.argv[1]) if len(sys.argv) > 1 else root / 'dist' / 'index.html'
-companions = ('compare.html', 'panorama.html', 'dialogue.html', 'verbs.html', 'everyday.html', 'tones.html', 'replies.html', 'listen.html', 'half.html', 'core.html', 'prepositions.html', 'choices.html', 'numbers.html')
+companions = ('compare.html', 'panorama.html', 'dialogue.html', 'verbs.html', 'everyday.html', 'tones.html', 'replies.html', 'listen.html', 'half.html', 'core.html', 'prepositions.html', 'choices.html', 'numbers.html', 'signs.html')
 if out.name.lower() in companions or out.resolve().parent == root:
     raise SystemExit('Choose a main page outside the source directory, separate from the companion pages.')
 out.parent.mkdir(parents=True, exist_ok=True)
@@ -52,9 +52,9 @@ def script(match):
     if match[1] == 'data/listening.js':
         js = re.sub(r'"(assets/listening/[a-z0-9-]+\.mp3)"', lambda m: '"'+data_uri(m[1])+'"', js)
     if match[1] == 'app.js':
-        for path in ('assets/panorama/street-sm.webp', 'assets/panorama/rental-sm.webp', 'assets/panorama/fastfood-sm.webp', 'assets/panorama/familymeal-sm.webp', 'assets/panorama/park-sm.webp', 'assets/panorama/cafe-sm.webp', 'assets/panorama/living-sm.webp', 'assets/panorama/pizza-sm.webp', 'assets/panorama/diner-sm.webp', 'assets/panorama/subway-sm.webp', 'assets/panorama/backyard-sm.webp', 'assets/panorama/bakery-sm.webp', 'assets/panorama/airport-sm.webp', 'assets/panorama/market-sm.webp'):
+        for path in ('assets/panorama/street-sm.webp', 'assets/panorama/rental-sm.webp', 'assets/panorama/fastfood-sm.webp', 'assets/panorama/familymeal-sm.webp', 'assets/panorama/park-sm.webp', 'assets/panorama/cafe-sm.webp', 'assets/panorama/living-sm.webp', 'assets/panorama/pizza-sm.webp', 'assets/panorama/diner-sm.webp', 'assets/panorama/subway-sm.webp', 'assets/panorama/backyard-sm.webp', 'assets/panorama/parking-sm.webp', 'assets/panorama/bakery-sm.webp', 'assets/panorama/airport-sm.webp', 'assets/panorama/market-sm.webp'):
             js = js.replace(path, data_uri(path))
-    if match[1] in ('compare.js','panorama.js','dialogue.js','verbs.js','everyday.js','tones.js','listen.js','half.js','core.js','prepositions.js','choices.js','numbers.js'):
+    if match[1] in ('compare.js','panorama.js','dialogue.js','verbs.js','everyday.js','tones.js','listen.js','half.js','core.js','prepositions.js','choices.js','numbers.js','signs.js'):
         js = js.replace('index.html?lang=', quote(out.name)+'?lang=')
     return '<script>' + js + '</script>'
 
@@ -77,5 +77,5 @@ movie = Path('docs/demo-zh.mp4')
 shutil.copyfile(root / movie, out.parent / movie)
 
 # Keep the downloadable word-choice materials beside the offline course.
-for name in ('numbers.csv', 'number-sheets.zip', 'word-choice-cards.zip', 'word-choices.csv', 'choices-in-context.csv'):
+for name in ('signs.csv', 'sign-sheets.zip', 'numbers.csv', 'number-sheets.zip', 'word-choice-cards.zip', 'word-choices.csv', 'choices-in-context.csv'):
     shutil.copyfile(root / 'docs' / name, out.parent / 'docs' / name)

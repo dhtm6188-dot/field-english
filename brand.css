@@ -103,3 +103,6 @@ header .wrap.bar{gap:2.2%}
 .practiceLinks .numberLink{background:#eaf4f4;border-color:#cce3e1}
 .practiceLinks .numberLink:hover{border-color:var(--accent)}
 .practiceLinks .numberLink strong{text-wrap:balance;overflow-wrap:anywhere}
+.practiceLinks .signsLink{background:#f3f3ff;border-color:#dddff2}
+.practiceLinks .signsLink:hover{border-color:var(--accent)}
+.practiceLinks .signsLink strong{text-wrap:balance;overflow-wrap:anywhere}

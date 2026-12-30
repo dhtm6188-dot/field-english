@@ -1,0 +1,430 @@
+.signs #quick {
+  background: var(--light);
+  color: var(--accent);
+  min-height: 42px;
+}
+.signs #layout {
+  grid-template-columns: 216px minmax(0, 1fr);
+}
+.signs #directory small {
+  font-size: 12px;
+  line-height: 1.45;
+}
+.signs #verbs a {
+  min-height: 42px;
+}
+.signs .heading {
+  margin-bottom: 16px;
+}
+.signs .board,
+.scene-view {
+  display: block;
+  position: relative;
+  width: 100%;
+  padding: 0;
+  overflow: hidden;
+  border-radius: 0;
+}
+.signs .board {
+  cursor: zoom-in;
+}
+.scene-view {
+  background: #546677;
+  aspect-ratio: 2.12;
+}
+.scene-view .backdrop {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: brightness(0.82) saturate(0.89) blur(2px);
+  transform: scale(1.03);
+}
+.signface {
+  display: block;
+  position: relative;
+  width: 100%;
+  height: 100%;
+  filter: drop-shadow(0 3px 3px #0a141e77);
+}
+.signs .board i {
+  position: absolute;
+  bottom: 9px;
+  right: 9px;
+  font-style: normal;
+  line-height: 1;
+  padding: 4px 6px;
+  font-size: 18px;
+  background: #152636ce;
+  border-radius: 8px;
+  color: white;
+}
+.signs .board:focus-visible {
+  outline-offset: -4px;
+}
+.signs .board:hover .signface {
+  filter: drop-shadow(0 5px 4px #0a141e9d);
+}
+.signs .board:hover i {
+  background: #a5321c;
+}
+.signs .identity,
+.zoomline {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  padding: 14px 6px 12px;
+  margin: 0 6px;
+  border-bottom: 1px solid var(--line);
+}
+.signs .identity h3 {
+  letter-spacing: -0.02em;
+  font-size: clamp(20px, 1.7vw, 25px);
+  line-height: 1.2;
+  overflow-wrap: anywhere;
+}
+.signs .identity span {
+  display: block;
+  font-weight: 600;
+  font-size: 16px;
+  color: var(--sea);
+  line-height: 1.4;
+  margin-top: 4px;
+}
+.signs .identity .audio,
+.zoomline .audio {
+  background: var(--ice);
+  color: var(--sea);
+  height: 40px;
+  width: 40px;
+}
+.signs .identity .audio.playing,
+.zoomline .audio.playing {
+  background: var(--sea);
+  color: var(--card);
+}
+.signs .turn {
+  padding: 12px 7px;
+}
+.signs .turn p[lang="zh-CN"] {
+  font-size: 15px;
+}
+.signs .turn.target p[lang="en"] {
+  font-size: 16px;
+  color: var(--ink);
+}
+.signs .turn.target p[lang="zh-CN"] {
+  color: var(--accent);
+  font-weight: 580;
+}
+.signs .controls {
+  padding: 6px 0;
+  gap: 5px;
+}
+.scene-link {
+  font-weight: 600;
+  font-size: 13px;
+  color: var(--dim);
+  margin-right: auto;
+}
+.scene-link:hover {
+  color: var(--accent);
+}
+.signs .controls button {
+  flex-shrink: 0;
+}
+.signs .controls [data-play] {
+  font-size: 14px;
+  padding: 8px 3px;
+}
+.signs #task {
+  border: 0;
+  margin: 0;
+  padding: 0;
+}
+.signs #task > .board {
+  max-width: 415px;
+  border-radius: 14px;
+  margin: 0 auto 12px;
+}
+.signs #task > p {
+  font-size: 18px;
+  color: var(--ink);
+}
+.signs #session .answers button {
+  font-size: 17px;
+  font-weight: 590;
+  line-height: 1.5;
+}
+.signs #session .answers.visual button {
+  display: block;
+  border: 3px solid transparent;
+  border-radius: 14px;
+  position: relative;
+  overflow: hidden;
+  padding: 0;
+}
+.signs #session .answers.visual button:hover,
+.signs #session .answers.visual button:focus-visible {
+  border-color: var(--accent);
+}
+.signs #session .answers.visual button b {
+  position: absolute;
+  bottom: 7px;
+  left: 7px;
+  padding: 3px 8px;
+  border-radius: 6px;
+  background: #132639cc;
+  color: white;
+  z-index: 1;
+}
+.signs .recap {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.35fr);
+  gap: 20px;
+  align-items: center;
+  margin: 10px 0;
+}
+.signs .recap .board {
+  border-radius: 12px;
+}
+.signs #rating {
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.signs #zoom {
+  padding: 0;
+  width: min(920px, 95vw);
+  border-radius: 20px;
+  color: var(--ink);
+  background: var(--card);
+  border: 0;
+  box-shadow: 0 20px 70px #0a16235c;
+}
+#zoom::backdrop {
+  background: #0b1829b0;
+}
+#zoom .scene-view {
+  aspect-ratio: 1.82;
+  max-height: 70dvh;
+}
+#zoom .signface {
+  width: 95%;
+  margin: auto;
+}
+#zoom .backdrop {
+  filter: brightness(0.62) blur(5px);
+}
+#closeZoom {
+  position: absolute;
+  z-index: 2;
+  right: 8px;
+  top: 8px;
+  width: 38px;
+  height: 38px;
+  padding: 0;
+  background: var(--card);
+  color: var(--ink);
+  font-size: 28px;
+  border-radius: 50%;
+}
+.zoomline {
+  font-size: clamp(17px, 2.3vw, 25px);
+  padding: 16px 20px;
+  border: none;
+}
+@media (max-width: 950px) {
+  .signs #layout {
+    display: block;
+  }
+  .signs #verbs a {
+    min-height: 35px;
+  }
+}
+@media (max-width: 710px) {
+  .signs #quick {
+    flex: 1;
+    min-width: 92px;
+    padding: 8px 6px;
+    font-size: 14px;
+  }
+  .signs .heading h2 {
+    font-size: 21px;
+  }
+  .signs #session .answers.visual {
+    grid-template-columns: 1fr;
+  }
+  .signs #session .answers.visual .scene-view {
+    aspect-ratio: 2.6;
+  }
+  .signs .recap {
+    grid-template-columns: 1fr;
+    gap: 5px;
+  }
+  .signs .recap .board {
+    max-width: 350px;
+    margin: auto;
+  }
+  .signs .controls {
+    margin: 0 12px;
+  }
+  .signs .heading .primary {
+    font-size: 13px;
+  }
+  .signs #session .answers button {
+    font-size: 16px;
+  }
+  .signs #session .modes:lang(zh-CN) {
+    display: flex;
+    flex-wrap: wrap;
+  }
+  .signs #session .modes button {
+    padding: 8px 6px;
+    font-size: 13px;
+    flex: 1 1 auto;
+  }
+  .signs #session .modes:lang(en) {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  .signs #verbs a {
+    font-size: 13px;
+  }
+}
+@media (max-width: 450px) {
+  .signs #quick svg {
+    display: none;
+  }
+  .signs .heading .primary svg {
+    display: none;
+  }
+  .signs .heading .primary {
+    padding: 10px 8px;
+  }
+  .signs .heading h2 {
+    font-size: 19px;
+  }
+  .signs .identity h3 {
+    font-size: 21px;
+  }
+  .signs #verbs:lang(en) {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  #closeZoom {
+    width: 31px;
+    height: 31px;
+    font-size: 23px;
+  }
+  .signs .turn {
+    padding: 10px 4px;
+  }
+}
+#gallery {
+  color: var(--sea);
+  background: var(--ice);
+  min-height: 42px;
+}
+#gallery[aria-pressed="true"] {
+  color: var(--card);
+  background: var(--ink);
+}
+.grid-title {
+  display: flex;
+  align-items: baseline;
+  gap: 8px 14px;
+  flex-wrap: wrap;
+  margin: 14px 0;
+  color: var(--dim);
+  font-size: 14px;
+}
+.grid-title h2 {
+  font-size: 23px;
+  color: var(--ink);
+}
+.grid-title a {
+  margin-left: auto;
+  color: var(--accent);
+  font-weight: 650;
+}
+.sign-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 15px;
+}
+.sign-grid a {
+  border-radius: 14px;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  background: var(--card);
+  display: block;
+  content-visibility: auto;
+  contain-intrinsic-size: auto 215px;
+}
+.sign-grid a:hover {
+  border-color: var(--accent);
+}
+.sign-grid strong,
+.sign-grid span {
+  display: block;
+  margin: 10px 14px 0;
+  line-height: 1.25;
+  font-size: 17px;
+}
+.sign-grid span {
+  font-size: 15px;
+  color: var(--sea);
+  margin: 5px 14px 14px;
+}
+@media (max-width: 960px) {
+  .sign-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 12px;
+  }
+}
+@media (max-width: 780px) {
+  .signs #filters {
+    flex-wrap: wrap;
+    gap: 5px;
+  }
+  .signs #filters #search {
+    flex: 1 0 100%;
+  }
+  .signs #filters button {
+    padding: 7px 5px;
+    font-size: 14px;
+    flex: auto;
+  }
+  .signs #filters #quick {
+    min-width: auto;
+  }
+  .signs #quick svg {
+    display: none;
+  }
+}
+@media (max-width: 620px) {
+  .sign-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 9px;
+  }
+  .sign-grid a {
+    contain-intrinsic-size: auto 154px;
+  }
+  .sign-grid strong,
+  .sign-grid span {
+    font-size: 14px;
+    margin: 9px 10px 0;
+  }
+  .sign-grid span {
+    font-size: 13px;
+    margin: 5px 10px 12px;
+  }
+  .signs #filters button {
+    font-size: 13px;
+  }
+  .grid-title span {
+    order: 3;
+    width: 100%;
+  }
+}
