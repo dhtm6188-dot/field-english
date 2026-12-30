@@ -384,6 +384,11 @@
       '">' +
       icon("headset") +
       t("美音精听 · 120", "Listening · 120") +
+      '</a><a class="rl-problems rl-bills" href="bills.html?lang=' +
+      lang +
+      '">' +
+      icon("headset") +
+      t("读懂账单 · 40", "Bills · 40") +
       '</a><a class="rl-problems rl-forms" href="forms.html?lang=' +
       lang +
       '">' +
@@ -738,7 +743,7 @@
     const special = featured.includes(active);
     gallery.classList.toggle("rl-problem-view", special);
     for (const link of gallery.querySelectorAll(
-      ".rl-verbs, .rl-everyday, .rl-tones, .rl-replies, .rl-listen-link, .rl-half, .rl-core, .rl-prepositions, .rl-choices, .rl-numbers, .rl-signs, .rl-forms",
+      ".rl-verbs, .rl-everyday, .rl-tones, .rl-replies, .rl-listen-link, .rl-half, .rl-core, .rl-prepositions, .rl-choices, .rl-numbers, .rl-signs, .rl-forms, .rl-bills",
     ))
       link.hidden = special;
     gallery.classList.toggle("rl-guess-view", short && active === subtext);

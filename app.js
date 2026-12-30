@@ -130,6 +130,11 @@ function panoramaLink(){
     <span><strong>${ui('沉浸式对话 · 142 段','142 conversations')}</strong>
     <small>${ui('三档难度，六轮对话，逐轮复盘','Read, listen or speak. Six turns each.')}</small></span>
     ${icon('arrow',22)}</a>
+    <a class="panoramaLink billsLink" href="bills.html?lang=${english?'en':'zh'}">
+    <img src="assets/panorama/diner-sm.webp" alt="" width="160" height="80">
+    <span><strong>${ui('在美国生活，这些英文账单和票据到底怎么看？','Reading US bills and receipts')}</strong>
+    <small>${ui('40 张模拟票据 · 算应付金额、查重、开口问明细','40 sample documents. Read line items, check totals and question charges.')}</small></span>
+    ${icon('arrow',22)}</a>
     <a class="panoramaLink formsLink" href="forms.html?lang=${english?'en':'zh'}">
     <img src="assets/panorama/immigration-sm.webp" alt="" width="160" height="80">
     <span><strong>${ui('在美国生活，这些英文表格到底怎么填？','How to fill out everyday US forms')}</strong>

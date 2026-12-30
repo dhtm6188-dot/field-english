@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Bills and receipts · How Do You Say It?</title>
+    <link rel="icon" href="assets/brand/favicon.svg" />
+    <link rel="stylesheet" href="verbs.css" />
+    <link rel="stylesheet" href="bills.css" />
+    <meta name="referrer" content="no-referrer" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="form-action 'none'; connect-src 'none'; base-uri 'none'; object-src 'none'"
+    />
+  </head>
+  <body class="bills">
+    <header>
+      <nav class="wrap">
+        <a class="brand" href="index.html"
+          ><img
+            alt=""
+            width="36"
+            height="36"
+            src="assets/brand/favicon.svg"
+          />How Do You Say It?</a
+        >
+        <a id="talk" href="dialogue.html"></a>
+        <div class="tools">
+          <button id="accent"></button><button id="speed"></button
+          ><a id="language"></a>
+        </div>
+      </nav>
+    </header>
+    <main class="wrap">
+      <div class="intro">
+        <div>
+          <h1></h1>
+          <p id="summary"></p>
+        </div>
+        <div class="actions">
+          <button id="lookup"></button><button id="review"></button
+          ><button id="split"></button>
+        </div>
+      </div>
+      <p id="notice" role="status"></p>
+      <nav id="topics"></nav>
+      <nav id="cases"></nav>
+      <div id="actionbar">
+        <nav id="modes"></nav>
+        <div id="score"></div>
+      </div>
+      <div class="workspace">
+        <div id="desk"></div>
+        <div id="rail">
+          <div id="lesson"></div>
+          <div id="related"></div>
+        </div>
+      </div>
+      <nav id="pages"></nav>
+      <footer id="resources"></footer>
+      <div id="printable"></div>
+    </main>
+    <dialog id="popup">
+      <div class="pophead"><strong></strong><button id="close">×</button></div>
+      <div id="popbody"></div>
+    </dialog>
+    <script src="data/scene-index.js"></script>
+    <script src="data/bills.js"></script>
+    <script src="practice-kit.js"></script>
+    <script src="number-tools.js"></script>
+    <script src="bill-model.js"></script>
+    <script src="bill-view.js"></script>
+    <script src="bills.js"></script>
+  </body>
+</html>
