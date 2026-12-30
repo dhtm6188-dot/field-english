@@ -130,6 +130,11 @@ function panoramaLink(){
     <span><strong>${ui('沉浸式对话 · 142 段','142 conversations')}</strong>
     <small>${ui('三档难度，六轮对话，逐轮复盘','Read, listen or speak. Six turns each.')}</small></span>
     ${icon('arrow',22)}</a>
+    <a class="panoramaLink formsLink" href="forms.html?lang=${english?'en':'zh'}">
+    <img src="assets/panorama/immigration-sm.webp" alt="" width="160" height="80">
+    <span><strong>${ui('在美国生活，这些英文表格到底怎么填？','How to fill out everyday US forms')}</strong>
+    <small>${ui('32 张模拟表格 · 逐栏讲解、亲手填写和找错练习','32 interactive forms with field guides, mock profiles and error checks')}</small></span>
+    ${icon('arrow',22)}</a>
     <a class="panoramaLink signsLink" href="signs.html?lang=${english?'en':'zh'}">
     <img src="assets/panorama/parking-sm.webp" alt="" width="160" height="80">
     <span><strong>${ui('在美国生活，随处可见的英文标识都是什么意思？','Everyday signs in the US')}</strong>

@@ -510,3 +510,4 @@ require('./prepositions.cjs');
 require('./choices.cjs');
 require('./numbers.cjs');
 require('./signs.cjs');
+require('./forms.cjs');

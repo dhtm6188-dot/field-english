@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Practice forms · How Do You Say It?</title>
+    <link rel="icon" href="assets/brand/favicon.svg" />
+    <link rel="stylesheet" href="verbs.css" />
+    <link rel="stylesheet" href="forms.css" />
+    <meta name="referrer" content="no-referrer" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="form-action 'none'; connect-src 'none'; base-uri 'none'; object-src 'none'"
+    />
+  </head>
+  <body class="forms">
+    <header>
+      <nav class="wrap">
+        <a class="brand" href="index.html"
+          ><img
+            alt=""
+            width="36"
+            height="36"
+            src="assets/brand/favicon.svg"
+          />How Do You Say It?</a
+        >
+        <a id="talk" href="dialogue.html"></a>
+        <div class="tools">
+          <button id="accent"></button><button id="speed"></button
+          ><button id="language"></button>
+        </div>
+      </nav>
+    </header>
+    <main class="wrap">
+      <div class="intro">
+        <div>
+          <h1></h1>
+          <p id="summary"></p>
+        </div>
+        <div class="actions">
+          <button id="search"></button><button id="review"></button
+          ><button id="print"></button>
+        </div>
+      </div>
+      <p id="notice" role="status"></p>
+      <nav id="topics"></nav>
+      <nav id="sheets"></nav>
+      <div class="caution" id="safety"></div>
+      <div class="toolbar">
+        <div class="switch" id="profile"></div>
+        <div class="switch" id="mode"></div>
+        <button id="demo" aria-pressed="false"></button>
+      </div>
+      <div class="workspace">
+        <aside id="reference"><div id="leftCol"></div></aside>
+        <div id="paper">
+          <div id="paperHead"></div>
+          <div id="report" role="status"></div>
+          <form id="practice" autocomplete="off" novalidate></form>
+          <div id="tools"></div>
+        </div>
+        <aside id="guidance"><div id="rightCol"></div></aside>
+      </div>
+      <div class="paging"></div>
+      <footer id="footnote"></footer>
+      <div id="dock"></div>
+      <div id="printable"></div>
+    </main>
+    <dialog id="panel">
+      <div class="dialogHead">
+        <strong></strong><button id="close">×</button>
+      </div>
+      <div id="body"></div>
+    </dialog>
+    <script src="data/scene-index.js"></script>
+    <script src="data/forms.js"></script>
+    <script src="practice-kit.js"></script>
+    <script src="form-model.js"></script>
+    <script src="form-reference.js"></script>
+    <script src="form-print.js"></script>
+    <script src="forms.js"></script>
+  </body>
+</html>

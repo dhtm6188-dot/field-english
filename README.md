@@ -1,6 +1,6 @@
 # <img src="assets/brand/chairs.webp" width="42" height="42" align="middle" alt=""> 这怎么说？ · How Do You Say It?
 
-**简体中文** · [English](README.en.md)　｜　[在线学习](https://dhtm6188-dot.github.io/field-english/?lang=zh) · [看图认词](https://dhtm6188-dot.github.io/field-english/?lang=zh#atlas) · [单词卡](https://dhtm6188-dot.github.io/field-english/?lang=zh#cards) · [全景图](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=zh) · [沉浸式对话](https://dhtm6188-dot.github.io/field-english/dialogue.html?lang=zh) · [看懂英文标识](https://dhtm6188-dot.github.io/field-english/signs.html?lang=zh) · [数字听读](https://dhtm6188-dot.github.io/field-english/numbers.html?lang=zh) · [易混词辨析](https://dhtm6188-dot.github.io/field-english/choices.html?lang=zh) · [看图学介词](https://dhtm6188-dot.github.io/field-english/prepositions.html?lang=zh) · [万能小词](https://dhtm6188-dot.github.io/field-english/core.html?lang=zh) · [半句话与言外之意](https://dhtm6188-dot.github.io/field-english/half.html?lang=zh) · [美音精听](https://dhtm6188-dot.github.io/field-english/listen.html?lang=zh) · [口头禅与接话](https://dhtm6188-dot.github.io/field-english/replies.html?lang=zh) · [一句四说](https://dhtm6188-dot.github.io/field-english/tones.html?lang=zh) · [生活英语辨析](https://dhtm6188-dot.github.io/field-english/everyday.html?lang=zh) · [短语动词](https://dhtm6188-dot.github.io/field-english/verbs.html?lang=zh) · [商用授权](COMMERCIAL.md)
+**简体中文** · [English](README.en.md)　｜　[在线学习](https://dhtm6188-dot.github.io/field-english/?lang=zh) · [看图认词](https://dhtm6188-dot.github.io/field-english/?lang=zh#atlas) · [单词卡](https://dhtm6188-dot.github.io/field-english/?lang=zh#cards) · [全景图](https://dhtm6188-dot.github.io/field-english/panorama.html?lang=zh) · [沉浸式对话](https://dhtm6188-dot.github.io/field-english/dialogue.html?lang=zh) · [模拟填表](https://dhtm6188-dot.github.io/field-english/forms.html?lang=zh) · [看懂英文标识](https://dhtm6188-dot.github.io/field-english/signs.html?lang=zh) · [数字听读](https://dhtm6188-dot.github.io/field-english/numbers.html?lang=zh) · [易混词辨析](https://dhtm6188-dot.github.io/field-english/choices.html?lang=zh) · [看图学介词](https://dhtm6188-dot.github.io/field-english/prepositions.html?lang=zh) · [万能小词](https://dhtm6188-dot.github.io/field-english/core.html?lang=zh) · [半句话与言外之意](https://dhtm6188-dot.github.io/field-english/half.html?lang=zh) · [美音精听](https://dhtm6188-dot.github.io/field-english/listen.html?lang=zh) · [口头禅与接话](https://dhtm6188-dot.github.io/field-english/replies.html?lang=zh) · [一句四说](https://dhtm6188-dot.github.io/field-english/tones.html?lang=zh) · [生活英语辨析](https://dhtm6188-dot.github.io/field-english/everyday.html?lang=zh) · [短语动词](https://dhtm6188-dot.github.io/field-english/verbs.html?lang=zh) · [商用授权](COMMERCIAL.md)
 
 在菜摊上认出了西葫芦，怎么问一磅多少钱？朋友约你周五出门，想改天再聚，该怎么回？**这怎么说？** 把日常物品、动作和对话放回生活场景里。看图猜词，听一句英语，再试着自己接话。
 
@@ -21,13 +21,32 @@
 
 **目前可以练什么**
 
-84 个词汇场景收录 10,875 条词卡。可以按 27 个主题学 3,000 张图片单词卡，也可以探索 100 张全景图上的 10,000 个学习点。想练口语，有 142 段六轮对话和 100 个短语动词的 500 组短对话。240 组生活英语对照讲解中英表达的区别。口头禅专题用 180 段对话演示 60 个表达。精听专题用 120 句美音示范 60 个听辨点。半句话专题对照 60 个表达的 120 组对话。万能小词用 200 段对话对照 12 个基础动词的用法。介词专题有 240 段对话和 20 条路线示意。易混词专题用 264 段对话练习 50 组选词区别。数字听读用 256 段对话练习价格、时间和计量单位等。英文标识专题有 256 张图牌和 128 组对照。各入口有内容重合，分开统计。
+84 个词汇场景收录 10,875 条词卡。可以按 27 个主题学 3,000 张图片单词卡，也可以探索 100 张全景图上的 10,000 个学习点。想练口语，有 142 段六轮对话和 100 个短语动词的 500 组短对话。240 组生活英语对照讲解中英表达的区别。口头禅专题用 180 段对话演示 60 个表达。精听专题用 120 句美音示范 60 个听辨点。半句话专题对照 60 个表达的 120 组对话。万能小词用 200 段对话对照 12 个基础动词的用法。介词专题有 240 段对话和 20 条路线示意。易混词专题用 264 段对话练习 50 组选词区别。数字听读用 256 段对话练习价格、时间和计量单位等。英文标识专题有 256 张图牌和 128 组对照。模拟填表收录 8 个场景的 32 张练习表。各入口有内容重合，分开统计。
 
 短片使用项目插画和实测页面，配有中文讲解文字、英文示范发音和原创音乐。网页朗读使用设备语音，音色可能与片中不同。
 
 <!-- picture-progress -->
 **已配图 3,000 / 3,000 · 100%** · [搜索实物图录](https://dhtm6188-dot.github.io/field-english/pictures.html) · [共建清单已完成](docs/PICTURES-TODO.md) · [完整图录 CSV](docs/pictures.csv)
 <!-- end-picture-progress -->
+
+## 在美国生活，这些英文表格到底怎么填？
+
+[32 张模拟表格 · 64 套练习 · 逐栏讲解和找错](https://dhtm6188-dot.github.io/field-english/forms.html?lang=zh) · [全部字段索引](docs/forms.csv) · [打印练习册](docs/forms-practice.pdf) · [配套答案](docs/forms-key.pdf)
+
+选一套虚构资料，点问号查看字段的意思、格式和示范，还能听英语问答。比如[在酒店填 Middle Name](https://dhtm6188-dot.github.io/field-english/forms.html?lang=zh#hotel/checkin/middle)，换一位住客看看何时要留空。也可以打开[存款单](https://dhtm6188-dot.github.io/field-english/forms.html?lang=zh#bank/deposit)，用「找 3 处错」练习核对小计和净存入额。
+
+| 场景 | 选一张表开始练习 |
+| --- | --- |
+| 机场入境 | [旅客身份信息](https://dhtm6188-dot.github.io/field-english/forms.html?lang=zh#arrival/traveler) · [航班与在美住址](https://dhtm6188-dot.github.io/field-english/forms.html?lang=zh#arrival/trip) · [海关申报问答](https://dhtm6188-dot.github.io/field-english/forms.html?lang=zh#arrival/customs) · [行李延误登记](https://dhtm6188-dot.github.io/field-english/forms.html?lang=zh#arrival/baggage) |
+| 酒店登记 | [入住登记](https://dhtm6188-dot.github.io/field-english/forms.html?lang=zh#hotel/checkin) · [房型与客房需求](https://dhtm6188-dot.github.io/field-english/forms.html?lang=zh#hotel/room) · [住客车辆登记](https://dhtm6188-dot.github.io/field-english/forms.html?lang=zh#hotel/vehicle) · [退房账单与收据](https://dhtm6188-dot.github.io/field-english/forms.html?lang=zh#hotel/checkout) |
+| 租房申请 | [房源与租住申请](https://dhtm6188-dot.github.io/field-english/forms.html?lang=zh#rent/apply) · [现住址与租住记录](https://dhtm6188-dot.github.io/field-english/forms.html?lang=zh#rent/history) · [工作与收入证明用语](https://dhtm6188-dot.github.io/field-english/forms.html?lang=zh#rent/income) · [交房验收记录](https://dhtm6188-dot.github.io/field-english/forms.html?lang=zh#rent/walkthrough) |
+| 银行开户 | [新账户申请](https://dhtm6188-dot.github.io/field-english/forms.html?lang=zh#bank/open) · [身份核验和通信地址](https://dhtm6188-dot.github.io/field-english/forms.html?lang=zh#bank/verify) · [填写存款单](https://dhtm6188-dot.github.io/field-english/forms.html?lang=zh#bank/deposit) · [工资直接存入](https://dhtm6188-dot.github.io/field-english/forms.html?lang=zh#bank/payroll) |
+| 医院就诊 | [门诊初诊与复诊](https://dhtm6188-dot.github.io/field-english/forms.html?lang=zh#health/register) · [紧急联系与信息偏好](https://dhtm6188-dot.github.io/field-english/forms.html?lang=zh#health/emergency) · [医保资料与账单责任人](https://dhtm6188-dot.github.io/field-english/forms.html?lang=zh#health/coverage) · [就诊原因与预约](https://dhtm6188-dot.github.io/field-english/forms.html?lang=zh#health/visit) |
+| 学校注册 | [新生入学登记](https://dhtm6188-dot.github.io/field-english/forms.html?lang=zh#school/enroll) · [监护人和接送名单](https://dhtm6188-dot.github.io/field-english/forms.html?lang=zh#school/guardian) · [课后活动报名](https://dhtm6188-dot.github.io/field-english/forms.html?lang=zh#school/program) · [大学选课](https://dhtm6188-dot.github.io/field-english/forms.html?lang=zh#school/course) |
+| 求职申请 | [应聘基本信息](https://dhtm6188-dot.github.io/field-english/forms.html?lang=zh#job/apply) · [工作经历](https://dhtm6188-dot.github.io/field-english/forms.html?lang=zh#job/history) · [教育、技能与简历](https://dhtm6188-dot.github.io/field-english/forms.html?lang=zh#job/education) · [职业推荐人](https://dhtm6188-dot.github.io/field-english/forms.html?lang=zh#job/reference) |
+| 快递地址 | [收件地址](https://dhtm6188-dot.github.io/field-english/forms.html?lang=zh#mail/address) · [退信地址与收件人](https://dhtm6188-dot.github.io/field-english/forms.html?lang=zh#mail/return) · [包裹尺寸与重量](https://dhtm6188-dot.github.io/field-english/forms.html?lang=zh#mail/package) · [预约上门取件](https://dhtm6188-dot.github.io/field-english/forms.html?lang=zh#mail/pickup) |
+
+请只用页面里的虚构资料。练习不提交，刷新后清除填写内容，浏览器仅记住进度、错题编号和语音偏好。实际表格和要求因机构而异。[练习说明与参考资料](docs/FORMS.md)
 
 ## 在美国生活，随处可见的英文标识都是什么意思？
 
