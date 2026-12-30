@@ -28,10 +28,13 @@ function dictCard(en,sid,zh){
   if(!book.has(key))book.set(key,{key,en,zh,lesson:'dict',note:senseLabel[sid.slice(-1)]+ui(' · 开放词网自动对齐，仅供查词参考',' · Automatic WordNet match. Check the context.')});
   return book.get(key);
 }
+// The supplemental dictionary is optional. Retain saved IDs for the next successful load.
+const supplemental = typeof lexicon === 'undefined' ? null : lexicon;
+const dictionaryNotice = supplemental ? '' : `<p class="small space" role="status">${ui('补充词典暂未加载，场景课程仍可使用。词典收藏已保留，刷新页面可重试。','The extra dictionary is unavailable. Scene lessons still work and saved entries are retained. Reload to retry.')}</p>`;
 function hydrateDictionary(key){
   if(!key.startsWith('dict:'))return;
   const [,sid,en]=key.split(':');
-  const row=lexicon.get(en)?.find(([id])=>id===sid);
+  const row=supplemental?.get(en)?.find(([id])=>id===sid);
   if(row)dictCard(en,...row);
 }
 const sourceTitle=w=>w.lesson==='dict'?ui('开放词网','WordNet'):lessonTitle(byId[w.lesson]);
@@ -243,6 +246,7 @@ function collection(saved){
   const list=saved?savedWords():due(), n=Object.keys(state.progress).length;
   const title=saved?'我的词本':'今日复习';
   return narrow(`<div class="line space"><h1>${labelFor(title)} · ${list.length}</h1>${list.length?btn('practice/'+(saved?'saved':'review'),ui('开始练习 ','Start practice ')+icon('arrow')):''}</div>
+  ${dictionaryNotice}
   ${saved?'':english?`<p class="space muted">Cards practiced: ${n}. Review intervals grow from 1 to 3, 7, 14 and 30 days. Missed cards come back once at the end of this round.</p>`:'<p class="space muted">已练过 '+n+' 个词。答对后按 1、3、7、14、30 天间隔复习，没想起来的词会在本轮再出现一次。</p>'}
   ${list.length?rows(list,true):`<div class="panel empty"><h2>${saved?ui('把想记的词放在一起','Save words for later'):n?ui('暂时没有到期的词','You’re all caught up'):ui('从第一个场景开始','Try your first scene')}</h2>
   <p class="muted">${saved?ui('点词条旁的书签图标，随时回来练习。','Use the bookmark beside any word to add it here.'):ui('练过的词会按复习时间出现在这里。','Cards will appear here when they are due for review.')}</p>${btn('explore',ui('探索场景','Explore'))}</div>`}`);
@@ -293,7 +297,7 @@ function repaintQuiz(){
   if(quiz.listen&&!quiz.revealed&&$('.quiz .sound'))speak($('.quiz .sound'));
 }
 const clean=s=>norm(s).replace(/['?!？。！.]/g,'').replace(/[\s-]+/g,'');
-const lookup=[...lexicon].map(([en,senses])=>[en,clean(en),senses]);
+const lookup=[...(supplemental || [])].map(([en,senses])=>[en,clean(en),senses]);
 const fields=words.map(w=>[w,[w.en,w.zh,w.ex,w.cn,w.note,w.context,...(w.extra||[]).flatMap(x=>[x.ex,x.cn,x.phrase,x.gloss]),byId[w.lesson].packs[w.part].title,topicNames[byId[w.lesson].packs[w.part].title]].filter(Boolean).map(clean)]);
 function dictionarySearch(term){
   const exact=[],other=[];
@@ -361,6 +365,7 @@ function search(){
   const dictionary=dictionarySearch(term);
   matches={scene:{data:hits,limit:10},dictionary:{data:dictionary,limit:12}};
   main.innerHTML=`<div class="line space"><h2>${ui('搜索结果','Search results')}</h2><button class="link" data-exit>${ui('退出搜索','Close search')}</button></div>
+    ${dictionaryNotice}
     ${direct.length?cards(direct):''}
     ${!found.length&&!dictionary.length?`<div class="panel empty">${ui('没有找到结果。试试“托运”“碗”或 pickup。','No matches. Try “bowl”, “pickup” or “check a bag”.')}</div>`:''}
     ${narrow((hits.length?results('scene','场景词卡'):'')+(dictionary.length?`<details class="lex" ${hits.length?'':'open'}><summary>${english?'WordNet · '+dictionary.length+' matches':'开放词网 · '+dictionary.length+' 条补充释义'}</summary>${results('dictionary','查词结果')}</details>`:''))}
